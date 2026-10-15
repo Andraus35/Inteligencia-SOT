@@ -32,7 +32,8 @@ Essas partes precisam ser disponibilizadas em arquivos menores para ingresso
 pelo mecanismo de anexos atual. O piloto atual usa recortes da parte1 e notas
 provenientes da parte5; não confundir o escopo desse piloto com o livro integral.
 
-O usuário pediu a recomendação de organização para trabalho em nuvem. A opção
-adotada dentro da autorização existente é documentação/metadados no Git e
-dados no ambiente; o envio de um anexo não cria autorização de divulgação pública.
+Organização confirmada pelo usuário: documentação/metadados no Git público e
+PDFs, traduções, evidências e modelos no snapshot do ambiente. O arquivo
+`docs/Livros PDFs` foi removido por solicitação expressa; não é o local dos dados.
+O envio de anexos não cria autorização de divulgação pública do seu conteúdo.
 Nada nesta pasta aprova OCR/gold, referência bilíngue, piloto ou corpus.

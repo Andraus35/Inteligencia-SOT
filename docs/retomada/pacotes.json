@@ -25,12 +25,13 @@
   ],
   "verified_members": 98389,
   "parts_2_and_4_included": false,
-  "content_publication_scope": "technical_metadata_only_existing_authorization",
+  "content_publication_scope": "technical_metadata_only_user_confirmed_layout",
   "inventory_sha256": "e1a1ef0c869b5c842e4cf8b127a2e74c0183dd094b760de0036f51bc28f40340",
   "verification_receipt_sha256": "aaf460b14cf1083ea3ae48d8c04ecb23a0470c53f9c4e2c6102a22514ccf2e8c",
   "metadata_is_not_binary_delivery": true,
   "pilot_approved": false,
   "corpus_approved": false,
   "recommended_data_storage": "managed_cloud_environment_snapshot",
-  "raw_content_publication_authorized": false
+  "raw_content_publication_authorized": false,
+  "managed_snapshot_publication_confirmed": false
 }

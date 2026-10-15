@@ -74,8 +74,9 @@
   ],
   "pilot_approved": false,
   "corpus_approved": false,
-  "content_publication_scope": "technical_metadata_only_existing_authorization",
+  "content_publication_scope": "technical_metadata_only_user_confirmed_layout",
   "transfer_limit_bytes": 33554432,
   "recommended_data_storage": "managed_cloud_environment_snapshot",
-  "raw_content_publication_authorized": false
+  "raw_content_publication_authorized": false,
+  "managed_snapshot_publication_confirmed": false
 }
