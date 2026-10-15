@@ -1,0 +1,4 @@
+docling-slim[convert-core,format-pdf,models-local,cli]==2.139.0
+torch==2.8.0+cpu
+torchvision==0.23.0+cpu
+opencv-python-headless==4.13.0.92

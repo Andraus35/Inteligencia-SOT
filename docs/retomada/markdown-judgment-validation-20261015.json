@@ -1,0 +1,307 @@
+{
+  "schema": "markdown-judgment-validation-v1",
+  "date": "2026-10-15",
+  "status": "VALIDATED_DRAFT_EXPORT_AND_PRODUCTION_LITERAL_SIGN_CONTROLS",
+  "report": "docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md",
+  "private_artifacts_published": false,
+  "production_sign_protection_integrated": true,
+  "production_markdown_delivery_integrated": false,
+  "new_translation_executed": false,
+  "new_pilot_approved": false,
+  "gold_reference_approved": false,
+  "corpus_approved": false,
+  "source_scope_sha256": "1d0074c592e7f5ef60777f88245f8b416d954cd33666a5baa443b6757c732fca",
+  "export_coverage": {
+    "blocks": 137,
+    "text_blocks": 132,
+    "figure_parents": 5,
+    "original_page_png_assets": 11
+  },
+  "dedicated_tests": {
+    "passed": 262,
+    "seconds": 27.91
+  },
+  "probabilistic_text_diagnostic": {
+    "cases": 20,
+    "TP": 11,
+    "TN": 9,
+    "FP": 0,
+    "FN": 0,
+    "model_version": null,
+    "human_MQM_gold": false,
+    "population_error_rate_estimated": false,
+    "D_alone_blocked": 3,
+    "D_plus_P_blocked": 11
+  },
+  "docling_probe": {
+    "pages": 4,
+    "conversions_succeeded": 4,
+    "missing_or_misclassified_content_observed": true,
+    "eligible_as_production_source": false,
+    "kernel_network_isolation": false,
+    "python_socket_attempts": 0
+  },
+  "independent_code_review": {
+    "dedicated_tests": 261,
+    "independent_replays": 18,
+    "book_content_reviewed": false,
+    "source_hashes": {
+      "scripts/translation_markdown.py": "500b27e1a7a79ab3f0236be38aa71739c142a45283aab7d67b124cb0843d33fc",
+      "scripts/translation_hybrid_review.py": "d5fac54fbb37ea5f4c07939256768c477fc064a369951590a14e3fd79ef8f6bd",
+      "rag/traducao/harness/harness.py": "4e499bfb034dfa43b17e6384a11f857835b46ba4fe61180f476320642b6a1ce3"
+    }
+  },
+  "evidence_bindings": [
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/bilingual-reference-revision1.json",
+      "sha256": "7b143369fc6e27e7fa5f837dc490e77bec470d6675384d4b9a82a6f7d3bb4e74",
+      "bytes": 272378,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/markdown-pilot-20261015-v3/parte-1.pt-BR.md",
+      "sha256": "90ebc437db00e8e759d29ae603b58c649ffa368ef9dc35c8c8ce1d8b394e2979",
+      "bytes": 63397,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/markdown-pilot-20261015-v3/alignment.json",
+      "sha256": "d72b977006888cbdbd98c1a82b062d7ce8dc9ae46e4be1641bbc735a7fe5ca58",
+      "bytes": 259267,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/markdown-pilot-20261015-v3/manifest.json",
+      "sha256": "344b6157117d92a09d97b1df74d005dafbfad7e657a785fc88319053bb6419b8",
+      "bytes": 5094,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/docling-local-20261015/preregistration.json",
+      "sha256": "9e5ae0487915e4761ac341d4ad2f4727282612a817cae51d1a9cb1421a57e1bf",
+      "bytes": 1710,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/docling-local-20261015/extraction-v3/summary.json",
+      "sha256": "ef707b094e0f0bd976616869c440ff364509722141df09e1f043da7c13a16897",
+      "bytes": 2224,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/docling-local-20261015/model-files.json",
+      "sha256": "f79290c6293f9dd767a77844aa47cf6929e15be1fde977f6e91e397d4deac251",
+      "bytes": 2716,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/preregistration.json",
+      "sha256": "e6c80053d1b5a193e402c58305823df3e17f687fcbdd23829af378aa0d78b61a",
+      "bytes": 483,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/packet.json",
+      "sha256": "a70b52f92e99850c8438f267782d1a41d6acc1012cff58bd006161a7723ff37e",
+      "bytes": 3079,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/author/labels.json",
+      "sha256": "c225cd831dd8b97ec60bfe8894986b010021c7d8c665f78fbe2890650fa511b3",
+      "bytes": 1903,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/auditor/probabilistic.json",
+      "sha256": "a3b46c0f0ac717a1573956d4f0f93c0b5de8d99045a36c5340ca8cc1d2db8aeb",
+      "bytes": 10090,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/evaluation.json",
+      "sha256": "c9edc2824862e1007894f59abfb979184d59342b4eb208dcf55fd2981cdef411",
+      "bytes": 383,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/combined-textual-diagnostic.json",
+      "sha256": "dac90957b7c329440534fa75f60ef92314e55532a2329fb7defd9e21422bd4b8",
+      "bytes": 4106,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/docling-observed-fault-gate-replays.json",
+      "sha256": "e6452d873cf8076b66d1af63e35c9937c36ab8ed86b175db34ae8ff54a7657dc",
+      "bytes": 1258,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/book-dash-regression-final.json",
+      "sha256": "ef54c93c5eaf08370bf342b1e7c3e68e8e3544f17ef1fd357d4159a4371c1ce8",
+      "bytes": 2793,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/dedicated-tests-final.log",
+      "sha256": "1447ba672bf71d1da9a1025057774fec49373a4c4adae274faa8315fb7008306",
+      "bytes": 341,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/project-checks-final.log",
+      "sha256": "c87b838704491060491f9132f322ed354d717a384f7f82e6761447d642fbe699",
+      "bytes": 1101,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/full-docker-tests-final.log",
+      "sha256": "fc27f279aff2b987ad54bd489e8abb7511af2bec477cde2586508dead80aa8a6",
+      "bytes": 2783,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/full-docker-tests.log",
+      "sha256": "6faa1b4d7e0552fbf57a9be7471d38b360e0bc063089b07366825ba6e404228e",
+      "bytes": 5423,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/eval-a.log",
+      "sha256": "86443b43f7859447825ec1eeaa07dd46130e0021d60929dec10787a209aff6f6",
+      "bytes": 1144,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": "rag/traducao/work/llm-judgment-stress-20261015/preservation-current.json",
+      "sha256": "08a02483868307e9409220ea96235c1ac57df6b4bb0b6fdffe7d58d8b0e60a5f",
+      "bytes": 1667,
+      "distribution": "private_runtime_only"
+    },
+    {
+      "path": ".harness-eval/runs/markdown-judgment-20261015/04-correctness.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3,
+      "distribution": "private_runtime_only"
+    }
+  ],
+  "limitations": [
+    "Draft source inventories are not competent OCR gold",
+    "Tokens/cells do not prove prose semantics or human authority",
+    "Known conservative punctuation-dash false positive retained",
+    "New formal run and approved source/glossary/reference still required",
+    "Book parts 2 and 4 remain unavailable",
+    "Managed snapshot publication not inferred from files or draft save"
+  ],
+  "full_docker_suite": {
+    "passed": 836,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 613.18,
+    "command": "TRANSLATION_TEST_DOCKER=1 UV_CACHE_DIR=/workspace/Inteligencia-SOT/.cache/uv uv run --frozen --offline pytest"
+  },
+  "exploratory_full_suite": {
+    "status": "INTERRUPTED",
+    "passed": 527,
+    "failed": 1,
+    "reason": "Helper file changed during export/verify in development; manifest tool hash mismatch refused. Final suite used stable code and passed.",
+    "counted_as_completed": false
+  },
+  "development_checks": {
+    "lint": "PASS",
+    "mypy": "PASS",
+    "format": "PASS",
+    "governance": "PASS",
+    "git_diff_check": "PASS",
+    "official_L4": {
+      "earned": 98,
+      "max": 105,
+      "percent": 93
+    },
+    "Eval_A": {
+      "run_id": "markdown-judgment-20261015",
+      "profile": "full/A",
+      "BROKEN": 0,
+      "B_or_C_executed": false
+    }
+  },
+  "book_dash_regression": {
+    "text_blocks": 132,
+    "baseline_passed": true,
+    "sign_removal_mutants": 14,
+    "blocked": 14,
+    "literal_token_supplement_used": false,
+    "new_formal_pilot": false
+  },
+  "cloud_continuity": {
+    "start_skill_saved": true,
+    "install_script_replaced": false,
+    "publication_of_latest_snapshot_confirmed": false
+  },
+  "technical_bindings": [
+    {
+      "path": "scripts/translation_markdown.py",
+      "sha256": "500b27e1a7a79ab3f0236be38aa71739c142a45283aab7d67b124cb0843d33fc"
+    },
+    {
+      "path": "scripts/translation_hybrid_review.py",
+      "sha256": "d5fac54fbb37ea5f4c07939256768c477fc064a369951590a14e3fd79ef8f6bd"
+    },
+    {
+      "path": "rag/traducao/harness/harness.py",
+      "sha256": "4e499bfb034dfa43b17e6384a11f857835b46ba4fe61180f476320642b6a1ce3"
+    },
+    {
+      "path": "tests/test_translation_markdown.py",
+      "sha256": "0f6d2f247fe36a1364cf110dde4729211a10b7e24496b3b55c92b23f2a83cc2c"
+    },
+    {
+      "path": "tests/test_translation_judgment_controls.py",
+      "sha256": "768e69a7011f8294ff676a9cb4363e0331d532cb4335db8e0c7cec8d334c72c2"
+    },
+    {
+      "path": ".agents/skills/pdf-markdown-local/SKILL.md",
+      "sha256": "4b9d9fb9d38d57a63ad17e2faab7c58d16fe5141fcfb07265ffdbcc90da8e98a"
+    },
+    {
+      "path": "docs/retomada/MARKDOWN-SPEC.md",
+      "sha256": "f45155aa56abab3f0c461a2dc001c1161b4cb06a28ca500affbae067cbb191b1"
+    },
+    {
+      "path": "docs/retomada/MARKDOWN-PLAN.md",
+      "sha256": "9dfbfd9fb64048e08ba03dde18e4d53a9c4965d12eb5ca7fa51b5ed2669530ac"
+    },
+    {
+      "path": "docs/retomada/MARKDOWN-TASKS.md",
+      "sha256": "978e86b239f243a0dcc7a88769e0122cad75b117829770bf893a116a4be3a71b"
+    },
+    {
+      "path": "docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md",
+      "sha256": "2d63ec9dd3916db97007e786dea22808debee99aff2132241b24abe2e6e1f6c9"
+    },
+    {
+      "path": "docs/retomada/docling-probe/requirements.lock",
+      "sha256": "6ab70a18e80712b5ced6eab4430e1a47b2f2671c0b4967fa4c7b16a468793e13"
+    },
+    {
+      "path": "docs/retomada/docling-probe/models.json",
+      "sha256": "87f70216ff6f7d7aa45363754dd991a348814af0db176f414d188e1900ee5f36"
+    },
+    {
+      "path": "rag/traducao/documento-ativo.json",
+      "sha256": "c68fd0412982e2c1f4a5b82a85b3cd05a086bbdf9a1576f58a1775262b4fdd2a"
+    },
+    {
+      "path": "docs/retomada/documento.json",
+      "sha256": "ed75043591a81036c63ae62f7cb8fd2ca8e8005a684d8d16640d256e6a66a10d"
+    },
+    {
+      "path": "CATÁLOGO.md",
+      "sha256": "6ad8381cd558880a5ff952e58ec9ee942480819268d7729e185fae3c9b24e660"
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "04aef38be77af2c4e639af9f586f97ca1d5abac4d484fbaee3a6617d668fbc95"
+    }
+  ]
+}

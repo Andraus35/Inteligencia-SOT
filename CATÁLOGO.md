@@ -16,10 +16,11 @@ Continuidade entre ambientes: [documento ativo](rag/traducao/documento-ativo.jso
 PDF ausente em clone é pendência de restauração; não reiniciar a coleta dos idiomas.
 
 **Retomada atual: T3, preparação do novo piloto ainda bloqueada.** Ler primeiro o
-[handoff da próxima sessão](docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md), com
+[atualização de Markdown/controles](docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md);
+o [handoff histórico](docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md) conserva
 pendências P1–P6, critérios de fechamento, arquivos e cuidados de preservação.
 A redação sobre volatilidade já foi escolhida e aplicada à nova referência;
-faltam proteção de sinais vinculada à produção, contrato OCR revisado e
+proteção de sinais já corrigida no gate de produção; faltam contrato OCR revisado e
 referência/glossário competentes aprovados. Nenhum piloto novo aprovado.
 
 **Histórico dos pilotos preservado:**
@@ -52,6 +53,16 @@ sintéticos têm TP12/TN12/FP0/FN0, mas amostra, gold e proveniência não suste
 a cadeia LLM completa, MQM humano, holdout e resolução do piloto02 seguem pendentes.
 
 ## Timeline e entregas
+
+Atualização de15/10: [Markdown e controles de julgamento](docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md).
+Exportador/skill local de rascunho,137 IDs/132 textos/5 figuras, escopo de fontes
+pinado independentemente e AST Pandoc. Sinais corrigidos no harness/híbrido;
+14 mutações do material de desenvolvimento recusadas sem suplemento de tokens.
+262 testes dedicados; auditor LLM textual novo TP11/TN9/FP0/FN0 em20 sintéticos,
+sem gold MQM humano ou qualificação. Docling isolado converteu quatro páginas,
+mas apresentou omissões; duas substituições controladas bloqueadas. Resultado
+da suíte completa consta no ledger da entrega. Nova produção ainda exige OCR,
+referência/glossário e plano competentes. Histórico abaixo conserva seus limites.
 
 | Data | Marco observado | Entrega / evidência | Limitação |
 |---|---|---|---|

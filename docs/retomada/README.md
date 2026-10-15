@@ -5,7 +5,10 @@ Idiomas confirmados: **inglês (`en`) → português do Brasil (`pt-BR`)**.
 
 Saída de tradução requerida: **Markdown pt-BR**, com alinhamento estruturado e
 assets preservados. Ver [capacidades, ferramentas e benchmark](PDF-MARKDOWN-TRADUCAO-2026-10-15.md).
-O adaptador de produção ainda precisa de implementação/validação.
+[Exportador local de rascunho e controles de julgamento](MARKDOWN-E-JULGAMENTOS-2026-10-15.md)
+implementados/validados; a integração de entrega Markdown ao launcher ainda está
+pendente. A proteção de sinais já foi corrigida no gate de produção. Ler essa
+atualização antes do handoff histórico, cujos registros foram preservados.
 
 Esta pasta reúne os metadados e instruções da retomada no mesmo repositório.
 O Git contém somente documentação/metadados nesta pasta. Para o trabalho em
@@ -16,7 +19,8 @@ autorização de publicação desses dados brutos no Git público.
 ## Começar por aqui
 
 1. Conferir [documento.json](documento.json): partes disponíveis, hashes e ausências.
-2. Ler o [handoff](../HANDOFF-PROXIMA-SESSAO-2026-10-15.md) e as
+2. Ler a [atualização atual](MARKDOWN-E-JULGAMENTOS-2026-10-15.md), o
+   [handoff histórico](../HANDOFF-PROXIMA-SESSAO-2026-10-15.md) e as
    [pendências atuais](pendencias.md).
 3. Consultar o [manifesto do documento ativo](../../rag/traducao/documento-ativo.json).
    Se o arquivo estiver ausente em outro ambiente, restaurar o artefato indicado;

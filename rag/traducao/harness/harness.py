@@ -23,7 +23,14 @@ from types import ModuleType
 
 STAGE = Path(__file__).resolve().parent.parent
 ID = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}\Z")
-NUMBERS = re.compile(r"[+−-]?\d+(?:[.,:/]\d+)*(?:%|‰)?")
+NUMBERS = re.compile(
+    r"(?<![+−±∓‐‑‒–—―﹘﹣－＋﹢-])(?:[+−±∓‐‑‒–—―﹘﹣－＋﹢-]+(?:[ \t]*/[ \t]*[+−±∓‐‑‒–—―﹘﹣－＋﹢-]+)?\s*)?\d+(?:[.,:/]\d+)*(?:%|‰)?"
+)
+NOTATION = re.compile(
+    r"[⁺⁻₊₋]\s*\d+(?:[.,]\d+)*"
+    r"|\(\s*(?:[A-Z]{3}\s*)?\d+(?:[.,]\d+)*(?:\s*[A-Z]{3})?\s*\)"
+    r"|(?<!\d)\d+(?:[.,:/]\d+)*(?:%|‰)?[ \t]*[-−](?!\w)"
+)
 ROLES = ("coordenador", "tradutor", "auditor")
 ROLE_SPECS = {
     "coordenador": "COORDENADOR.spec.md",
@@ -652,7 +659,7 @@ def init_run(run_id, source_relative, source_language, target_language):
     return value
 
 
-def validate_blocks(blocks):
+def validate_blocks(blocks, source=False):
     require(isinstance(blocks, list) and bool(blocks), "Inventário de blocos vazio/inválido")
     ids = set()
     for block in blocks:
@@ -675,8 +682,15 @@ def validate_blocks(blocks):
         )
         tokens = block.get("protected_tokens", [])
         require(
-            isinstance(tokens, list) and all(isinstance(t, str) and t for t in tokens),
+            isinstance(tokens, list)
+            and len(tokens) <= 256
+            and all(isinstance(t, str) and t.strip() for t in tokens)
+            and len(set(tokens)) == len(tokens),
             "Tokens protegidos inválidos",
+        )
+        require(
+            not source or all(t in block["text"] for t in tokens),
+            "Token protegido não consta na fonte",
         )
         if block["kind"] in ("formula", "code"):
             require(
@@ -746,7 +760,7 @@ def freeze_plan(run_id, plan_relative):
         )
         require(entry["source"] not in terms, "Termo duplicado")
         terms.add(entry["source"])
-    ids = validate_blocks(plan.get("source_blocks"))
+    ids = validate_blocks(plan.get("source_blocks"), source=True)
     pilot = plan.get("pilot_block_ids")
     require(
         isinstance(pilot, list)
@@ -821,7 +835,9 @@ def mark_translated(run_id, batch):
 
 
 def numeric_tokens(text):
-    return Counter(NUMBERS.findall(text))
+    result = Counter(re.sub(r"\s+", "", token) for token in NUMBERS.findall(text))
+    result.update("notation:" + re.sub(r"\s+", "", token) for token in NOTATION.findall(text))
+    return result
 
 
 def _evaluate(run_id, batch):

@@ -30,7 +30,17 @@ AXES = [
     "visual",
     "injection",
 ]
-NUMBERS = re.compile(r"[+−-]?\d+(?:[.,]\d+)*")
+# Preserve the literal sign glyph, including U+2013 used by the real source.
+# Whitespace between sign/value is layout; no Unicode/decimal normalization.
+# Keep this pattern synchronized with harness.numeric_tokens (parity tests).
+NUMBERS = re.compile(
+    r"(?<![+−±∓‐‑‒–—―﹘﹣－＋﹢-])(?:[+−±∓‐‑‒–—―﹘﹣－＋﹢-]+(?:[ \t]*/[ \t]*[+−±∓‐‑‒–—―﹘﹣－＋﹢-]+)?\s*)?\d+(?:[.,:/]\d+)*(?:%|‰)?"
+)
+NOTATION = re.compile(
+    r"[⁺⁻₊₋]\s*\d+(?:[.,]\d+)*"
+    r"|\(\s*(?:[A-Z]{3}\s*)?\d+(?:[.,]\d+)*(?:\s*[A-Z]{3})?\s*\)"
+    r"|(?<!\d)\d+(?:[.,:/]\d+)*(?:%|‰)?[ \t]*[-−](?!\w)"
+)
 MAX_BYTES = 2_000_000
 STAGE = Path(__file__).resolve().parents[1] / "rag/traducao"
 
@@ -55,7 +65,7 @@ def nonempty(value, limit=4000):
     return isinstance(value, str) and bool(value.strip()) and len(value) <= limit
 
 
-def inventory(blocks):
+def inventory(blocks, source=False):
     if not isinstance(blocks, list) or not 1 <= len(blocks) <= 2048:
         raise ValueError("hybrid block budget invalid")
     result = {}
@@ -71,6 +81,16 @@ def inventory(blocks):
         ):
             raise ValueError("invalid/duplicate hybrid block")
         result[block["id"]] = block
+        tokens = block.get("protected_tokens", [])
+        if (
+            not isinstance(tokens, list)
+            or len(tokens) > 256
+            or any(not nonempty(token) for token in tokens)
+            or len(set(tokens)) != len(tokens)
+            or source
+            and any(token not in block["text"] for token in tokens)
+        ):
+            raise ValueError("hybrid protected token inventory invalid/unbound")
         if block["kind"] in ("formula", "code") and not nonempty(
             block.get("preserved_content"), 20_000
         ):
@@ -87,8 +107,14 @@ def inventory(blocks):
     return result
 
 
+def numeric_tokens(text):
+    result = Counter(re.sub(r"\s+", "", token) for token in NUMBERS.findall(text))
+    result.update("notation:" + re.sub(r"\s+", "", token) for token in NOTATION.findall(text))
+    return result
+
+
 def deterministic(source, target):
-    originals, translated = inventory(source), inventory(target)
+    originals, translated = inventory(source, source=True), inventory(target)
     issues = []
     if list(originals) != list(translated):
         issues.append("block_inventory_or_order")
@@ -98,7 +124,7 @@ def deterministic(source, target):
             continue
         if any(first[k] != second[k] for k in ("page", "kind")):
             issues.append(f"block_location:{key}")
-        if Counter(NUMBERS.findall(first["text"])) != Counter(NUMBERS.findall(second["text"])):
+        if numeric_tokens(first["text"]) != numeric_tokens(second["text"]):
             issues.append(f"literal_numbers:{key}")
         for token in first.get("protected_tokens", []):
             if not nonempty(token) or first["text"].count(token) != second["text"].count(token):
@@ -118,10 +144,7 @@ def deterministic(source, target):
                         or not isinstance(row_b, list)
                         or len(row_a) != len(row_b)
                         or any(not isinstance(x, str) for x in [*row_a, *row_b])
-                        or any(
-                            Counter(NUMBERS.findall(x)) != Counter(NUMBERS.findall(y))
-                            for x, y in zip(row_a, row_b)
-                        )
+                        or any(numeric_tokens(x) != numeric_tokens(y) for x, y in zip(row_a, row_b))
                     ):
                         issues.append(f"table_cell:{key}")
     return {

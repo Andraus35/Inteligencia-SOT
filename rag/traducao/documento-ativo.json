@@ -87,7 +87,12 @@
     "primary_format": "markdown",
     "target_language": "pt-BR",
     "structured_alignment_and_original_assets_retained": true,
-    "production_export_adapter_status": "pending_implementation_and_validation",
-    "research_and_benchmark_protocol": "docs/retomada/PDF-MARKDOWN-TRADUCAO-2026-10-15.md"
-  }
+    "production_export_adapter_status": "standalone_draft_export_implemented_validated_production_delivery_integration_pending",
+    "research_and_benchmark_protocol": "docs/retomada/PDF-MARKDOWN-TRADUCAO-2026-10-15.md",
+    "implementation_report": "docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md",
+    "latest_private_draft_output": "rag/traducao/work/markdown-pilot-20261015-v3/parte-1.pt-BR.md",
+    "source_scope_sha256": "1d0074c592e7f5ef60777f88245f8b416d954cd33666a5baa443b6757c732fca"
+  },
+  "latest_technical_update": "docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md",
+  "literal_sign_gate_status": "implemented_in_production_harness_and_hybrid; new_documentary_run_pending"
 }
