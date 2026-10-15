@@ -6,6 +6,8 @@ Projeto documental independente do Sistema Operacional de Trading. Destino: repo
 
 O objetivo é traduzir documentos e preparar uma base RAG com fontes rastreáveis. A [entrada dos agentes](AGENTS.md), a [política geral 1.0.0](docs/governanca/POLITICA.md), a [matriz de leitura](docs/governanca/LEITURA-AGENTES.md) e as [decisões](docs/governanca/DECISOES.md) orientam o projeto inteiro. A etapa implementada é a tradução auditável de PDF em [`rag/traducao/`](rag/traducao/).
 
+Retomada em nuvem: [índice em docs/retomada/](docs/retomada/README.md).
+
 Documento ativo: **Evidence-Based Technical Analysis, inglês → português do Brasil**.
 Caminhos/hashes no [manifesto](rag/traducao/documento-ativo.json); retomada no
 [handoff](docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md) e no

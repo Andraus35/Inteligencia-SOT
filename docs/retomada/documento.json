@@ -1,0 +1,81 @@
+{
+  "schema": "docs-resumption-document-v1",
+  "recorded_at": "2026-10-15T14:51:57.802020-04:00",
+  "document_id": "evidence-based-technical-analysis-0470008741",
+  "title": "Evidence-Based Technical Analysis",
+  "languages": {
+    "source": "en",
+    "target": "pt-BR"
+  },
+  "languages_confirmed_by_user": true,
+  "parts": [
+    {
+      "part": 1,
+      "file_name": "95134536-Evidence-Based-Technical-Analysis-0470008741-part-1.pdf",
+      "available_in_runtime": true,
+      "publication_in_docs": false,
+      "runtime_path": "rag/traducao/input/95134536-Evidence-Based-Technical-Analysis-0470008741-part-1.pdf",
+      "sha256": "c6eb7ad3331672d2d1dc571bad50accde1152cf4ea873a29ef0c0382cbf6433c",
+      "bytes": 33028920,
+      "latest_attachment_comparison": "byte_identical"
+    },
+    {
+      "part": 2,
+      "file_name": "95134536-Evidence-Based-Technical-Analysis-0470008741-part-2.pdf",
+      "available_in_runtime": false,
+      "publication_in_docs": false,
+      "runtime_path": null,
+      "sha256": null,
+      "bytes": null,
+      "attachment_transfer_status": "rejected_exceeds_32_MiB",
+      "content_examined": false
+    },
+    {
+      "part": 3,
+      "file_name": "95134536-Evidence-Based-Technical-Analysis-0470008741-part-3.pdf",
+      "available_in_runtime": true,
+      "publication_in_docs": false,
+      "runtime_path": "rag/traducao/input/95134536-Evidence-Based-Technical-Analysis-0470008741-part-3.pdf",
+      "sha256": "5d7c7945bda9873ed79f1e57ef23373e301b230fdd58dfc4b0c70322c8599b65",
+      "bytes": 31998412,
+      "latest_attachment_comparison": "byte_identical"
+    },
+    {
+      "part": 4,
+      "file_name": "95134536-Evidence-Based-Technical-Analysis-0470008741-part-4.pdf",
+      "available_in_runtime": false,
+      "publication_in_docs": false,
+      "runtime_path": null,
+      "sha256": null,
+      "bytes": null,
+      "attachment_transfer_status": "rejected_exceeds_32_MiB",
+      "content_examined": false
+    },
+    {
+      "part": 5,
+      "file_name": "95134536-Evidence-Based-Technical-Analysis-0470008741-part-5.pdf",
+      "available_in_runtime": true,
+      "publication_in_docs": false,
+      "runtime_path": "rag/traducao/input/95134536-Evidence-Based-Technical-Analysis-0470008741-part-5.pdf",
+      "sha256": "cfe0f339143c8184065e7931ee62d437adc0e3ae769a56235091eda328d663ea",
+      "bytes": 30297701,
+      "latest_attachment_comparison": "byte_identical"
+    },
+    {
+      "part": 6,
+      "file_name": "95134536-Evidence-Based-Technical-Analysis-0470008741-part-6.pdf",
+      "available_in_runtime": true,
+      "publication_in_docs": false,
+      "runtime_path": "rag/traducao/input/95134536-Evidence-Based-Technical-Analysis-0470008741-part-6.pdf",
+      "sha256": "1b0affba5e7d6ccb127093e92f421c685f7097e1f6778f49cfc837c18ff39e7f",
+      "bytes": 15265731,
+      "latest_attachment_comparison": "byte_identical"
+    }
+  ],
+  "pilot_approved": false,
+  "corpus_approved": false,
+  "content_publication_scope": "technical_metadata_only_existing_authorization",
+  "transfer_limit_bytes": 33554432,
+  "recommended_data_storage": "managed_cloud_environment_snapshot",
+  "raw_content_publication_authorized": false
+}

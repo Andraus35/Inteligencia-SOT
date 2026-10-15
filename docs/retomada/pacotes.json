@@ -1,0 +1,36 @@
+{
+  "schema": "docs-resumption-package-index-v1",
+  "recorded_at": "2026-10-15T14:51:57.802020-04:00",
+  "status": "local_verified_not_published_here",
+  "runtime_directory": "rag/traducao/work/cloud-transfer-20261015",
+  "archives": [
+    {
+      "file": "dados-retomada.tar.gz",
+      "bytes": 349718516,
+      "sha256": "fd389834074fb07189a45e9ac46733d961827b920af66634650cdfb1d6e848e2",
+      "members": 53651
+    },
+    {
+      "file": "motor-retomada.tar.gz",
+      "bytes": 971716224,
+      "sha256": "e49600fab4405466c3de5520249ccf31e0e115103aa0f59ac49a2ab797e2713d",
+      "members": 41160
+    },
+    {
+      "file": "ferramentas-retomada.tar.gz",
+      "bytes": 65365577,
+      "sha256": "5936c0c1a1a773b5b935e55730a63bbf01be077ba39457ea8fa5db7f60377762",
+      "members": 3578
+    }
+  ],
+  "verified_members": 98389,
+  "parts_2_and_4_included": false,
+  "content_publication_scope": "technical_metadata_only_existing_authorization",
+  "inventory_sha256": "e1a1ef0c869b5c842e4cf8b127a2e74c0183dd094b760de0036f51bc28f40340",
+  "verification_receipt_sha256": "aaf460b14cf1083ea3ae48d8c04ecb23a0470c53f9c4e2c6102a22514ccf2e8c",
+  "metadata_is_not_binary_delivery": true,
+  "pilot_approved": false,
+  "corpus_approved": false,
+  "recommended_data_storage": "managed_cloud_environment_snapshot",
+  "raw_content_publication_authorized": false
+}

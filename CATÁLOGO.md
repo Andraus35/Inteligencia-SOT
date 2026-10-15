@@ -6,6 +6,11 @@ não substitui evidência nem traz cópias de PDFs/dados privados.
 
 ## Onde estamos
 
+Índice de retomada no mesmo repositório: [docs/retomada/](docs/retomada/README.md).
+Reenvio de15/10: partes1/3/5/6 verificadas, idênticas às fontes existentes;
+partes2/4 excedem32MiB e não foram transferidas. Esta pasta publica só metadados;
+PDFs, evidências e modelos continuam no ambiente, sem divulgação pública autorizada.
+
 Continuidade entre ambientes: [documento ativo](rag/traducao/documento-ativo.json),
 **inglês → português do Brasil**, e [diagnóstico/procedimento](docs/CONTINUIDADE-NUVEM-2026-10-15.md).
 PDF ausente em clone é pendência de restauração; não reiniciar a coleta dos idiomas.
