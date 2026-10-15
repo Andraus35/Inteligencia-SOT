@@ -27,6 +27,25 @@ Um clone não recebe mudanças não commitadas nem `input/`, `runs/`, `work/` e
 caches ignorados. Por isso, atualizar somente o Git resolve o código/handoff,
 mas não transporta os PDFs, referências e evidências privadas.
 
+## Caminho principal: publicar o ambiente preparado
+
+O workspace desta sessão já está em uma máquina na nuvem, mas não é
+sincronizado automaticamente com outra sessão. O fluxo gerenciado permite ao
+usuário publicar uma nova versão do ambiente com snapshot do filesystem
+preparado. A próxima sessão deve selecionar esse ambiente/versão. Clonar apenas
+o repositório continua sem trazer os dados ignorados.
+
+As instruções start_skill foram atualizadas e salvas em rascunho com
+requires_publish=true. A publicação é concluída pelo usuário no produto;
+a ferramenta de salvar configuração não publica o snapshot nem migra tarefas
+já abertas. O repositório privado é alternativa de backup externo, não requisito
+para publicar o ambiente gerenciado.
+
+Os três pacotes locais de retomada estão em
+`rag/traducao/work/cloud-transfer-20261015/`, com inventário/hash. Preparação e
+verificação local não significam upload GitHub ou publicação do snapshot.
+O recibo de preparação da nuvem documenta os estados sem os confundir.
+
 ## Procedimento de retomada
 
 1. Preservar alterações locais da sessão de destino. Conferir `git status` e
@@ -50,3 +69,6 @@ A publicação/URL e o resultado da conferência posterior devem constar de reci
 separado, com conteúdo/visibilidade reais. Não incluir credenciais, `.git`, `.env`
 ou arquivos de identidade. Código segue no Git; dados/evidências/modelos em
 artefatos privados separados. Nada disso aprova tradução ou corpus.
+
+Recibo técnico desta entrega: [código publicado, pacotes e estado da publicação](cloud-continuity-preparation-20261015.json).
+A publicação gerenciada depende da ação do usuário; o Git já contém a continuidade técnica.

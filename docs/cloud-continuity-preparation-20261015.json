@@ -1,0 +1,63 @@
+{
+  "schema": "managed-cloud-continuity-preparation-v1",
+  "recorded_at": "2026-10-15T14:44:39.855016-04:00",
+  "timezone": "America/Cuiaba",
+  "user_request": "enviar tudo que a sessao precisa para nuvem",
+  "user_repository_visibility_choice": "manter público",
+  "code_repository": "Andraus35/Inteligencia-SOT",
+  "technical_code_commit_pushed": "d463b37195109aa79114f81faf7421ae3bd80604",
+  "code_remote_push_confirmed": true,
+  "document_languages_already_known": {
+    "source": "en",
+    "target": "pt-BR"
+  },
+  "available_PDF_files_verified": 6,
+  "managed_environment_start_skill_saved": true,
+  "managed_environment_draft_requires_publish": true,
+  "managed_environment_snapshot_published_by_agent": false,
+  "snapshot_publication_path": "User publishes the prepared cloud environment in the product; future task selects that published environment/version. Existing running tasks are not automatically migrated.",
+  "private_backup_repository_proposed": "Andraus35/Inteligencia-SOT-dados",
+  "private_repository_create_result": "Resource not accessible by integration (createRepository)",
+  "private_repository_required_for_managed_snapshot": false,
+  "private_artifacts_uploaded_to_GitHub": false,
+  "prepared_private_archives": [
+    {
+      "file": "dados-retomada.tar.gz",
+      "bytes": 349718516,
+      "sha256": "fd389834074fb07189a45e9ac46733d961827b920af66634650cdfb1d6e848e2",
+      "members": 53651
+    },
+    {
+      "file": "motor-retomada.tar.gz",
+      "bytes": 971716224,
+      "sha256": "e49600fab4405466c3de5520249ccf31e0e115103aa0f59ac49a2ab797e2713d",
+      "members": 41160
+    },
+    {
+      "file": "ferramentas-retomada.tar.gz",
+      "bytes": 65365577,
+      "sha256": "5936c0c1a1a773b5b935e55730a63bbf01be077ba39457ea8fa5db7f60377762",
+      "members": 3578
+    }
+  ],
+  "private_inventory_members_verified": 98389,
+  "bundle_directory": "rag/traducao/work/cloud-transfer-20261015",
+  "bundle_verification_sha256": "aaf460b14cf1083ea3ae48d8c04ecb23a0470c53f9c4e2c6102a22514ccf2e8c",
+  "validation": {
+    "targeted_tests": 155,
+    "targeted_tests_seconds": 62.09,
+    "governance": "PASS",
+    "lint": "PASS",
+    "mypy": "PASS",
+    "format_check": "PASS",
+    "pre_commit_hooks": "PASS",
+    "score_level": 4,
+    "score_earned": 98,
+    "score_max": 105,
+    "full_574_suite_rerun": false,
+    "other_session_T4_claims_reproduced_here": false
+  },
+  "frozen_book_evidence_modified": false,
+  "production_pilot_approved": false,
+  "corpus_approved": false
+}
