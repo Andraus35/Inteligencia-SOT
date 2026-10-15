@@ -1,0 +1,554 @@
+{
+  "schema": "wmt24pp-source-postedit-closure-ledger-v1",
+  "recorded_at": "2026-10-14T22:45:19.418277+00:00",
+  "timezone": "Etc/UTC",
+  "authorization": "Avançar; autonomia para melhorias, benchmark público e auditoria híbrida autorizada na sessão",
+  "status": "SIX_PUBLIC_DEGENERATIONS_POSTEDITED_INTERNAL_REVIEW_PASSED_NOT_MATURITY_QUALIFIED",
+  "scope": "Six exposed public development corrections; two external valid controls; not full LLM or book qualification",
+  "prior_public_ledger": {
+    "path": "docs/wmt24pp-diagnostic-20261014.json",
+    "sha256": "71841752023bfeb1a0f491e6bd644b2ccd6a06f6658416e543f8ca51672dbbac"
+  },
+  "plan": {
+    "original": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/plan-frozen.json",
+      "sha256": "d57bdc227374e998b84105155f3fd2981a28e9b3049c0d254b0d9e44a9d5680d"
+    },
+    "original_unchanged": true,
+    "projection_receipt": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/assignment-projection-check.json",
+      "sha256": "6d9ec92295bcae5519ab0d615ef6bb796930410b0486ffc41dda1b3c98f8b2ab"
+    },
+    "retrospective_clarifications": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/plan-clarifications.json",
+      "sha256": "4316b8a4cea1673897da53f2e4e4b09f38c4dbd723fe313660509ea1f86deab1"
+    },
+    "original_missing_child_file_hashes": true,
+    "original_prose_unchanged_count_incorrect_952": true,
+    "correct_unchanged_count": 954,
+    "retrospective_records_are_original_child_preregistration": false,
+    "future_skill_requires_explicit_role_path_SHA_cardinality_scope_projection": true
+  },
+  "author": {
+    "agent": "/root/public_source_posteditor",
+    "fresh_context": true,
+    "assigned_public_sources": 6,
+    "source_only": true,
+    "model_version": null,
+    "human_review": false,
+    "output": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/tradutor/target-blocks.json",
+      "sha256": "ea3e08acd8b3ac6966b8855bf9e1ae27c3062bdef9f69d9ed8a8e9fccf1032ff"
+    },
+    "notes_initial_hash_alert_preserved": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/tradutor/author-notes.json",
+      "sha256": "fe18888bfbecc3b35286077b5d2685e97116e181a18337017049d8499fc4f643"
+    }
+  },
+  "independent_P": {
+    "agent": "/root/public_postedit_adversarial_reviewer",
+    "fresh_context": true,
+    "procedural_source_first": true,
+    "source_stage": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/source-reading.json",
+      "sha256": "d8b809bddbe20491c93e84f6c6f80eb25a1df990435a7b4aa0e1b157e6a0cd8f"
+    },
+    "target_disclosed_after_source_stage": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/target-disclosure-receipt.json",
+      "sha256": "e1e03a68b8ae895119132113ba6b3617dae035b13004382ad59da7aa489e37b0"
+    },
+    "sealed_before_D_references_metrics": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/probabilistic-review.json",
+      "sha256": "76e6f23a9d00dfd1d16a4152f63eedfab88dfd11b3018bd861d2648670bcd732"
+    },
+    "reviewed_blocks": 8,
+    "clear": 8,
+    "defect": 0,
+    "uncertain": 0,
+    "all_literal_evidence_reverified": true,
+    "visual_PDF_examined": false,
+    "semantic_proof": false,
+    "model_version": null,
+    "human_review": false,
+    "cognitive_independence_or_different_model_authenticated": false,
+    "host_agents_Docker_sandboxed": false
+  },
+  "deterministic": {
+    "existing_engine_unchanged": true,
+    "positive_passed_blocks": 8,
+    "report": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/deterministic.json",
+      "sha256": "f02a1295377508fd63b82fcac06718de5c54933946a773082de47e99717c1abd"
+    },
+    "controlled_year_mutation_blocked": true,
+    "negative": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/negative-number-control.json",
+      "sha256": "bab6385a064b8cafd2916f0e13857ca68fef897cd42d8c4b08bd53f3809334e6"
+    },
+    "D_PASS_proves_semantics": false
+  },
+  "integration": {
+    "candidate": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/candidate-postedited.json",
+      "sha256": "7e17e24ac8e62000b4ee0c54512f9d54eef0f2f350a128505dbc7f13b7905a73"
+    },
+    "public_segments": 960,
+    "documents": 170,
+    "changed_segment_ids": [
+      145,
+      177,
+      211,
+      608,
+      698,
+      719
+    ],
+    "changed_targets_equal_reviewed_packet": true,
+    "unchanged_target_UTF8_bytes": 954,
+    "external_controls": 2,
+    "all_source_SHA_document_ID_segment_ID_order_preserved": true,
+    "all_960_reviewed_by_LLM": false,
+    "comparison": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/comparison.html",
+      "sha256": "1e66291f5d3a93bfc510f65bb4dc23d48c46cd777ddbf0d65c0e683273a57b9d"
+    }
+  },
+  "score": {
+    "implementation": "sacrebleu==2.5.1",
+    "before": {
+      "BLEU": {
+        "score": 33.69788959266738,
+        "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "chrF2": {
+        "score": 57.650385831944625,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1"
+      }
+    },
+    "after": {
+      "BLEU": {
+        "score": 33.723948294799335,
+        "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "chrF2": {
+        "score": 57.958813823057184,
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1"
+      }
+    },
+    "delta": {
+      "BLEU": 0.026058702131955158,
+      "chrF2": 0.30842799111255914
+    },
+    "social_BLEU_slightly_decreased": true,
+    "report": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/score-postedited.json",
+      "sha256": "b316178df0f66597711caabddd9b6613d78842a9886fe3580bdaca6c5cecd033"
+    },
+    "coordinator_Docker_receipt": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/score-receipt.json",
+      "sha256": "4f6a7795ea7eb42dcaf15f5156a1613a4f46d05e85cf2f34f7b2a716276d135a"
+    },
+    "independently_reexecuted_identical": true,
+    "fidelity_percentage": false,
+    "statistical_significance_claim": false
+  },
+  "independent_technical_closure": {
+    "report": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/technical-final-review.json",
+      "sha256": "8eb2256d9a61642d9d64e016a57eab3c291ce90d4a9d5ca5eaa018e2f3f9d79b"
+    },
+    "checks_passed": 27,
+    "checks": {
+      "source_stage_and_P_seals_unchanged": true,
+      "P_literal_evidence_and_coverage": true,
+      "D_recomputed_exact_match": true,
+      "negative_year_control_reproduced": true,
+      "baseline_original_hash_intact": true,
+      "new_candidate_hash_matches": true,
+      "960_ID_order_and_source_bindings": true,
+      "only_six_public_changes_954_byte_identical": true,
+      "six_changes_equal_reviewed_targets": true,
+      "controls_outside_public960": true,
+      "original_plan_hash_unchanged": true,
+      "assigned_six_exact_parent_projection": true,
+      "projection_hashes_match_files": true,
+      "retrospective_clarifications_explicit": true,
+      "MQM_all_1132_assets_hash_and_inventory": true,
+      "MQM_960_samples_unique_matching_candidate": true,
+      "MQM_source_document_and_asset_bindings": true,
+      "MQM_labels_null_pending_no_authority": true,
+      "MQM_panel_hashes_match": true,
+      "verification_summary_consistent": true,
+      "recorded_metric_dependency_hashes_intact": true,
+      "external_scorer_expected_hash": true,
+      "reference_expected_hash": true,
+      "score_receipt_bindings": true,
+      "MQM_context_documents_equal_original_panel": true,
+      "score_independently_reexecuted_report_identical": true,
+      "seals_targets_baseline_unchanged_at_close": true
+    },
+    "recorded_limitations": [
+      {
+        "id": "TECH-PLAN-01",
+        "severity": "provenance-limitation",
+        "status": "DISCLOSED_ORIGINAL_GAP_REMAINS",
+        "evidence": "plan-frozen.json input_blocks_sha256/input_context_sha256 bind the full eight-block packet; assigned source files contain six exact first entries and have different SHAs.",
+        "conclusion": "JSON contents and exact serialized bytes of both assigned six-entry files match projections of the frozen parent. The original plan does not explicitly preregister the child file hashes.",
+        "action": "Keep original plan immutable and describe assignment-projection-check.json as retrospective evidence of exact projection, never as original child-file preregistration."
+      },
+      {
+        "id": "TECH-PLAN-02",
+        "severity": "documentation-error",
+        "status": "DISCLOSED_BY_RETROSPECTIVE_ADDENDUM",
+        "evidence": "Original candidate_update_scope says other952. Actual public count is 960 minus six changes = 954; the two controls are outside public960.",
+        "conclusion": "The incorrect count is confined to plan prose; the candidate contains exactly the six intended changes and 954 UTF-8-identical untouched targets.",
+        "action": "Preserve original plan and retain plan-clarifications.json as a later arithmetic clarification, without claiming a source/model change or new preregistration."
+      }
+    ],
+    "metric_dependency_files_verified": 1208,
+    "independent_rerun_mode": "Host Python -I -B; pinned external scorer and hash-verified local libraries",
+    "original_P_not_overwritten": true
+  },
+  "MQM": {
+    "manifest": {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/MQM-review-pending/manifest.json",
+      "sha256": "fd85ddbd54bde59fc013c96b829e62fb67874d510cad56beeb290b6fdf478ffe"
+    },
+    "samples": 960,
+    "documents": 170,
+    "verified_assets": 1132,
+    "labels_all_null": true,
+    "review_status": "PENDING",
+    "human_MQM_executed": false,
+    "old_packet_preserved_and_reverified": true
+  },
+  "validation_this_turn": {
+    "actual_data_functional_validation": true,
+    "production_or_helper_code_changed": false,
+    "historical_473_or_88_test_suites_reexecuted": false,
+    "feedback": {
+      "command": "make feedback",
+      "exit_code": 0,
+      "log": {
+        "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/feedback.log",
+        "sha256": "b2df5a185934ecfd2dca436454556a8937b070a12c95adb9ff457d5faf63983e"
+      }
+    },
+    "documentation_local_links_checked": true
+  },
+  "preservation": {
+    "protected_pilot_files_unchanged": 63,
+    "source_PDFs_unchanged": 2,
+    "protected_sha256": {
+      "rag/traducao/runs/evidence-based-ta-sample01/coordenador/RESULTADO.md": "34513a3195b36d3334dd4adfe1020dd5216837a76c31f704578840676a88188d",
+      "rag/traducao/runs/evidence-based-ta-sample01/coordenador/plan.json": "75c3d5a39f24cbe522e3073fc91f8bfd6c54e4d209791481904387d3b90e516c",
+      "rag/traducao/runs/evidence-based-ta-sample01/coordenador/plan-frozen.json": "75c3d5a39f24cbe522e3073fc91f8bfd6c54e4d209791481904387d3b90e516c",
+      "rag/traducao/runs/evidence-based-ta-sample01/coordenador/source-transcription-notes.json": "f2732ca5576e72fcfc4c02ee7549d6fab7206b5daa453546a4048ccca18ae3a0",
+      "rag/traducao/runs/evidence-based-ta-sample01/coordenador/glossary-approval.json": "64874c728c2b09f130af204c9a4c5e29d7b62459a8c0196ef116e2817e401d22",
+      "rag/traducao/runs/evidence-based-ta-sample01/coordenador/source-reviewed.md": "df6d3e2068aaefeb6e469d1432c5e11d0089cb9bba07c204bcb0854fdd13aa78",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/review-proposal-round1.json": "5305ab4f01d740ac03e1077b5e9219f232b3673ea0608f2814ca679d37114b3d",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/review-proposal-initial.json": "4b0ee3f9af20b4d9ddd6a81628c3bec85cb0da07e013b6ba8b308cb0cc685eee",
+      "rag/traducao/runs/evidence-based-ta-sample01/control/before-correction-pilot-1.json": "2f7c8cd82512a784d3f66de3d827023eb094094ded676bedfe71341776ccae83",
+      "rag/traducao/runs/evidence-based-ta-sample01/control/manifest.json": "9192e6fb02d0f1020c036c02b17708284b2b80dc5740e66d44930a886bc845a1",
+      "rag/traducao/runs/evidence-based-ta-sample01/control/gate-pilot.json": "fca9177d34c90adcece5d5f829dc367724b4c139e8c7d5760681794852329187",
+      "rag/traducao/runs/evidence-based-ta-sample01/coordenador/figures/figure-1.3.png": "b64fdd3192eb2b50325ff636b9e38b533f0be72dbf00a8ff1805562602c6b8ad",
+      "rag/traducao/runs/evidence-based-ta-sample01/coordenador/figures/figure-1.2.png": "e41cfafbe6a3b90501775d1bfaa71614ea91704f80962fc2f6f71c568e6b6dca",
+      "rag/traducao/runs/evidence-based-ta-sample01/coordenador/figures/figure-1.1.png": "6efca245785e36600256e1a7cda3a0fec6d2a861cc34c1be5e6e0ca2c3e9c0b1",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-8.png": "5b41b3360b399a34f159ba2e35f608bd042be8993b44bdf3e6e8cd8e9b2abd3e",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-3.png": "8bb09645762a71e584f037485a06775715ffca92832f53e0b134609f2c8cf797",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-7.png": "bc32dae83113acf8ec1adc4643baa09f5f1de29f9e9576a17d7a339f5090fb80",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-1.png": "e2586a4481d9620c333450a4c85d9f5161ede63b9b5e346614c4e3907fc9c441",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-5.png": "42d778c196f43692ff17b65d82931b831cc5ae87d590ef216d7c198ebcc039df",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-6.png": "ea73b7f0ebfc3104e139daac00b73a625ea8278b8e134f07a498838ba7adfdcf",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-4.png": "3d10658cf4a2f6902a0cd10f2056c64cd4e31913a87a590346ecc27e577f88ad",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-2.png": "cc3c66689bd3090c5978e8ac9b45e583bba2c8c94803d3c34eaba19bf3f1441d",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/pilot/review.json": "5305ab4f01d740ac03e1077b5e9219f232b3673ea0608f2814ca679d37114b3d",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-8.png": "5b41b3360b399a34f159ba2e35f608bd042be8993b44bdf3e6e8cd8e9b2abd3e",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-3.png": "204570b29d15fe47daac139e873b7ca9714d628f3e9227207c69ddc2f9d3774c",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-7.png": "0fe82d1da12edc8cc55dd2a7195a8ef7a5633a4baef38f87b306a359cba4b802",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-1.png": "b9e4d61e4797d72fd8737bc2c5d8216c105bd473d968bd485a65046430c48018",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-5.png": "aa43b85864851eac5c9edbbd0cfda24b015b2ed40020c4560c04eb829f970831",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-6.png": "8f5a0f02e403f3fcea0a2981a1e3cdbf237bba844c00a60058ced05db33bbb80",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-4.png": "d8acb017897df62b9a9eb98fe2a2106d48517d53638b34d81745903e4777d098",
+      "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-2.png": "606eaf25dd52effa80733b5acf09dcc6d7e990f5ac1f30d80dca5e88757ff717",
+      "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/corrections-round-1.json": "eb6b177943afc3b98f77fb7a0aeb433e8a528f108678133e84d50e671370874f",
+      "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/translation.json": "1f6ee81147b3c6eae7b5411ce531214a898d6977459355e902f9b71425bf2fb5",
+      "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/execution-metrics.json": "593a21987a57751be7eb4052d14fb683f6783a322a7f8c0340cb2c308e05d294",
+      "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/translation.md": "b3fce4b55493a866f68f5604c11dc10ae2d508954dd5c6de95fe02adfb9af105",
+      "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/translated.pdf": "d13c9863dbe527e86cff21b88af5616ff0965eb91fd747339b768d9c8d3639b2",
+      "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/alignment.json": "9bb62f2b0f339220ccea9e9241b1cb9b081a9349a42c19563decde5db2e3755b",
+      "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/figures/figure-1.3.png": "b64fdd3192eb2b50325ff636b9e38b533f0be72dbf00a8ff1805562602c6b8ad",
+      "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/figures/figure-1.2.png": "e41cfafbe6a3b90501775d1bfaa71614ea91704f80962fc2f6f71c568e6b6dca",
+      "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/figures/figure-1.1.png": "6efca245785e36600256e1a7cda3a0fec6d2a861cc34c1be5e6e0ca2c3e9c0b1",
+      "rag/traducao/input/part1-pilot-pages-031-035.pdf": "7527e5bca0bb8dd7faa7e1f38d5a789169feabbeec9a97f50a32f67c8fda0868",
+      "rag/traducao/runs/evidence-based-ta-sample02/coordenador/source-locators.json": "81787cbaf06a53f3f374d531b612eba0a4da1ba3325b343fd00630d8eb0cfd08",
+      "rag/traducao/runs/evidence-based-ta-sample02/coordenador/plan-frozen.json": "2ce11d894243e1d92ec50c6c79f6fa6961545ad39ff09f15165b89ead385f90f",
+      "rag/traducao/runs/evidence-based-ta-sample02/coordenador/glossary-approval.json": "64874c728c2b09f130af204c9a4c5e29d7b62459a8c0196ef116e2817e401d22",
+      "rag/traducao/runs/evidence-based-ta-sample02/coordenador/plan-candidate.json": "2ce11d894243e1d92ec50c6c79f6fa6961545ad39ff09f15165b89ead385f90f",
+      "rag/traducao/runs/evidence-based-ta-sample02/auditor/review-proposal-round2.json": "88954fe7adc4626507b0e63c93a964e864fdd8b57a50570f76fa55ab5f19f84b",
+      "rag/traducao/runs/evidence-based-ta-sample02/auditor/review-proposal-round1.json": "ca5ef5a07c669f76642128bb981a9814ef66ed030b1b992ec3c20999b1c0ac0d",
+      "rag/traducao/runs/evidence-based-ta-sample02/auditor/review-proposal-initial.json": "22259062287b74c73ac461673a1bd06beadeeb7f3cbea0e965b92082461e385e",
+      "rag/traducao/runs/evidence-based-ta-sample02/control/before-correction-pilot-2.json": "74e6c1822d897b6b70d52e62e7740858a3ef516b404b916a53a9913b86a5c46b",
+      "rag/traducao/runs/evidence-based-ta-sample02/control/before-correction-pilot-1.json": "4fecdf9230da416ad1ba5c8e7f6c1e3a6e383f72991ba746aadabb762764a327",
+      "rag/traducao/runs/evidence-based-ta-sample02/control/manifest.json": "4238a373464f92f42ec8224efb5885f9f1d6afc3c3876e6c546a896fbb6a3f42",
+      "rag/traducao/runs/evidence-based-ta-sample02/control/gate-pilot.json": "98656c2d70015df57dc1dbf37960612a4af632b7db525565601537b0f5040677",
+      "rag/traducao/runs/evidence-based-ta-sample02/auditor/pilot/review.json": "88954fe7adc4626507b0e63c93a964e864fdd8b57a50570f76fa55ab5f19f84b",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/corrections-round-1.json": "bcb57a74fd38cad9eb603bc20425aaec8e37ced87233c83ce8c9b958d510b223",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/translation.json": "366a1797eb708ee4bbeecccc73a854be02376a69c72a5529f531148c3452eff0",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/initial-assistance.json": "6d063b0a0e7737bdd685b3ceac19e2af90588b140c008a241ca70f32ff98b0fb",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/figure-1.4.png": "d5432acb9124811d8d3c4f3e88d412cab10700ad7f74049cc88bbbe6c3bc4a70",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/execution-metrics.json": "68a33f0dc7c422e0693071857f6c15a1b8ee03160ff4a41bcb42b7019070e02b",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/figure-1.5.png": "10d5100d72fce3156e08e1bdc1519e9d959c002d1c93c3a55165e315faebe2ea",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/raw-marian.json": "476124a15d4ca36a813728d3e5f158de9c1848e8c2075c3ac503cfec8e506c2a",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/translation.md": "47b2fe509116ead43d49efe662dd9b96e4a8bbb5cd3097d537ea19f2c04fb10b",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/corrections-round-2.json": "6729af8cd7c0b33049068d413a6eef1be1bef2f98e8029d518a43cde805e9b02",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/translated.pdf": "c7192f6d215d17466c23f428ea03151a76076b12913253c0ecc454b64b391555",
+      "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/alignment.json": "9ca986d3018fd26382d33adb43d41b16807c8f4121fa46e77ced91b8de5e353a",
+      "rag/traducao/input/part1-pilot-pages-036-038.pdf": "fc5221d357f822ec43758a9d63cbd1016e1a598ecd601b5d9211e9febf349d43"
+    },
+    "core_evaluator_test_model_sha256": {
+      "rag/traducao/harness/harness.py": "6b0bd4024c473806a661071cf38e0650f063052dffd1679112c481a0d579ba3b",
+      "scripts/translation_artifact_gate.py": "8641cc114256f160379b20b24e6277daaa367118d624b6d004c57227704df758",
+      "scripts/translation_production_gate.py": "15a45c5004f5973326b4cf87b7baada981b3b5f3eec8635e3fd0cefb8b0d8d69",
+      "scripts/translation_ocr_source.py": "ef6792480bae8a29e23c9fc38f9e5ab8259742546f3a7f3fbb1eb7f9549c38ac",
+      "scripts/translation_hybrid_review.py": "dcf816bd33293430638bccac0bdaf4a4f131555b8967a0794e4e02b2cd1de883",
+      "scripts/translation_maturity.py": "1a0b0c0ae380a997e3ab2ecc41dde229f361431dd714db89e8b4a2c30e718c05",
+      "tests/test_translation_maturity.py": "c7120cb31f5272f69a4998c646389a52cdebc9b7d5def0f77711c20268f69a37",
+      "scripts/translation_wmt24pp.py": "a7ccf4ca08b3dfac53a8438359d039b679a9b6b736226a4f7255b4faa309070d",
+      "tests/test_translation_wmt24pp.py": "bd0eec6454a93e276ec4089f1222753152ca587ddd6b59ddcdee08dac741f8d9",
+      "rag/traducao/work/translation-engine/model-int8/model.bin": "5c2b607d9f0c00e935a00a497aa4c523225288697fbca57ddb7f9ee96fe80006"
+    },
+    "prior_public_artifacts_and_unmodified_docs_sha256": {
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/candidate-argv.json": "adf527ac96663989849ddb7d32809332259f442f86ceb2b462f85e3b72dcc23d",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/candidate-launch-receipt.json": "4487dc81faf41fe83c961d4727c59b086cb5f9357e79a0e9a30ed9642461edd8",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/candidate-progress.log": "c57821f35ad40700d60d7064b9ae3422538c918fad6189c36448c2fdcbb518ed",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/closing-feedback.log": "b2df5a185934ecfd2dca436454556a8937b070a12c95adb9ff457d5faf63983e",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/download.json": "9ed2a1b5b8e967bcf39c297fe3ef222105a8b44dd12f96ef8a8a79b221d776b8",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/final-feedback.log": "b2df5a185934ecfd2dca436454556a8937b070a12c95adb9ff457d5faf63983e",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/final-format.log": "3e8c2dbca935b383c59c039636d312f0fa02f46e79ad8aca0b66c972c27bad86",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/final-targeted-controls.log": "53451865ab0ff6074e0a2319e48d5164c246422611fe090c951103b2856f772d",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/final-types.log": "2d6b2fd3da664bcd3c10a511fd2cb9bf5f7517722cb0753d911d03540bfa3cbf",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/full-check.log": "4b3d7cdade1fb7356fce86d59bc492337ff13a089b9a0c4f585e0f6904cb20ae",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/helper-tests.log": "207d16c6b778c24c7db4ce12f4c37f478b12c1d7c0b25ece21dadf0bd324ea03",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/launch_candidate.py": "e368ce67fca4de1386b135f1ba367b034128d222aef0d3d126029795c64b22be",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/launch_probe.py": "aaaccd0bf0022cee36b5bb9148ce9f364d63c7968827d00401e0a6253b640cbf",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/metrics-install.log": "b01b8a2f02b08a8c064fdb1d34f8b402c83efc36b1b87f70e1760e1a9d5150f6",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/plan-before-candidate.json": "4d4f0acff0082706551ad0c5d00f40f0db6eee2044087e266407091991f39479",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/prepare-execution.json": "43146a4d87056d9c61e0365f8877e1006c779c0be14861f89a04f660dd065522",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/prepare_MQM_review.py": "6fef0ef406eea06cd5c2bfb10f4cbb725877de9d33033430af369f40f8b7f43f",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/probe-plan.json": "a38798416fa18db357238166e7687032793604e76c5a4f169fa798fb35594f86",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/probe-progress.log": "fba0e97b0fa38fd011e1571899791931bfdff6ae9d4f07c3383c469cd88cfb26",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/probe-receipt.json": "9dd4cb0b693321174976cd6d561bd7f321e06ed99431a3ea8f7724ac99858774",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/probe_decoder.py": "3a4d84e8f9286661403c431aac523c22077f959825790492e5999940af5e42c1",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/run_candidate.py": "42cd0f55a6d7ad63cab655bfb0fe563ec6223f623cbf5eefddf6dba51cee5afd",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/run_score.py": "20f37926d905bd5c40d33872a5a68ffe095827cb9eeb6846647db85eb79de396",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/sample-size-diagnostic.json": "74c1555542c0d436cb5798d3459fa4ec13154cec9481e2021d6c9306d59e17df",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/score-candidate-receipt.json": "da8d36759a9471ec62ec2f196507fd9b474e76317768084a8bd0bc5cd001675f",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/score-control-receipt.json": "7128793b6a99fca4e8860aea6bf87302b06f7cca040f6e9d00497c9810605fe6",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/source-correlation-diagnostic.json": "17cf76b5ae562644f02aa2bbda93d51d738f941a4fded0592ed52fe6aa15a0a7",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/targeted-controls.log": "fb519499df8883a37104ca7045665d8ec7219f583aec5166debe498964e6fcd4",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/coordenador/dependency-files.json": "38b671e788e59ed2f379c55f17f9150614bfb3076fda9a94553a517bb8c99bb6",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/candidate-output/candidate.json": "d54fb4bc6692c16b8795a5f174e435bd88e547e45cc5ba4410b1f7da80f57aaf",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/panels/basis.json": "fc2ce558b8dd06f2c34cb4b551e47f55d141bf10696cbc0d8b717401e83b60da",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/auditor/score-candidate.json": "064d27e58e969735a6bbfc63763400433a164e9771ba15a0ecabd2107e7e4db7",
+      "rag/traducao/work/wmt24pp-diagnostic-20261014/auditor/MQM-review-pending/manifest.json": "42bd123a7af2fac7a4fc2ca91070112e98757392f1106c14f072ab2b7b0e2ddc",
+      "README.md": "546a962441d945bba8996a13018d3b321e0e9b54b7935368df9ae96d22b3fe95",
+      "docs/WMT24PP-DIAGNOSTICO-2026-10-14.md": "2f12625bdca16018e132385c2120baa5ca284f732d693e64d06f42d08a565fdd",
+      "docs/BENCHMARK-MATURIDADE-TRADUCAO-LLM.md": "e1da6ab357b1a48c00194f0f946ed18c8c786b42716152058502a748e9b0ca83",
+      "rag/traducao/specs/WMT24PP-DIAGNOSTIC.spec.md": "2dc80ec1da69e6706d5ec0d651d60088d44b87c56f7c753b43f91af95c194455",
+      "rag/traducao/specs/README.md": "c929e2c7f2dcc81648a76772d56a7456c42c2304797c3012e877efb66612da32",
+      "rag/traducao/BENCHMARK-E-SELECAO.md": "2442affdf4a0e98dadf89ce4c5b80ed0e945d5f614eb2174fae7aeebfc4a5791"
+    },
+    "baseline_original_candidate_unchanged": true,
+    "book_translation_generated": false,
+    "legacy_state_changed": false,
+    "reserved_set_opened": false
+  },
+  "maturity_status": "NOT_QUALIFIED",
+  "global_maturity_percentage": null,
+  "human_review_authenticated": false,
+  "semantic_fidelity_proven": false,
+  "production_approval": false,
+  "corpus_approval": false,
+  "production_decoder_parameters_changed": false,
+  "policy_changed": false,
+  "new_model_installed": false,
+  "book_document_transmitted": false,
+  "remaining_gaps": [
+    "Versioned LLM pipeline evaluated on new data, not just these six exposed corrections",
+    "Competent bilingual human MQM still pending for current candidate",
+    "Independent domain holdout and at least 302 clean independent clusters per simultaneous endpoint under the local protocol",
+    "Book T3, OCR/source validation and AUD-SAMPLE02-001 remain unresolved"
+  ],
+  "documentation": [
+    {
+      "path": ".agents/skills/translation-maturity/SKILL.md",
+      "sha256": "fd3f5a86b69c03ef5d158fb0520bf18b1f1b78dcdda453a1ce1fb165964ad423"
+    },
+    {
+      "path": "CATÁLOGO.md",
+      "sha256": "7475140fa373a21f6024d2e759ca084222e620cb67cada7671c03b5a8f0a0cf1"
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "918b535ea38431ad2999d64e472f927f32efef5f4111ba6027a42c21fac2fb66"
+    },
+    {
+      "path": "rag/traducao/benchmarks/translation-maturity/protocol.json",
+      "sha256": "84ac70f2cb7e1ad7b615a1ee470fdf179f636dc45ae42a64e39da3512371cffe"
+    },
+    {
+      "path": "rag/traducao/specs/TASKS.md",
+      "sha256": "c2acb7133637a9354cd10d2058fc0bd529b28f2e8d7c8bfa4190150eab331729"
+    },
+    {
+      "path": "docs/WMT24PP-POS-EDICAO-2026-10-14.md",
+      "sha256": "67d787c5cff1bddfa20bab98d4608469e677942eb82e9af8ac2b9e2f459b6d82"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/probabilistic-review.json",
+      "sha256": "76e6f23a9d00dfd1d16a4152f63eedfab88dfd11b3018bd861d2648670bcd732"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/probabilistic-review.sha256",
+      "sha256": "7256edb0609ba8fc4e2dd091118807039cba6fb3845ccca15d2ca5f4ddbac49b"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/source-reading.json",
+      "sha256": "d8b809bddbe20491c93e84f6c6f80eb25a1df990435a7b4aa0e1b157e6a0cd8f"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/source-reading.sha256",
+      "sha256": "4e63700aca92b0d1a5c4e523bb1324cf23810aae88eb34e70b53858eb7cc5aba"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/technical-final-review/score-recompute-receipt.json",
+      "sha256": "197bff26f8988ade94a61642e6b544dcee68e6eff0d35a225f3fda49e7829ab2"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/technical-final-review/score-recomputed.json",
+      "sha256": "b316178df0f66597711caabddd9b6613d78842a9886fe3580bdaca6c5cecd033"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/technical-final-review/verification-recomputed.json",
+      "sha256": "c28945c329fda8cd7359cd0f0be1bf5ae00c09ec51521c56bd359d03c5bb576a"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/technical-final-review.json",
+      "sha256": "8eb2256d9a61642d9d64e016a57eab3c291ce90d4a9d5ca5eaa018e2f3f9d79b"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/auditor/technical-final-review.md",
+      "sha256": "882b4e205cf8cdac76f660391e909b5d0838457d3536acd83a7d8d53f83a2d95"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/assembly-receipt.json",
+      "sha256": "163ed89ff56340e1c4c0a6ebd15c500e494ccb0b1e3864d67757fdc55b770096"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/assignment-projection-check.json",
+      "sha256": "6d9ec92295bcae5519ab0d615ef6bb796930410b0486ffc41dda1b3c98f8b2ab"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/auditor-source-binding.json",
+      "sha256": "61e6c2c4d9cccfa26fa68298c7e56d756cb759dc7314eaa9796bb52b83e44480"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/candidate-packet-undisclosed.json",
+      "sha256": "c5d765576e5be1b7aadffd3efba60f7d96899f79ce5957fdbb2ad377d1303b44"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/candidate-postedited.json",
+      "sha256": "7e17e24ac8e62000b4ee0c54512f9d54eef0f2f350a128505dbc7f13b7905a73"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/comparison.html",
+      "sha256": "1e66291f5d3a93bfc510f65bb4dc23d48c46cd777ddbf0d65c0e683273a57b9d"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/deterministic.json",
+      "sha256": "f02a1295377508fd63b82fcac06718de5c54933946a773082de47e99717c1abd"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/feedback.log",
+      "sha256": "b2df5a185934ecfd2dca436454556a8937b070a12c95adb9ff457d5faf63983e"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/negative-number-control.json",
+      "sha256": "bab6385a064b8cafd2916f0e13857ca68fef897cd42d8c4b08bd53f3809334e6"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/plan-clarifications.json",
+      "sha256": "4316b8a4cea1673897da53f2e4e4b09f38c4dbd723fe313660509ea1f86deab1"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/plan-frozen.json",
+      "sha256": "d57bdc227374e998b84105155f3fd2981a28e9b3049c0d254b0d9e44a9d5680d"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/prepare_MQM_review.py",
+      "sha256": "be36d21854667909c239163db89f17fb3f334df5eee9025ef45f0aea99d320fa"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/private-mapping.json",
+      "sha256": "dc3fd5058b72cf2a8d0e61fa193e0446e43ebf0e2cfe92c585a1e3c25aa0914e"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/score-postedited.json",
+      "sha256": "b316178df0f66597711caabddd9b6613d78842a9886fe3580bdaca6c5cecd033"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/score-receipt.json",
+      "sha256": "4f6a7795ea7eb42dcaf15f5156a1613a4f46d05e85cf2f34f7b2a716276d135a"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/score-stdout.log",
+      "sha256": "eea859ae1d942b43f8baddf48b82a91d257a697c6249d794d3f80b63781624e7"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/score_postedit.py",
+      "sha256": "dfa9fa3c9a636b0873b709105d31b3697572a12bf2968d89777239c4e9ee7dfb"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/target-disclosure-receipt.json",
+      "sha256": "e1e03a68b8ae895119132113ba6b3617dae035b13004382ad59da7aa489e37b0"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/coordenador/verification.json",
+      "sha256": "ee7b5b202110783974920b2f26b0b0c39d25af082dda073069ddd580f496e5a5"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/packet/auditor-source-context.json",
+      "sha256": "ac1763fb3a388abaafa81db77a12b64698ef5226a66d8cf1d3e43ff926ddc593"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/packet/source-blocks.json",
+      "sha256": "cd0b98824547fb09eb9a7476e911f962adabd1c35e86e4885ae7f4f5ab32b1bc"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/packet/source-context.json",
+      "sha256": "d1519ec9b197f431c768bb49578c62e9503bd5f891339195c5d4ce2a6256a013"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/packet/target-blocks.json",
+      "sha256": "c5d765576e5be1b7aadffd3efba60f7d96899f79ce5957fdbb2ad377d1303b44"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/tradutor/author-notes.json",
+      "sha256": "fe18888bfbecc3b35286077b5d2685e97116e181a18337017049d8499fc4f643"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/tradutor/source-blocks-assigned.json",
+      "sha256": "ff5b76c265b8bceb107ee26ea8909738b3249dc08d08703e117072ec73a5c359"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/tradutor/source-context-assigned.json",
+      "sha256": "7bd8371c2df5749c8b31d695cdbbb2287e50ce4322245212f6921ed308c0e677"
+    },
+    {
+      "path": "rag/traducao/work/wmt24pp-postedit-20261014/tradutor/target-blocks.json",
+      "sha256": "ea3e08acd8b3ac6966b8855bf9e1ae27c3062bdef9f69d9ed8a8e9fccf1032ff"
+    }
+  ]
+}

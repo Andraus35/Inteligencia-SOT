@@ -5,6 +5,11 @@ depois**. Posição atual e histórico: [CATÁLOGO.md](CATÁLOGO.md). Método:
 [atomic-spec.md](atomic-spec.md). Atualizar o catálogo após entregas/impedimentos
 relevantes; este roadmap define sequência, não inventa datas ou progresso.
 
+Retomada operacional: [handoff de15/10/2026](docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md).
+Prioridade imediata: proteção literal de sinais na produção e contrato OCR;
+revisão competente/aprovação da referência e do glossário antecedem nova run.
+A decisão de redação da ambiguidade já foi recebida; históricos não são migrados.
+
 ## Etapa 1 — tradução
 
 | Sequência | Trabalho e responsável | Entrega | Critério de avanço / situação |
@@ -20,8 +25,47 @@ relevantes; este roadmap define sequência, não inventa datas ou progresso.
 | T8 entregar tradução | Coordenador/host + revisão do usuário | Bundle entregue, pendências/limites, proveniência e handoff | Estado técnico DELIVERED e revisão da tradução separados de inclusão no corpus |
 
 T2 prepara ambas as avaliações; T4 e T5 comparam configurações antes de T6.
-T3 é obrigatório para qualquer avaliação documental real. O harness atual só
-executa controles/testes; motor/modelo/idiomas/PDF/piloto continuam pendentes.
+T3 é obrigatório para qualquer avaliação documental real. O harness executa
+controles/testes, incluindo gate de artefato obrigatório nos pontos de aprovação
+e entrega. PDF/par en→pt-BR e pilotos históricos estão registrados no catálogo;
+a validação vigente do livro depende de OCR revisado e referência independente.
+Comparação completa e seleção de motores/frameworks continuam pendentes.
+Pesquisa atualizada de repositórios e smoke OCR sintético em 2026-10-11:
+[comparativo/fontes/resultados](docs/PESQUISA-REPOS-OCR-TRADUCAO-2026-10-11.md)
+e [contrato/protocolo proposto](rag/traducao/specs/BENCHMARK-OCR-PROVENIENCIA.md).
+192 tentativas de Tesseract no host, em 16 imagens distintas, não fecham T3/T5/T6.
+[Contrato OCR integrado](docs/CONTRATO-OCR-IMPLEMENTADO.md): fonte scan é
+vinculada ao original, raster, regiões e observação bruta antes do candidato;
+o host revalida esses vínculos em aprovação, avanço e entrega. Próxima etapa:
+obter inventário/gold OCR e referência bilíngue competentes, resolver a
+ambiguidade do piloto02 e preparar nova execução. Testes sintéticos de
+integridade não homologam a transcrição nem a tradução do livro.
+Preparação T3 avançou com [pacotes OCR dos pilotos reais](docs/PREPARACAO-OCR-PILOTOS-2026-10-13.md):
+8 páginas, TXT/TSV/crops e versões HTML/Markdown rastreáveis, ainda em revisão
+PENDING. Não são referência gold nem aprovação bilíngue; o gate segue exigindo
+as dependências acima para nova run.
+O [auditor adversarial híbrido](docs/REVISOR-ADVERSARIAL-HIBRIDO-2026-10-13.md)
+foi integrado nas novas execuções: D obrigatório recalculado, P contextual em
+nove eixos e dúvidas bloqueantes. Novo revisor interno independente examinou
+corpus sintético de outro autor, com parecer selado antes de D/gold. Esse
+benchmark e regressões não homologam a tradução histórica nem substituem T3.
+O [avaliador permanente de maturidade](docs/BENCHMARK-MATURIDADE-TRADUCAO-LLM.md)
+adota WMT24++ en-pt_BR e critérios locais simultâneos de calibração e MQM;
+roda isoladamente no host, sem acrescentar papel ao launcher. A
+[auditoria de 2026-10-14](docs/AUDITORIA-MATURIDADE-2026-10-14.md) recusou
+qualificação de 98% com a evidência sintética atual. A cadeia LLM completa,
+MQM humano e holdout privado continuam pendentes, sem homologação de T3/T5/T6.
+[Diagnóstico público posterior](docs/WMT24PP-DIAGNOSTICO-2026-10-14.md):960
+segmentos/170docs do Marian bruto, seis falhas de decodificação e contenção
+recusada por omitir identificadores legítimos. Métricas não qualificam98%.
+[Pós-edição posterior por LLM](docs/WMT24PP-POS-EDICAO-2026-10-14.md) corrigiu
+seis alvos com fonte-first/P8clear e D8pass;954 alvos continuam no baseline.
+É desenvolvimento exposto, sem versão de modelo fixada ou homologação humana.
+[Pré-registro automatizado posterior](docs/PREFLIGHT-TRADUCAO-2026-10-14.md)
+confere entradas e subconjuntos das próximas regressões públicas antes de
+disparar agentes pelo procedimento do host. Versão interna desconhecida continua
+null; não resolve MQM humano, holdout ou homologação do livro. Os gates de
+produção e os planos históricos permanecem inalterados.
 Configurações inviáveis nos controles determinísticos não avançam como vencedoras
 por qualidade média ou custo. Medir significado/visual de forma independente das
 checagens estruturais. “Melhor” significa melhor evidência no domínio/idiomas e
@@ -55,3 +99,16 @@ papel pela matriz. Registrar posição, entregas verificadas, hashes/versões,
 pendências, próxima ação e permissões necessárias. Atualizar o catálogo com
 fatos observados; preservar marcos e decisões anteriores. Jobs isolados usam
 o snapshot/contexto transportado e não tentam montar a raiz para essa leitura.
+
+### Handoff de conferência do livro — 2026-10-15
+
+[Validação por blocos e pendências reais](docs/VALIDACAO-BLOCOS-LIVRO-2026-10-15.md):
+usuário selecionou a redação para a ambiguidade, com nota; novo candidato
+137entradas/132textos, somente dois alvos alterados e reexaminados. PDFs/runs
+históricos e correções esgotadas preservados. Inventário visual e referência
+ainda são preparação interna, coordenadas estimadas, sem gold/humano autenticado.
+A proteção literal de sinais U+2013 foi demonstrada no diagnóstico usando o
+checker existente; precisa ser vinculada à nova produção. Obter contrato OCR
+revisado, glossário/ref. bilíngue competentes aprovados, congelar plano atual
+e executar nova run/piloto pelo launcher. Não avançar livro completo por PASS
+numérico ou PDF de conferência; versão LLM interna indisponível segue null.

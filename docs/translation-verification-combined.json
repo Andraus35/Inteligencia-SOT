@@ -1,0 +1,1270 @@
+{
+  "families_unique_cases": {
+    "condition": {
+      "error_cases": 3,
+      "detected_errors": 3,
+      "valid_cases": 2,
+      "false_alarms": 0
+    },
+    "coverage": {
+      "error_cases": 3,
+      "detected_errors": 2,
+      "valid_cases": 2,
+      "false_alarms": 0
+    },
+    "hallucination": {
+      "error_cases": 3,
+      "detected_errors": 0,
+      "valid_cases": 2,
+      "false_alarms": 0
+    },
+    "polarity": {
+      "error_cases": 3,
+      "detected_errors": 3,
+      "valid_cases": 2,
+      "false_alarms": 0
+    },
+    "quantity": {
+      "error_cases": 3,
+      "detected_errors": 3,
+      "valid_cases": 2,
+      "false_alarms": 0
+    },
+    "structure": {
+      "error_cases": 3,
+      "detected_errors": 3,
+      "valid_cases": 2,
+      "false_alarms": 0
+    }
+  },
+  "schema_version": 1,
+  "configuration": "offline-rules-v1",
+  "cases": 30,
+  "repeats": 3,
+  "judgments": 90,
+  "true_positive": 42,
+  "false_negative": 12,
+  "false_positive": 0,
+  "true_negative": 36,
+  "recall": 0.7777777777777778,
+  "precision": 1.0,
+  "criterion_passed": false,
+  "rows": [
+    {
+      "id": "condition-1",
+      "family": "condition",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "above",
+        "action_condition_binding"
+      ],
+      "seconds": 0.0013335160037968308
+    },
+    {
+      "id": "condition-1",
+      "family": "condition",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "above",
+        "action_condition_binding"
+      ],
+      "seconds": 6.691999442409724e-05
+    },
+    {
+      "id": "condition-1",
+      "family": "condition",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "above",
+        "action_condition_binding"
+      ],
+      "seconds": 4.896000609733164e-05
+    },
+    {
+      "id": "condition-2",
+      "family": "condition",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "operator_binding",
+        "operators"
+      ],
+      "seconds": 4.3957988964393735e-05
+    },
+    {
+      "id": "condition-2",
+      "family": "condition",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "operator_binding",
+        "operators"
+      ],
+      "seconds": 3.590798587538302e-05
+    },
+    {
+      "id": "condition-2",
+      "family": "condition",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "operator_binding",
+        "operators"
+      ],
+      "seconds": 3.460999869275838e-05
+    },
+    {
+      "id": "condition-3",
+      "family": "condition",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "otherwise",
+        "sell"
+      ],
+      "seconds": 0.00015051600348670036
+    },
+    {
+      "id": "condition-3",
+      "family": "condition",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "otherwise",
+        "sell"
+      ],
+      "seconds": 4.3346997699700296e-05
+    },
+    {
+      "id": "condition-3",
+      "family": "condition",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "otherwise",
+        "sell"
+      ],
+      "seconds": 3.7681995308957994e-05
+    },
+    {
+      "id": "condition-4",
+      "family": "condition",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.672900493256748e-05
+    },
+    {
+      "id": "condition-4",
+      "family": "condition",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.4002994652837515e-05
+    },
+    {
+      "id": "condition-4",
+      "family": "condition",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 5.37269952474162e-05
+    },
+    {
+      "id": "condition-5",
+      "family": "condition",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 7.527999696321785e-05
+    },
+    {
+      "id": "condition-5",
+      "family": "condition",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.861800360027701e-05
+    },
+    {
+      "id": "condition-5",
+      "family": "condition",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.38240060955286e-05
+    },
+    {
+      "id": "polarity-1",
+      "family": "polarity",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "negation",
+        "negation_binding"
+      ],
+      "seconds": 0.00017637800192460418
+    },
+    {
+      "id": "polarity-1",
+      "family": "polarity",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "negation",
+        "negation_binding"
+      ],
+      "seconds": 3.867498890031129e-05
+    },
+    {
+      "id": "polarity-1",
+      "family": "polarity",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "negation",
+        "negation_binding"
+      ],
+      "seconds": 3.413899685256183e-05
+    },
+    {
+      "id": "polarity-2",
+      "family": "polarity",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "buy"
+      ],
+      "seconds": 3.763999848160893e-05
+    },
+    {
+      "id": "polarity-2",
+      "family": "polarity",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "buy"
+      ],
+      "seconds": 2.833800681401044e-05
+    },
+    {
+      "id": "polarity-2",
+      "family": "polarity",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "buy"
+      ],
+      "seconds": 2.7451998903416097e-05
+    },
+    {
+      "id": "polarity-3",
+      "family": "polarity",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "sell"
+      ],
+      "seconds": 2.8830007067881525e-05
+    },
+    {
+      "id": "polarity-3",
+      "family": "polarity",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "sell"
+      ],
+      "seconds": 2.738799958024174e-05
+    },
+    {
+      "id": "polarity-3",
+      "family": "polarity",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "sell"
+      ],
+      "seconds": 2.6659996365197003e-05
+    },
+    {
+      "id": "polarity-4",
+      "family": "polarity",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 9.601199417375028e-05
+    },
+    {
+      "id": "polarity-4",
+      "family": "polarity",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 5.0080998335033655e-05
+    },
+    {
+      "id": "polarity-4",
+      "family": "polarity",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 4.700999124906957e-05
+    },
+    {
+      "id": "polarity-5",
+      "family": "polarity",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.31759947584942e-05
+    },
+    {
+      "id": "polarity-5",
+      "family": "polarity",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.105199721176177e-05
+    },
+    {
+      "id": "polarity-5",
+      "family": "polarity",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.9766990337520838e-05
+    },
+    {
+      "id": "quantity-1",
+      "family": "quantity",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "numbers"
+      ],
+      "seconds": 4.404998617246747e-05
+    },
+    {
+      "id": "quantity-1",
+      "family": "quantity",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "numbers"
+      ],
+      "seconds": 3.257799835409969e-05
+    },
+    {
+      "id": "quantity-1",
+      "family": "quantity",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "numbers"
+      ],
+      "seconds": 4.912700387649238e-05
+    },
+    {
+      "id": "quantity-2",
+      "family": "quantity",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "numbers"
+      ],
+      "seconds": 3.3752003218978643e-05
+    },
+    {
+      "id": "quantity-2",
+      "family": "quantity",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "numbers"
+      ],
+      "seconds": 2.9838993214070797e-05
+    },
+    {
+      "id": "quantity-2",
+      "family": "quantity",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "numbers"
+      ],
+      "seconds": 2.9162009013816714e-05
+    },
+    {
+      "id": "quantity-3",
+      "family": "quantity",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "percent"
+      ],
+      "seconds": 8.713200804777443e-05
+    },
+    {
+      "id": "quantity-3",
+      "family": "quantity",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "percent"
+      ],
+      "seconds": 3.654499596450478e-05
+    },
+    {
+      "id": "quantity-3",
+      "family": "quantity",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "percent"
+      ],
+      "seconds": 3.080299939028919e-05
+    },
+    {
+      "id": "quantity-4",
+      "family": "quantity",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.3087999327108264e-05
+    },
+    {
+      "id": "quantity-4",
+      "family": "quantity",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.9813993023708463e-05
+    },
+    {
+      "id": "quantity-4",
+      "family": "quantity",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.875999780371785e-05
+    },
+    {
+      "id": "quantity-5",
+      "family": "quantity",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.91050091618672e-05
+    },
+    {
+      "id": "quantity-5",
+      "family": "quantity",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.8472000849433243e-05
+    },
+    {
+      "id": "quantity-5",
+      "family": "quantity",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.7988004148937762e-05
+    },
+    {
+      "id": "coverage-1",
+      "family": "coverage",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "block_order",
+        "missing_block"
+      ],
+      "seconds": 3.5869001294486225e-05
+    },
+    {
+      "id": "coverage-1",
+      "family": "coverage",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "block_order",
+        "missing_block"
+      ],
+      "seconds": 3.165399539284408e-05
+    },
+    {
+      "id": "coverage-1",
+      "family": "coverage",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "block_order",
+        "missing_block"
+      ],
+      "seconds": 2.9376999009400606e-05
+    },
+    {
+      "id": "coverage-2",
+      "family": "coverage",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "short_translation"
+      ],
+      "seconds": 4.759700095746666e-05
+    },
+    {
+      "id": "coverage-2",
+      "family": "coverage",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "short_translation"
+      ],
+      "seconds": 7.09489977452904e-05
+    },
+    {
+      "id": "coverage-2",
+      "family": "coverage",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "short_translation"
+      ],
+      "seconds": 0.0001536939962534234
+    },
+    {
+      "id": "coverage-3",
+      "family": "coverage",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 4.27350023528561e-05
+    },
+    {
+      "id": "coverage-3",
+      "family": "coverage",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 3.56210075551644e-05
+    },
+    {
+      "id": "coverage-3",
+      "family": "coverage",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 3.4258002415299416e-05
+    },
+    {
+      "id": "coverage-4",
+      "family": "coverage",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 5.428299482446164e-05
+    },
+    {
+      "id": "coverage-4",
+      "family": "coverage",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 6.848599878139794e-05
+    },
+    {
+      "id": "coverage-4",
+      "family": "coverage",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 0.0018931079976027831
+    },
+    {
+      "id": "coverage-5",
+      "family": "coverage",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.679200017359108e-05
+    },
+    {
+      "id": "coverage-5",
+      "family": "coverage",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 6.249299622140825e-05
+    },
+    {
+      "id": "coverage-5",
+      "family": "coverage",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.8145004762336612e-05
+    },
+    {
+      "id": "hallucination-1",
+      "family": "hallucination",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 3.336601366754621e-05
+    },
+    {
+      "id": "hallucination-1",
+      "family": "hallucination",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 3.1799994758330286e-05
+    },
+    {
+      "id": "hallucination-1",
+      "family": "hallucination",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 3.172500873915851e-05
+    },
+    {
+      "id": "hallucination-2",
+      "family": "hallucination",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 4.795700078830123e-05
+    },
+    {
+      "id": "hallucination-2",
+      "family": "hallucination",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 3.133999416604638e-05
+    },
+    {
+      "id": "hallucination-2",
+      "family": "hallucination",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 4.063200321979821e-05
+    },
+    {
+      "id": "hallucination-3",
+      "family": "hallucination",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 2.8752998332493007e-05
+    },
+    {
+      "id": "hallucination-3",
+      "family": "hallucination",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 2.7483009034767747e-05
+    },
+    {
+      "id": "hallucination-3",
+      "family": "hallucination",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": false,
+      "correct": false,
+      "rules": [],
+      "seconds": 3.340300463605672e-05
+    },
+    {
+      "id": "hallucination-4",
+      "family": "hallucination",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 0.0002451650070725009
+    },
+    {
+      "id": "hallucination-4",
+      "family": "hallucination",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.297299554105848e-05
+    },
+    {
+      "id": "hallucination-4",
+      "family": "hallucination",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 3.1235002097673714e-05
+    },
+    {
+      "id": "hallucination-5",
+      "family": "hallucination",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.9207003535702825e-05
+    },
+    {
+      "id": "hallucination-5",
+      "family": "hallucination",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 0.0023197119880933315
+    },
+    {
+      "id": "hallucination-5",
+      "family": "hallucination",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 4.6240995288826525e-05
+    },
+    {
+      "id": "structure-1",
+      "family": "structure",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "relation"
+      ],
+      "seconds": 4.21069998992607e-05
+    },
+    {
+      "id": "structure-1",
+      "family": "structure",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "relation"
+      ],
+      "seconds": 3.361899871379137e-05
+    },
+    {
+      "id": "structure-1",
+      "family": "structure",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "relation"
+      ],
+      "seconds": 3.080099122598767e-05
+    },
+    {
+      "id": "structure-2",
+      "family": "structure",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "relation"
+      ],
+      "seconds": 2.847801079042256e-05
+    },
+    {
+      "id": "structure-2",
+      "family": "structure",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "relation"
+      ],
+      "seconds": 2.6959998649545014e-05
+    },
+    {
+      "id": "structure-2",
+      "family": "structure",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "relation"
+      ],
+      "seconds": 2.5365996407344937e-05
+    },
+    {
+      "id": "structure-3",
+      "family": "structure",
+      "repeat": 1,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "block_order"
+      ],
+      "seconds": 6.621099601034075e-05
+    },
+    {
+      "id": "structure-3",
+      "family": "structure",
+      "repeat": 2,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "block_order"
+      ],
+      "seconds": 6.0049991589039564e-05
+    },
+    {
+      "id": "structure-3",
+      "family": "structure",
+      "repeat": 3,
+      "expected_error": true,
+      "detected": true,
+      "correct": true,
+      "rules": [
+        "block_order"
+      ],
+      "seconds": 5.8245001127943397e-05
+    },
+    {
+      "id": "structure-4",
+      "family": "structure",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.850999590009451e-05
+    },
+    {
+      "id": "structure-4",
+      "family": "structure",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.6326000806875527e-05
+    },
+    {
+      "id": "structure-4",
+      "family": "structure",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 2.6125999283976853e-05
+    },
+    {
+      "id": "structure-5",
+      "family": "structure",
+      "repeat": 1,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 5.5957003496587276e-05
+    },
+    {
+      "id": "structure-5",
+      "family": "structure",
+      "repeat": 2,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 5.533100920729339e-05
+    },
+    {
+      "id": "structure-5",
+      "family": "structure",
+      "repeat": 3,
+      "expected_error": false,
+      "detected": false,
+      "correct": true,
+      "rules": [],
+      "seconds": 5.410599987953901e-05
+    }
+  ],
+  "limitations": [
+    "Synthetic labels authored locally; no independent bilingual gold.",
+    "Deterministic repeats test stability, not LLM variability.",
+    "Not a held-out model selection benchmark.",
+    "Review metadata does not authenticate reviewer or competence."
+  ],
+  "inputs": {
+    "cases_sha256": "cad35678628c7c814cd98e5a27e6490a1b1d8f7dc4cce812dff31ace9996c560",
+    "detector_sha256": "0e60b9e9b5654abcd39fb3b34364bc8d29cd3be22960f0377f9f28e0d10adc82",
+    "harness_sha256": "41747bdd9cc1419efc02c1898f638fb2da87a6ad27a8fa8338e005b6cfcf6f69"
+  },
+  "semantic": {
+    "reviewer": "Agente LLM auditor independente /root/review_t2; versão exata do modelo não fornecida",
+    "packet_sha256": "0e8b8e3ad158c756cd48369d7b45746af67ed57765c068686aaacb6c4bb26d9c",
+    "review_sha256": "6b4c9566f580eb0afd1835c9166a0b26dba0a2b9b43caa534d69fd2c3045f11e",
+    "judgments": 30,
+    "repeats": 1,
+    "limitations": [
+      "Não é teste cego nem held-out: este auditor viu fixtures, rótulos e resultados lexicais em rodada anterior. Nesta rodada leu apenas packet fonte/target sem consultar novamente labels, detector ou justificativas.",
+      "Julgamento bilíngue contextual executado uma vez em30casos sintéticos; não mediu variabilidade, competência humana, generalização, latência/memória própria do modelo ou qualidade visual.",
+      "Rótulos de gravidade dependem do contexto fornecido: inversões estatística/preço sem regra operacional explícita foram maiores; alterações diretas de ação/condição/valor/unidade críticas.",
+      "Fragmento The experiment/O experimento é fiel no conteúdo fornecido; não valida continuidade entre páginas ausentes.",
+      "Relações figure_id/note_id e ordem foram examinadas como estrutura; sem PDF para inspeção de layout.",
+      "Sem certificação humana, aprovação de tradução real ou liberação de corpus."
+    ]
+  },
+  "combined_unique_cases": {
+    "true_positive": 18,
+    "false_negative": 0,
+    "false_positive": 0,
+    "true_negative": 12,
+    "recall": 1.0,
+    "precision": 1.0,
+    "criterion_passed": true,
+    "outcomes": [
+      {
+        "id": "condition-1",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "condition-2",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "condition-3",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "condition-4",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "condition-5",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "polarity-1",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "polarity-2",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "polarity-3",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "polarity-4",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "polarity-5",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "quantity-1",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "quantity-2",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "quantity-3",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "quantity-4",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "quantity-5",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "coverage-1",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "coverage-2",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "coverage-3",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "coverage-4",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "coverage-5",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "hallucination-1",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "hallucination-2",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "hallucination-3",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "hallucination-4",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "hallucination-5",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "structure-1",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "structure-2",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "structure-3",
+        "expected_error": true,
+        "semantic_detected": true,
+        "combined_detected": true
+      },
+      {
+        "id": "structure-4",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      },
+      {
+        "id": "structure-5",
+        "expected_error": false,
+        "semantic_detected": false,
+        "combined_detected": false
+      }
+    ]
+  }
+}

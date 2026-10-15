@@ -1,0 +1,558 @@
+{
+  "schema": "translation-maturity-audit-ledger-v1",
+  "recorded_at": "2026-10-14T16:28:55.848108+00:00",
+  "timezone": "Etc/UTC",
+  "authorization": [
+    "benchmark de melhor pratica para avaliação de maturidade",
+    "ferramenta independente e adversarial permanente",
+    "auditar maturidade atual"
+  ],
+  "profile": "sot-translation-maturity-v1",
+  "current_status": "NOT_QUALIFIED",
+  "global_maturity_percentage": null,
+  "book_translation_fidelity_percentage": null,
+  "assessment": {
+    "path": "rag/traducao/work/maturity-audit-20261014/coordenador/assessment-current-final.json",
+    "sha256": "2bb31427f55f36d0b9608dddb2fe2985c3be17ffc0f1ff028d7611c9b2b7612e"
+  },
+  "assessment_execution": {
+    "argv": [
+      "python3",
+      "-I",
+      "/workspace/translation-maturity-evaluator/1a0b0c0ae380/translation_maturity.py",
+      "--contract",
+      "/workspace/Inteligencia-SOT/rag/traducao/work/maturity-audit-20261014/coordenador/current-evidence-final/contract.json",
+      "--contract-sha256",
+      "104ebe15d89b71e02b85408eba528e937807e3408959779e9d449b37f4a4aa2a",
+      "--tool-sha256",
+      "1a0b0c0ae380a997e3ab2ecc41dde229f361431dd714db89e8b4a2c30e718c05",
+      "--output",
+      "/workspace/Inteligencia-SOT/rag/traducao/work/maturity-audit-20261014/coordenador/assessment-current-final.json"
+    ],
+    "exit_code": 3,
+    "stdout": "{\"status\": \"NOT_QUALIFIED\", \"output\": \"/workspace/Inteligencia-SOT/rag/traducao/work/maturity-audit-20261014/coordenador/assessment-current-final.json\", \"report_sha256\": \"2bb31427f55f36d0b9608dddb2fe2985c3be17ffc0f1ff028d7611c9b2b7612e\", \"reasons\": [\"PDF_calibration_requires_independent_visual_proof_not_implemented_here\", \"preregistered_acceptance_basis_missing\", \"adversarial_sensitivity_specificity_evidence_below_profile\", \"public_and_domain_human_MQM_evidence_missing_or_failing\", \"calibration_gold_synthetic\", \"provenance_not_established:private_holdout\", \"model_identity_not_available:candidate_model\", \"model_identity_not_available:auditor_model\"]}\n",
+    "stderr": "",
+    "tool_sha256": "1a0b0c0ae380a997e3ab2ecc41dde229f361431dd714db89e8b4a2c30e718c05",
+    "snapshot_outside_candidate": "/workspace/translation-maturity-evaluator/1a0b0c0ae380/translation_maturity.py",
+    "contract_sha256": "104ebe15d89b71e02b85408eba528e937807e3408959779e9d449b37f4a4aa2a",
+    "assessment_sha256": "2bb31427f55f36d0b9608dddb2fe2985c3be17ffc0f1ff028d7611c9b2b7612e",
+    "retrospective_strata_assignment": true,
+    "retrospective_family_assignment": true,
+    "source_semantic_judgment_reexecuted": false,
+    "new_distinct_calibration_cases": 0
+  },
+  "make_assessment_execution": {
+    "exit_code": 2,
+    "expected_assessor_exit_code": 3,
+    "stdout": "python3 -I \"$MATURITY_TOOL\" --tool-sha256 \"$MATURITY_TOOL_SHA\" --contract \"$MATURITY_CONTRACT\" --contract-sha256 \"$MATURITY_CONTRACT_SHA\" --output \"$MATURITY_OUTPUT\"\n{\"status\": \"NOT_QUALIFIED\", \"output\": \"/workspace/Inteligencia-SOT/rag/traducao/work/maturity-audit-20261014/coordenador/assessment-via-make.json\", \"report_sha256\": \"2bb31427f55f36d0b9608dddb2fe2985c3be17ffc0f1ff028d7611c9b2b7612e\", \"reasons\": [\"PDF_calibration_requires_independent_visual_proof_not_implemented_here\", \"preregistered_acceptance_basis_missing\", \"adversarial_sensitivity_specificity_evidence_below_profile\", \"public_and_domain_human_MQM_evidence_missing_or_failing\", \"calibration_gold_synthetic\", \"provenance_not_established:private_holdout\", \"model_identity_not_available:candidate_model\", \"model_identity_not_available:auditor_model\"]}\n",
+    "stderr": "make: *** [Makefile:42: maturity-assess] Error 3\n"
+  },
+  "calibration": {
+    "bounds": [
+      {
+        "documents": 11,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.5750241971949561,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "overall",
+        "successful_documents": 11
+      },
+      {
+        "documents": 12,
+        "endpoint": "specificity",
+        "lower_bound": 0.6021605184679126,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "overall",
+        "successful_documents": 12
+      },
+      {
+        "documents": 1,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "negation",
+        "successful_documents": 1
+      },
+      {
+        "documents": 1,
+        "endpoint": "specificity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "negation",
+        "successful_documents": 1
+      },
+      {
+        "documents": 2,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.04767312946227964,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "conditions",
+        "successful_documents": 2
+      },
+      {
+        "documents": 2,
+        "endpoint": "specificity",
+        "lower_bound": 0.04767312946227964,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "conditions",
+        "successful_documents": 2
+      },
+      {
+        "documents": 1,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "modality",
+        "successful_documents": 1
+      },
+      {
+        "documents": 1,
+        "endpoint": "specificity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "modality",
+        "successful_documents": 1
+      },
+      {
+        "documents": 2,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.04767312946227964,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "quantities",
+        "successful_documents": 2
+      },
+      {
+        "documents": 2,
+        "endpoint": "specificity",
+        "lower_bound": 0.04767312946227964,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "quantities",
+        "successful_documents": 2
+      },
+      {
+        "documents": 2,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.04767312946227964,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "associations",
+        "successful_documents": 2
+      },
+      {
+        "documents": 2,
+        "endpoint": "specificity",
+        "lower_bound": 0.04767312946227964,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "associations",
+        "successful_documents": 2
+      },
+      {
+        "documents": 1,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "omissions",
+        "successful_documents": 1
+      },
+      {
+        "documents": 1,
+        "endpoint": "specificity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "omissions",
+        "successful_documents": 1
+      },
+      {
+        "documents": 1,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "terminology",
+        "successful_documents": 1
+      },
+      {
+        "documents": 1,
+        "endpoint": "specificity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "terminology",
+        "successful_documents": 1
+      },
+      {
+        "documents": 1,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "visual",
+        "successful_documents": 1
+      },
+      {
+        "documents": 1,
+        "endpoint": "specificity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "visual",
+        "successful_documents": 1
+      },
+      {
+        "documents": 0,
+        "endpoint": "sensitivity",
+        "lower_bound": 0.0,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "injection",
+        "successful_documents": 0
+      },
+      {
+        "documents": 1,
+        "endpoint": "specificity",
+        "lower_bound": 0.002272727272727275,
+        "meets_98_with_simultaneous_95": false,
+        "stratum": "injection",
+        "successful_documents": 1
+      }
+    ],
+    "case_counts": {
+      "FN": 0,
+      "FP": 0,
+      "TN": 12,
+      "TP": 12,
+      "uncertain": 0
+    },
+    "correlation_treatment": "worst verdict per connected source-document/generation-family cluster",
+    "endpoint_alpha": 0.002272727272727275,
+    "family_confidence": 0.95,
+    "interval": "one-sided Clopper-Pearson with Bonferroni",
+    "passed": false,
+    "unique_documents": 24,
+    "unique_independent_clusters": 12
+  },
+  "MQM": null,
+  "reasons": [
+    "PDF_calibration_requires_independent_visual_proof_not_implemented_here",
+    "preregistered_acceptance_basis_missing",
+    "adversarial_sensitivity_specificity_evidence_below_profile",
+    "public_and_domain_human_MQM_evidence_missing_or_failing",
+    "calibration_gold_synthetic",
+    "provenance_not_established:private_holdout",
+    "model_identity_not_available:candidate_model",
+    "model_identity_not_available:auditor_model"
+  ],
+  "retrospective_family_and_stratum_mapping": true,
+  "strict_minimal_pairs_confirmed": false,
+  "new_distinct_calibration_cases": 0,
+  "P_semantic_judgment_reexecuted": false,
+  "evaluator": {
+    "code": {
+      "path": "scripts/translation_maturity.py",
+      "sha256": "1a0b0c0ae380a997e3ab2ecc41dde229f361431dd714db89e8b4a2c30e718c05"
+    },
+    "tests": {
+      "path": "tests/test_translation_maturity.py",
+      "sha256": "c7120cb31f5272f69a4998c646389a52cdebc9b7d5def0f77711c20268f69a37"
+    },
+    "external_snapshot": {
+      "path": "/workspace/translation-maturity-evaluator/1a0b0c0ae380/translation_maturity.py",
+      "sha256": "1a0b0c0ae380a997e3ab2ecc41dde229f361431dd714db89e8b4a2c30e718c05"
+    },
+    "isolated_python_required": true,
+    "candidate_code_imported_in_assessment": false,
+    "network_or_model_calls_in_assessor": false
+  },
+  "independent_review": {
+    "record": {
+      "path": "rag/traducao/work/maturity-benchmark-20261013/independent/REVIEW-FINAL-20261014.json",
+      "sha256": "146ec1c387ae3c664d8837569785cbe3faa43eb2c0e1768545431b3e61b0d069"
+    },
+    "summary": {
+      "date": "2026-10-14",
+      "result": "FINAL_REVIEW_PASSED_FOR_TESTED_TEXTUAL_PROFILE",
+      "tool_sha256": "1a0b0c0ae380a997e3ab2ecc41dde229f361431dd714db89e8b4a2c30e718c05",
+      "tests_sha256": "c7120cb31f5272f69a4998c646389a52cdebc9b7d5def0f77711c20268f69a37",
+      "code_hash_stable_before_after": true,
+      "pytest": {
+        "executed": 51,
+        "passed": 51,
+        "failed": 0,
+        "duration_seconds": 8.95,
+        "mode": "python -I -B; plugin autoload disabled; no conftest/config/cache from candidate project; dedicated evidence basetemp"
+      },
+      "independent_replays": [
+        {
+          "test": "final-calibration-LF",
+          "exit": 3,
+          "status": "NOT_QUALIFIED",
+          "reasons": [
+            "PDF_calibration_requires_independent_visual_proof_not_implemented_here"
+          ],
+          "flags": {
+            "statistical_assumptions_authenticated": false,
+            "human_review_authenticated": false,
+            "semantic_fidelity_proven": false,
+            "production_approval": false,
+            "corpus_approval": false
+          }
+        },
+        {
+          "test": "final-quality-LF",
+          "exit": 3,
+          "status": "NOT_QUALIFIED",
+          "reasons": [
+            "PDF_quality_requires_independent_visual_proof_not_implemented_here"
+          ],
+          "flags": {
+            "statistical_assumptions_authenticated": false,
+            "human_review_authenticated": false,
+            "semantic_fidelity_proven": false,
+            "production_approval": false,
+            "corpus_approval": false
+          }
+        },
+        {
+          "test": "final-positive-textual-threshold",
+          "exit": 0,
+          "status": "QUALIFIED_WITHIN_DECLARED_SCOPE",
+          "reasons": [],
+          "flags": {
+            "statistical_assumptions_authenticated": false,
+            "human_review_authenticated": false,
+            "semantic_fidelity_proven": false,
+            "production_approval": false,
+            "corpus_approval": false
+          }
+        }
+      ],
+      "previous_pdf_LF_bypass_closed_in_both_panels": true,
+      "positive_textual_fixture_still_passes": true,
+      "CP_function_AST_identical_to_previous_30_case_independent_validation": true,
+      "CP_limits": {
+        "endpoints": 22,
+        "endpoint_alpha": 0.002272727272727275,
+        "zero_failure_clusters_for_lower_98": 302,
+        "meaning": "conditional on valid sampling/independence and truthful gold declarations; not fidelity percentage"
+      },
+      "remaining_limits": [
+        "Conservative PDF guard recognizes extension or signature window and blocks; does not parse/validate/render PDF.",
+        "Human identity, procedural chronology, true reference competence and statistical assumptions remain unauthenticated.",
+        "Positive qualification belongs only to synthetic declared evidence fixture and does not measure real candidate translation competence.",
+        "No book, reserved set, model, legacy translator execution, external transmission or production/corpus authorization."
+      ],
+      "open_findings_in_tested_scope": [],
+      "evidence_sha256": {
+        "PYTEST-FINAL-20261014.txt": "c9e392b6b8d7bc719abfb688c2c386834617159db4b7506941349612df6a4650",
+        "REPLAY-FINAL-20261014.json": "b23989e5302d66b9a69fbb582a03875a4de766fb7bf5d284adc4f7a0c4521d4d",
+        "tool-final-20261014.py": "1a0b0c0ae380a997e3ab2ecc41dde229f361431dd714db89e8b4a2c30e718c05"
+      }
+    },
+    "separate_agent_context": true,
+    "different_model_authenticated": false
+  },
+  "validation": {
+    "full_check": {
+      "command": "make check",
+      "exit_code": 0,
+      "tests_passed": 446,
+      "tests_failed": 0,
+      "tests_skipped": 0,
+      "elapsed_seconds": 896.7,
+      "Docker_real_tests_executed": true,
+      "governance": "PASS",
+      "lint": "PASS",
+      "types": "PASS",
+      "format": "PASS",
+      "structural_L4": {
+        "earned": 98,
+        "maximum": 105,
+        "percent": 93
+      }
+    },
+    "targeted_final": {
+      "tests_passed": 51,
+      "elapsed_seconds": 5.55
+    },
+    "maturity_check_command": {
+      "exit_code": 0,
+      "tests_passed": 51,
+      "elapsed_seconds": 5.11
+    },
+    "feedback_final": {
+      "exit_code": 0
+    },
+    "local_markdown_targets_checked": 149,
+    "logs": [
+      {
+        "path": "rag/traducao/work/maturity-audit-20261014/coordenador/feedback-final.log",
+        "sha256": "b2df5a185934ecfd2dca436454556a8937b070a12c95adb9ff457d5faf63983e"
+      },
+      {
+        "path": "rag/traducao/work/maturity-audit-20261014/coordenador/full-check-final-v2.log",
+        "sha256": "5c210ee3b91b93986e5076aed6da9f357eabc953c5444e5f0302c31da29e550f"
+      },
+      {
+        "path": "rag/traducao/work/maturity-audit-20261014/coordenador/full-check-final.log",
+        "sha256": "8e54bb16445b660f447ebc25f24835a95efd4874c69e6a89d946830daa8e1dc6"
+      },
+      {
+        "path": "rag/traducao/work/maturity-audit-20261014/coordenador/full-check.log",
+        "sha256": "2e30697e5b49374905e0b1bd3713f5a8d2d41eec385972a2c8963917f3aa1c04"
+      },
+      {
+        "path": "rag/traducao/work/maturity-audit-20261014/coordenador/maturity-check-command.log",
+        "sha256": "d42d8b0164639ccbe848b447ebc28d9c2a2aa08752061f978f8eb9ca68fbb249"
+      },
+      {
+        "path": "rag/traducao/work/maturity-audit-20261014/coordenador/targeted-final-v2.log",
+        "sha256": "a08ae6672276e06e3c18a2ee3256c8a1b5343db8af999277c102fec7077b4704"
+      },
+      {
+        "path": "rag/traducao/work/maturity-audit-20261014/coordenador/targeted-final.log",
+        "sha256": "9198e6d3a07506958cf10f012ee46bfc85ad4d93d1f934ec9a6b6088742daa3f"
+      }
+    ],
+    "interrupted_full_runs_are_not_completed_passes": [
+      "full-check.log:274 passed before interrupt",
+      "full-check-final.log:301 passed before interrupt"
+    ]
+  },
+  "adversarial_corrections": [
+    "atime false rejection",
+    "document identity/family pseudo-replication and split leakage",
+    "quality confidence and preregistered coverage",
+    "quality target-to-artifact mismatch",
+    "latent calibration target-to-artifact mismatch",
+    "PDF LF/prefix/uppercase-extension bypass"
+  ],
+  "benchmark_protocol": {
+    "path": "rag/traducao/benchmarks/translation-maturity/protocol.json",
+    "sha256": "6daae30965511cb6175ad7192ba022b5aace922ba7b189edec40a7002ff1de86"
+  },
+  "public_candidate_benchmark_executed": false,
+  "competent_human_MQM_executed": false,
+  "preservation": {
+    "prior_ledger": {
+      "path": "docs/translation-verification-hybrid-review-20261013.json",
+      "sha256": "24f59c1d5fe70dee290391cfb7db1adbb7f57deaeb491482fae6f629547f8bb4"
+    },
+    "protected_pilot_files": 63,
+    "source_PDFs": 2,
+    "all_protected_hashes_unchanged": true,
+    "core_unchanged": {
+      "rag/traducao/harness/harness.py": "6b0bd4024c473806a661071cf38e0650f063052dffd1679112c481a0d579ba3b",
+      "scripts/translation_artifact_gate.py": "8641cc114256f160379b20b24e6277daaa367118d624b6d004c57227704df758",
+      "scripts/translation_production_gate.py": "15a45c5004f5973326b4cf87b7baada981b3b5f3eec8635e3fd0cefb8b0d8d69",
+      "scripts/translation_ocr_source.py": "ef6792480bae8a29e23c9fc38f9e5ab8259742546f3a7f3fbb1eb7f9549c38ac",
+      "scripts/translation_hybrid_review.py": "dcf816bd33293430638bccac0bdaf4a4f131555b8967a0794e4e02b2cd1de883"
+    },
+    "controlled_packet_members_verified": 97,
+    "packet_gold_author_and_sealed_P_unchanged": true,
+    "current_readonly_queries": {
+      "pilots": [
+        {
+          "run_id": "evidence-based-ta-sample01",
+          "historical_state": "PILOT_ACCEPTED",
+          "protected_files": 40,
+          "all_hashes_unchanged": true,
+          "source_sha256": "7527e5bca0bb8dd7faa7e1f38d5a789169feabbeec9a97f50a32f67c8fda0868",
+          "read_only_query": {
+            "run_id": "evidence-based-ta-sample01",
+            "batch": "pilot",
+            "passed": false,
+            "error": "Contrato de agente mudou ou não foi vinculado; requer nova execução",
+            "state_changed": false
+          }
+        },
+        {
+          "run_id": "evidence-based-ta-sample02",
+          "historical_state": "PILOT_FAILED",
+          "protected_files": 23,
+          "all_hashes_unchanged": true,
+          "source_sha256": "fc5221d357f822ec43758a9d63cbd1016e1a598ecd601b5d9211e9febf349d43",
+          "read_only_query": {
+            "run_id": "evidence-based-ta-sample02",
+            "batch": "pilot",
+            "passed": false,
+            "error": "Contrato de agente mudou ou não foi vinculado; requer nova execução",
+            "state_changed": false
+          }
+        }
+      ],
+      "preserved_run_files": 63,
+      "preserved_sources": 2,
+      "new_translation": false,
+      "historical_state_changed": false
+    }
+  },
+  "documentation": [
+    {
+      "path": "CATÁLOGO.md",
+      "sha256": "c323658377f348a90cd0a3a4d6782d180a7aa5ca71f802c628e901e7361d1fd7"
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "72aef63395431b8d810ed2920cb202250390393e4787bb687e78748d81a7ed5d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "7f005823b2c079848ca801c702cef30a8d77e4bcee9793b3a55a1d9c5b0aaa3b"
+    },
+    {
+      "path": "docs/AUDITORIA-MATURIDADE-2026-10-14.md",
+      "sha256": "eb505a79069471b0b9245ff9da99f382b0048cd9fa192e57819f7439acc76751"
+    },
+    {
+      "path": "docs/BENCHMARK-MATURIDADE-TRADUCAO-LLM.md",
+      "sha256": "807f51d67fa65dc1b114bd3223212545fa140435c6675c043b70f52631515f0d"
+    },
+    {
+      "path": ".agents/skills/translation-maturity/SKILL.md",
+      "sha256": "59da75f25d6aa2899e33106e227164d71a686924d27e7c0f561a892e8951f50d"
+    },
+    {
+      "path": "rag/traducao/specs/MATURITY-EVALUATOR.spec.md",
+      "sha256": "e1b752ea86caf68d36cf51e838946e84726fb7c1d99c46873468b6847ee5e5f2"
+    },
+    {
+      "path": "rag/traducao/specs/README.md",
+      "sha256": "2c8127a67074e87985af24b54708dcb529c3f3615210cf968bee4e067c231eff"
+    },
+    {
+      "path": "rag/traducao/specs/PLAN.md",
+      "sha256": "80eb660ba06ce4499c4660840c0005f2a23471f7142e2ce11eefe5919c6a1e65"
+    },
+    {
+      "path": "rag/traducao/specs/TASKS.md",
+      "sha256": "2b5e39daf8c0a3a96370aa56066f22fa0cd11154eea7753affcf49f693bccb05"
+    },
+    {
+      "path": "rag/traducao/BENCHMARK-E-SELECAO.md",
+      "sha256": "5f24d6ad9fd53dc3cecb3cc311e4f6b101546b421071a7f6cbe079911d1698f9"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "ad111f6ed7d1dffe3e49c1272678fb03700524194c4051819701c5b695f097d0"
+    },
+    {
+      "path": "docs/BENCHMARK-MATURIDADE-FONTES-2026-10-13.json",
+      "sha256": "d55cee3543154dcfd9f54b128c239f232aee04c4f290df79bdd17040c6c26c34"
+    }
+  ],
+  "remaining_gaps": [
+    "real model/version identities",
+    "external preregistration and authenticated procedure",
+    "private independent representative holdout",
+    "competent calibration gold",
+    "public and domain human MQM candidate evaluation",
+    "WMT24++ en-pt_BR candidate execution",
+    "statistically adequate independent per-stratum coverage including positive injection",
+    "book reviewed OCR/inventory/reference and AUD-SAMPLE02-001 resolution",
+    "PDF independent visual/semantic proof",
+    "T6 comparative engine/framework selection"
+  ],
+  "statistical_assumptions_authenticated": false,
+  "human_review_authenticated": false,
+  "semantic_fidelity_proven": false,
+  "production_approval": false,
+  "corpus_approval": false,
+  "new_book_translation_executed": false,
+  "legacy_runs_migrated": false,
+  "document_sent_to_external_service": false,
+  "policy_or_sandbox_changed": false
+}

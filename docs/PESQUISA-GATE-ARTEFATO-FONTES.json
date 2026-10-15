@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "nist-genai",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "in-toto-layout",
+      "url": "https://in-toto.io/docs/specs/",
+      "status": 200,
+      "final_url": "https://in-toto.io/docs/specs/",
+      "sha256": "f9da83e4ae574a9d7212c204c90490829057d6b44d6c650c9fb3090660eb31e2",
+      "bytes": 23246
+    },
+    {
+      "id": "poppler-render",
+      "url": "https://manpages.debian.org/bookworm/poppler-utils/pdftoppm.1.en.html",
+      "status": 200,
+      "final_url": "https://manpages.debian.org/bookworm/poppler-utils/pdftoppm.1.en.html",
+      "sha256": "fecefcf6946cb1143d1ab717e97ca34dbbc1f63032f85cc42aa774c03f332942",
+      "bytes": 28801
+    },
+    {
+      "id": "poppler-text",
+      "url": "https://manpages.debian.org/bookworm/poppler-utils/pdftotext.1.en.html",
+      "status": 200,
+      "final_url": "https://manpages.debian.org/bookworm/poppler-utils/pdftotext.1.en.html",
+      "sha256": "eb904e82e8d444911d095a4127dc319d7f35ef884832a4a7923180747872d6a6",
+      "bytes": 24229
+    },
+    {
+      "id": "omnidocbench",
+      "url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/main/README.md",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/main/README.md",
+      "sha256": "a799f3dabee0d8e2be9f990fc325c3fefadb8d7f8d0cf56148406547d495a3ad",
+      "bytes": 96525
+    },
+    {
+      "id": "wmt25-metrics",
+      "url": "https://www2.statmt.org/wmt25/metrics-task.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "nist-profile-page",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "wmt25-general",
+      "url": "https://www2.statmt.org/wmt25/",
+      "status": 200,
+      "sha256": "7b6aa3b003b157daaf2981e6d42824057ff60583763dde73cf2c3f1d19201b5f",
+      "bytes": 16964,
+      "final_url": "https://www2.statmt.org/wmt25/"
+    },
+    {
+      "id": "mqm-context",
+      "url": "https://aclanthology.org/2021.tacl-1.87/",
+      "status": 200,
+      "sha256": "28d545dbb35929009205dee0d1b8c3f00db1ca3eb841b339180ffa228c64d81c",
+      "bytes": 42434,
+      "final_url": "https://aclanthology.org/2021.tacl-1.87/"
+    },
+    {
+      "id": "wmt-metrics-current",
+      "url": "https://wmt-metrics-task.github.io/",
+      "status": 200,
+      "sha256": "8d5fdf3a2aef57659c0cb3fbf1347362c60b3aeecc05b7ff7ce9320ea57cfbde",
+      "bytes": 16854,
+      "final_url": "https://wmt-metrics-task.github.io/"
+    },
+    {
+      "id": "wmt25-evaluation",
+      "url": "https://www2.statmt.org/wmt25/mteval-subtask.html",
+      "status": 200,
+      "sha256": "b81cbe669e0003983e87e736a143759cf5ec564e4d0e82b7616ada9804b83ffe",
+      "bytes": 22440,
+      "final_url": "https://www2.statmt.org/wmt25/mteval-subtask.html"
+    }
+  ],
+  "consulted_date": "2026-10-10",
+  "timezone": "America/Cuiaba",
+  "document_content_transmitted": false
+}

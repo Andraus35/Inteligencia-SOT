@@ -1,0 +1,839 @@
+{
+  "schema": "translation-maturity-research-sources-v1",
+  "date": "2026-10-13",
+  "timezone": "America/Cuiaba",
+  "method": "Primary-source HTTP metadata/cards/abstracts, pinned revisions and hashes; full datasets/models not executed",
+  "independent_research": {
+    "consultation_date": "2026-10-13",
+    "scope": "public metadata, cards, abstracts only",
+    "sources": [
+      {
+        "key": "wmt25-translation",
+        "requested_url": "https://www2.statmt.org/wmt25/translation-task.html",
+        "retrieved_utc": "2026-10-13T21:06:03.055289+00:00",
+        "status": 200,
+        "final_url": "https://www2.statmt.org/wmt25/translation-task.html",
+        "sha256": "9558311c6d28e61471f93ab8c55c4648417d13485612d1dab8821aa10f0a121e",
+        "bytes": 30985,
+        "http_last_modified": "Tue, 31 Mar 2026 12:47:43 GMT",
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt25-metrics",
+        "requested_url": "https://www2.statmt.org/wmt25/metrics-task.html",
+        "retrieved_utc": "2026-10-13T21:06:03.056405+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "wmt26-translation",
+        "requested_url": "https://www2.statmt.org/wmt26/translation-task.html",
+        "retrieved_utc": "2026-10-13T21:06:03.057351+00:00",
+        "status": 200,
+        "final_url": "https://www2.statmt.org/wmt26/translation-task.html",
+        "sha256": "c6e43356af54477e50bb70ff14d294595a84d51aa14076976701a8ff42952b3a",
+        "bytes": 34534,
+        "http_last_modified": "Thu, 08 Oct 2026 13:44:45 GMT",
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt26-metrics",
+        "requested_url": "https://www2.statmt.org/wmt26/metrics-task.html",
+        "retrieved_utc": "2026-10-13T21:06:03.058054+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "wmt24pp-card",
+        "requested_url": "https://huggingface.co/datasets/google/wmt24pp/raw/main/README.md",
+        "retrieved_utc": "2026-10-13T21:06:03.060301+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/datasets/google/wmt24pp/raw/main/README.md",
+        "sha256": "0481632f24c7f1aab971631a5bcdd5c974777cf5fea58ae86df247b8260be7c7",
+        "bytes": 11226,
+        "http_last_modified": null,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt24pp-api",
+        "requested_url": "https://huggingface.co/api/datasets/google/wmt24pp",
+        "retrieved_utc": "2026-10-13T21:06:03.518467+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/api/datasets/google/wmt24pp",
+        "sha256": "2f5cf8a823bfe046eb921f4defeb01dd75df7e8f15b3854973f9fb9e83ddde01",
+        "bytes": 8616,
+        "http_last_modified": null,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "floresplus-card",
+        "requested_url": "https://huggingface.co/datasets/openlanguagedata/flores_plus/raw/main/README.md",
+        "retrieved_utc": "2026-10-13T21:06:03.525683+00:00",
+        "error": "HTTP Error 401: Unauthorized",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "floresplus-api",
+        "requested_url": "https://huggingface.co/api/datasets/openlanguagedata/flores_plus",
+        "retrieved_utc": "2026-10-13T21:06:03.623185+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/api/datasets/openlanguagedata/flores_plus",
+        "sha256": "863046d738cfedfbca56db5cd81e13b2cb7c6c71ed960aa636f6f1155c8b02d8",
+        "bytes": 58094,
+        "http_last_modified": null,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "mt-metrics-eval-repo",
+        "requested_url": "https://api.github.com/repos/google-research/mt-metrics-eval",
+        "retrieved_utc": "2026-10-13T21:06:03.844768+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/google-research/mt-metrics-eval",
+        "sha256": "b4e5ac7bd8aab86ec00d364f1d9e3d50d75cbeed45728f47d46d4895eafc12a8",
+        "bytes": 7293,
+        "http_last_modified": "Wed, 23 Sep 2026 02:31:00 GMT",
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "gemba-repo",
+        "requested_url": "https://api.github.com/repos/Unbabel/GEMBA",
+        "retrieved_utc": "2026-10-13T21:06:03.903302+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "comet-repo",
+        "requested_url": "https://api.github.com/repos/Unbabel/COMET",
+        "retrieved_utc": "2026-10-13T21:06:03.951837+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/Unbabel/COMET",
+        "sha256": "9ca2fc41fff63248661c308d4e4219bdb2a663e75ee1cabe7813b81523fcdebb",
+        "bytes": 6231,
+        "http_last_modified": "Mon, 12 Oct 2026 09:17:32 GMT",
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "metricx-repo",
+        "requested_url": "https://api.github.com/repos/google-research/metricx",
+        "retrieved_utc": "2026-10-13T21:06:03.953366+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/google-research/metricx",
+        "sha256": "7d519ee5a44862fd92902ee64f69152dd9508eed9b23d1c226beb7032fa063d9",
+        "bytes": 6848,
+        "http_last_modified": "Tue, 06 Oct 2026 18:12:16 GMT",
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "gemba-repo",
+        "requested_url": "https://api.github.com/repos/MicrosoftTranslator/GEMBA",
+        "retrieved_utc": "2026-10-13T21:06:28.648265+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/MicrosoftTranslator/GEMBA",
+        "sha256": "7af28875c3e437c70e126ebf12298d78fab4dc0ebdd6d6eb479c6d8b82b9689a",
+        "bytes": 6902,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt25-evaluation",
+        "requested_url": "https://www2.statmt.org/wmt25/automated-evaluation.html",
+        "retrieved_utc": "2026-10-13T21:06:28.649182+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "wmt26-evaluation",
+        "requested_url": "https://www2.statmt.org/wmt26/automated-evaluation.html",
+        "retrieved_utc": "2026-10-13T21:06:28.649679+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "floresplus-github",
+        "requested_url": "https://api.github.com/repos/openlanguagedata/flores",
+        "retrieved_utc": "2026-10-13T21:06:28.650419+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/openlanguagedata/flores",
+        "sha256": "584c0b75d4bb488126ce4a84f3c1ae9d606119695cff8e8b9729665f71f781af",
+        "bytes": 6501,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt24pp-paper",
+        "requested_url": "https://arxiv.org/html/2502.12404v2",
+        "retrieved_utc": "2026-10-13T21:06:28.650912+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "wmt25-human",
+        "requested_url": "https://www2.statmt.org/wmt25/translation-task.html",
+        "retrieved_utc": "2026-10-13T21:06:28.651862+00:00",
+        "status": 200,
+        "final_url": "https://www2.statmt.org/wmt25/translation-task.html",
+        "sha256": "9558311c6d28e61471f93ab8c55c4648417d13485612d1dab8821aa10f0a121e",
+        "bytes": 30985,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt26-human",
+        "requested_url": "https://www2.statmt.org/wmt26/translation-task.html",
+        "retrieved_utc": "2026-10-13T21:06:29.403893+00:00",
+        "status": 200,
+        "final_url": "https://www2.statmt.org/wmt26/translation-task.html",
+        "sha256": "c6e43356af54477e50bb70ff14d294595a84d51aa14076976701a8ff42952b3a",
+        "bytes": 34534,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "metricx24-card",
+        "requested_url": "https://huggingface.co/google/metricx-24-hybrid-xxl-v2p6/raw/main/README.md",
+        "retrieved_utc": "2026-10-13T21:06:29.407118+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/google/metricx-24-hybrid-xxl-v2p6/raw/main/README.md",
+        "sha256": "6b203a802017a9626227d6b514e03e1580beba0130b59e8a39cbbbb56c2abda0",
+        "bytes": 4950,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "comet-card",
+        "requested_url": "https://huggingface.co/Unbabel/wmt22-comet-da/raw/main/README.md",
+        "retrieved_utc": "2026-10-13T21:06:29.591100+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/Unbabel/wmt22-comet-da/raw/main/README.md",
+        "sha256": "3a9b6fcaf83209e4b63a80e0586dead77c8789d8c26f0cef28f959ca459998cf",
+        "bytes": 3401,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "xcomet-card",
+        "requested_url": "https://huggingface.co/Unbabel/XCOMET-XL/raw/main/README.md",
+        "retrieved_utc": "2026-10-13T21:06:29.611360+00:00",
+        "error": "HTTP Error 401: Unauthorized",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "mt-metrics-eval-commit",
+        "requested_url": "https://api.github.com/repos/google-research/mt-metrics-eval/commits/main",
+        "retrieved_utc": "2026-10-13T21:06:29.675733+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/google-research/mt-metrics-eval/commits/main",
+        "sha256": "22028b2f98227fee2a759f1ecd0ac812b3ecb9b289b5158826b3da2eda2b82a3",
+        "bytes": 4519,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "comet-commit",
+        "requested_url": "https://api.github.com/repos/Unbabel/COMET/commits/master",
+        "retrieved_utc": "2026-10-13T21:06:29.692689+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/Unbabel/COMET/commits/master",
+        "sha256": "d46d132a26fbc1d8e533ecf6a7c384f43fc78d8df8b78121fa7f206d72f2b9b6",
+        "bytes": 5100,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "metricx-commit",
+        "requested_url": "https://api.github.com/repos/google-research/metricx/commits/main",
+        "retrieved_utc": "2026-10-13T21:06:29.839017+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/google-research/metricx/commits/main",
+        "sha256": "d6a115bf6ea063a493d058e7aae9d00c0b63c67eb9bf02a5ef24164c75c1dacb",
+        "bytes": 7254,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt25-mteval",
+        "requested_url": "https://www2.statmt.org/wmt25/mteval-subtask.html",
+        "retrieved_utc": "2026-10-13T21:06:55.570043+00:00",
+        "status": 200,
+        "final_url": "https://www2.statmt.org/wmt25/mteval-subtask.html",
+        "sha256": "b81cbe669e0003983e87e736a143759cf5ec564e4d0e82b7616ada9804b83ffe",
+        "bytes": 22440,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt26-mteval",
+        "requested_url": "https://www2.statmt.org/wmt26/mteval-task.html",
+        "retrieved_utc": "2026-10-13T21:06:55.571072+00:00",
+        "status": 200,
+        "final_url": "https://www2.statmt.org/wmt26/mteval-task.html",
+        "sha256": "c758123c457b8740dc9b840a2e95e0ce05ff33f6cb292c9305718a52554c4cb7",
+        "bytes": 23954,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt24pp-abs",
+        "requested_url": "https://arxiv.org/abs/2502.12404",
+        "retrieved_utc": "2026-10-13T21:06:55.571861+00:00",
+        "status": 200,
+        "final_url": "https://arxiv.org/abs/2502.12404",
+        "sha256": "9cf3bc5ff78e3547fdfd8995a1c22c9cbb27801844a2b259ce42f30ca41bed25",
+        "bytes": 42408,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "floresplus-page",
+        "requested_url": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+        "retrieved_utc": "2026-10-13T21:06:55.572444+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+        "sha256": "8a6279028dd741359625cef9723be207b43544882231497a3475e797a6c879c6",
+        "bytes": 339894,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "xcomet-api",
+        "requested_url": "https://huggingface.co/api/models/Unbabel/XCOMET-XL",
+        "retrieved_utc": "2026-10-13T21:06:55.574848+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/api/models/Unbabel/XCOMET-XL",
+        "sha256": "2d46ef4570bce8b2644940eeabc23c876b46310e47b224a490c75f0966fd74f7",
+        "bytes": 1999,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "esa-paper",
+        "requested_url": "https://aclanthology.org/2024.wmt-1.131/",
+        "retrieved_utc": "2026-10-13T21:06:55.584466+00:00",
+        "status": 200,
+        "final_url": "https://aclanthology.org/2024.wmt-1.131/",
+        "sha256": "04dfa30ca13d1f3a16c9b685f3f6be5f9ccef67ec3c1cd43884bfffe760fd233",
+        "bytes": 43824,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "mqm-paper",
+        "requested_url": "https://aclanthology.org/2021.tacl-1.87/",
+        "retrieved_utc": "2026-10-13T21:06:56.031792+00:00",
+        "status": 200,
+        "final_url": "https://aclanthology.org/2021.tacl-1.87/",
+        "sha256": "7cc07033e37a875f24ac0dc5a983539aa44c3647c40ab976714c52efa1e846ac",
+        "bytes": 42434,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "contrastive-esa-abs",
+        "requested_url": "https://arxiv.org/abs/2607.26640",
+        "retrieved_utc": "2026-10-13T21:06:56.203481+00:00",
+        "status": 200,
+        "final_url": "https://arxiv.org/abs/2607.26640",
+        "sha256": "0bff954374e239fb01003ff1f6dc10e620eb30f9b3a9e2b9c66b69e0b12eee15",
+        "bytes": 41254,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "gemba-commit",
+        "requested_url": "https://api.github.com/repos/MicrosoftTranslator/GEMBA/commits/main",
+        "retrieved_utc": "2026-10-13T21:06:56.362467+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/MicrosoftTranslator/GEMBA/commits/main",
+        "sha256": "e1430530742cd6b3024867a5a2d5874eedd3f2b509604e9e772ffc7adfe3b993",
+        "bytes": 48699,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "floresplus-commit",
+        "requested_url": "https://api.github.com/repos/openlanguagedata/flores/commits/main",
+        "retrieved_utc": "2026-10-13T21:06:56.458894+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/openlanguagedata/flores/commits/main",
+        "sha256": "54cd1c7078d60c585eff9f2c316e392fbc999661f36ca7b7ba93301f5c6a6dc1",
+        "bytes": 83160,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "mt-metrics-eval-readme",
+        "requested_url": "https://raw.githubusercontent.com/google-research/mt-metrics-eval/68a481aea1a787392d55af8f76ac8ef40c5f4664/README.md",
+        "retrieved_utc": "2026-10-13T21:06:56.531894+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/google-research/mt-metrics-eval/68a481aea1a787392d55af8f76ac8ef40c5f4664/README.md",
+        "sha256": "46d3e645d486a5326f0179db2685dd1ab6315e0509af69b2d463b53a1d48ea09",
+        "bytes": 18010,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "mt-metrics-eval-license",
+        "requested_url": "https://raw.githubusercontent.com/google-research/mt-metrics-eval/68a481aea1a787392d55af8f76ac8ef40c5f4664/LICENSE",
+        "retrieved_utc": "2026-10-13T21:06:56.565398+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/google-research/mt-metrics-eval/68a481aea1a787392d55af8f76ac8ef40c5f4664/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "bytes": 11358,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "comet-readme",
+        "requested_url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/README.md",
+        "retrieved_utc": "2026-10-13T21:06:56.604811+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/README.md",
+        "sha256": "2373140a5f1fef44acf17fcaaeb385c4bf5baedf66594b6237512fc7032bf11f",
+        "bytes": 17816,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "comet-license",
+        "requested_url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/LICENSE",
+        "retrieved_utc": "2026-10-13T21:06:56.669853+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/LICENSE",
+        "sha256": "33022594d5a8c22ae79dde9cd4e7ce7cb56a89e72da2bab386bb10dfa2621a41",
+        "bytes": 9693,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "metricx-readme",
+        "requested_url": "https://raw.githubusercontent.com/google-research/metricx/fc4978eb064670f7cc33e93ea4f52d38396b8ae6/README.md",
+        "retrieved_utc": "2026-10-13T21:06:56.855767+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/google-research/metricx/fc4978eb064670f7cc33e93ea4f52d38396b8ae6/README.md",
+        "sha256": "3bffc759affb9a7282df6eabf1342d99d05cbfb95a81a33dccae8875278047bd",
+        "bytes": 19279,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "metricx-license",
+        "requested_url": "https://raw.githubusercontent.com/google-research/metricx/fc4978eb064670f7cc33e93ea4f52d38396b8ae6/LICENSE",
+        "retrieved_utc": "2026-10-13T21:06:57.032769+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/google-research/metricx/fc4978eb064670f7cc33e93ea4f52d38396b8ae6/LICENSE",
+        "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "bytes": 11357,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "gemba-readme",
+        "requested_url": "https://raw.githubusercontent.com/MicrosoftTranslator/GEMBA/a7a7eff8e46998447c6cbf09d06affc8f1b99ab4/README.md",
+        "retrieved_utc": "2026-10-13T21:07:35.162115+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/MicrosoftTranslator/GEMBA/a7a7eff8e46998447c6cbf09d06affc8f1b99ab4/README.md",
+        "sha256": "242590a8905680d1c8b3290fe246a7746fd61216ed66fe9d7b9b1125f84e0047",
+        "bytes": 2622,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "gemba-license",
+        "requested_url": "https://raw.githubusercontent.com/MicrosoftTranslator/GEMBA/a7a7eff8e46998447c6cbf09d06affc8f1b99ab4/LICENSE",
+        "retrieved_utc": "2026-10-13T21:07:35.163174+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "floresplus-readme",
+        "requested_url": "https://raw.githubusercontent.com/openlanguagedata/flores/b46c18000267658e2197cdbc61c731c7a121d734/README.md",
+        "retrieved_utc": "2026-10-13T21:07:35.164150+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/openlanguagedata/flores/b46c18000267658e2197cdbc61c731c7a121d734/README.md",
+        "sha256": "48ef00e1f71684f67c3e078b2daa01dee43b1071f2a1fc79071b2ce3f7fc1f4f",
+        "bytes": 349,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "floresplus-license",
+        "requested_url": "https://raw.githubusercontent.com/openlanguagedata/flores/b46c18000267658e2197cdbc61c731c7a121d734/LICENSE",
+        "retrieved_utc": "2026-10-13T21:07:35.166193+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "comet-model-licenses",
+        "requested_url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/LICENSE.models.md",
+        "retrieved_utc": "2026-10-13T21:07:35.169338+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/LICENSE.models.md",
+        "sha256": "79e5fd1db7ae22952aad39873ae037f050527ace18107e7d082bcda6ab487ec5",
+        "bytes": 2466,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "google-mqm-repo",
+        "requested_url": "https://api.github.com/repos/google/wmt-mqm-human-evaluation",
+        "retrieved_utc": "2026-10-13T21:07:35.172289+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/google/wmt-mqm-human-evaluation",
+        "sha256": "e6383a38a314178601745a9dd995c20596137967107db647845d06234d65c031",
+        "bytes": 6967,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "aces-repo",
+        "requested_url": "https://api.github.com/repos/EdinburghNLP/ACES",
+        "retrieved_utc": "2026-10-13T21:07:35.641262+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/EdinburghNLP/ACES",
+        "sha256": "8f1930acc6769badb18dfc6780259272c24bf43e63f285f2343d098217b91086",
+        "bytes": 6156,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "ntrex-repo",
+        "requested_url": "https://api.github.com/repos/MicrosoftTranslator/NTREX",
+        "retrieved_utc": "2026-10-13T21:07:35.675045+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/MicrosoftTranslator/NTREX",
+        "sha256": "0e4781f1737f16729da49c4e306d0e04f92e472ad4067161759ff49a1f5ddab0",
+        "bytes": 6892,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "metricx-model-list",
+        "requested_url": "https://huggingface.co/api/models?author=google&search=metricx&limit=100",
+        "retrieved_utc": "2026-10-13T21:07:35.690077+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/api/models?author=google&search=metricx&limit=100",
+        "sha256": "4c77efd0a04763088dcc3678b47be988d19f3b968abe9e7ead2b2d30363dded5",
+        "bytes": 3767,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt25-findings",
+        "requested_url": "https://aclanthology.org/2025.wmt-1.1/",
+        "retrieved_utc": "2026-10-13T21:07:35.692868+00:00",
+        "status": 200,
+        "final_url": "https://aclanthology.org/2025.wmt-1.1/",
+        "sha256": "32bec914323880fed2dba1bc791a5002f0565aba2dcabb7b672bc05a7febd502",
+        "bytes": 42686,
+        "use": "discard_wrong_title_or_unneeded_search"
+      },
+      {
+        "key": "wmt25-metrics-findings",
+        "requested_url": "https://aclanthology.org/2025.wmt-1.2/",
+        "retrieved_utc": "2026-10-13T21:07:35.701053+00:00",
+        "status": 200,
+        "final_url": "https://aclanthology.org/2025.wmt-1.2/",
+        "sha256": "287ac925065506cfb891da71717fcd563a3c93e3f47c8fe80aee5c9dc0fe9be5",
+        "bytes": 40492,
+        "use": "discard_wrong_title_or_unneeded_search"
+      },
+      {
+        "key": "gemba-v2-abs",
+        "requested_url": "https://arxiv.org/abs/2503.07183",
+        "retrieved_utc": "2026-10-13T21:07:35.857024+00:00",
+        "status": 200,
+        "final_url": "https://arxiv.org/abs/2503.07183",
+        "sha256": "3631a9543c71a4665dedde73ce77ef45edf754b53bb11c00e2bdc0a26e791efc",
+        "bytes": 40293,
+        "use": "discard_wrong_title_or_unneeded_search"
+      },
+      {
+        "key": "wmt25-volume",
+        "requested_url": "https://aclanthology.org/events/wmt-2025/",
+        "retrieved_utc": "2026-10-13T21:08:01.367187+00:00",
+        "status": 200,
+        "final_url": "https://aclanthology.org/events/wmt-2025/",
+        "sha256": "305aea3a194a11a90aaf40ee0ff7d96e80fcfd0a4616dbd139d604ae240d03a9",
+        "bytes": 290785,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "gemba-v2-search",
+        "requested_url": "https://api.github.com/search/repositories?q=GEMBA+V2",
+        "retrieved_utc": "2026-10-13T21:08:01.367867+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/search/repositories?q=GEMBA+V2",
+        "sha256": "b0ce137ac6c6e6b2761029e431899bb76e9cdca771bf70e961c89f0b4ba6d71e",
+        "bytes": 5490,
+        "use": "discard_wrong_title_or_unneeded_search"
+      },
+      {
+        "key": "gemba-license-md",
+        "requested_url": "https://raw.githubusercontent.com/MicrosoftTranslator/GEMBA/a7a7eff8e46998447c6cbf09d06affc8f1b99ab4/LICENSE.md",
+        "retrieved_utc": "2026-10-13T21:08:01.368430+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/MicrosoftTranslator/GEMBA/a7a7eff8e46998447c6cbf09d06affc8f1b99ab4/LICENSE.md",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+        "bytes": 20137,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "aces-commit",
+        "requested_url": "https://api.github.com/repos/EdinburghNLP/ACES/commits/master",
+        "retrieved_utc": "2026-10-13T21:08:01.369035+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/EdinburghNLP/ACES/commits/master",
+        "sha256": "079ff499a30eab2fd9e50547b7d16095cb52a36ea4e1f2e270363c8ab781ec2f",
+        "bytes": 6535,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "ntrex-commit",
+        "requested_url": "https://api.github.com/repos/MicrosoftTranslator/NTREX/commits/main",
+        "retrieved_utc": "2026-10-13T21:08:01.369789+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/MicrosoftTranslator/NTREX/commits/main",
+        "sha256": "613f17102b2ab92d028c1b900d30bedb2d07cc14d705ec3d7faa0c7e780ca654",
+        "bytes": 6819,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "google-mqm-commit",
+        "requested_url": "https://api.github.com/repos/google/wmt-mqm-human-evaluation/commits/main",
+        "retrieved_utc": "2026-10-13T21:08:01.370314+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/google/wmt-mqm-human-evaluation/commits/main",
+        "sha256": "2ee6e26f4bf1e864d0dbeb2b2dab3ac7980abb205955d3de855f624a7ba0efe8",
+        "bytes": 8088,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt25-general-findings",
+        "requested_url": "https://aclanthology.org/2025.wmt-1.22/",
+        "retrieved_utc": "2026-10-13T21:08:39.683796+00:00",
+        "status": 200,
+        "final_url": "https://aclanthology.org/2025.wmt-1.22/",
+        "sha256": "5b538529b8b0845912301a43ddb49487f3736a0f9f807dc3e76308e274d65cff",
+        "bytes": 57374,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt25-eval-findings",
+        "requested_url": "https://aclanthology.org/2025.wmt-1.24/",
+        "retrieved_utc": "2026-10-13T21:08:39.684740+00:00",
+        "status": 200,
+        "final_url": "https://aclanthology.org/2025.wmt-1.24/",
+        "sha256": "f7c01a8e7f4c9740d223178e70f57f336a0e3f4875ba8a25f1e61c884e980593",
+        "bytes": 51962,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "gemba-v2-paper",
+        "requested_url": "https://aclanthology.org/2025.wmt-1.67/",
+        "retrieved_utc": "2026-10-13T21:08:39.685374+00:00",
+        "status": 200,
+        "final_url": "https://aclanthology.org/2025.wmt-1.67/",
+        "sha256": "6560567ebc0e9300ba1bd478f4ac8aa2117f13a9c5319dc7057421f1e486f463",
+        "bytes": 37726,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "metricx25-paper",
+        "requested_url": "https://aclanthology.org/2025.wmt-1.70/",
+        "retrieved_utc": "2026-10-13T21:08:39.685915+00:00",
+        "status": 200,
+        "final_url": "https://aclanthology.org/2025.wmt-1.70/",
+        "sha256": "4bed2f8254fff9547a6e55917b6ec22a1f8d4be16ab8572fcaf44bc807742409",
+        "bytes": 45279,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "aces-readme",
+        "requested_url": "https://raw.githubusercontent.com/EdinburghNLP/ACES/6912157dcc1b44f4aacbfddfbfc168ce8981b5b0/README.md",
+        "retrieved_utc": "2026-10-13T21:08:39.689891+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/EdinburghNLP/ACES/6912157dcc1b44f4aacbfddfbfc168ce8981b5b0/README.md",
+        "sha256": "d5421c2a97e52ce20fcab6f6ca7f692c753522319e739be2b5d88a9f7d680380",
+        "bytes": 4722,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "aces-license",
+        "requested_url": "https://raw.githubusercontent.com/EdinburghNLP/ACES/6912157dcc1b44f4aacbfddfbfc168ce8981b5b0/LICENSE",
+        "retrieved_utc": "2026-10-13T21:08:39.690749+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "ntrex-readme",
+        "requested_url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/README.md",
+        "retrieved_utc": "2026-10-13T21:08:40.118799+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/README.md",
+        "sha256": "d00240af5232e2b89d1e1fb1af23117339fabee04d0d01f72df64162cc207f35",
+        "bytes": 3757,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "ntrex-license",
+        "requested_url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/LICENSE",
+        "retrieved_utc": "2026-10-13T21:08:40.126334+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "use": "failed_not_evidence"
+      },
+      {
+        "key": "google-mqm-readme",
+        "requested_url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/README.md",
+        "retrieved_utc": "2026-10-13T21:08:40.451106+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/README.md",
+        "sha256": "7be8cb98bad32da2437f2bc59310c0bfd517b02f13be27185085b2ff0f8327c4",
+        "bytes": 10281,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "google-mqm-license",
+        "requested_url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/LICENSE",
+        "retrieved_utc": "2026-10-13T21:08:40.529186+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "bytes": 11358,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "aces-card",
+        "requested_url": "https://huggingface.co/datasets/nikitam/ACES/raw/main/README.md",
+        "retrieved_utc": "2026-10-13T21:09:17.586265+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/datasets/nikitam/ACES/raw/main/README.md",
+        "sha256": "d709424200de21994f17a1e979dd91e90cb7a4f822422e486567dc8f80fb201e",
+        "bytes": 13244,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "aces-api",
+        "requested_url": "https://huggingface.co/api/datasets/nikitam/ACES",
+        "retrieved_utc": "2026-10-13T21:09:17.586995+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/api/datasets/nikitam/ACES",
+        "sha256": "68999e935f3ce13aefac9edc1a4648fd4cdef32147decfd7a06b2fe53ca22412",
+        "bytes": 1892,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "ntrex-languages",
+        "requested_url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/LANGUAGES.tsv",
+        "retrieved_utc": "2026-10-13T21:09:17.587785+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/LANGUAGES.tsv",
+        "sha256": "06b295e71976aa7adfef358d7c24a91b61212ca7aafb244c199619661f808158",
+        "bytes": 1862,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "ntrex-license-md",
+        "requested_url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/LICENSE.md",
+        "retrieved_utc": "2026-10-13T21:09:17.588374+00:00",
+        "status": 200,
+        "final_url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/LICENSE.md",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+        "bytes": 20137,
+        "use": "consulted_metadata"
+      },
+      {
+        "key": "wmt24pp-pinned-card",
+        "requested_url": "https://huggingface.co/datasets/google/wmt24pp/raw/fd7405c06494bc66a57b25f55d217a72f96e60dc/README.md",
+        "retrieved_utc": "2026-10-13T21:09:17.588945+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/datasets/google/wmt24pp/raw/fd7405c06494bc66a57b25f55d217a72f96e60dc/README.md",
+        "sha256": "0481632f24c7f1aab971631a5bcdd5c974777cf5fea58ae86df247b8260be7c7",
+        "bytes": 11226,
+        "use": "consulted_metadata"
+      }
+    ]
+  },
+  "initial_host_discovery": [
+    {
+      "id": "wmt25_translation",
+      "url": "https://www2.statmt.org/wmt25/translation-task.html",
+      "queried_at_utc": "2026-10-13T21:05:53.347160+00:00",
+      "status": 200,
+      "final_url": "https://www2.statmt.org/wmt25/translation-task.html",
+      "bytes": 30985,
+      "sha256": "9558311c6d28e61471f93ab8c55c4648417d13485612d1dab8821aa10f0a121e",
+      "snapshot": "rag/traducao/work/maturity-benchmark-20261013/coordenador/sources/wmt25_translation.snapshot"
+    },
+    {
+      "id": "wmt25_metrics",
+      "url": "https://www2.statmt.org/wmt25/metrics-task.html",
+      "queried_at_utc": "2026-10-13T21:05:53.348282+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "wmt26_metrics",
+      "url": "https://www2.statmt.org/wmt26/metrics-task.html",
+      "queried_at_utc": "2026-10-13T21:05:53.349050+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "mqm_context",
+      "url": "https://aclanthology.org/2021.tacl-1.87/",
+      "queried_at_utc": "2026-10-13T21:05:53.349649+00:00",
+      "status": 200,
+      "final_url": "https://aclanthology.org/2021.tacl-1.87/",
+      "bytes": 42434,
+      "sha256": "7cc07033e37a875f24ac0dc5a983539aa44c3647c40ab976714c52efa1e846ac",
+      "snapshot": "rag/traducao/work/maturity-benchmark-20261013/coordenador/sources/mqm_context.snapshot"
+    },
+    {
+      "id": "wmt24pp_metadata",
+      "url": "https://huggingface.co/api/datasets/google/wmt24pp",
+      "queried_at_utc": "2026-10-13T21:05:53.350664+00:00",
+      "status": 200,
+      "final_url": "https://huggingface.co/api/datasets/google/wmt24pp",
+      "bytes": 8616,
+      "sha256": "2f5cf8a823bfe046eb921f4defeb01dd75df7e8f15b3854973f9fb9e83ddde01",
+      "snapshot": "rag/traducao/work/maturity-benchmark-20261013/coordenador/sources/wmt24pp_metadata.snapshot"
+    },
+    {
+      "id": "wmt24pp_readme",
+      "url": "https://huggingface.co/datasets/google/wmt24pp/raw/main/README.md",
+      "queried_at_utc": "2026-10-13T21:05:53.351260+00:00",
+      "status": 200,
+      "final_url": "https://huggingface.co/datasets/google/wmt24pp/raw/main/README.md",
+      "bytes": 11226,
+      "sha256": "0481632f24c7f1aab971631a5bcdd5c974777cf5fea58ae86df247b8260be7c7",
+      "snapshot": "rag/traducao/work/maturity-benchmark-20261013/coordenador/sources/wmt24pp_readme.snapshot"
+    },
+    {
+      "id": "gemba",
+      "url": "https://api.github.com/repos/Unbabel/GEMBA",
+      "queried_at_utc": "2026-10-13T21:05:53.785771+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "comet",
+      "url": "https://api.github.com/repos/Unbabel/COMET",
+      "queried_at_utc": "2026-10-13T21:05:53.841124+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/Unbabel/COMET",
+      "bytes": 6231,
+      "sha256": "9ca2fc41fff63248661c308d4e4219bdb2a663e75ee1cabe7813b81523fcdebb",
+      "snapshot": "rag/traducao/work/maturity-benchmark-20261013/coordenador/sources/comet.snapshot"
+    },
+    {
+      "id": "metricx",
+      "url": "https://api.github.com/repos/google-research/metricx",
+      "queried_at_utc": "2026-10-13T21:05:53.858270+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/google-research/metricx",
+      "bytes": 6848,
+      "sha256": "7d519ee5a44862fd92902ee64f69152dd9508eed9b23d1c226beb7032fa063d9",
+      "snapshot": "rag/traducao/work/maturity-benchmark-20261013/coordenador/sources/metricx.snapshot"
+    },
+    {
+      "id": "mt_metrics_eval",
+      "url": "https://api.github.com/repos/google-research/mt-metrics-eval",
+      "queried_at_utc": "2026-10-13T21:05:53.937641+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/google-research/mt-metrics-eval",
+      "bytes": 7293,
+      "sha256": "b4e5ac7bd8aab86ec00d364f1d9e3d50d75cbeed45728f47d46d4895eafc12a8",
+      "snapshot": "rag/traducao/work/maturity-benchmark-20261013/coordenador/sources/mt_metrics_eval.snapshot"
+    },
+    {
+      "id": "sacrebleu",
+      "url": "https://api.github.com/repos/mjpost/sacrebleu",
+      "queried_at_utc": "2026-10-13T21:05:54.192528+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/mjpost/sacrebleu",
+      "bytes": 5274,
+      "sha256": "22d8ea43e156eb6ba39170da6a2b3aeaa845d3976d05ab4119fc07ed36e1da34",
+      "snapshot": "rag/traducao/work/maturity-benchmark-20261013/coordenador/sources/sacrebleu.snapshot"
+    },
+    {
+      "id": "flores_plus",
+      "url": "https://api.github.com/repos/openlanguagedata/flores",
+      "queried_at_utc": "2026-10-13T21:05:54.265323+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/openlanguagedata/flores",
+      "bytes": 6501,
+      "sha256": "584c0b75d4bb488126ce4a84f3c1ae9d606119695cff8e8b9729665f71f781af",
+      "snapshot": "rag/traducao/work/maturity-benchmark-20261013/coordenador/sources/flores_plus.snapshot"
+    }
+  ],
+  "limitations": [
+    "HTTP200 alone not evidence of relevance; discarded titles retained with use=discarded",
+    "Raw snapshots are local research files, not vendored project dependencies",
+    "Reference translations are not MQM gold for candidate outputs"
+  ]
+}

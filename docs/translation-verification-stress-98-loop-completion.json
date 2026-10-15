@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "configuration": "stress-98-loop-completion-v1",
+  "approval": false,
+  "production_approval": false,
+  "target": 0.98,
+  "scope": "observed conformance of actual-PDF identity and proof-integrity controls",
+  "cycles": [
+    {
+      "id": "00",
+      "report": "translation-verification-stress-98-cycle-00.json",
+      "unique_cases": 320,
+      "executions": 640,
+      "score": 0.8,
+      "target_met": false
+    },
+    {
+      "id": "01",
+      "report": "translation-verification-stress-98-cycle-01.json",
+      "unique_cases": 320,
+      "executions": 640,
+      "score": 1.0,
+      "target_met": true
+    }
+  ],
+  "independent_evaluation": {
+    "report": "translation-verification-stress-98-independent-v1.json",
+    "cases": 320,
+    "executions": 640,
+    "score": 1.0,
+    "criterion_passed": true
+  },
+  "unique_corpus_cases": 640,
+  "correlated_source_groups": 40,
+  "stress_executions": 1920,
+  "target_met": true,
+  "population_reliability_proven": false,
+  "production_maturity_percent": null,
+  "general_translation_fidelity_percent": null
+}

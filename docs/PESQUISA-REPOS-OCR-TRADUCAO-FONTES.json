@@ -1,0 +1,3321 @@
+{
+  "schema": "repository-research-snapshot-v1",
+  "date": "2026-10-11",
+  "method": "public GitHub API discovery/metadata, pinned commit README/license, latest release metadata; no model installation or book transmission",
+  "searches": [
+    {
+      "query": "document OCR benchmark in:name,description",
+      "source": {
+        "url": "https://api.github.com/search/repositories?q=document+OCR+benchmark+in%3Aname%2Cdescription&sort=stars&order=desc&per_page=10",
+        "queried_at_utc": "2026-10-11T04:54:51.775481+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/search/repositories?q=document+OCR+benchmark+in%3Aname%2Cdescription&sort=stars&order=desc&per_page=10",
+        "sha256": "91dc18f2204f9288d40499bc47ee5316bd55c6cf17229cdbd7d331a8d11d9c47",
+        "bytes": 59782,
+        "snapshot": "search-0.json"
+      },
+      "results": [
+        {
+          "full_name": "Topdu/OpenOCR",
+          "html_url": "https://github.com/Topdu/OpenOCR",
+          "description": "OpenOCR: An Open-Source Toolkit for General-OCR Research and Applications, integrates a unified training and evaluation benchmark, commercial-grade OCR and Document Parsing systems, and faithful reproductions of the core implementations from a wide range of academic papers."
+        },
+        {
+          "full_name": "mbzuai-oryx/KITAB-Bench",
+          "html_url": "https://github.com/mbzuai-oryx/KITAB-Bench",
+          "description": "[ACL 2025 🔥] A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding"
+        },
+        {
+          "full_name": "Divine16/Sanctions-screening-benchmark",
+          "html_url": "https://github.com/Divine16/Sanctions-screening-benchmark",
+          "description": "Reproducible benchmark for sanctions name-screening effectiveness. Measures recall across 18 documented classes of name variation — transliteration, Unicode homoglyph evasion, OCR degradation — with synthetic negative controls"
+        },
+        {
+          "full_name": "Hegghammer/noisy-ocr-benchmark",
+          "html_url": "https://github.com/Hegghammer/noisy-ocr-benchmark",
+          "description": "Replication materials for the article \"OCR with Tesseract, Amazon Textract, and Google Document AI: A Benchmarking Experiment\""
+        },
+        {
+          "full_name": "openbenchmarks-labs/document-processing",
+          "html_url": "https://github.com/openbenchmarks-labs/document-processing",
+          "description": "Open, independent benchmark on document parsing APIs and frontier VLMs for AI agents and RAG: does a struck-out clause in a redlined contract PDF survive the parse? Open source code + open data. LlamaParse, Reducto, Datalab, Extend, Pulse, Mistral OCR, GPT-6 Astra, Claude Fable 5.1."
+        },
+        {
+          "full_name": "Unsiloed-AI/unsiloed-olmocr-benchmark",
+          "html_url": "https://github.com/Unsiloed-AI/unsiloed-olmocr-benchmark",
+          "description": "Reproducible olmOCR-Bench harness for OCR/document-parsing services + thin client for Unsiloed Parser's public v3 API"
+        },
+        {
+          "full_name": "Travor278/DocFailBench",
+          "html_url": "https://github.com/Travor278/DocFailBench",
+          "description": "Failure-oriented benchmark for PDF-to-Markdown, OCR, and VLM document parsers with executable assertions and public release leaderboards."
+        },
+        {
+          "full_name": "xndien2004/Awesome-Vietnamese-VQA",
+          "html_url": "https://github.com/xndien2004/Awesome-Vietnamese-VQA",
+          "description": "A curated list of state-of-the-art datasets, papers, models, benchmarks, and resources for Visual Question Answering (VQA) in Vietnamese, covering traditional VQA, Text-VQA/OCR-VQA, document understanding, and multimodal reasoning tasks where vision and language intersect."
+        },
+        {
+          "full_name": "PRITHIVSAKTHIUR/POINTS-Reader-OCR",
+          "html_url": "https://github.com/PRITHIVSAKTHIUR/POINTS-Reader-OCR",
+          "description": "The POINTS-Reader, a vision-language model for end-to-end document conversion, is a powerful, distillation-free Vision-Language Model that sets new SoTA benchmarks."
+        },
+        {
+          "full_name": "kaydotai/longlistbench",
+          "html_url": "https://github.com/kaydotai/longlistbench",
+          "description": "LongListBench: Benchmark for long-list entity extraction from semi-structured claims documents under layout complexity and OCR noise."
+        }
+      ]
+    },
+    {
+      "query": "OCR document created:>2025-01-01",
+      "source": {
+        "url": "https://api.github.com/search/repositories?q=OCR+document+created%3A%3E2025-01-01&sort=stars&order=desc&per_page=10",
+        "queried_at_utc": "2026-10-11T04:54:52.688867+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/search/repositories?q=OCR+document+created%3A%3E2025-01-01&sort=stars&order=desc&per_page=10",
+        "sha256": "ca48b756b75eeed502cbd96fec334910643b1d581b3db1bb67bd1b7f1fe7b5b1",
+        "bytes": 55812,
+        "snapshot": "search-1.json"
+      },
+      "results": [
+        {
+          "full_name": "run-llama/liteparse",
+          "html_url": "https://github.com/run-llama/liteparse",
+          "description": "A fast, helpful, and open-source document parser"
+        },
+        {
+          "full_name": "studio-dots-ai/dots.ocr",
+          "html_url": "https://github.com/studio-dots-ai/dots.ocr",
+          "description": "Multilingual Document Layout Parsing in a Single Vision-Language Model"
+        },
+        {
+          "full_name": "bytedance/Dolphin",
+          "html_url": "https://github.com/bytedance/Dolphin",
+          "description": "The official repo for “Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting”, ACL, 2025."
+        },
+        {
+          "full_name": "Yuliang-Liu/MonkeyOCR",
+          "html_url": "https://github.com/Yuliang-Liu/MonkeyOCR",
+          "description": "A lightweight LMM-based Document Parsing Model"
+        },
+        {
+          "full_name": "oomol-lab/pdf-craft",
+          "html_url": "https://github.com/oomol-lab/pdf-craft",
+          "description": "PDF craft can convert PDF files into various other formats. This project will focus on processing PDF files of scanned books."
+        },
+        {
+          "full_name": "snapotter-hq/SnapOtter",
+          "html_url": "https://github.com/snapotter-hq/SnapOtter",
+          "description": "Open-source, self-hosted file-processing tool. Convert, compress, OCR, transcribe & run local AI across image, video, audio, PDF & documents, via UI, REST API & pipelines. Your files never leave your network."
+        },
+        {
+          "full_name": "landing-ai/ade-cli",
+          "html_url": "https://github.com/landing-ai/ade-cli",
+          "description": "The official CLI for Agentic Document Extraction (ADE) by LandingAI — parse documents and extract schema-shaped data from your terminal"
+        },
+        {
+          "full_name": "chrisryugj/kordoc",
+          "html_url": "https://github.com/chrisryugj/kordoc",
+          "description": "모두 파싱해버리겠다 — HWP·HWPX·PDF·Office 문서를 Markdown으로. 양식 자동 채우기와 신구대조를 갖춘 CLI·MCP 서버 | Convert Korean documents (HWP, HWPX, PDF, Office) to Markdown — CLI and MCP server with form filling and diff"
+        },
+        {
+          "full_name": "NanoNets/docext",
+          "html_url": "https://github.com/NanoNets/docext",
+          "description": "An on-premises, OCR-free unstructured data extraction, markdown conversion and benchmarking toolkit. (https://idp-leaderboard.org/)"
+        },
+        {
+          "full_name": "NanoNets/docstrange",
+          "html_url": "https://github.com/NanoNets/docstrange",
+          "description": "Extract and convert data from any document, images, pdfs, word doc, ppt or URL into multiple formats (Markdown, JSON, CSV, HTML) with intelligent structured data extraction and advanced OCR."
+        }
+      ]
+    },
+    {
+      "query": "PDF translation benchmark in:readme",
+      "source": {
+        "url": "https://api.github.com/search/repositories?q=PDF+translation+benchmark+in%3Areadme&sort=stars&order=desc&per_page=10",
+        "queried_at_utc": "2026-10-11T04:54:53.685770+00:00",
+        "status": 200,
+        "final_url": "https://api.github.com/search/repositories?q=PDF+translation+benchmark+in%3Areadme&sort=stars&order=desc&per_page=10",
+        "sha256": "922df1c0191051034030b72c3fba1c7f39e0944ddfe1824ec121cb267cdb5ceb",
+        "bytes": 70693,
+        "snapshot": "search-2.json"
+      },
+      "results": [
+        {
+          "full_name": "public-apis/public-apis",
+          "html_url": "https://github.com/public-apis/public-apis",
+          "description": "A collective list of free APIs"
+        },
+        {
+          "full_name": "awesome-selfhosted/awesome-selfhosted",
+          "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "description": "A list of Free Software network services and web applications which can be hosted on your own servers"
+        },
+        {
+          "full_name": "avelino/awesome-go",
+          "html_url": "https://github.com/avelino/awesome-go",
+          "description": "A curated list of awesome Go frameworks, libraries and software"
+        },
+        {
+          "full_name": "jlevy/the-art-of-command-line",
+          "html_url": "https://github.com/jlevy/the-art-of-command-line",
+          "description": "Master the command line, in one page"
+        },
+        {
+          "full_name": "ripienaar/free-for-dev",
+          "html_url": "https://github.com/ripienaar/free-for-dev",
+          "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev"
+        },
+        {
+          "full_name": "Graphify-Labs/graphify",
+          "html_url": "https://github.com/Graphify-Labs/graphify",
+          "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
+        },
+        {
+          "full_name": "jaywcjlove/awesome-mac",
+          "html_url": "https://github.com/jaywcjlove/awesome-mac",
+          "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use."
+        },
+        {
+          "full_name": "punkpeye/awesome-mcp-servers",
+          "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
+          "description": "A collection of MCP servers."
+        },
+        {
+          "full_name": "MunGell/awesome-for-beginners",
+          "html_url": "https://github.com/MunGell/awesome-for-beginners",
+          "description": "A list of awesome beginners-friendly projects."
+        },
+        {
+          "full_name": "fighting41love/funNLP",
+          "html_url": "https://github.com/fighting41love/funNLP",
+          "description": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、微信公众号语料、cs224n深度学习自然语言处理课程、中文手写汉字识别、中文自然语言处理 语料/数据集、变量命名神器、分词语料库+代码、任务型对话英文数据集、ASR 语音数据集 + 基于深度学习的中文语音识别系统、笑声检测器、Microsoft多语言数字/单位/如日期时间识别包、中华新华字典数据库及api(包括常用歇后语、成语、词语和汉字)、文档图谱自动生成、SpaCy 中文模型、Common Voice语音识别数据集新版、神经网络关系抽取、基于bert的命名实体识别、关键词(Keyphrase)抽取包pke、基于医疗领域知识图谱的问答系统、基于依存句法与语义角色标注的事件三元组抽取、依存句法分析4万句高质量标注数据、cnocr：用来做中文OCR的Python3包、中文人物关系知识图谱项目、中文nlp竞赛项目及代码汇总、中文字符数据、speech-aligner: 从“人声语音”及其“语言文本”产生音素级别时间对齐标注的工具、AmpliGraph: 知识图谱表示学习(Python)库：知识图谱概念链接预测、Scattertext 文本可视化(python)、语言/知识表示工具：BERT & ERNIE、中文对比英文自然语言处理NLP的区别综述、Synonyms中文近义词工具包、HarvestText领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）、word2word：(Python)方便易用的多语言词-词对集：62种语言/3,564个多语言对、语音识别语料生成工具：从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库、构建医疗实体识别的模型（包含词典和语料标注）、单文档非监督的关键词抽取、Kashgari中使用gpt-2语言模型、开源的金融投资数据提取工具、文本自动摘要库TextTeaser: 仅支持英文、人民日报语料处理工具集、一些关于自然语言的基本模型、基于14W歌曲知识库的问答尝试--功能包括歌词接龙and已知歌词找歌曲以及歌曲歌手歌词三角关系的问答、基于Siamese bilstm模型的相似句子判定模型并提供训练数据集和测试数据集、用Transformer编解码模型实现的根据Hacker News文章标题自动生成评论、用BERT进行序列标记和文本分类的模板代码、LitBank：NLP数据集——支持自然语言处理和计算人文学科任务的100部带标记英文小说语料、百度开源的基准信息抽取系统、虚假新闻数据集、Facebook: LAMA语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口、CommonsenseQA：面向常识的英文QA挑战、中文知识图谱资料、数据及工具、各大公司内部里大牛分享的技术文档 PDF 或者 PPT、自然语言生成SQL语句（英文）、中文NLP数据增强（EDA）工具、英文NLP数据增强工具 、基于医药知识图谱的智能问答系统、京东商品知识图谱、基于mongodb存储的军事领域知识图谱问答项目、基于远监督的中文关系抽取、语音情感分析、中文ULMFiT-情感分析-文本分类-语料及模型、一个拍照做题程序、世界各国大规模人名库、一个利用有趣中文语料库 qingyun 训练出来的中文聊天机器人、中文聊天机器人seqGAN、省市区镇行政区划数据带拼音标注、教育行业新闻语料库包含自动文摘功能、开放了对话机器人-知识图谱-语义理解-自然语言处理工具及数据、中文知识图谱：基于百度百科中文页面-抽取三元组信息-构建中文知识图谱、masr: 中文语音识别-提供预训练模型-高识别率、Python音频数据增广库、中文全词覆盖BERT及两份阅读理解数据、ConvLab：开源多域端到端对话系统平台、中文自然语言处理数据集、基于最新版本rasa搭建的对话系统、基于TensorFlow和BERT的管道式实体及关系抽取、一个小型的证券知识图谱/知识库、复盘所有NLP比赛的TOP方案、OpenCLaP：多领域开源中文预训练语言模型仓库、UER：基于不同语料+编码器+目标任务的中文预训练模型仓库、中文自然语言处理向量合集、基于金融-司法领域(兼有闲聊性质)的聊天机器人、g2pC：基于上下文的汉语读音自动标记模块、Zincbase 知识图谱构建工具包、诗歌质量评价/细粒度情感诗歌语料库、快速转化「中文数字」和「阿拉伯数字」、百度知道问答语料库、基于知识图谱的问答系统、jieba_fast 加速版的jieba、正则表达式教程、中文阅读理解数据集、基于BERT等最新语言模型的抽取式摘要提取、Python利用深度学习进行文本摘要的综合指南、知识图谱深度学习相关资料整理、维基大规模平行文本语料、StanfordNLP 0.2.0：纯Python版自然语言处理包、NeuralNLP-NeuralClassifier：腾讯开源深度学习文本分类工具、端到端的封闭域对话系统、中文命名实体识别：NeuroNER vs. BertNER、新闻事件线索抽取、2019年百度的三元组抽取比赛：“科学空间队”源码、基于依存句法的开放域文本知识三元组抽取和知识库构建、中文的GPT2训练代码、ML-NLP - 机器学习(Machine Learning)NLP面试中常考到的知识点和代码实现、nlp4han:中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查、XLM：Facebook的跨语言预训练语言模型、用基于BERT的微调和特征提取方法来进行知识图谱百度百科人物词条属性抽取、中文自然语言处理相关的开放任务-数据集-当前最佳结果、CoupletAI - 基于CNN+Bi-LSTM+Attention 的自动对对联系统、抽象知识图谱、MiningZhiDaoQACorpus - 580万百度知道问答数据挖掘项目、brat rapid annotation tool: 序列标注工具、大规模中文知识图谱数据：1.4亿实体、数据增强在机器翻译及其他nlp任务中的应用及效果、allennlp阅读理解:支持多种数据和模型、PDF表格数据提取工具 、 Graphbrain：AI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断、简历自动筛选系统、基于命名实体识别的简历自动摘要、中文语言理解测评基准，包括代表性的数据集&基准模型&语料库&排行榜、树洞 OCR 文字识别 、从包含表格的扫描图片中识别表格和文字、语声迁移、Python口语自然语言处理工具集(英文)、 similarity：相似度计算工具包，java编写、海量中文预训练ALBERT模型 、Transformers 2.0 、基于大规模音频数据集Audioset的音频增强 、Poplar：网页版自然语言标注工具、图片文字去除，可用于漫画翻译 、186种语言的数字叫法库、Amazon发布基于知识的人-人开放领域对话数据集 、中文文本纠错模块代码、繁简体转换 、 Python实现的多种文本可读性评价指标、类似于人名/地名/组织机构名的命名体识别数据集 、东南大学《知识图谱》研究生课程(资料)、. 英文拼写检查库 、 wwsearch是企业微信后台自研的全文检索引擎、CHAMELEON：深度学习新闻推荐系统元架构 、 8篇论文梳理BERT相关模型进展与反思、DocSearch：免费文档搜索引擎、 LIDA：轻量交互式对话标注工具 、aili - the fastest in-memory index in the East 东半球最快并发索引 、知识图谱车音工作项目、自然语言生成资源大全 、中日韩分词库mecab的Python接口库、中文文本摘要/关键词提取、汉字字符特征提取器 (featurizer)，提取汉字的特征（发音特征、字形特征）用做深度学习的特征、中文生成任务基准测评 、中文缩写数据集、中文任务基准测评 - 代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜、PySS3：面向可解释AI的SS3文本分类器机器可视化工具 、中文NLP数据集列表、COPE - 格律诗编辑程序、doccano：基于网页的开源协同多语言文本标注工具 、PreNLP：自然语言预处理库、简单的简历解析器，用来从简历中提取关键信息、用于中文闲聊的GPT2模型：GPT2-chitchat、基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)、(Colab)抽象文本摘要实现集锦(教程 、词语拼音数据、高效模糊搜索工具、NLP数据增广资源集、微软对话机器人框架 、 GitHub Typo Corpus：大规模GitHub多语言拼写错误/语法错误数据集、TextCluster：短文本聚类预处理模块 Short text cluster、面向语音识别的中文文本规范化、BLINK：最先进的实体链接库、BertPunc：基于BERT的最先进标点修复模型、Tokenizer：快速、可定制的文本词条化库、中文语言理解测评基准，包括代表性的数据集、基准(预训练)模型、语料库、排行榜、spaCy 医学文本挖掘与信息提取 、 NLP任务示例项目代码集、 python拼写检查库、chatbot-list - 行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍、语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)、 用138GB语料训练的法文RoBERTa预训练语言模型 、BERT-NER-Pytorch：三种不同模式的BERT中文NER实验、无道词典 - 有道词典的命令行版本，支持英汉互查和在线查询、2019年NLP亮点回顾、 Chinese medical dialogue data 中文医疗对话数据集 、最好的汉字数字(中文数字)-阿拉伯数字转换工具、 基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧、awesome-nlp-sentiment-analysis - 情感分析、情绪原因识别、评价对象和评价词抽取、LineFlow：面向所有深度学习框架的NLP数据高效加载器、中文医学NLP公开资源整理 、MedQuAD：(英文)医学问答数据集、将自然语言数字串解析转换为整数和浮点数、Transfer Learning in Natural Language Processing (NLP) 、面向语音识别的中文/英文发音辞典、Tokenizers：注重性能与多功能性的最先进分词器、CLUENER 细粒度命名实体识别 Fine Grained Named Entity Recognition、 基于BERT的中文命名实体识别、中文谣言数据库、NLP数据集/基准任务大列表、nlp相关的一些论文及代码, 包括主题模型、词向量(Word Embedding)、命名实体识别(NER)、文本分类(Text Classificatin)、文本生成(Text Generation)、文本相似性(Text Similarity)计算等，涉及到各种与nlp相关的算法，基于keras和tensorflow 、Python文本挖掘/NLP实战示例、 Blackstone：面向非结构化法律文本的spaCy pipeline和NLP模型通过同义词替换实现文本“变脸” 、中文 预训练 ELECTREA 模型: 基于对抗学习 pretrain Chinese Model 、albert-chinese-ner - 用预训练语言模型ALBERT做中文NER 、基于GPT2的特定主题文本生成/文本增广、开源预训练语言模型合集、多语言句向量包、编码、标记和实现：一种可控高效的文本生成方法、 英文脏话大列表 、attnvis：GPT2、BERT等transformer语言模型注意力交互可视化、CoVoST：Facebook发布的多语种语音-文本翻译语料库，包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文、Jiagu自然语言处理工具 - 以BiLSTM等模型为基础，提供知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类等功能、用unet实现对文档表格的自动检测，表格重建、NLP事件提取文献资源列表 、 金融领域自然语言处理研究资源大列表、CLUEDatasetSearch - 中英文NLP数据集：搜索所有中文NLP数据集，附常用英文NLP数据集 、medical_NER - 中文医学知识图谱命名实体识别 、(哈佛)讲因果推理的免费书、知识图谱相关学习资料/数据集/工具资源大列表、Forte：灵活强大的自然语言处理pipeline工具集 、Python字符串相似性算法库、PyLaia：面向手写文档分析的深度学习工具包、TextFooler：针对文本分类/推理的对抗文本生成模块、Haystack：灵活、强大的可扩展问答(QA)框架、中文关键短语抽取工具"
+        }
+      ]
+    }
+  ],
+  "repositories": [
+    {
+      "requested_repo": "tesseract-ocr/tesseract",
+      "category": "ocr_baseline",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/tesseract-ocr/tesseract",
+          "queried_at_utc": "2026-10-11T04:54:54.581111+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/tesseract-ocr/tesseract",
+          "sha256": "fe9fe166cb3498fce029ba46694cca464b53ee260879278332567b98692a7433",
+          "bytes": 6783,
+          "snapshot": "tesseract-ocr--tesseract/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/tesseract-ocr/tesseract/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:55.025886+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/tesseract-ocr/tesseract/commits/main",
+          "sha256": "da00b9a0550a35e22a7d8332cd5ce28bedfb68991e642ecd1bfe2eb7d7fcda44",
+          "bytes": 9137,
+          "snapshot": "tesseract-ocr--tesseract/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/b2544450ca01407259ed53c870b7e5e4c67f7789/README.md",
+          "queried_at_utc": "2026-10-11T04:54:55.265314+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/b2544450ca01407259ed53c870b7e5e4c67f7789/README.md",
+          "sha256": "1a14c7cd54039ffb79e05aff12841f48d4d4da50f231ee98e7e9bb6138d03e7a",
+          "bytes": 8159,
+          "snapshot": "tesseract-ocr--tesseract/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/b2544450ca01407259ed53c870b7e5e4c67f7789/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:55.599357+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/b2544450ca01407259ed53c870b7e5e4c67f7789/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "snapshot": "tesseract-ocr--tesseract/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/tesseract-ocr/tesseract/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:55.935088+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/tesseract-ocr/tesseract/releases/latest",
+          "sha256": "469fe6418b67ca428048ef549d3186dfd73a645006603f1e5eb7bcbc8b10c8d8",
+          "bytes": 8385,
+          "snapshot": "tesseract-ocr--tesseract/latest-release.json"
+        }
+      ],
+      "full_name": "tesseract-ocr/tesseract",
+      "html_url": "https://github.com/tesseract-ocr/tesseract",
+      "description": "Tesseract Open Source OCR Engine (main repository)",
+      "default_branch": "main",
+      "pushed_at": "2026-10-10T06:01:54Z",
+      "archived": false,
+      "stargazers_count": 76897,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "b2544450ca01407259ed53c870b7e5e4c67f7789",
+      "readme_snapshot": "tesseract-ocr--tesseract/README.md",
+      "license_snapshot": "tesseract-ocr--tesseract/LICENSE",
+      "latest_release": {
+        "tag_name": "5.5.3",
+        "published_at": "2026-07-24T18:33:22Z",
+        "html_url": "https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.3",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "ocrmypdf/OCRmyPDF",
+      "category": "ocr_provenance",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/ocrmypdf/OCRmyPDF",
+          "queried_at_utc": "2026-10-11T04:54:54.581623+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/ocrmypdf/OCRmyPDF",
+          "sha256": "47ac701505df7a8f0243ab903f3afc346579c9880f642f6e8b672585a9bb609a",
+          "bytes": 6357,
+          "snapshot": "ocrmypdf--OCRmyPDF/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/ocrmypdf/OCRmyPDF/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:55.138845+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/ocrmypdf/OCRmyPDF/commits/main",
+          "sha256": "3198b303094f56c49bd574344c2f3f309be860ea420229a387e96e4596edf5b1",
+          "bytes": 81363,
+          "snapshot": "ocrmypdf--OCRmyPDF/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ocrmypdf/OCRmyPDF/e3fca970f2d5bfe92abe61a718a496e0eca2ddeb/README.md",
+          "queried_at_utc": "2026-10-11T04:54:55.506418+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/ocrmypdf/OCRmyPDF/e3fca970f2d5bfe92abe61a718a496e0eca2ddeb/README.md",
+          "sha256": "b10f4270559ee2963754c1593dc25eabee971c7c1aedb597e23425cd17c9aca0",
+          "bytes": 9993,
+          "snapshot": "ocrmypdf--OCRmyPDF/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ocrmypdf/OCRmyPDF/e3fca970f2d5bfe92abe61a718a496e0eca2ddeb/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:55.822312+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/ocrmypdf/OCRmyPDF/e3fca970f2d5bfe92abe61a718a496e0eca2ddeb/LICENSE",
+          "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+          "bytes": 16725,
+          "snapshot": "ocrmypdf--OCRmyPDF/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/ocrmypdf/OCRmyPDF/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:56.213277+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/ocrmypdf/OCRmyPDF/releases/latest",
+          "sha256": "11f5571f3a8fef637512be218578dfc2dc954072435a9473293eba741ba971c1",
+          "bytes": 15429,
+          "snapshot": "ocrmypdf--OCRmyPDF/latest-release.json"
+        }
+      ],
+      "full_name": "ocrmypdf/OCRmyPDF",
+      "html_url": "https://github.com/ocrmypdf/OCRmyPDF",
+      "description": "OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched",
+      "default_branch": "main",
+      "pushed_at": "2026-10-10T22:39:08Z",
+      "archived": false,
+      "stargazers_count": 34987,
+      "license": {
+        "key": "mpl-2.0",
+        "name": "Mozilla Public License 2.0",
+        "spdx_id": "MPL-2.0",
+        "url": "https://api.github.com/licenses/mpl-2.0",
+        "node_id": "MDc6TGljZW5zZTE0"
+      },
+      "commit": "e3fca970f2d5bfe92abe61a718a496e0eca2ddeb",
+      "readme_snapshot": "ocrmypdf--OCRmyPDF/README.md",
+      "license_snapshot": "ocrmypdf--OCRmyPDF/LICENSE",
+      "latest_release": {
+        "tag_name": "v17.13.0",
+        "published_at": "2026-09-28T18:55:23Z",
+        "html_url": "https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.13.0",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "RapidAI/RapidOCR",
+      "category": "ocr_cpu",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/RapidAI/RapidOCR",
+          "queried_at_utc": "2026-10-11T04:54:54.582156+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/RapidAI/RapidOCR",
+          "sha256": "ee02431f31fbc5c75949ed34ef66a5ce46a021fb6c2289c6a9016e6ee8f20b2b",
+          "bytes": 6448,
+          "snapshot": "RapidAI--RapidOCR/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/RapidAI/RapidOCR/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:55.139284+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/RapidAI/RapidOCR/commits/main",
+          "sha256": "bc76a941a61a8e7d78b23236f9f173ee0383a627615f745e4d7a4556e42cf0fb",
+          "bytes": 7541,
+          "snapshot": "RapidAI--RapidOCR/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RapidAI/RapidOCR/0700743fc8bfb3943cd8e40e84547f14c7d15dfc/README.md",
+          "queried_at_utc": "2026-10-11T04:54:55.430694+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/RapidAI/RapidOCR/0700743fc8bfb3943cd8e40e84547f14c7d15dfc/README.md",
+          "sha256": "7bc89a454369b04f055731f1a66266de1ba1c6627af372884f37e4bccb84e90b",
+          "bytes": 11938,
+          "snapshot": "RapidAI--RapidOCR/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RapidAI/RapidOCR/0700743fc8bfb3943cd8e40e84547f14c7d15dfc/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:55.807410+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/RapidAI/RapidOCR/0700743fc8bfb3943cd8e40e84547f14c7d15dfc/LICENSE",
+          "sha256": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333",
+          "bytes": 11422,
+          "snapshot": "RapidAI--RapidOCR/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/RapidAI/RapidOCR/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:56.157340+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/RapidAI/RapidOCR/releases/latest",
+          "sha256": "f274e4a13c7466bb93641ee1e9a17bc542d51bf47488981e9ff0db7294a9393f",
+          "bytes": 6180,
+          "snapshot": "RapidAI--RapidOCR/latest-release.json"
+        }
+      ],
+      "full_name": "RapidAI/RapidOCR",
+      "html_url": "https://github.com/RapidAI/RapidOCR",
+      "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
+      "default_branch": "main",
+      "pushed_at": "2026-10-11T02:57:05Z",
+      "archived": false,
+      "stargazers_count": 8107,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "0700743fc8bfb3943cd8e40e84547f14c7d15dfc",
+      "readme_snapshot": "RapidAI--RapidOCR/README.md",
+      "license_snapshot": "RapidAI--RapidOCR/LICENSE",
+      "latest_release": {
+        "tag_name": "v3.10.0",
+        "published_at": "2026-10-08T15:21:09Z",
+        "html_url": "https://github.com/RapidAI/RapidOCR/releases/tag/v3.10.0",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "PaddlePaddle/PaddleOCR",
+      "category": "ocr_layout_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR",
+          "queried_at_utc": "2026-10-11T04:54:54.582620+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR",
+          "sha256": "20d18bd22143730e70b0f181260ca09ab276bf069a5a88d67c9bf4f14976d047",
+          "bytes": 6927,
+          "snapshot": "PaddlePaddle--PaddleOCR/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:55.104415+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR/commits/main",
+          "sha256": "e52edc888ee3aaaa531833689e471267893c7b986e630b64f7daa9c78f08cec0",
+          "bytes": 100662,
+          "snapshot": "PaddlePaddle--PaddleOCR/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/README.md",
+          "queried_at_utc": "2026-10-11T04:54:55.482420+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/README.md",
+          "sha256": "63d76041f1dcb84e1dd141d45dc8dec5d86a3e357fe98bf8432ad2721c0ced90",
+          "bytes": 25918,
+          "snapshot": "PaddlePaddle--PaddleOCR/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:55.885008+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/LICENSE",
+          "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e",
+          "bytes": 11376,
+          "snapshot": "PaddlePaddle--PaddleOCR/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:56.122127+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR/releases/latest",
+          "sha256": "48481dea9cd3a6a830acb26524ed7ef9897bfed5622c5277a60e46c911d06324",
+          "bytes": 3730,
+          "snapshot": "PaddlePaddle--PaddleOCR/latest-release.json"
+        }
+      ],
+      "full_name": "PaddlePaddle/PaddleOCR",
+      "html_url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "default_branch": "main",
+      "pushed_at": "2026-09-16T03:31:50Z",
+      "archived": false,
+      "stargazers_count": 90900,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf",
+      "readme_snapshot": "PaddlePaddle--PaddleOCR/README.md",
+      "license_snapshot": "PaddlePaddle--PaddleOCR/LICENSE",
+      "latest_release": {
+        "tag_name": "v3.7.0",
+        "published_at": "2026-06-11T12:09:14Z",
+        "html_url": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.7.0",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "docling-project/docling",
+      "category": "structured_document",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/docling-project/docling",
+          "queried_at_utc": "2026-10-11T04:54:54.583000+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/docling-project/docling",
+          "sha256": "9141bf0651ede6a2c7e50e8ddcc655ffa0fb9bd7cf30c8543990780034926a82",
+          "bytes": 6817,
+          "snapshot": "docling-project--docling/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/docling-project/docling/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:55.144897+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/docling-project/docling/commits/main",
+          "sha256": "366c39c4d8a8451d66e817cdc3c114d15821437c3afd81d9fa153b08546db049",
+          "bytes": 15397,
+          "snapshot": "docling-project--docling/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/docling-project/docling/21588f5261d0a5a051102356d9babb35e790f33e/README.md",
+          "queried_at_utc": "2026-10-11T04:54:55.470514+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/docling-project/docling/21588f5261d0a5a051102356d9babb35e790f33e/README.md",
+          "sha256": "ce605634509dc87d79182131ad001e5fddf6053963b9045b971c6e87e6b9bfa1",
+          "bytes": 8589,
+          "snapshot": "docling-project--docling/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/docling-project/docling/21588f5261d0a5a051102356d9babb35e790f33e/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:55.783937+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/docling-project/docling/21588f5261d0a5a051102356d9babb35e790f33e/LICENSE",
+          "sha256": "edb765d1e3e60d0c7a7d5fba5f2bb2c3c29f7465cecb5c22cf1185c884954e4c",
+          "bytes": 1072,
+          "snapshot": "docling-project--docling/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/docling-project/docling/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:56.136003+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/docling-project/docling/releases/latest",
+          "sha256": "ad0a6bc48e34f601ff583a37f047a1721eb11e213da7756cebe059c8a7a8c6ea",
+          "bytes": 2327,
+          "snapshot": "docling-project--docling/latest-release.json"
+        }
+      ],
+      "full_name": "docling-project/docling",
+      "html_url": "https://github.com/docling-project/docling",
+      "description": "Get your documents ready for gen AI",
+      "default_branch": "main",
+      "pushed_at": "2026-10-10T16:15:16Z",
+      "archived": false,
+      "stargazers_count": 68654,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "commit": "21588f5261d0a5a051102356d9babb35e790f33e",
+      "readme_snapshot": "docling-project--docling/README.md",
+      "license_snapshot": "docling-project--docling/LICENSE",
+      "latest_release": {
+        "tag_name": "v2.137.0",
+        "published_at": "2026-10-09T14:12:20Z",
+        "html_url": "https://github.com/docling-project/docling/releases/tag/v2.137.0",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "opendatalab/MinerU",
+      "category": "structured_document",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/opendatalab/MinerU",
+          "queried_at_utc": "2026-10-11T04:54:54.583798+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/opendatalab/MinerU",
+          "sha256": "a8be4aed9fd7f1d8a8d4ad7c7f39ff56606fd37d049aceec8dc71d3b8ea853da",
+          "bytes": 6592,
+          "snapshot": "opendatalab--MinerU/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/opendatalab/MinerU/commits/master",
+          "queried_at_utc": "2026-10-11T04:54:54.945320+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/opendatalab/MinerU/commits/master",
+          "sha256": "07458457bb2e91ce96a26ccd9d05aaa40918874c39578eb9aae93afc94fb719c",
+          "bytes": 25127,
+          "snapshot": "opendatalab--MinerU/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/b7f3dd0c5f6e6d66a298239ffd02b328b873918e/README.md",
+          "queried_at_utc": "2026-10-11T04:54:55.261050+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/opendatalab/MinerU/b7f3dd0c5f6e6d66a298239ffd02b328b873918e/README.md",
+          "sha256": "69c967e98536be101b5dc3420703d28cc1e0250eeca3b5bf156b060ac4ccfacb",
+          "bytes": 55856,
+          "snapshot": "opendatalab--MinerU/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/b7f3dd0c5f6e6d66a298239ffd02b328b873918e/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:55.604022+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/b7f3dd0c5f6e6d66a298239ffd02b328b873918e/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:54:55.920691+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/opendatalab/MinerU/b7f3dd0c5f6e6d66a298239ffd02b328b873918e/LICENSE.md",
+          "sha256": "2d9aeb5d15159329a20dd804f251c64860ba954fbd26ec02f802220e6d71cf5c",
+          "bytes": 3301,
+          "snapshot": "opendatalab--MinerU/LICENSE.md"
+        },
+        {
+          "url": "https://api.github.com/repos/opendatalab/MinerU/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:56.248542+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/opendatalab/MinerU/releases/latest",
+          "sha256": "c37925a47696593e89512aab60ffd4f27f94855e7b433d883c65351a218ba1f1",
+          "bytes": 7883,
+          "snapshot": "opendatalab--MinerU/latest-release.json"
+        }
+      ],
+      "full_name": "opendatalab/MinerU",
+      "html_url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "default_branch": "master",
+      "pushed_at": "2026-10-11T03:22:32Z",
+      "archived": false,
+      "stargazers_count": 81424,
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "commit": "b7f3dd0c5f6e6d66a298239ffd02b328b873918e",
+      "readme_snapshot": "opendatalab--MinerU/README.md",
+      "license_snapshot": "opendatalab--MinerU/LICENSE.md",
+      "latest_release": {
+        "tag_name": "mineru-4.0.12-released",
+        "published_at": "2026-10-11T02:21:42Z",
+        "html_url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.0.12-released",
+        "target_commitish": "master",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "datalab-to/marker",
+      "category": "structured_document",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/datalab-to/marker",
+          "queried_at_utc": "2026-10-11T04:54:56.235882+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/datalab-to/marker",
+          "sha256": "e9cac8ed5cb969554d77fb535ddfb70baa38e7f3ccda03c2479fdf42b8d1aebc",
+          "bytes": 6309,
+          "snapshot": "datalab-to--marker/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/datalab-to/marker/commits/master",
+          "queried_at_utc": "2026-10-11T04:54:56.638742+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/datalab-to/marker/commits/master",
+          "sha256": "9ba8677e801e26820164f94a0817b090f40f05a0f805917dbc50055aba356eea",
+          "bytes": 5637,
+          "snapshot": "datalab-to--marker/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/datalab-to/marker/e7c67f1d239ea6a805cbf4ed6c6b2056d435e22d/README.md",
+          "queried_at_utc": "2026-10-11T04:54:56.940438+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/datalab-to/marker/e7c67f1d239ea6a805cbf4ed6c6b2056d435e22d/README.md",
+          "sha256": "1b874b82efc709d55d3a251cc631c13f695ed08935241fb4cce995e964fd00e4",
+          "bytes": 35428,
+          "snapshot": "datalab-to--marker/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/datalab-to/marker/e7c67f1d239ea6a805cbf4ed6c6b2056d435e22d/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:57.330293+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/datalab-to/marker/e7c67f1d239ea6a805cbf4ed6c6b2056d435e22d/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "snapshot": "datalab-to--marker/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/datalab-to/marker/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:57.636670+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/datalab-to/marker/releases/latest",
+          "sha256": "b996284a74f726477843ee68cf8d1b44345ca2946b941992e3d9c58d0a4c2319",
+          "bytes": 5376,
+          "snapshot": "datalab-to--marker/latest-release.json"
+        }
+      ],
+      "full_name": "datalab-to/marker",
+      "html_url": "https://github.com/datalab-to/marker",
+      "description": "Convert PDF to markdown + JSON quickly with high accuracy",
+      "default_branch": "master",
+      "pushed_at": "2026-10-02T09:53:02Z",
+      "archived": false,
+      "stargazers_count": 40361,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "e7c67f1d239ea6a805cbf4ed6c6b2056d435e22d",
+      "readme_snapshot": "datalab-to--marker/README.md",
+      "license_snapshot": "datalab-to--marker/LICENSE",
+      "latest_release": {
+        "tag_name": "v2.0.0",
+        "published_at": "2026-07-20T19:41:39Z",
+        "html_url": "https://github.com/datalab-to/marker/releases/tag/v2.0.0",
+        "target_commitish": "master",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "datalab-to/surya",
+      "category": "ocr_layout",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/datalab-to/surya",
+          "queried_at_utc": "2026-10-11T04:54:56.467502+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/datalab-to/surya",
+          "sha256": "99688bd1583ad143559544a76b67f6a782672419d50663c2320ded724318d977",
+          "bytes": 6279,
+          "snapshot": "datalab-to--surya/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/datalab-to/surya/commits/master",
+          "queried_at_utc": "2026-10-11T04:54:56.813020+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/datalab-to/surya/commits/master",
+          "sha256": "2813c1ca800cd2c6132c0e5344d85465cbb1c59e160a87a720040a6d8e49f03a",
+          "bytes": 5622,
+          "snapshot": "datalab-to--surya/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/datalab-to/surya/a2363d3311773a2b6145a40458043211c50c52f4/README.md",
+          "queried_at_utc": "2026-10-11T04:54:57.127963+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/datalab-to/surya/a2363d3311773a2b6145a40458043211c50c52f4/README.md",
+          "sha256": "edb0368b5ad6ad33dbd705decd1c2d42dc11c9f011fe55be1e39ddb4550798f5",
+          "bytes": 25977,
+          "snapshot": "datalab-to--surya/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/datalab-to/surya/a2363d3311773a2b6145a40458043211c50c52f4/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:57.474618+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/datalab-to/surya/a2363d3311773a2b6145a40458043211c50c52f4/LICENSE",
+          "sha256": "5228cdd1e10f251cfb4e1644f341e88c204129e8a2c64573c256d448cb6504ad",
+          "bytes": 9135,
+          "snapshot": "datalab-to--surya/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/datalab-to/surya/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:57.844246+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/datalab-to/surya/releases/latest",
+          "sha256": "7ed9765cbcb7e48db5242b9896f468456619999bdcc7b3556fe91e2f38d7e7c3",
+          "bytes": 2307,
+          "snapshot": "datalab-to--surya/latest-release.json"
+        }
+      ],
+      "full_name": "datalab-to/surya",
+      "html_url": "https://github.com/datalab-to/surya",
+      "description": "OCR, layout analysis, reading order, table recognition in 90+ languages",
+      "default_branch": "master",
+      "pushed_at": "2026-09-11T18:43:30Z",
+      "archived": false,
+      "stargazers_count": 21484,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "a2363d3311773a2b6145a40458043211c50c52f4",
+      "readme_snapshot": "datalab-to--surya/README.md",
+      "license_snapshot": "datalab-to--surya/LICENSE",
+      "latest_release": {
+        "tag_name": "v0.22.1",
+        "published_at": "2026-07-20T19:31:07Z",
+        "html_url": "https://github.com/datalab-to/surya/releases/tag/v0.22.1",
+        "target_commitish": "master",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "allenai/olmocr",
+      "category": "ocr_and_benchmark",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/allenai/olmocr",
+          "queried_at_utc": "2026-10-11T04:54:56.469206+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/allenai/olmocr",
+          "sha256": "cfe80f3ab4730dc6fc77c6b55ca731eeef4df7c98fb78e8d5254980388a16947",
+          "bytes": 11980,
+          "snapshot": "allenai--olmocr/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/allenai/olmocr/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:56.892416+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/allenai/olmocr/commits/main",
+          "sha256": "41f7f86fa15a99a0c22bfb503f14088c1e82433abf2e77e2131554a9aa2cd5ed",
+          "bytes": 5152,
+          "snapshot": "allenai--olmocr/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/README.md",
+          "queried_at_utc": "2026-10-11T04:54:57.166505+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/README.md",
+          "sha256": "1383b3f0f5a10cc9a7eebab46e929cddaedf370a80d17b379d21dc380b31ada3",
+          "bytes": 22320,
+          "snapshot": "allenai--olmocr/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:57.545971+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/LICENSE",
+          "sha256": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3",
+          "bytes": 11359,
+          "snapshot": "allenai--olmocr/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/allenai/olmocr/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:57.910395+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/allenai/olmocr/releases/latest",
+          "sha256": "09b1fb795b7198ea2b94a18fa77552d6d09689541cab5a3b84b88a968b9e87ca",
+          "bytes": 5679,
+          "snapshot": "allenai--olmocr/latest-release.json"
+        }
+      ],
+      "full_name": "allenai/olmocr",
+      "html_url": "https://github.com/allenai/olmocr",
+      "description": "Toolkit for linearizing PDFs for LLM datasets/training",
+      "default_branch": "main",
+      "pushed_at": "2026-03-25T17:52:37Z",
+      "archived": false,
+      "stargazers_count": 19734,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "f7cfe4c22098b154c76b6ec950d1c0a464eecf8d",
+      "readme_snapshot": "allenai--olmocr/README.md",
+      "license_snapshot": "allenai--olmocr/LICENSE",
+      "latest_release": {
+        "tag_name": "v0.4.27",
+        "published_at": "2026-03-12T16:39:28Z",
+        "html_url": "https://github.com/allenai/olmocr/releases/tag/v0.4.27",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "baiduxinchao/OCRFlux",
+      "category": "ocr_layout_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/baiduxinchao/OCRFlux",
+          "queried_at_utc": "2026-10-11T04:54:56.473042+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "requested_repo": "deepseek-ai/DeepSeek-OCR",
+      "category": "ocr_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR",
+          "queried_at_utc": "2026-10-11T04:54:56.521135+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR",
+          "sha256": "af166e4f51f65f675cd5e9ec4695ce23ea8fe69bcce43c5e06165b8211e1149f",
+          "bytes": 6562,
+          "snapshot": "deepseek-ai--DeepSeek-OCR/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:56.864422+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR/commits/main",
+          "sha256": "fe43dbc15df6fbf4e311ffb4b9727d09b267ab601444e3c489bc22700e7d2c69",
+          "bytes": 5757,
+          "snapshot": "deepseek-ai--DeepSeek-OCR/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR/09eaf526153e7a01ed16c9dea8c96282aaea29c0/README.md",
+          "queried_at_utc": "2026-10-11T04:54:57.205415+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR/09eaf526153e7a01ed16c9dea8c96282aaea29c0/README.md",
+          "sha256": "aa81ed7568df142bd56ebce0a117a5e276598bcce4b40b4e8c52642abecc19ed",
+          "bytes": 7846,
+          "snapshot": "deepseek-ai--DeepSeek-OCR/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR/09eaf526153e7a01ed16c9dea8c96282aaea29c0/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:57.551686+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR/09eaf526153e7a01ed16c9dea8c96282aaea29c0/LICENSE",
+          "sha256": "6c73a30c14a2938abaa6afe98ebb19e6d81dac5bd4ace0cb05c61c20afa37b85",
+          "bytes": 1065,
+          "snapshot": "deepseek-ai--DeepSeek-OCR/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:57.806494+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "deepseek-ai/DeepSeek-OCR",
+      "html_url": "https://github.com/deepseek-ai/DeepSeek-OCR",
+      "description": "Contexts Optical Compression",
+      "default_branch": "main",
+      "pushed_at": "2026-01-27T03:45:14Z",
+      "archived": false,
+      "stargazers_count": 23924,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "commit": "09eaf526153e7a01ed16c9dea8c96282aaea29c0",
+      "readme_snapshot": "deepseek-ai--DeepSeek-OCR/README.md",
+      "license_snapshot": "deepseek-ai--DeepSeek-OCR/LICENSE"
+    },
+    {
+      "requested_repo": "zai-org/GLM-OCR",
+      "category": "ocr_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/zai-org/GLM-OCR",
+          "queried_at_utc": "2026-10-11T04:54:56.593747+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/zai-org/GLM-OCR",
+          "sha256": "d754b943ee3f881e3ecdabde3fcc51069202262bfc256bbbbcc86c395089468a",
+          "bytes": 6132,
+          "snapshot": "zai-org--GLM-OCR/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/zai-org/GLM-OCR/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:56.877781+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/zai-org/GLM-OCR/commits/main",
+          "sha256": "4cf96d51179bc94e4e2c179df0579fa36678db73d7e30e89792a28ef477176d2",
+          "bytes": 7458,
+          "snapshot": "zai-org--GLM-OCR/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zai-org/GLM-OCR/cef4d0ea120d1741f5cefe8985eee45f6c8eff1d/README.md",
+          "queried_at_utc": "2026-10-11T04:54:57.203650+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/zai-org/GLM-OCR/cef4d0ea120d1741f5cefe8985eee45f6c8eff1d/README.md",
+          "sha256": "9ac38aea0e14e24e9b49b3bcd33ab673e15999f546ea10de37e80ad69072de8d",
+          "bytes": 12267,
+          "snapshot": "zai-org--GLM-OCR/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zai-org/GLM-OCR/cef4d0ea120d1741f5cefe8985eee45f6c8eff1d/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:57.450240+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/zai-org/GLM-OCR/cef4d0ea120d1741f5cefe8985eee45f6c8eff1d/LICENSE",
+          "sha256": "7cfe2db2477ee1e98b57ea1d8655aa8c39416022bab61aa4303e09af05495797",
+          "bytes": 11338,
+          "snapshot": "zai-org--GLM-OCR/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/zai-org/GLM-OCR/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:57.677140+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/zai-org/GLM-OCR/releases/latest",
+          "sha256": "01dedd360186b9184f5a882f891a8aab84d54ea3b3d1ec53863f456e22ac0af6",
+          "bytes": 6867,
+          "snapshot": "zai-org--GLM-OCR/latest-release.json"
+        }
+      ],
+      "full_name": "zai-org/GLM-OCR",
+      "html_url": "https://github.com/zai-org/GLM-OCR",
+      "description": "GLM-OCR: Accurate ×  Fast × Comprehensive",
+      "default_branch": "main",
+      "pushed_at": "2026-04-21T08:52:11Z",
+      "archived": false,
+      "stargazers_count": 7492,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "cef4d0ea120d1741f5cefe8985eee45f6c8eff1d",
+      "readme_snapshot": "zai-org--GLM-OCR/README.md",
+      "license_snapshot": "zai-org--GLM-OCR/LICENSE",
+      "latest_release": {
+        "tag_name": "v0.1.5",
+        "published_at": "2026-04-08T06:22:18Z",
+        "html_url": "https://github.com/zai-org/GLM-OCR/releases/tag/v0.1.5",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "QwenLM/Qwen3-VL",
+      "category": "general_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/QwenLM/Qwen3-VL",
+          "queried_at_utc": "2026-10-11T04:54:56.687286+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/QwenLM/Qwen3-VL",
+          "sha256": "ee5713d6f2eba1a341cf9a6d8bb2f0c4e77fd4d42b94756a4bf981da4de2dec2",
+          "bytes": 6153,
+          "snapshot": "QwenLM--Qwen3-VL/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/QwenLM/Qwen3-VL/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:57.027864+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/QwenLM/Qwen3-VL/commits/main",
+          "sha256": "2e7c9c4574cc95c9ca59d54a1c6052da5ffa04511a0fdc99823d59ee97a1833a",
+          "bytes": 5875,
+          "snapshot": "QwenLM--Qwen3-VL/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL/96588727e44c78b25ba03ea03b8e12f7e64fd0da/README.md",
+          "queried_at_utc": "2026-10-11T04:54:57.294749+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL/96588727e44c78b25ba03ea03b8e12f7e64fd0da/README.md",
+          "sha256": "fc21106258c51e0b91a652eef12f5925becb146ea8b8c79a4251ac2e89a2f1ac",
+          "bytes": 52828,
+          "snapshot": "QwenLM--Qwen3-VL/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL/96588727e44c78b25ba03ea03b8e12f7e64fd0da/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:57.517533+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL/96588727e44c78b25ba03ea03b8e12f7e64fd0da/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "snapshot": "QwenLM--Qwen3-VL/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/QwenLM/Qwen3-VL/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:57.727290+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "QwenLM/Qwen3-VL",
+      "html_url": "https://github.com/QwenLM/Qwen3-VL",
+      "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.",
+      "default_branch": "main",
+      "pushed_at": "2026-01-30T04:47:30Z",
+      "archived": false,
+      "stargazers_count": 20057,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "96588727e44c78b25ba03ea03b8e12f7e64fd0da",
+      "readme_snapshot": "QwenLM--Qwen3-VL/README.md",
+      "license_snapshot": "QwenLM--Qwen3-VL/LICENSE"
+    },
+    {
+      "requested_repo": "microsoft/markitdown",
+      "category": "markdown_baseline",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/microsoft/markitdown",
+          "queried_at_utc": "2026-10-11T04:54:58.066893+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/microsoft/markitdown",
+          "sha256": "3e74e1068585b66ed8978e070b6e875f5ddd30c5ad730e25a16e190b3d6aea75",
+          "bytes": 6557,
+          "snapshot": "microsoft--markitdown/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/microsoft/markitdown/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:58.426846+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/microsoft/markitdown/commits/main",
+          "sha256": "9c7211cbe08b170f15c17af1abcf94ff86efcca3ba23adac7160d402793ab734",
+          "bytes": 18664,
+          "snapshot": "microsoft--markitdown/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/markitdown/4cc9fa17653d695d64fb9eee5b33d4de55ff84e8/README.md",
+          "queried_at_utc": "2026-10-11T04:54:58.780187+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/microsoft/markitdown/4cc9fa17653d695d64fb9eee5b33d4de55ff84e8/README.md",
+          "sha256": "9f9dc0e582d066e8ac671a1f63b3a73c70a7be9909e8be51a7f5aeb5a7c04af2",
+          "bytes": 18313,
+          "snapshot": "microsoft--markitdown/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/markitdown/4cc9fa17653d695d64fb9eee5b33d4de55ff84e8/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:59.024554+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/microsoft/markitdown/4cc9fa17653d695d64fb9eee5b33d4de55ff84e8/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+          "bytes": 1141,
+          "snapshot": "microsoft--markitdown/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/microsoft/markitdown/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:59.213334+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/microsoft/markitdown/releases/latest",
+          "sha256": "f57286f92ee5ce27cdc26866adad81166f618f57b7d138ab478275e28b47cd3d",
+          "bytes": 17748,
+          "snapshot": "microsoft--markitdown/latest-release.json"
+        }
+      ],
+      "full_name": "microsoft/markitdown",
+      "html_url": "https://github.com/microsoft/markitdown",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "default_branch": "main",
+      "pushed_at": "2026-10-04T03:59:52Z",
+      "archived": false,
+      "stargazers_count": 189418,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "commit": "4cc9fa17653d695d64fb9eee5b33d4de55ff84e8",
+      "readme_snapshot": "microsoft--markitdown/README.md",
+      "license_snapshot": "microsoft--markitdown/LICENSE",
+      "latest_release": {
+        "tag_name": "v0.1.8",
+        "published_at": "2026-09-21T21:22:51Z",
+        "html_url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.8",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "opendatalab/OmniDocBench",
+      "category": "parsing_benchmark",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/opendatalab/OmniDocBench",
+          "queried_at_utc": "2026-10-11T04:54:58.143963+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/opendatalab/OmniDocBench",
+          "sha256": "ac858f3d376f808f176d2699694adb3bba2bd991db22b2d10e15ac8f2aca7d3f",
+          "bytes": 6658,
+          "snapshot": "opendatalab--OmniDocBench/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/opendatalab/OmniDocBench/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:58.455258+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/opendatalab/OmniDocBench/commits/main",
+          "sha256": "2455d6fd7c799a68ac1d5513b07c1359cc7ad84f9c40b1278f30bc30c6bf9a49",
+          "bytes": 15617,
+          "snapshot": "opendatalab--OmniDocBench/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/f133a71e9e91c3621c7ce8994200a7b394a06eb3/README.md",
+          "queried_at_utc": "2026-10-11T04:54:58.820118+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/f133a71e9e91c3621c7ce8994200a7b394a06eb3/README.md",
+          "sha256": "a799f3dabee0d8e2be9f990fc325c3fefadb8d7f8d0cf56148406547d495a3ad",
+          "bytes": 96525,
+          "snapshot": "opendatalab--OmniDocBench/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/f133a71e9e91c3621c7ce8994200a7b394a06eb3/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:59.186298+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/f133a71e9e91c3621c7ce8994200a7b394a06eb3/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "snapshot": "opendatalab--OmniDocBench/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/opendatalab/OmniDocBench/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:59.410650+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "opendatalab/OmniDocBench",
+      "html_url": "https://github.com/opendatalab/OmniDocBench",
+      "description": "[CVPR 2025] A Comprehensive Benchmark for Document Parsing and Evaluation",
+      "default_branch": "main",
+      "pushed_at": "2026-09-11T10:01:16Z",
+      "archived": false,
+      "stargazers_count": 2093,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "f133a71e9e91c3621c7ce8994200a7b394a06eb3",
+      "readme_snapshot": "opendatalab--OmniDocBench/README.md",
+      "license_snapshot": "opendatalab--OmniDocBench/LICENSE"
+    },
+    {
+      "requested_repo": "Yuliang-Liu/MultimodalOCR",
+      "category": "ocr_benchmark",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/Yuliang-Liu/MultimodalOCR",
+          "queried_at_utc": "2026-10-11T04:54:58.159816+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Yuliang-Liu/MultimodalOCR",
+          "sha256": "a29479ab6f610b9529dc5b811c084ece5332028f7577a136dc189fc064a8f6ac",
+          "bytes": 5613,
+          "snapshot": "Yuliang-Liu--MultimodalOCR/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/Yuliang-Liu/MultimodalOCR/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:58.462714+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Yuliang-Liu/MultimodalOCR/commits/main",
+          "sha256": "3db3e7f91b1cbc291168c5e34fd0fca27e1cbf82e541b43b44ff9dcb38f2af02",
+          "bytes": 6587,
+          "snapshot": "Yuliang-Liu--MultimodalOCR/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yuliang-Liu/MultimodalOCR/4e363b3f499811b43d792ef0bb33932ef05eca27/README.md",
+          "queried_at_utc": "2026-10-11T04:54:58.829170+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Yuliang-Liu/MultimodalOCR/4e363b3f499811b43d792ef0bb33932ef05eca27/README.md",
+          "sha256": "70f2cb6724c696e97fc0b385b4c3bcf8397ca1ea093a93d81ce74f4ae52184e5",
+          "bytes": 12098,
+          "snapshot": "Yuliang-Liu--MultimodalOCR/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yuliang-Liu/MultimodalOCR/4e363b3f499811b43d792ef0bb33932ef05eca27/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:59.098627+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yuliang-Liu/MultimodalOCR/4e363b3f499811b43d792ef0bb33932ef05eca27/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:54:59.410014+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yuliang-Liu/MultimodalOCR/4e363b3f499811b43d792ef0bb33932ef05eca27/LICENSE.txt",
+          "queried_at_utc": "2026-10-11T04:54:59.618957+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Yuliang-Liu/MultimodalOCR/4e363b3f499811b43d792ef0bb33932ef05eca27/LICENSE.txt",
+          "sha256": "3aac928dc1d29af861e9619a69a0032a9650a05750a8fb7af145d4a3f1a3655b",
+          "bytes": 1068,
+          "snapshot": "Yuliang-Liu--MultimodalOCR/LICENSE.txt"
+        },
+        {
+          "url": "https://api.github.com/repos/Yuliang-Liu/MultimodalOCR/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:59.936147+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "Yuliang-Liu/MultimodalOCR",
+      "html_url": "https://github.com/Yuliang-Liu/MultimodalOCR",
+      "description": "On the Hidden Mystery of OCR in Large Multimodal Models (OCRBench)",
+      "default_branch": "main",
+      "pushed_at": "2026-10-07T03:27:40Z",
+      "archived": false,
+      "stargazers_count": 896,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "commit": "4e363b3f499811b43d792ef0bb33932ef05eca27",
+      "readme_snapshot": "Yuliang-Liu--MultimodalOCR/README.md",
+      "license_snapshot": "Yuliang-Liu--MultimodalOCR/LICENSE.txt"
+    },
+    {
+      "requested_repo": "funstory-ai/BabelDOC",
+      "category": "translation_pdf",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/funstory-ai/BabelDOC",
+          "queried_at_utc": "2026-10-11T04:54:58.209309+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/funstory-ai/BabelDOC",
+          "sha256": "4dc5a8553e7d860af29d298e51d9d24b9dbbf3e6b01190378716a1eceea7289a",
+          "bytes": 6493,
+          "snapshot": "funstory-ai--BabelDOC/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/funstory-ai/BabelDOC/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:58.736174+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/funstory-ai/BabelDOC/commits/main",
+          "sha256": "01d1a0e1d284b7b6ba5d2649e0d111dfe19e95385af3f04728d0c2a57c488ec8",
+          "bytes": 5901,
+          "snapshot": "funstory-ai--BabelDOC/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/funstory-ai/BabelDOC/38d3896dcde9b5a940c62cf5563cadea673a64d3/README.md",
+          "queried_at_utc": "2026-10-11T04:54:59.084736+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/funstory-ai/BabelDOC/38d3896dcde9b5a940c62cf5563cadea673a64d3/README.md",
+          "sha256": "2d1c352a3dee4e90ad6e2866bbbaaab1c954a70177ab89cea6a113fa1be1117f",
+          "bytes": 27158,
+          "snapshot": "funstory-ai--BabelDOC/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/funstory-ai/BabelDOC/38d3896dcde9b5a940c62cf5563cadea673a64d3/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:59.434154+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/funstory-ai/BabelDOC/38d3896dcde9b5a940c62cf5563cadea673a64d3/LICENSE",
+          "sha256": "afca41723b45e26069f68d485bf906a202f892f90c801d3052f8e6296bb41454",
+          "bytes": 34519,
+          "snapshot": "funstory-ai--BabelDOC/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/funstory-ai/BabelDOC/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:59.714827+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/funstory-ai/BabelDOC/releases/latest",
+          "sha256": "356e5f5e972e6188045593d32e2fb2e7f9bb363dc29f421133ae5723be27a4fd",
+          "bytes": 4556,
+          "snapshot": "funstory-ai--BabelDOC/latest-release.json"
+        }
+      ],
+      "full_name": "funstory-ai/BabelDOC",
+      "html_url": "https://github.com/funstory-ai/BabelDOC",
+      "description": "Yet Another Document Translator",
+      "default_branch": "main",
+      "pushed_at": "2026-08-05T20:40:20Z",
+      "archived": false,
+      "stargazers_count": 9690,
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "commit": "38d3896dcde9b5a940c62cf5563cadea673a64d3",
+      "readme_snapshot": "funstory-ai--BabelDOC/README.md",
+      "license_snapshot": "funstory-ai--BabelDOC/LICENSE",
+      "latest_release": {
+        "tag_name": "v0.6.4",
+        "published_at": "2026-07-16T18:59:52Z",
+        "html_url": "https://github.com/funstory-ai/BabelDOC/releases/tag/v0.6.4",
+        "target_commitish": "refs/heads/main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "PDFMathTranslate/PDFMathTranslate",
+      "category": "translation_pdf",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate",
+          "queried_at_utc": "2026-10-11T04:54:58.303079+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate",
+          "sha256": "23b8055ced8b2563a9006ec9d933b52c81b64afb185244dd0ff1608cef3342e7",
+          "bytes": 7496,
+          "snapshot": "PDFMathTranslate--PDFMathTranslate/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:58.916393+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate/commits/main",
+          "sha256": "27d727856febd6d784cd0180e718c7c4a615d56fe442674d4e85deba8ba60b27",
+          "bytes": 6668,
+          "snapshot": "PDFMathTranslate--PDFMathTranslate/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate/f12cc644e43b193ea524166628fea5d05df338ec/README.md",
+          "queried_at_utc": "2026-10-11T04:54:59.203984+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate/f12cc644e43b193ea524166628fea5d05df338ec/README.md",
+          "sha256": "a59fc6c0e5860a4b5713d79e3babce036d90df2dddc06eef91c548c278e652fb",
+          "bytes": 23206,
+          "snapshot": "PDFMathTranslate--PDFMathTranslate/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate/f12cc644e43b193ea524166628fea5d05df338ec/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:59.459779+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate/f12cc644e43b193ea524166628fea5d05df338ec/LICENSE",
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+          "bytes": 34523,
+          "snapshot": "PDFMathTranslate--PDFMathTranslate/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:59.798249+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate/releases/latest",
+          "sha256": "a7f9abbd5aeeb839cd7cd161c73cfce6b5f1087333ef718c2726ae07bd19f203",
+          "bytes": 6429,
+          "snapshot": "PDFMathTranslate--PDFMathTranslate/latest-release.json"
+        }
+      ],
+      "full_name": "PDFMathTranslate/PDFMathTranslate",
+      "html_url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+      "description": "[EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero",
+      "default_branch": "main",
+      "pushed_at": "2026-10-11T03:59:40Z",
+      "archived": false,
+      "stargazers_count": 37476,
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "commit": "f12cc644e43b193ea524166628fea5d05df338ec",
+      "readme_snapshot": "PDFMathTranslate--PDFMathTranslate/README.md",
+      "license_snapshot": "PDFMathTranslate--PDFMathTranslate/LICENSE",
+      "latest_release": {
+        "tag_name": "v1.9.11",
+        "published_at": "2025-07-11T08:37:31Z",
+        "html_url": "https://github.com/PDFMathTranslate/PDFMathTranslate/releases/tag/v1.9.11",
+        "target_commitish": "refs/heads/main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "PDFMathTranslate/PDFMathTranslate-next",
+      "category": "translation_pdf",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate-next",
+          "queried_at_utc": "2026-10-11T04:54:58.363881+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate-next",
+          "sha256": "593dd42245e7bd2570c906da3da8483c34781705aca9d8298e925f141c38a8b3",
+          "bytes": 20395,
+          "snapshot": "PDFMathTranslate--PDFMathTranslate-next/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate-next/commits/main",
+          "queried_at_utc": "2026-10-11T04:54:58.817360+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate-next/commits/main",
+          "sha256": "53a1cb8a8952a4c3b4a959b62db4a2fa6042acafa350ab0d8294d696e04614a0",
+          "bytes": 5614,
+          "snapshot": "PDFMathTranslate--PDFMathTranslate-next/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate-next/3538a8195d8379fe3fb4a0117c88d15c5b7b5e89/README.md",
+          "queried_at_utc": "2026-10-11T04:54:59.120088+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate-next/3538a8195d8379fe3fb4a0117c88d15c5b7b5e89/README.md",
+          "sha256": "76d0f1b5b3258fdb384f32c75d991d2269d896b2b0e98c6e51f0e10eb720f642",
+          "bytes": 8946,
+          "snapshot": "PDFMathTranslate--PDFMathTranslate-next/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate-next/3538a8195d8379fe3fb4a0117c88d15c5b7b5e89/LICENSE",
+          "queried_at_utc": "2026-10-11T04:54:59.336838+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate-next/3538a8195d8379fe3fb4a0117c88d15c5b7b5e89/LICENSE",
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+          "bytes": 34523,
+          "snapshot": "PDFMathTranslate--PDFMathTranslate-next/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate-next/releases/latest",
+          "queried_at_utc": "2026-10-11T04:54:59.574881+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "PDFMathTranslate/PDFMathTranslate-next",
+      "html_url": "https://github.com/PDFMathTranslate/PDFMathTranslate-next",
+      "description": "PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/Docker",
+      "default_branch": "main",
+      "pushed_at": "2026-04-08T06:26:13Z",
+      "archived": false,
+      "stargazers_count": 735,
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "commit": "3538a8195d8379fe3fb4a0117c88d15c5b7b5e89",
+      "readme_snapshot": "PDFMathTranslate--PDFMathTranslate-next/README.md",
+      "license_snapshot": "PDFMathTranslate--PDFMathTranslate-next/LICENSE"
+    },
+    {
+      "requested_repo": "Unbabel/COMET",
+      "category": "translation_metric",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/Unbabel/COMET",
+          "queried_at_utc": "2026-10-11T04:54:59.555467+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Unbabel/COMET",
+          "sha256": "b368a79c9a3febfdc9d6df421dd94894c32d679f80266406681242f33c928330",
+          "bytes": 6231,
+          "snapshot": "Unbabel--COMET/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/Unbabel/COMET/commits/master",
+          "queried_at_utc": "2026-10-11T04:54:59.885096+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Unbabel/COMET/commits/master",
+          "sha256": "d46d132a26fbc1d8e533ecf6a7c384f43fc78d8df8b78121fa7f206d72f2b9b6",
+          "bytes": 5100,
+          "snapshot": "Unbabel--COMET/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/README.md",
+          "queried_at_utc": "2026-10-11T04:55:00.248796+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/README.md",
+          "sha256": "2373140a5f1fef44acf17fcaaeb385c4bf5baedf66594b6237512fc7032bf11f",
+          "bytes": 17816,
+          "snapshot": "Unbabel--COMET/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:00.508635+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/LICENSE",
+          "sha256": "33022594d5a8c22ae79dde9cd4e7ce7cb56a89e72da2bab386bb10dfa2621a41",
+          "bytes": 9693,
+          "snapshot": "Unbabel--COMET/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/Unbabel/COMET/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:00.888187+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Unbabel/COMET/releases/latest",
+          "sha256": "37c2f0c0269d4fd0e4257c3594f7399a7001f57d2cb416dcd5aee4ed782cc9b9",
+          "bytes": 1819,
+          "snapshot": "Unbabel--COMET/latest-release.json"
+        }
+      ],
+      "full_name": "Unbabel/COMET",
+      "html_url": "https://github.com/Unbabel/COMET",
+      "description": " A Neural Framework for MT Evaluation",
+      "default_branch": "master",
+      "pushed_at": "2026-04-21T22:26:09Z",
+      "archived": false,
+      "stargazers_count": 781,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "da61b810ea06f67bbd5d96031f55082167a16e80",
+      "readme_snapshot": "Unbabel--COMET/README.md",
+      "license_snapshot": "Unbabel--COMET/LICENSE",
+      "latest_release": {
+        "tag_name": "v2.2.7",
+        "published_at": "2025-09-01T17:28:34Z",
+        "html_url": "https://github.com/Unbabel/COMET/releases/tag/v2.2.7",
+        "target_commitish": "master",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "mjpost/sacrebleu",
+      "category": "translation_metric",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/mjpost/sacrebleu",
+          "queried_at_utc": "2026-10-11T04:54:59.979919+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/mjpost/sacrebleu",
+          "sha256": "364e4c7fdc9ccdc4153b13f0179e779846672b53832f1712676ac5f0bef0c4af",
+          "bytes": 5274,
+          "snapshot": "mjpost--sacrebleu/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/mjpost/sacrebleu/commits/master",
+          "queried_at_utc": "2026-10-11T04:55:00.294711+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/mjpost/sacrebleu/commits/master",
+          "sha256": "777305006788ad6d4b1dead5154e7265ab7c30f5b2f60791f28d8d5eba53cbba",
+          "bytes": 8043,
+          "snapshot": "mjpost--sacrebleu/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mjpost/sacrebleu/c596d9d2072a8f84200574a7a5c56c618e8d37e8/README.md",
+          "queried_at_utc": "2026-10-11T04:55:00.586455+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/mjpost/sacrebleu/c596d9d2072a8f84200574a7a5c56c618e8d37e8/README.md",
+          "sha256": "098e9d1283d53ecc672e9255f726e0cc45a0a19e7958a7b5c3375da88c5aa56e",
+          "bytes": 37446,
+          "snapshot": "mjpost--sacrebleu/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mjpost/sacrebleu/c596d9d2072a8f84200574a7a5c56c618e8d37e8/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:00.866229+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mjpost/sacrebleu/c596d9d2072a8f84200574a7a5c56c618e8d37e8/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:55:01.102686+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mjpost/sacrebleu/c596d9d2072a8f84200574a7a5c56c618e8d37e8/LICENSE.txt",
+          "queried_at_utc": "2026-10-11T04:55:01.428010+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/mjpost/sacrebleu/c596d9d2072a8f84200574a7a5c56c618e8d37e8/LICENSE.txt",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "snapshot": "mjpost--sacrebleu/LICENSE.txt"
+        },
+        {
+          "url": "https://api.github.com/repos/mjpost/sacrebleu/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:01.690071+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/mjpost/sacrebleu/releases/latest",
+          "sha256": "da535afd080a32626a7028bf1dcd85e1b17425ddc1899dac303ca45ee2dffc00",
+          "bytes": 2319,
+          "snapshot": "mjpost--sacrebleu/latest-release.json"
+        }
+      ],
+      "full_name": "mjpost/sacrebleu",
+      "html_url": "https://github.com/mjpost/sacrebleu",
+      "description": "Reference BLEU implementation that auto-downloads test sets and reports a version string to facilitate cross-lab comparisons",
+      "default_branch": "master",
+      "pushed_at": "2026-08-20T07:32:06Z",
+      "archived": false,
+      "stargazers_count": 1261,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "c596d9d2072a8f84200574a7a5c56c618e8d37e8",
+      "readme_snapshot": "mjpost--sacrebleu/README.md",
+      "license_snapshot": "mjpost--sacrebleu/LICENSE.txt",
+      "latest_release": {
+        "tag_name": "v2.6.0",
+        "published_at": "2026-01-12T17:13:21Z",
+        "html_url": "https://github.com/mjpost/sacrebleu/releases/tag/v2.6.0",
+        "target_commitish": "master",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "google-research/mt-metrics-eval",
+      "category": "translation_benchmark",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/google-research/mt-metrics-eval",
+          "queried_at_utc": "2026-10-11T04:54:59.987044+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/google-research/mt-metrics-eval",
+          "sha256": "b4e5ac7bd8aab86ec00d364f1d9e3d50d75cbeed45728f47d46d4895eafc12a8",
+          "bytes": 7293,
+          "snapshot": "google-research--mt-metrics-eval/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/google-research/mt-metrics-eval/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:00.364013+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/google-research/mt-metrics-eval/commits/main",
+          "sha256": "22028b2f98227fee2a759f1ecd0ac812b3ecb9b289b5158826b3da2eda2b82a3",
+          "bytes": 4519,
+          "snapshot": "google-research--mt-metrics-eval/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/mt-metrics-eval/68a481aea1a787392d55af8f76ac8ef40c5f4664/README.md",
+          "queried_at_utc": "2026-10-11T04:55:00.913676+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/google-research/mt-metrics-eval/68a481aea1a787392d55af8f76ac8ef40c5f4664/README.md",
+          "sha256": "46d3e645d486a5326f0179db2685dd1ab6315e0509af69b2d463b53a1d48ea09",
+          "bytes": 18010,
+          "snapshot": "google-research--mt-metrics-eval/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/mt-metrics-eval/68a481aea1a787392d55af8f76ac8ef40c5f4664/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:01.176655+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/google-research/mt-metrics-eval/68a481aea1a787392d55af8f76ac8ef40c5f4664/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "snapshot": "google-research--mt-metrics-eval/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/google-research/mt-metrics-eval/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:01.546078+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "google-research/mt-metrics-eval",
+      "html_url": "https://github.com/google-research/mt-metrics-eval",
+      "description": "Tools for evaluating the performance of MT metrics on data from recent WMT metrics shared tasks.",
+      "default_branch": "main",
+      "pushed_at": "2026-04-23T10:32:34Z",
+      "archived": false,
+      "stargazers_count": 140,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "68a481aea1a787392d55af8f76ac8ef40c5f4664",
+      "readme_snapshot": "google-research--mt-metrics-eval/README.md",
+      "license_snapshot": "google-research--mt-metrics-eval/LICENSE"
+    },
+    {
+      "requested_repo": "google/wmt-mqm-human-evaluation",
+      "category": "human_translation_reference",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/google/wmt-mqm-human-evaluation",
+          "queried_at_utc": "2026-10-11T04:55:00.086210+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/google/wmt-mqm-human-evaluation",
+          "sha256": "e6383a38a314178601745a9dd995c20596137967107db647845d06234d65c031",
+          "bytes": 6967,
+          "snapshot": "google--wmt-mqm-human-evaluation/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/google/wmt-mqm-human-evaluation/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:00.507259+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/google/wmt-mqm-human-evaluation/commits/main",
+          "sha256": "2ee6e26f4bf1e864d0dbeb2b2dab3ac7980abb205955d3de855f624a7ba0efe8",
+          "bytes": 8088,
+          "snapshot": "google--wmt-mqm-human-evaluation/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/README.md",
+          "queried_at_utc": "2026-10-11T04:55:02.043533+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/README.md",
+          "sha256": "7be8cb98bad32da2437f2bc59310c0bfd517b02f13be27185085b2ff0f8327c4",
+          "bytes": 10281,
+          "snapshot": "google--wmt-mqm-human-evaluation/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:02.289392+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "snapshot": "google--wmt-mqm-human-evaluation/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/google/wmt-mqm-human-evaluation/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:02.578381+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "google/wmt-mqm-human-evaluation",
+      "html_url": "https://github.com/google/wmt-mqm-human-evaluation",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-07-29T21:53:50Z",
+      "archived": false,
+      "stargazers_count": 103,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "29acd6999aaea3586378c9dcb58d8cc4820cede3",
+      "readme_snapshot": "google--wmt-mqm-human-evaluation/README.md",
+      "license_snapshot": "google--wmt-mqm-human-evaluation/LICENSE"
+    },
+    {
+      "requested_repo": "qpdf/qpdf",
+      "category": "pdf_structure",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/qpdf/qpdf",
+          "queried_at_utc": "2026-10-11T04:55:00.112874+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/qpdf/qpdf",
+          "sha256": "16270a10f3bd16fc08abb42146964041d30921a5731bedf21b62e58292decc84",
+          "bytes": 5882,
+          "snapshot": "qpdf--qpdf/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/qpdf/qpdf/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:00.435520+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/qpdf/qpdf/commits/main",
+          "sha256": "44d5f7f31bd117c9e7a660f22297cd677ad2c96e04463ffb739ae70fb566bde1",
+          "bytes": 13727,
+          "snapshot": "qpdf--qpdf/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/qpdf/qpdf/4eba95899886e851cc41d76886483b347612f2a8/README.md",
+          "queried_at_utc": "2026-10-11T04:55:00.784301+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/qpdf/qpdf/4eba95899886e851cc41d76886483b347612f2a8/README.md",
+          "sha256": "837ca7da5f3f857acb55a03786bdcb20762747eeb943df60c986587b759e10c6",
+          "bytes": 15679,
+          "snapshot": "qpdf--qpdf/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/qpdf/qpdf/4eba95899886e851cc41d76886483b347612f2a8/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:01.069165+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/qpdf/qpdf/4eba95899886e851cc41d76886483b347612f2a8/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:55:01.293774+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/qpdf/qpdf/4eba95899886e851cc41d76886483b347612f2a8/LICENSE.txt",
+          "queried_at_utc": "2026-10-11T04:55:01.641358+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/qpdf/qpdf/4eba95899886e851cc41d76886483b347612f2a8/LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "snapshot": "qpdf--qpdf/LICENSE.txt"
+        },
+        {
+          "url": "https://api.github.com/repos/qpdf/qpdf/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:01.994662+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/qpdf/qpdf/releases/latest",
+          "sha256": "fd5e9d1ba3c6ffdee68683d49dd68a311b25f2fb606be343c160a788011d86a7",
+          "bytes": 38867,
+          "snapshot": "qpdf--qpdf/latest-release.json"
+        }
+      ],
+      "full_name": "qpdf/qpdf",
+      "html_url": "https://github.com/qpdf/qpdf",
+      "description": "qpdf: A content-preserving PDF document transformer",
+      "default_branch": "main",
+      "pushed_at": "2026-09-26T23:55:04Z",
+      "archived": false,
+      "stargazers_count": 5471,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "4eba95899886e851cc41d76886483b347612f2a8",
+      "readme_snapshot": "qpdf--qpdf/README.md",
+      "license_snapshot": "qpdf--qpdf/LICENSE.txt",
+      "latest_release": {
+        "tag_name": "v12.4.2",
+        "published_at": "2026-09-27T00:01:39Z",
+        "html_url": "https://github.com/qpdf/qpdf/releases/tag/v12.4.2",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "ArtifexSoftware/mupdf",
+      "category": "secondary_pdf_renderer",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/ArtifexSoftware/mupdf",
+          "queried_at_utc": "2026-10-11T04:55:00.367708+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/ArtifexSoftware/mupdf",
+          "sha256": "ea482e080195b0a56a09d465322c9654dae7dbd294a74a345f5016ac821eff47",
+          "bytes": 6627,
+          "snapshot": "ArtifexSoftware--mupdf/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/ArtifexSoftware/mupdf/commits/master",
+          "queried_at_utc": "2026-10-11T04:55:00.812768+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/ArtifexSoftware/mupdf/commits/master",
+          "sha256": "6d6dcee973fa5d1bd38074a7952f4ec98858edf3624ee277fcd6b2a53a5f026b",
+          "bytes": 4795,
+          "snapshot": "ArtifexSoftware--mupdf/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/200426aee5b4c19fb60a3d0787f0343524ac218f/README.md",
+          "queried_at_utc": "2026-10-11T04:55:01.175424+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/200426aee5b4c19fb60a3d0787f0343524ac218f/README.rst",
+          "queried_at_utc": "2026-10-11T04:55:01.526240+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/200426aee5b4c19fb60a3d0787f0343524ac218f/README",
+          "queried_at_utc": "2026-10-11T04:55:01.723622+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/200426aee5b4c19fb60a3d0787f0343524ac218f/README",
+          "sha256": "7c84deefa852ec45a67364eb52fcb12b9eea957ca9fe42e9675d40db6ba0946e",
+          "bytes": 1372,
+          "snapshot": "ArtifexSoftware--mupdf/README"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/200426aee5b4c19fb60a3d0787f0343524ac218f/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:01.956394+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/200426aee5b4c19fb60a3d0787f0343524ac218f/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:55:02.169942+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/200426aee5b4c19fb60a3d0787f0343524ac218f/LICENSE.txt",
+          "queried_at_utc": "2026-10-11T04:55:02.379979+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/200426aee5b4c19fb60a3d0787f0343524ac218f/COPYING",
+          "queried_at_utc": "2026-10-11T04:55:02.584318+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/200426aee5b4c19fb60a3d0787f0343524ac218f/COPYING",
+          "sha256": "57c8ff33c9c0cfc3ef00e650a1cc910d7ee479a8bc509f6c9209a7c2a11399d6",
+          "bytes": 34520,
+          "snapshot": "ArtifexSoftware--mupdf/COPYING"
+        },
+        {
+          "url": "https://api.github.com/repos/ArtifexSoftware/mupdf/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:02.861825+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "ArtifexSoftware/mupdf",
+      "html_url": "https://github.com/ArtifexSoftware/mupdf",
+      "description": "mupdf mirror",
+      "default_branch": "master",
+      "pushed_at": "2026-10-09T12:31:20Z",
+      "archived": false,
+      "stargazers_count": 2993,
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "commit": "200426aee5b4c19fb60a3d0787f0343524ac218f",
+      "readme_snapshot": "ArtifexSoftware--mupdf/README",
+      "license_snapshot": "ArtifexSoftware--mupdf/COPYING"
+    },
+    {
+      "requested_repo": "veraPDF/veraPDF-library",
+      "category": "pdf_conformance",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/veraPDF/veraPDF-library",
+          "queried_at_utc": "2026-10-11T04:55:01.221921+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/veraPDF/veraPDF-library",
+          "sha256": "473cfdd3ca75d48a5690e656b58b26eece8d597b1954ee8013b333da389ddce4",
+          "bytes": 6551,
+          "snapshot": "veraPDF--veraPDF-library/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/veraPDF/veraPDF-library/commits/integration",
+          "queried_at_utc": "2026-10-11T04:55:01.581855+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/veraPDF/veraPDF-library/commits/integration",
+          "sha256": "7d1dc40152f03185640c4e2b0253270443434915d8e872b91c09ab2f421baf8c",
+          "bytes": 4180,
+          "snapshot": "veraPDF--veraPDF-library/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/README.md",
+          "queried_at_utc": "2026-10-11T04:55:01.913046+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/README.md",
+          "sha256": "ad94df0c37483ed032faaeab2ecdaee11c05d4c4d3de4767fab9194dc83a068c",
+          "bytes": 3627,
+          "snapshot": "veraPDF--veraPDF-library/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:02.161796+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:55:02.375336+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/LICENSE.txt",
+          "queried_at_utc": "2026-10-11T04:55:02.607210+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/COPYING",
+          "queried_at_utc": "2026-10-11T04:55:02.836092+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://api.github.com/repos/veraPDF/veraPDF-library/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:03.042962+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/veraPDF/veraPDF-library/releases/latest",
+          "sha256": "dbf58eb161e2ce23160c2cf7fc1b3491692ea06b0fcfd6ef75f4f9ba45b53f67",
+          "bytes": 7877,
+          "snapshot": "veraPDF--veraPDF-library/latest-release.json"
+        }
+      ],
+      "full_name": "veraPDF/veraPDF-library",
+      "html_url": "https://github.com/veraPDF/veraPDF-library",
+      "description": "Industry supported, open source PDF/A validation library",
+      "default_branch": "integration",
+      "pushed_at": "2026-10-07T13:53:24Z",
+      "archived": false,
+      "stargazers_count": 346,
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0",
+        "node_id": "MDc6TGljZW5zZTk="
+      },
+      "commit": "f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470",
+      "readme_snapshot": "veraPDF--veraPDF-library/README.md",
+      "latest_release": {
+        "tag_name": "v1.30.3",
+        "published_at": "2026-10-09T11:07:46Z",
+        "html_url": "https://github.com/veraPDF/veraPDF-library/releases/tag/v1.30.3",
+        "target_commitish": "integration",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "in-toto/in-toto",
+      "category": "provenance_authority",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/in-toto/in-toto",
+          "queried_at_utc": "2026-10-11T04:55:01.927964+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/in-toto/in-toto",
+          "sha256": "2494ff76fe06dff0df82aae6db09061d5dee8035fd85b4a2673ee7b8a2bc206a",
+          "bytes": 6205,
+          "snapshot": "in-toto--in-toto/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/in-toto/in-toto/commits/develop",
+          "queried_at_utc": "2026-10-11T04:55:02.238407+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/in-toto/in-toto/commits/develop",
+          "sha256": "e121fa16174e00c14295421708e93a9a33b9dd587788977d0b254620f7b8727c",
+          "bytes": 33345,
+          "snapshot": "in-toto--in-toto/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/in-toto/in-toto/e352b43ad7cb8915d84c36d791aa61346152a0a3/README.md",
+          "queried_at_utc": "2026-10-11T04:55:02.554153+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/in-toto/in-toto/e352b43ad7cb8915d84c36d791aa61346152a0a3/README.md",
+          "sha256": "49aa9c9e0a5f9a78e15344651e1b04a7fa944c7e382e6f23bfef6c7bb2a25653",
+          "bytes": 10295,
+          "snapshot": "in-toto--in-toto/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/in-toto/in-toto/e352b43ad7cb8915d84c36d791aa61346152a0a3/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:02.803178+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/in-toto/in-toto/e352b43ad7cb8915d84c36d791aa61346152a0a3/LICENSE",
+          "sha256": "b5c26c8a2ad6dd7cac6646e470a32ee42d23c36124caac4e66c989b6545b2a44",
+          "bytes": 560,
+          "snapshot": "in-toto--in-toto/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/in-toto/in-toto/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:03.025261+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/in-toto/in-toto/releases/latest",
+          "sha256": "a879cf14b6e816a40edd0a0d086eb981b8524ac373600cf46472787e580e74ac",
+          "bytes": 5231,
+          "snapshot": "in-toto--in-toto/latest-release.json"
+        }
+      ],
+      "full_name": "in-toto/in-toto",
+      "html_url": "https://github.com/in-toto/in-toto",
+      "description": "in-toto is a framework to protect supply chain integrity.",
+      "default_branch": "develop",
+      "pushed_at": "2026-08-27T21:33:28Z",
+      "archived": false,
+      "stargazers_count": 1051,
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "commit": "e352b43ad7cb8915d84c36d791aa61346152a0a3",
+      "readme_snapshot": "in-toto--in-toto/README.md",
+      "license_snapshot": "in-toto--in-toto/LICENSE",
+      "latest_release": {
+        "tag_name": "v3.1.0",
+        "published_at": "2026-05-04T16:20:30Z",
+        "html_url": "https://github.com/in-toto/in-toto/releases/tag/v3.1.0",
+        "target_commitish": "develop",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "langchain-ai/langgraph",
+      "category": "orchestration",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/langchain-ai/langgraph",
+          "queried_at_utc": "2026-10-11T04:55:02.132284+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/langchain-ai/langgraph",
+          "sha256": "df7de7514b45fede5e466f4c6cc02c373e090c6285a66e002e83aaf685317fd2",
+          "bytes": 6727,
+          "snapshot": "langchain-ai--langgraph/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/langchain-ai/langgraph/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:02.484444+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/langchain-ai/langgraph/commits/main",
+          "sha256": "f1a0eb1833b3bc79d9c8e4289b91e59ec60999c87b607d9082ed05da2389099d",
+          "bytes": 27788,
+          "snapshot": "langchain-ai--langgraph/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langchain-ai/langgraph/b4991f1ba36a2449ab59c38ab71828ee865bff84/README.md",
+          "queried_at_utc": "2026-10-11T04:55:02.788898+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/langchain-ai/langgraph/b4991f1ba36a2449ab59c38ab71828ee865bff84/README.md",
+          "sha256": "3a13e257af1216962d53d72414a7f44ac1fc5cea34d994bdff60ea2a3b045933",
+          "bytes": 6395,
+          "snapshot": "langchain-ai--langgraph/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langchain-ai/langgraph/b4991f1ba36a2449ab59c38ab71828ee865bff84/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:03.009178+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/langchain-ai/langgraph/b4991f1ba36a2449ab59c38ab71828ee865bff84/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7",
+          "bytes": 1072,
+          "snapshot": "langchain-ai--langgraph/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/langchain-ai/langgraph/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:03.258300+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/langchain-ai/langgraph/releases/latest",
+          "sha256": "52c34ac73b66486dad909cfccd533cca8be5a2b25c8caf336fe9d3b592377843",
+          "bytes": 2809,
+          "snapshot": "langchain-ai--langgraph/latest-release.json"
+        }
+      ],
+      "full_name": "langchain-ai/langgraph",
+      "html_url": "https://github.com/langchain-ai/langgraph",
+      "description": "Build resilient agents.",
+      "default_branch": "main",
+      "pushed_at": "2026-10-11T00:59:57Z",
+      "archived": false,
+      "stargazers_count": 43034,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "commit": "b4991f1ba36a2449ab59c38ab71828ee865bff84",
+      "readme_snapshot": "langchain-ai--langgraph/README.md",
+      "license_snapshot": "langchain-ai--langgraph/LICENSE",
+      "latest_release": {
+        "tag_name": "cli==0.4.33",
+        "published_at": "2026-10-07T13:38:46Z",
+        "html_url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.33",
+        "target_commitish": "736a18eaab6d80eed54d4c842c1297c8c87fef80",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "langchain-ai/langchain",
+      "category": "orchestration",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/langchain-ai/langchain",
+          "queried_at_utc": "2026-10-11T04:55:02.326338+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/langchain-ai/langchain",
+          "sha256": "128378d53ea6fc11f193237e9cdf37e9061a49adb67bec048acac94accabfcf9",
+          "bytes": 6758,
+          "snapshot": "langchain-ai--langchain/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/langchain-ai/langchain/commits/master",
+          "queried_at_utc": "2026-10-11T04:55:02.913805+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/langchain-ai/langchain/commits/master",
+          "sha256": "fd5f1fb6c282fdd3e62e8ed9d2db9563b4fd1bdee281ded56427c25350fc86b7",
+          "bytes": 78627,
+          "snapshot": "langchain-ai--langchain/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langchain-ai/langchain/b060a7466482ed5dac5fa1ef12e3ad21cccce385/README.md",
+          "queried_at_utc": "2026-10-11T04:55:03.226395+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/langchain-ai/langchain/b060a7466482ed5dac5fa1ef12e3ad21cccce385/README.md",
+          "sha256": "9e6d706b38215c6979ef398ba72181b0f9099b8150f317c4c221877456c2dc2e",
+          "bytes": 5935,
+          "snapshot": "langchain-ai--langchain/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langchain-ai/langchain/b060a7466482ed5dac5fa1ef12e3ad21cccce385/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:03.451886+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/langchain-ai/langchain/b060a7466482ed5dac5fa1ef12e3ad21cccce385/LICENSE",
+          "sha256": "4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478",
+          "bytes": 1067,
+          "snapshot": "langchain-ai--langchain/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/langchain-ai/langchain/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:03.697346+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/langchain-ai/langchain/releases/latest",
+          "sha256": "0bcc49b972b8c888f2f4cd0228232ce36acc677bc8da19bf3a196e925ce5f919",
+          "bytes": 5513,
+          "snapshot": "langchain-ai--langchain/latest-release.json"
+        }
+      ],
+      "full_name": "langchain-ai/langchain",
+      "html_url": "https://github.com/langchain-ai/langchain",
+      "description": "The agent engineering platform.",
+      "default_branch": "master",
+      "pushed_at": "2026-10-10T08:54:26Z",
+      "archived": false,
+      "stargazers_count": 147571,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "commit": "b060a7466482ed5dac5fa1ef12e3ad21cccce385",
+      "readme_snapshot": "langchain-ai--langchain/README.md",
+      "license_snapshot": "langchain-ai--langchain/LICENSE",
+      "latest_release": {
+        "tag_name": "langchain-core==1.6.9",
+        "published_at": "2026-10-08T20:11:32Z",
+        "html_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.6.9",
+        "target_commitish": "fc7dc7757a46ebb444be1ead0efdeab5ca7ad8ce",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "chatdoc-com/OCRFlux",
+      "category": "ocr_layout_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/chatdoc-com/OCRFlux",
+          "queried_at_utc": "2026-10-11T04:55:55.761493+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/chatdoc-com/OCRFlux",
+          "sha256": "05f662228d768279bc2a153d7952b93b2683bcd4404da86db9a1a7a882f7d67c",
+          "bytes": 6537,
+          "snapshot": "chatdoc-com--OCRFlux/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/chatdoc-com/OCRFlux/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:56.288997+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/chatdoc-com/OCRFlux/commits/main",
+          "sha256": "bbf420b5c8e1f4c67cc37e4a0c2170543bead1165a7197b7f3e70f6dba70dcde",
+          "bytes": 4712,
+          "snapshot": "chatdoc-com--OCRFlux/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chatdoc-com/OCRFlux/c1b315aa4c8309f8dc436a5d90fc4977bcf0d865/README.md",
+          "queried_at_utc": "2026-10-11T04:55:56.730743+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/chatdoc-com/OCRFlux/c1b315aa4c8309f8dc436a5d90fc4977bcf0d865/README.md",
+          "sha256": "c55f34c4b2fc6de00002a494baac30ba7b34c7cd826b522941c1c0ab21f638eb",
+          "bytes": 20931,
+          "snapshot": "chatdoc-com--OCRFlux/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chatdoc-com/OCRFlux/c1b315aa4c8309f8dc436a5d90fc4977bcf0d865/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:57.032690+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/chatdoc-com/OCRFlux/c1b315aa4c8309f8dc436a5d90fc4977bcf0d865/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "snapshot": "chatdoc-com--OCRFlux/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/chatdoc-com/OCRFlux/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:57.303066+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "chatdoc-com/OCRFlux",
+      "html_url": "https://github.com/chatdoc-com/OCRFlux",
+      "description": "OCRFlux is a lightweight yet powerful multimodal toolkit that significantly advances PDF-to-Markdown conversion, excelling in complex layout handling, complicated table parsing and cross-page content merging.",
+      "default_branch": "main",
+      "pushed_at": "2026-04-14T08:28:45Z",
+      "archived": false,
+      "stargazers_count": 2532,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "c1b315aa4c8309f8dc436a5d90fc4977bcf0d865",
+      "readme_snapshot": "chatdoc-com--OCRFlux/README.md",
+      "license_snapshot": "chatdoc-com--OCRFlux/LICENSE"
+    },
+    {
+      "requested_repo": "studio-dots-ai/dots.ocr",
+      "category": "ocr_layout_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/studio-dots-ai/dots.ocr",
+          "queried_at_utc": "2026-10-11T04:55:55.762472+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/studio-dots-ai/dots.ocr",
+          "sha256": "d0d9d91f5535fc6313493e69db4edbaa6a239cc6e2da3edf5aca1cca12644509",
+          "bytes": 6624,
+          "snapshot": "studio-dots-ai--dots.ocr/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/studio-dots-ai/dots.ocr/commits/master",
+          "queried_at_utc": "2026-10-11T04:55:56.324174+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/studio-dots-ai/dots.ocr/commits/master",
+          "sha256": "af3e457305b0dfa2caf395aab355f5769307958ea1613e95ba5213f2672e61a8",
+          "bytes": 116316,
+          "snapshot": "studio-dots-ai--dots.ocr/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/studio-dots-ai/dots.ocr/36d7248878f181c6257dc1cbd799ae940970444f/README.md",
+          "queried_at_utc": "2026-10-11T04:55:57.606078+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/studio-dots-ai/dots.ocr/36d7248878f181c6257dc1cbd799ae940970444f/README.md",
+          "sha256": "34ac9813b653432dd18c3fc3940c04379ffb49062cd3a1a182837d80ea2bcf93",
+          "bytes": 24801,
+          "snapshot": "studio-dots-ai--dots.ocr/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/studio-dots-ai/dots.ocr/36d7248878f181c6257dc1cbd799ae940970444f/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:58.002753+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/studio-dots-ai/dots.ocr/36d7248878f181c6257dc1cbd799ae940970444f/LICENSE",
+          "sha256": "8060e25630dd2af626d870352630274fec7568f2b324260726460209c2e13afd",
+          "bytes": 1070,
+          "snapshot": "studio-dots-ai--dots.ocr/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/studio-dots-ai/dots.ocr/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:58.229337+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "studio-dots-ai/dots.ocr",
+      "html_url": "https://github.com/studio-dots-ai/dots.ocr",
+      "description": "Multilingual Document Layout Parsing in a Single Vision-Language Model",
+      "default_branch": "master",
+      "pushed_at": "2026-03-24T14:43:26Z",
+      "archived": false,
+      "stargazers_count": 9168,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "commit": "36d7248878f181c6257dc1cbd799ae940970444f",
+      "readme_snapshot": "studio-dots-ai--dots.ocr/README.md",
+      "license_snapshot": "studio-dots-ai--dots.ocr/LICENSE"
+    },
+    {
+      "requested_repo": "bytedance/Dolphin",
+      "category": "ocr_layout_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/bytedance/Dolphin",
+          "queried_at_utc": "2026-10-11T04:55:55.763375+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/bytedance/Dolphin",
+          "sha256": "39fa9aa34d059ae1eeeff6ca996d753b8d0895ec917b6f63abf11d955e69db22",
+          "bytes": 6386,
+          "snapshot": "bytedance--Dolphin/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/bytedance/Dolphin/commits/master",
+          "queried_at_utc": "2026-10-11T04:55:56.292779+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/bytedance/Dolphin/commits/master",
+          "sha256": "7bd3fc8b7c8c377a54cefc04682eba663903e489f4dec640f096f48da8ba8893",
+          "bytes": 10827,
+          "snapshot": "bytedance--Dolphin/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bytedance/Dolphin/befa5dad986f86396b73cbd8c37e557b5770c902/README.md",
+          "queried_at_utc": "2026-10-11T04:55:56.686034+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/bytedance/Dolphin/befa5dad986f86396b73cbd8c37e557b5770c902/README.md",
+          "sha256": "cb7ca4406cdc1a1c978a930ff56898490853a42e1955636a603d5bc8119527d0",
+          "bytes": 9509,
+          "snapshot": "bytedance--Dolphin/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bytedance/Dolphin/befa5dad986f86396b73cbd8c37e557b5770c902/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:56.999248+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/bytedance/Dolphin/befa5dad986f86396b73cbd8c37e557b5770c902/LICENSE",
+          "sha256": "ef52482bb785733093dc9a2e8edd8e764c77d12d8e9d8f10a80c9b547d32d0f9",
+          "bytes": 7388,
+          "snapshot": "bytedance--Dolphin/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/bytedance/Dolphin/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:57.315329+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "bytedance/Dolphin",
+      "html_url": "https://github.com/bytedance/Dolphin",
+      "description": "The official repo for “Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting”, ACL, 2025.",
+      "default_branch": "master",
+      "pushed_at": "2026-03-25T06:34:12Z",
+      "archived": false,
+      "stargazers_count": 9064,
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "commit": "befa5dad986f86396b73cbd8c37e557b5770c902",
+      "readme_snapshot": "bytedance--Dolphin/README.md",
+      "license_snapshot": "bytedance--Dolphin/LICENSE"
+    },
+    {
+      "requested_repo": "Yuliang-Liu/MonkeyOCR",
+      "category": "ocr_layout_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/Yuliang-Liu/MonkeyOCR",
+          "queried_at_utc": "2026-10-11T04:55:55.764068+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Yuliang-Liu/MonkeyOCR",
+          "sha256": "97827a29c8db4db301cf36410bc57dd5d7e4c2a4231498da5bd80ad572ad0e0a",
+          "bytes": 5451,
+          "snapshot": "Yuliang-Liu--MonkeyOCR/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/Yuliang-Liu/MonkeyOCR/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:56.269913+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Yuliang-Liu/MonkeyOCR/commits/main",
+          "sha256": "477889f7bce8dcd52304fe77e5326100eac42e455af1436eea48121d2601d998",
+          "bytes": 6805,
+          "snapshot": "Yuliang-Liu--MonkeyOCR/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yuliang-Liu/MonkeyOCR/7aace39ca43d5d226277a9450ae1b5d1dba0a46d/README.md",
+          "queried_at_utc": "2026-10-11T04:55:57.031460+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Yuliang-Liu/MonkeyOCR/7aace39ca43d5d226277a9450ae1b5d1dba0a46d/README.md",
+          "sha256": "fb62c79d71172b039fd8754eb584365bad8aa33bbc186d3aa78cb7f436ef2775",
+          "bytes": 35431,
+          "snapshot": "Yuliang-Liu--MonkeyOCR/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yuliang-Liu/MonkeyOCR/7aace39ca43d5d226277a9450ae1b5d1dba0a46d/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:57.418364+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yuliang-Liu/MonkeyOCR/7aace39ca43d5d226277a9450ae1b5d1dba0a46d/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:55:57.702156+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yuliang-Liu/MonkeyOCR/7aace39ca43d5d226277a9450ae1b5d1dba0a46d/LICENSE.txt",
+          "queried_at_utc": "2026-10-11T04:55:57.965044+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Yuliang-Liu/MonkeyOCR/7aace39ca43d5d226277a9450ae1b5d1dba0a46d/LICENSE.txt",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "snapshot": "Yuliang-Liu--MonkeyOCR/LICENSE.txt"
+        },
+        {
+          "url": "https://api.github.com/repos/Yuliang-Liu/MonkeyOCR/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:58.217952+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "Yuliang-Liu/MonkeyOCR",
+      "html_url": "https://github.com/Yuliang-Liu/MonkeyOCR",
+      "description": "A lightweight LMM-based Document Parsing Model",
+      "default_branch": "main",
+      "pushed_at": "2026-07-20T13:41:34Z",
+      "archived": false,
+      "stargazers_count": 6650,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "7aace39ca43d5d226277a9450ae1b5d1dba0a46d",
+      "readme_snapshot": "Yuliang-Liu--MonkeyOCR/README.md",
+      "license_snapshot": "Yuliang-Liu--MonkeyOCR/LICENSE.txt"
+    },
+    {
+      "requested_repo": "datalab-to/chandra",
+      "category": "ocr_layout_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/datalab-to/chandra",
+          "queried_at_utc": "2026-10-11T04:55:55.765056+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/datalab-to/chandra",
+          "sha256": "239e112328e1995540ecd3d9ebced4621199fa4062f5ee081bbc3b0d41d1efdf",
+          "bytes": 6379,
+          "snapshot": "datalab-to--chandra/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/datalab-to/chandra/commits/master",
+          "queried_at_utc": "2026-10-11T04:55:56.357530+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/datalab-to/chandra/commits/master",
+          "sha256": "f0b242d603dba67f10c20cda77ba7175dccc154a1a5d0b0bc367718b29583ffe",
+          "bytes": 23872,
+          "snapshot": "datalab-to--chandra/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/datalab-to/chandra/d4f7467435aa4137d9539f000ddf0b7ced3eb43f/README.md",
+          "queried_at_utc": "2026-10-11T04:55:56.654196+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/datalab-to/chandra/d4f7467435aa4137d9539f000ddf0b7ced3eb43f/README.md",
+          "sha256": "edf170f70a20673559d6551e621bb5d5969a0b439d82125eca5ad6bec599b9fa",
+          "bytes": 15445,
+          "snapshot": "datalab-to--chandra/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/datalab-to/chandra/d4f7467435aa4137d9539f000ddf0b7ced3eb43f/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:56.948809+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/datalab-to/chandra/d4f7467435aa4137d9539f000ddf0b7ced3eb43f/LICENSE",
+          "sha256": "57a0d3a2d28f72ee9a09a1385ed9231e7c220bcea5d44098a3286955ceb945c5",
+          "bytes": 11347,
+          "snapshot": "datalab-to--chandra/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/datalab-to/chandra/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:57.270638+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/datalab-to/chandra/releases/latest",
+          "sha256": "0399d065c83b784e4aa954e24221f7f2ac73d5ba9f8be5954b33b77a857cb629",
+          "bytes": 4615,
+          "snapshot": "datalab-to--chandra/latest-release.json"
+        }
+      ],
+      "full_name": "datalab-to/chandra",
+      "html_url": "https://github.com/datalab-to/chandra",
+      "description": "OCR model that handles complex tables, forms, handwriting with full layout.",
+      "default_branch": "master",
+      "pushed_at": "2026-06-26T10:26:47Z",
+      "archived": false,
+      "stargazers_count": 12487,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "d4f7467435aa4137d9539f000ddf0b7ced3eb43f",
+      "readme_snapshot": "datalab-to--chandra/README.md",
+      "license_snapshot": "datalab-to--chandra/LICENSE",
+      "latest_release": {
+        "tag_name": "v0.2.0",
+        "published_at": "2026-03-18T15:16:25Z",
+        "html_url": "https://github.com/datalab-to/chandra/releases/tag/v0.2.0",
+        "target_commitish": "master",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "run-llama/liteparse",
+      "category": "ocr_cpu",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/run-llama/liteparse",
+          "queried_at_utc": "2026-10-11T04:55:55.766279+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/run-llama/liteparse",
+          "sha256": "58da46e86cf7466663443273ddf0858c644f7018cd647f947332c35ff8ff3df9",
+          "bytes": 6509,
+          "snapshot": "run-llama--liteparse/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/run-llama/liteparse/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:56.348638+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/run-llama/liteparse/commits/main",
+          "sha256": "b1b6339f9eb9b0ec29b5ed9c37cca57d8f7aae13947ab0a50c43c27b915c8a47",
+          "bytes": 9112,
+          "snapshot": "run-llama--liteparse/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/run-llama/liteparse/89dd0425ed94be18efac345628258b84119e1502/README.md",
+          "queried_at_utc": "2026-10-11T04:55:56.764419+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/run-llama/liteparse/89dd0425ed94be18efac345628258b84119e1502/README.md",
+          "sha256": "15d50a0926abad246f7383507db8c9a34a84b93e5dd24769d1564e0135e837eb",
+          "bytes": 31340,
+          "snapshot": "run-llama--liteparse/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/run-llama/liteparse/89dd0425ed94be18efac345628258b84119e1502/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:57.018632+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/run-llama/liteparse/89dd0425ed94be18efac345628258b84119e1502/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "snapshot": "run-llama--liteparse/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/run-llama/liteparse/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:57.347041+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/run-llama/liteparse/releases/latest",
+          "sha256": "48f86e7cfd703869fa7227f04fc58dc43a242a63b8ef011e80e43a5064beaea9",
+          "bytes": 8790,
+          "snapshot": "run-llama--liteparse/latest-release.json"
+        }
+      ],
+      "full_name": "run-llama/liteparse",
+      "html_url": "https://github.com/run-llama/liteparse",
+      "description": "A fast, helpful, and open-source document parser",
+      "default_branch": "main",
+      "pushed_at": "2026-10-09T22:22:35Z",
+      "archived": false,
+      "stargazers_count": 12824,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "89dd0425ed94be18efac345628258b84119e1502",
+      "readme_snapshot": "run-llama--liteparse/README.md",
+      "license_snapshot": "run-llama--liteparse/LICENSE",
+      "latest_release": {
+        "tag_name": "node-v2.15.1",
+        "published_at": "2026-10-01T17:53:36Z",
+        "html_url": "https://github.com/run-llama/liteparse/releases/tag/node-v2.15.1",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "Topdu/OpenOCR",
+      "category": "ocr_research",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/Topdu/OpenOCR",
+          "queried_at_utc": "2026-10-11T04:55:57.565011+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Topdu/OpenOCR",
+          "sha256": "65c2c9475055cfd3ec0cc6ba52aeb0b09a7dcdccb2dd0cf7d15cd252b2c88347",
+          "bytes": 5404,
+          "snapshot": "Topdu--OpenOCR/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/Topdu/OpenOCR/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:57.843073+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Topdu/OpenOCR/commits/main",
+          "sha256": "a5f99be502431a59defd8b5151a1a4d7eb88f7220f27a142453e638d5fb6d7af",
+          "bytes": 117983,
+          "snapshot": "Topdu--OpenOCR/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Topdu/OpenOCR/1ccfc6ee6161f7133b192e16af3a9265273997ba/README.md",
+          "queried_at_utc": "2026-10-11T04:55:58.176403+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Topdu/OpenOCR/1ccfc6ee6161f7133b192e16af3a9265273997ba/README.md",
+          "sha256": "0799c29d60b02c5dd30ec6bb0612b2765c88c38f894a55cbf9771a01f531cc8b",
+          "bytes": 39673,
+          "snapshot": "Topdu--OpenOCR/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Topdu/OpenOCR/1ccfc6ee6161f7133b192e16af3a9265273997ba/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:58.416090+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Topdu/OpenOCR/1ccfc6ee6161f7133b192e16af3a9265273997ba/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "snapshot": "Topdu--OpenOCR/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/Topdu/OpenOCR/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:58.656411+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Topdu/OpenOCR/releases/latest",
+          "sha256": "e00cf04c8f2370e2e2eaaec57a4ea2a2752e061ca6cf30dcac31f25fff50596e",
+          "bytes": 10694,
+          "snapshot": "Topdu--OpenOCR/latest-release.json"
+        }
+      ],
+      "full_name": "Topdu/OpenOCR",
+      "html_url": "https://github.com/Topdu/OpenOCR",
+      "description": "OpenOCR: An Open-Source Toolkit for General-OCR Research and Applications, integrates a unified training and evaluation benchmark, commercial-grade OCR and Document Parsing systems, and faithful reproductions of the core implementations from a wide range of academic papers.",
+      "default_branch": "main",
+      "pushed_at": "2026-09-21T12:09:01Z",
+      "archived": false,
+      "stargazers_count": 1467,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "1ccfc6ee6161f7133b192e16af3a9265273997ba",
+      "readme_snapshot": "Topdu--OpenOCR/README.md",
+      "license_snapshot": "Topdu--OpenOCR/LICENSE",
+      "latest_release": {
+        "tag_name": "develop0.0.1",
+        "published_at": "2024-11-23T14:07:16Z",
+        "html_url": "https://github.com/Topdu/OpenOCR/releases/tag/develop0.0.1",
+        "target_commitish": "main",
+        "prerelease": false
+      }
+    },
+    {
+      "requested_repo": "Travor278/DocFailBench",
+      "category": "failure_benchmark",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/Travor278/DocFailBench",
+          "queried_at_utc": "2026-10-11T04:55:57.844812+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Travor278/DocFailBench",
+          "sha256": "95506d0b192912a21c6d1592a2496684ae9acd0fe890689640983bb847fdeded",
+          "bytes": 5785,
+          "snapshot": "Travor278--DocFailBench/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/Travor278/DocFailBench/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:58.193252+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Travor278/DocFailBench/commits/main",
+          "sha256": "cfbf3c9cb12b47b0cd7179a6b88020382ebedad6e9a28254708c27ed79807d9a",
+          "bytes": 28515,
+          "snapshot": "Travor278--DocFailBench/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Travor278/DocFailBench/271e01c6932fcd0b5c4c894a0abb6f6fa29b6d4a/README.md",
+          "queried_at_utc": "2026-10-11T04:55:58.603306+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Travor278/DocFailBench/271e01c6932fcd0b5c4c894a0abb6f6fa29b6d4a/README.md",
+          "sha256": "3f7a14fb502bf6593fc9a0e6ce3fd315dac3318ad8d03be82b467ef8d73c7a61",
+          "bytes": 18670,
+          "snapshot": "Travor278--DocFailBench/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Travor278/DocFailBench/271e01c6932fcd0b5c4c894a0abb6f6fa29b6d4a/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:58.902789+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Travor278/DocFailBench/271e01c6932fcd0b5c4c894a0abb6f6fa29b6d4a/LICENSE",
+          "sha256": "4ca5264a099d9b90c0b2d357bdca914ee581d4a0d1bccba880ceeee7787d1ec5",
+          "bytes": 636,
+          "snapshot": "Travor278--DocFailBench/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/Travor278/DocFailBench/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:59.273755+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "Travor278/DocFailBench",
+      "html_url": "https://github.com/Travor278/DocFailBench",
+      "description": "Failure-oriented benchmark for PDF-to-Markdown, OCR, and VLM document parsers with executable assertions and public release leaderboards.",
+      "default_branch": "main",
+      "pushed_at": "2026-08-12T15:20:05Z",
+      "archived": false,
+      "stargazers_count": 4,
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "commit": "271e01c6932fcd0b5c4c894a0abb6f6fa29b6d4a",
+      "readme_snapshot": "Travor278--DocFailBench/README.md",
+      "license_snapshot": "Travor278--DocFailBench/LICENSE"
+    },
+    {
+      "requested_repo": "openbenchmarks-labs/document-processing",
+      "category": "failure_benchmark",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/openbenchmarks-labs/document-processing",
+          "queried_at_utc": "2026-10-11T04:55:57.868696+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/openbenchmarks-labs/document-processing",
+          "sha256": "8974b8102669cb097e79bdc87c06c934b99ef7847bfe0ec84b97ccad66566c2a",
+          "bytes": 7950,
+          "snapshot": "openbenchmarks-labs--document-processing/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/openbenchmarks-labs/document-processing/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:58.234234+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/openbenchmarks-labs/document-processing/commits/main",
+          "sha256": "b0b4d77dd7be630950d3ca6714b73f1672b47b62da1880d4e78f5598985879f0",
+          "bytes": 17697,
+          "snapshot": "openbenchmarks-labs--document-processing/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openbenchmarks-labs/document-processing/e68e9f853b812a10f45aa80cdbdf8ec0178ae9fa/README.md",
+          "queried_at_utc": "2026-10-11T04:55:58.657275+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/openbenchmarks-labs/document-processing/e68e9f853b812a10f45aa80cdbdf8ec0178ae9fa/README.md",
+          "sha256": "f89d1c891701bb977b53ddb05e5c949b82bd0889ee52ad05421ef5370b2ec930",
+          "bytes": 17569,
+          "snapshot": "openbenchmarks-labs--document-processing/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openbenchmarks-labs/document-processing/e68e9f853b812a10f45aa80cdbdf8ec0178ae9fa/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:58.997909+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/openbenchmarks-labs/document-processing/e68e9f853b812a10f45aa80cdbdf8ec0178ae9fa/LICENSE",
+          "sha256": "58bc3080b7ac648ebf7bb063b2cc8b8f9da76731b8862688488bb7c6d27238e6",
+          "bytes": 1071,
+          "snapshot": "openbenchmarks-labs--document-processing/LICENSE"
+        },
+        {
+          "url": "https://api.github.com/repos/openbenchmarks-labs/document-processing/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:59.276385+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "openbenchmarks-labs/document-processing",
+      "html_url": "https://github.com/openbenchmarks-labs/document-processing",
+      "description": "Open, independent benchmark on document parsing APIs and frontier VLMs for AI agents and RAG: does a struck-out clause in a redlined contract PDF survive the parse? Open source code + open data. LlamaParse, Reducto, Datalab, Extend, Pulse, Mistral OCR, GPT-6 Astra, Claude Fable 5.1.",
+      "default_branch": "main",
+      "pushed_at": "2026-09-26T16:15:29Z",
+      "archived": false,
+      "stargazers_count": 6,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "commit": "e68e9f853b812a10f45aa80cdbdf8ec0178ae9fa",
+      "readme_snapshot": "openbenchmarks-labs--document-processing/README.md",
+      "license_snapshot": "openbenchmarks-labs--document-processing/LICENSE"
+    },
+    {
+      "requested_repo": "Hegghammer/noisy-ocr-benchmark",
+      "category": "degradation_benchmark",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/Hegghammer/noisy-ocr-benchmark",
+          "queried_at_utc": "2026-10-11T04:55:57.872919+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Hegghammer/noisy-ocr-benchmark",
+          "sha256": "c2ebc7c45ced0ed6d5a8c1ada1f572d7b4614f1df184e492bf21213bd5ffde3e",
+          "bytes": 5774,
+          "snapshot": "Hegghammer--noisy-ocr-benchmark/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/Hegghammer/noisy-ocr-benchmark/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:58.181956+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/Hegghammer/noisy-ocr-benchmark/commits/main",
+          "sha256": "38aedfd633873ccc44551080c10eb4f23e537ea0bcc248a2fe8cefe26338c67d",
+          "bytes": 35015,
+          "snapshot": "Hegghammer--noisy-ocr-benchmark/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Hegghammer/noisy-ocr-benchmark/f06ffca5bd678bcc594b6d7e809c4de498e6260e/README.md",
+          "queried_at_utc": "2026-10-11T04:55:58.546319+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/Hegghammer/noisy-ocr-benchmark/f06ffca5bd678bcc594b6d7e809c4de498e6260e/README.md",
+          "sha256": "49a444de23b3ad608811f5fcf337f6d14540cd5d2ca98f4cefff2f8fa27cd1ff",
+          "bytes": 1791,
+          "snapshot": "Hegghammer--noisy-ocr-benchmark/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Hegghammer/noisy-ocr-benchmark/f06ffca5bd678bcc594b6d7e809c4de498e6260e/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:58.815001+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Hegghammer/noisy-ocr-benchmark/f06ffca5bd678bcc594b6d7e809c4de498e6260e/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:55:59.119656+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Hegghammer/noisy-ocr-benchmark/f06ffca5bd678bcc594b6d7e809c4de498e6260e/LICENSE.txt",
+          "queried_at_utc": "2026-10-11T04:55:59.395967+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Hegghammer/noisy-ocr-benchmark/f06ffca5bd678bcc594b6d7e809c4de498e6260e/COPYING",
+          "queried_at_utc": "2026-10-11T04:55:59.644379+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://api.github.com/repos/Hegghammer/noisy-ocr-benchmark/releases/latest",
+          "queried_at_utc": "2026-10-11T04:55:59.867390+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "Hegghammer/noisy-ocr-benchmark",
+      "html_url": "https://github.com/Hegghammer/noisy-ocr-benchmark",
+      "description": "Replication materials for the article \"OCR with Tesseract, Amazon Textract, and Google Document AI: A Benchmarking Experiment\"",
+      "default_branch": "main",
+      "pushed_at": "2021-09-15T08:23:44Z",
+      "archived": false,
+      "stargazers_count": 9,
+      "license": null,
+      "commit": "f06ffca5bd678bcc594b6d7e809c4de498e6260e",
+      "readme_snapshot": "Hegghammer--noisy-ocr-benchmark/README.md"
+    },
+    {
+      "requested_repo": "deepseek-ai/DeepSeek-OCR-2",
+      "category": "ocr_vlm",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR-2",
+          "queried_at_utc": "2026-10-11T04:55:58.637099+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR-2",
+          "sha256": "eee2d099a4d26486d2fa2d03de3fb10aa56de58f741aeeb76a82a5cc782795b5",
+          "bytes": 6657,
+          "snapshot": "deepseek-ai--DeepSeek-OCR-2/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR-2/commits/main",
+          "queried_at_utc": "2026-10-11T04:55:58.953215+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR-2/commits/main",
+          "sha256": "4563c13417fcb02ff552d1e7fe38f7e7cc3568be635c58a5149458dbd2b579bb",
+          "bytes": 5496,
+          "snapshot": "deepseek-ai--DeepSeek-OCR-2/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR-2/2f3699ebbb96fa8af32212e8c170f2cc28730fad/README.md",
+          "queried_at_utc": "2026-10-11T04:55:59.260011+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR-2/2f3699ebbb96fa8af32212e8c170f2cc28730fad/README.md",
+          "sha256": "c0e403d60bca1384851bf1c0dacf2c5992c2589eac7c04108442558d995b8ab9",
+          "bytes": 5060,
+          "snapshot": "deepseek-ai--DeepSeek-OCR-2/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR-2/2f3699ebbb96fa8af32212e8c170f2cc28730fad/LICENSE",
+          "queried_at_utc": "2026-10-11T04:55:59.532624+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR-2/2f3699ebbb96fa8af32212e8c170f2cc28730fad/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:55:59.773862+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR-2/2f3699ebbb96fa8af32212e8c170f2cc28730fad/LICENSE.txt",
+          "queried_at_utc": "2026-10-11T04:56:00.002444+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR-2/2f3699ebbb96fa8af32212e8c170f2cc28730fad/LICENSE.txt",
+          "sha256": "9debfe045c2a2755a52d0ae1087605d15770fe6636798c09efd93c1dc732ef28",
+          "bytes": 11342,
+          "snapshot": "deepseek-ai--DeepSeek-OCR-2/LICENSE.txt"
+        },
+        {
+          "url": "https://api.github.com/repos/deepseek-ai/DeepSeek-OCR-2/releases/latest",
+          "queried_at_utc": "2026-10-11T04:56:00.279383+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "deepseek-ai/DeepSeek-OCR-2",
+      "html_url": "https://github.com/deepseek-ai/DeepSeek-OCR-2",
+      "description": "Visual Causal Flow",
+      "default_branch": "main",
+      "pushed_at": "2026-02-03T00:34:18Z",
+      "archived": false,
+      "stargazers_count": 3461,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "commit": "2f3699ebbb96fa8af32212e8c170f2cc28730fad",
+      "readme_snapshot": "deepseek-ai--DeepSeek-OCR-2/README.md",
+      "license_snapshot": "deepseek-ai--DeepSeek-OCR-2/LICENSE.txt"
+    },
+    {
+      "requested_repo": "caipeng328/NaviDC-OCR",
+      "category": "latest_leaderboard_ocr",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/caipeng328/NaviDC-OCR",
+          "queried_at_utc": "2026-10-11T04:59:20.105084+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repositories/1332869703",
+          "sha256": "45f5eeb0b1c9e07ae1a36c1b59cb31c514c8cb29dfed054da66b7e3330243a8c",
+          "bytes": 5106,
+          "snapshot": "caipeng328--NaviDC-OCR/metadata.json"
+        },
+        {
+          "url": "https://api.github.com/repos/caipeng328/TeleOCR/commits/main",
+          "queried_at_utc": "2026-10-11T04:59:20.962484+00:00",
+          "status": 200,
+          "final_url": "https://api.github.com/repos/caipeng328/TeleOCR/commits/main",
+          "sha256": "9926bc8e5948d8449d018f8aaf20f8329d9eae7dc27dc1360c513bf60ad8d202",
+          "bytes": 6495,
+          "snapshot": "caipeng328--NaviDC-OCR/commit.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/caipeng328/TeleOCR/1e71f4fe792d12bbb86d2671c5ed6f3a1499b27d/README.md",
+          "queried_at_utc": "2026-10-11T04:59:21.234345+00:00",
+          "status": 200,
+          "final_url": "https://raw.githubusercontent.com/caipeng328/TeleOCR/1e71f4fe792d12bbb86d2671c5ed6f3a1499b27d/README.md",
+          "sha256": "4549c48d5763c32653f3a4394779b37a5c621e912d99e01352620c84457515f2",
+          "bytes": 23510,
+          "snapshot": "caipeng328--NaviDC-OCR/README.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/caipeng328/TeleOCR/1e71f4fe792d12bbb86d2671c5ed6f3a1499b27d/LICENSE",
+          "queried_at_utc": "2026-10-11T04:59:21.621051+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/caipeng328/TeleOCR/1e71f4fe792d12bbb86d2671c5ed6f3a1499b27d/LICENSE.md",
+          "queried_at_utc": "2026-10-11T04:59:21.934556+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/caipeng328/TeleOCR/1e71f4fe792d12bbb86d2671c5ed6f3a1499b27d/LICENSE.txt",
+          "queried_at_utc": "2026-10-11T04:59:22.279862+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/caipeng328/TeleOCR/1e71f4fe792d12bbb86d2671c5ed6f3a1499b27d/COPYING",
+          "queried_at_utc": "2026-10-11T04:59:22.583206+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://api.github.com/repos/caipeng328/TeleOCR/releases/latest",
+          "queried_at_utc": "2026-10-11T04:59:22.909691+00:00",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "full_name": "caipeng328/TeleOCR",
+      "html_url": "https://github.com/caipeng328/TeleOCR",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-09-28T00:32:39Z",
+      "archived": false,
+      "stargazers_count": 335,
+      "license": null,
+      "commit": "1e71f4fe792d12bbb86d2671c5ed6f3a1499b27d",
+      "readme_snapshot": "caipeng328--NaviDC-OCR/README.md"
+    }
+  ],
+  "supplementary_sources": [
+    {
+      "url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/olmocr/bench/README.md",
+      "queried_at_utc": "2026-10-11T04:58:55.019752+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/olmocr/bench/README.md",
+      "sha256": "4d723db5c1e630ba773bc57d2e63bcb6943b5068a1914c8dc0ef857a357a20bf",
+      "bytes": 16041,
+      "snapshot": "allenai--olmocr/olmocr__bench__README.md"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/olmocr/bench/tests.py",
+      "queried_at_utc": "2026-10-11T04:58:55.020698+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/olmocr/bench/tests.py",
+      "sha256": "ff36b3cdf81c4a94f3e43cb78de8a31607eb6a0d140d0bfbfb2fe44122b55727",
+      "bytes": 36066,
+      "snapshot": "allenai--olmocr/olmocr__bench__tests.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/LICENSE.models.md",
+      "queried_at_utc": "2026-10-11T04:58:55.021300+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/LICENSE.models.md",
+      "sha256": "79e5fd1db7ae22952aad39873ae037f050527ace18107e7d082bcda6ab487ec5",
+      "bytes": 2466,
+      "snapshot": "Unbabel--COMET/LICENSE.models.md"
+    },
+    {
+      "kind": "datasets",
+      "id": "opendatalab/OmniDocBench",
+      "metadata": {
+        "url": "https://huggingface.co/api/datasets/opendatalab/OmniDocBench",
+        "queried_at_utc": "2026-10-11T04:58:55.021799+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/api/datasets/opendatalab/OmniDocBench",
+        "sha256": "3b64206f36699a8f61ab5f3c4eec0913bd343d98cc7f597b1f4da5368ca0d2f0",
+        "bytes": 131777,
+        "snapshot": "hf/opendatalab--OmniDocBench.json"
+      },
+      "revision": "aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec",
+      "card_license": null,
+      "readme": {
+        "url": "https://huggingface.co/datasets/opendatalab/OmniDocBench/raw/aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec/README.md",
+        "queried_at_utc": "2026-10-11T04:58:55.538299+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/datasets/opendatalab/OmniDocBench/raw/aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec/README.md",
+        "sha256": "9ac999a6615ae74009c997c4ddc8a72c52423c2b0384235b4126bdc213576e81",
+        "bytes": 13441,
+        "snapshot": "hf/opendatalab--OmniDocBench-README.md"
+      }
+    },
+    {
+      "kind": "models",
+      "id": "zai-org/GLM-OCR",
+      "metadata": {
+        "url": "https://huggingface.co/api/models/zai-org/GLM-OCR",
+        "queried_at_utc": "2026-10-11T04:58:55.022476+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/api/models/zai-org/GLM-OCR",
+        "sha256": "120d492dae2eefe8713628449170668f16dc3dc074fa8dedbb41536ca491e1e4",
+        "bytes": 9075,
+        "snapshot": "hf/zai-org--GLM-OCR.json"
+      },
+      "revision": "2e85a62840ccac27daa451df36c736c4636b8628",
+      "card_license": "mit",
+      "readme": {
+        "url": "https://huggingface.co/zai-org/GLM-OCR/raw/2e85a62840ccac27daa451df36c736c4636b8628/README.md",
+        "queried_at_utc": "2026-10-11T04:58:55.512388+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/zai-org/GLM-OCR/raw/2e85a62840ccac27daa451df36c736c4636b8628/README.md",
+        "sha256": "172334449c3df98650bc9a42781c254c64c9d466b440e2ca8ce31f99829212b2",
+        "bytes": 6795,
+        "snapshot": "hf/zai-org--GLM-OCR-README.md"
+      }
+    },
+    {
+      "kind": "models",
+      "id": "PaddlePaddle/PaddleOCR-VL-1.6",
+      "metadata": {
+        "url": "https://huggingface.co/api/models/PaddlePaddle/PaddleOCR-VL-1.6",
+        "queried_at_utc": "2026-10-11T04:58:55.023313+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/api/models/PaddlePaddle/PaddleOCR-VL-1.6",
+        "sha256": "5d717e4c28a917b96aa234e8822b8e823e0a9e726d27b6f1fd3b6b9486c2ab86",
+        "bytes": 4869,
+        "snapshot": "hf/PaddlePaddle--PaddleOCR-VL-1.6.json"
+      },
+      "revision": "c5630abae1d940eafe0697512a0325494b02ab42",
+      "card_license": "apache-2.0",
+      "readme": {
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/raw/c5630abae1d940eafe0697512a0325494b02ab42/README.md",
+        "queried_at_utc": "2026-10-11T04:58:55.527773+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/raw/c5630abae1d940eafe0697512a0325494b02ab42/README.md",
+        "sha256": "d6c5b77a660577f6e18021defccd835bdc93a8c6538f5a479d597f3e94288abf",
+        "bytes": 21424,
+        "snapshot": "hf/PaddlePaddle--PaddleOCR-VL-1.6-README.md"
+      }
+    },
+    {
+      "kind": "models",
+      "id": "ATH-MaaS/OvisOCR2",
+      "metadata": {
+        "url": "https://huggingface.co/api/models/ATH-MaaS/OvisOCR2",
+        "queried_at_utc": "2026-10-11T04:59:23.312488+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/api/models/ATH-MaaS/OvisOCR2",
+        "sha256": "e0b1d3026a70cbfea53ba95a1ebf3939c8586ee59a20609d9c1faca9962f9f6a",
+        "bytes": 18639,
+        "snapshot": "hf/ATH-MaaS--OvisOCR2.json"
+      },
+      "revision": "1fc9221b7823a371d6e97f92d527cc847e24e107",
+      "card_license": "apache-2.0",
+      "readme": {
+        "url": "https://huggingface.co/ATH-MaaS/OvisOCR2/raw/1fc9221b7823a371d6e97f92d527cc847e24e107/README.md",
+        "queried_at_utc": "2026-10-11T04:59:23.643247+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/ATH-MaaS/OvisOCR2/raw/1fc9221b7823a371d6e97f92d527cc847e24e107/README.md",
+        "sha256": "03c876522bb7be5e8410eed758854dbb933204935afa898758d929c10725945d",
+        "bytes": 7915,
+        "snapshot": "hf/ATH-MaaS--OvisOCR2-README.md"
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/LICENSE.GPL",
+      "queried_at_utc": "2026-10-11T05:02:15.790842+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/LICENSE.GPL",
+      "sha256": "d62f065830aa3739cc031156b9690805c7b2e811b4a178c8b4acd8725d561c94",
+      "bytes": 35142,
+      "snapshot": "veraPDF--veraPDF-library/LICENSE.GPL"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/LICENSE.MPL",
+      "queried_at_utc": "2026-10-11T05:02:16.141655+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/veraPDF/veraPDF-library/f6a72e9881ca7dbf25a3434e87ed4f4f4dd7e470/LICENSE.MPL",
+      "sha256": "af175b9d96ee93c21a036152e1b905b0b95304d4ae8c2c921c7609100ba8df7e",
+      "bytes": 15921,
+      "snapshot": "veraPDF--veraPDF-library/LICENSE.MPL"
+    }
+  ],
+  "snapshot_root": "rag/traducao/work/research-repositories-20261011",
+  "validation": {
+    "snapshots_with_verified_sha256": 196,
+    "mismatches": 0,
+    "repositories_attempted": 41,
+    "repositories_commit_resolved": 40
+  },
+  "public_repository_benchmarks_executed_locally": false,
+  "local_synthetic_smoke": "docs/BENCHMARK-OCR-SMOKE-2026-10-11.json"
+}

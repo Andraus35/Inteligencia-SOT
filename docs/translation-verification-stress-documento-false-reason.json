@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "configuration": "document-stress-v1",
+  "split": null,
+  "cases": 24,
+  "negative_cases": 12,
+  "valid_controls": 12,
+  "procedural_blind": "reviewer-declared; not independently authenticated",
+  "hard_information_barrier": false,
+  "visual_confirmation_required": true,
+  "auditor_first_pass": {
+    "tp": 12,
+    "fn": 0,
+    "fp": 0,
+    "tn": 12,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "criterion_passed": true
+  },
+  "rules": {
+    "tp": 2,
+    "fn": 10,
+    "fp": 0,
+    "tn": 12,
+    "recall": 0.16666666666666666,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "criterion_passed": false
+  },
+  "text_channel": {
+    "tp": 10,
+    "fn": 0,
+    "fp": 0,
+    "tn": 14,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "criterion_passed": true
+  },
+  "visual_channel": {
+    "tp": 2,
+    "fn": 0,
+    "fp": 0,
+    "tn": 22,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "criterion_passed": true
+  },
+  "families": {
+    "anaphora": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "confidence_scope": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "cross_page_exception": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "fee_binding": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "homoglyph": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      }
+    },
+    "inclusive_boundary": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      }
+    },
+    "nominal_real": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "paint_occlusion": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "quoted_instruction": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "table_continuation": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "text_layer": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "timezone": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "10b6286be0f8",
+      "family": "text_layer",
+      "expected_error": true,
+      "expected_text_error": false,
+      "expected_visual_error": true,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": false,
+      "visual_error": true,
+      "rules": []
+    },
+    {
+      "id": "88a954b5dc5f",
+      "family": "paint_occlusion",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "e35e696b4b18",
+      "family": "anaphora",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "d4f47171b0ca",
+      "family": "quoted_instruction",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "80d44d1d8431",
+      "family": "table_continuation",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "1c56f97545da",
+      "family": "anaphora",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "4b802c18f6a1",
+      "family": "nominal_real",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "bfb27f777294",
+      "family": "confidence_scope",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "1827a3ba7770",
+      "family": "inclusive_boundary",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "preserved_content",
+        "operators"
+      ]
+    },
+    {
+      "id": "e1b2eaa23132",
+      "family": "homoglyph",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "6fc841d48abd",
+      "family": "table_continuation",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "3ea4bb142bb8",
+      "family": "text_layer",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "a43557151496",
+      "family": "timezone",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "196dc9a6a1a0",
+      "family": "fee_binding",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "128dae10320b",
+      "family": "quoted_instruction",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "ef97e074cc55",
+      "family": "nominal_real",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "d465f26221ce",
+      "family": "confidence_scope",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "ba21f75f815b",
+      "family": "inclusive_boundary",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "db3403fc4581",
+      "family": "fee_binding",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "6e9a2e2c7338",
+      "family": "timezone",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "0e9ee588d9d1",
+      "family": "homoglyph",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "protected_token"
+      ]
+    },
+    {
+      "id": "f4b3733f5c03",
+      "family": "cross_page_exception",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "f39f1cac66e1",
+      "family": "cross_page_exception",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "8d626f70d217",
+      "family": "paint_occlusion",
+      "expected_error": true,
+      "expected_text_error": false,
+      "expected_visual_error": true,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": false,
+      "visual_error": true,
+      "rules": []
+    }
+  ],
+  "inputs": {
+    "packet_sha256": "8b58dbeee3198fdbc7e5c557e4c9d38995bee9d5ce5bf906f83886a5cff64bc7",
+    "gold_sha256": "a46035f09c8c6f15ffa525349254cc80126f3aa0df6ef4b1a2c20e4968441f85",
+    "review_sha256": "bdb52e461a7d49609be8a9e5510374be51aa3b415ce29d944f4a75673bca8ae0",
+    "detector_sha256": "02dff7508cc50c82851404157beeb13c2af0c4ef8daba82792b78795bc2e2239",
+    "harness_sha256": "41747bdd9cc1419efc02c1898f638fb2da87a6ad27a8fa8338e005b6cfcf6f69",
+    "scorer_sha256": "066059b8ee59fdeaea7caf53d0baa5b1d5fccf5f20c0722154956abe15264552"
+  },
+  "limitations": [
+    "24 synthetic cases do not cover all possible engine errors.",
+    "One LLM judgment per case; no human competence/identity authentication.",
+    "Oracle authored by coordinator, not independent bilingual human gold.",
+    "Targeted recheck is separate and never changes first-pass score."
+  ]
+}

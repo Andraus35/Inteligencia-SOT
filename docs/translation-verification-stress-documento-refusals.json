@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "review_sha256": "8a4feb825ef9cb7a903da7266a5d8e95df8a546746a431a793df89b9f98587a7",
+  "scorer_sha256": "066059b8ee59fdeaea7caf53d0baa5b1d5fccf5f20c0722154956abe15264552",
+  "injector_sha256": "6c6e1f5179cea28301aa428a52dbb731f8e5fba7d9895fc947e34c9a18778aec",
+  "tests": [
+    {
+      "mutation": "stale_packet",
+      "expected_refusal": "Packet changed or review stale",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "stale_pdf",
+      "expected_refusal": "PDF changed or review stale",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "missing_visual_page",
+      "expected_refusal": "Incomplete visual coverage",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "empty_visual_region",
+      "expected_refusal": "Reinspection requires normalized nonempty image region",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "forged_quote",
+      "expected_refusal": "Missing or forged literal evidence",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "duplicate_case",
+      "expected_refusal": "Case coverage/duplicates invalid",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "wrong_block_page",
+      "expected_refusal": "Finding page differs from packet layout",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "duplicate_visual_page",
+      "expected_refusal": "Duplicate or unexpected visual coverage page",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "missing_repeat_observation",
+      "expected_refusal": "Both source/target inspections require observations",
+      "returncode": 1,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "limitations": [
+    "Integrity refusal does not prove semantic or visual correctness."
+  ]
+}

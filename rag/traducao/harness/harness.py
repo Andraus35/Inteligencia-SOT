@@ -19,6 +19,7 @@ import signal
 import subprocess
 import sys
 import tempfile
+from types import ModuleType
 
 STAGE = Path(__file__).resolve().parent.parent
 ID = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}\Z")
@@ -43,6 +44,13 @@ PROJECT_DOCUMENTS = (
 )
 PROJECT_CONTEXT_DOCUMENTS = tuple(
     name for name in PROJECT_DOCUMENTS if name != "docs/governanca/CONTRATOS.md"
+)
+ARTIFACT_ENGINE_FILES = (
+    "rag/traducao/harness/harness.py",
+    "scripts/translation_artifact_gate.py",
+    "scripts/translation_production_gate.py",
+    "scripts/translation_ocr_source.py",
+    "scripts/translation_hybrid_review.py",
 )
 
 
@@ -204,12 +212,14 @@ def agent_contracts():
     """Read role procedures as data; their hashes bind a run, not human approval."""
     contracts = {}
     for role in ROLES:
-        names = (
+        names: tuple[str, ...] = (
             "specs/COMUM.md",
             f"specs/{ROLE_SPECS[role]}",
             ".agents/skills/translation-quality/SKILL.md",
             f".agents/skills/{ROLE_SKILLS[role]}/SKILL.md",
         )
+        if role == "auditor":
+            names += ("specs/HYBRID-REVIEW.spec.md",)
         documents = {}
         hashes = {}
         for name in names:
@@ -275,6 +285,333 @@ def save_run(root, value, action):
     write_json(root / "control/manifest.json", value)
 
 
+def artifact_engine_hashes():
+    project = STAGE.parent.parent
+    return {
+        name: hashlib.sha256(inside(name, project).read_bytes()).hexdigest()
+        for name in ARTIFACT_ENGINE_FILES
+    }
+
+
+def artifact_engine(manifest):
+    require(
+        manifest.get("artifact_engine_sha256") == artifact_engine_hashes(),
+        "Gate de artefato ausente/alterado; execução legada requer nova execução, sem migração",
+    )
+    path = inside("scripts/translation_production_gate.py", STAGE.parent.parent)
+    module = ModuleType("translation_production_gate")
+    module.__file__ = str(path)
+    exec(compile(path.read_bytes(), str(path), "exec"), module.__dict__)
+    return module
+
+
+def publish_control(path, value):
+    """Control evidence is additive and never replaces an older proof."""
+    raw = (json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode()
+    publish_control_bytes(path, raw)
+
+
+def hybrid_engine():
+    path = inside("scripts/translation_hybrid_review.py", STAGE.parent.parent)
+    module = ModuleType("translation_hybrid_review")
+    module.__file__ = str(path)
+    exec(compile(path.read_bytes(), str(path), "exec"), module.__dict__)
+    return module
+
+
+def publish_control_bytes(path, raw):
+    """Preserve approved source bytes, including whitespace and Unicode encoding."""
+    require(not path.exists(), "Evidência congelada já existe; não sobrescrever")
+    path = inside(path.relative_to(STAGE))
+    descriptor, temporary = tempfile.mkstemp(prefix=".proof-", dir=path.parent)
+    try:
+        with os.fdopen(descriptor, "wb") as stream:
+            stream.write(raw)
+            stream.flush()
+            os.fsync(stream.fileno())
+        os.link(temporary, path)
+    finally:
+        Path(temporary).unlink(missing_ok=True)
+
+
+def artifact_inputs(root, manifest, batch):
+    engine = artifact_engine(manifest)
+    gate = engine.checker()
+    path = root / "control" / f"artifact-contract-{batch}.json"
+    binding = manifest.get("artifact_contracts", {}).get(batch)
+    require(isinstance(binding, dict), "Contrato de referência independente não congelado")
+    raw = gate.bounded_read(inside(path.relative_to(STAGE)), engine.MAX_BYTES)
+    require(hashlib.sha256(raw).hexdigest() == binding["sha256"], "Contrato congelado mudou")
+    return engine, raw, binding["sha256"]
+
+
+def source_ocr_inputs(root, manifest):
+    binding = manifest.get("source_ocr")
+    if binding is None:
+        return None
+    require(isinstance(binding, dict), "Vínculo OCR congelado inválido")
+    engine = artifact_engine(manifest)
+    gate = engine.checker()
+    ocr = engine.ocr_checker()
+    paths = {
+        "contract": (root / "control/source-ocr.json", ocr.MAX_BYTES, "sha256"),
+        "observation": (
+            root / "control/source-ocr-observation.json",
+            ocr.MAX_OBSERVATION_BYTES,
+            "observation_sha256",
+        ),
+    }
+    result = {"sha256": binding.get("sha256")}
+    for name, (path, budget, key) in paths.items():
+        result[name] = gate.bounded_read(inside(path.relative_to(STAGE)), budget)
+        require(gate.digest(result[name]) == binding.get(key), "Evidência OCR congelada mudou")
+    return result
+
+
+@controlled
+def freeze_source_ocr(run_id, contract_relative, observation_relative, trusted_sha256):
+    root, manifest = load_run(run_id)
+    engine = artifact_engine(manifest)
+    gate = engine.checker()
+    ocr = engine.ocr_checker()
+    plan = frozen_plan(root, manifest)
+    require(manifest["state"] == "PLANNED", "OCR deve preceder os candidatos")
+    require(
+        "source_ocr" not in manifest and not manifest.get("artifact_contracts"),
+        "OCR/referência já congelados",
+    )
+    require(
+        all(not translation_path(root, batch).parent.exists() for batch in ("pilot", "full")),
+        "Candidato já existe; OCR deve precedê-lo",
+    )
+    contract_path = inside(contract_relative)
+    observation_path = inside(observation_relative)
+    require(
+        contract_path.is_relative_to(root / "coordenador")
+        and observation_path.is_relative_to(root / "coordenador"),
+        "OCR deve vir do coordenador",
+    )
+    raw = gate.bounded_read(contract_path, ocr.MAX_BYTES)
+    observation = gate.bounded_read(observation_path, ocr.MAX_OBSERVATION_BYTES)
+    source = gate.bounded_read(inside(manifest["source_path"]), gate.MAX_BYTES)
+    ocr.validate(raw, trusted_sha256, manifest, plan, source, observation)
+    artifact_engine(manifest)
+    load_run(run_id)
+    frozen_plan(root, manifest)
+    require(
+        gate.bounded_read(contract_path, ocr.MAX_BYTES) == raw
+        and gate.bounded_read(observation_path, ocr.MAX_OBSERVATION_BYTES) == observation,
+        "OCR mudou durante congelamento",
+    )
+    require(
+        all(not translation_path(root, batch).parent.exists() for batch in ("pilot", "full")),
+        "Candidato surgiu durante congelamento",
+    )
+    path = root / "control/source-ocr.json"
+    observation_frozen = root / "control/source-ocr-observation.json"
+    # Incomplete publication remains an orphan blocking retries; never overwrite it.
+    publish_control_bytes(path, raw)
+    publish_control_bytes(observation_frozen, observation)
+    manifest["source_ocr"] = {
+        "sha256": digest(path),
+        "observation_sha256": digest(observation_frozen),
+        "trusted_input_sha256": trusted_sha256,
+    }
+    save_run(root, manifest, "freeze-source-ocr")
+    return manifest
+
+
+@controlled
+def verify_source_ocr(run_id):
+    """Read-only verification before any target candidate exists."""
+    try:
+        root, manifest = load_run(run_id)
+        engine = artifact_engine(manifest)
+        gate = engine.checker()
+        inputs = source_ocr_inputs(root, manifest)
+        require(inputs is not None, "Fonte OCR revisada não congelada")
+        result = engine.ocr_checker().validate(
+            inputs["contract"],
+            inputs["sha256"],
+            manifest,
+            frozen_plan(root, manifest),
+            gate.bounded_read(inside(manifest["source_path"]), gate.MAX_BYTES),
+            inputs["observation"],
+        )
+        artifact_engine(manifest)
+        load_run(run_id)
+        frozen_plan(root, manifest)
+        source_ocr_inputs(root, manifest)
+        return {
+            "run_id": run_id,
+            "passed": True,
+            "state_changed": False,
+            "contract_sha256": result["contract_sha256"],
+            "source_sha256": result["source_sha256"],
+            "pages": len(result["pages"]),
+            "blocks": len(result["regions"]),
+            "transcription_accuracy_proven": False,
+            "reviewer_authenticated": False,
+            "ocr_execution_authenticated": False,
+            "limits": result["limits"],
+        }
+    except (
+        ValueError,
+        OSError,
+        KeyError,
+        TypeError,
+        RecursionError,
+        subprocess.SubprocessError,
+    ) as error:
+        return {"run_id": run_id, "passed": False, "state_changed": False, "errors": [str(error)]}
+
+
+def compute_artifact_gate(root, manifest, batch):
+    engine, raw, trusted = artifact_inputs(root, manifest, batch)
+    gate = engine.checker()
+    source_ocr = source_ocr_inputs(root, manifest)
+    result = engine.evaluate(
+        raw,
+        trusted,
+        manifest,
+        frozen_plan(root, manifest),
+        batch,
+        gate.bounded_read(inside(manifest["source_path"]), gate.MAX_BYTES),
+        gate.bounded_read(translation_path(root, batch).parent / "translated.pdf", gate.MAX_BYTES),
+        read_json(translation_path(root, batch)),
+        source_ocr,
+    )
+    artifact_engine(manifest)
+    load_run(manifest["run_id"])
+    frozen_plan(root, manifest)
+    artifact_inputs(root, manifest, batch)
+    source_ocr_inputs(root, manifest)
+    return result
+
+
+def accepted_artifact_gate(root, manifest, batch):
+    require(
+        manifest.get("accepted", {}).get(batch) == bundle(root, manifest, batch),
+        f"Tradução {batch} mudou após aprovação",
+    )
+    review_path = root / "auditor" / batch / "review.json"
+    require(
+        manifest.get("accepted_reviews", {}).get(batch) == digest(review_path),
+        f"Revisão {batch} mudou após aprovação",
+    )
+    proof = manifest.get("accepted_artifact_gates", {}).get(batch)
+    require(isinstance(proof, dict), "Aceite antigo sem prova de artefato atual")
+    path = inside(proof["path"])
+    require(path.parent == root / "control", "Prova fora do controle da execução")
+    require(digest(path) == proof["sha256"], "Relatório de artefato mudou")
+    result = compute_artifact_gate(root, manifest, batch)
+    require(
+        manifest["accepted"][batch] == bundle(root, manifest, batch),
+        "Artefatos mudaram durante revalidação",
+    )
+    require(
+        manifest["accepted_reviews"][batch] == digest(review_path),
+        "Auditoria mudou durante revalidação",
+    )
+    require(digest(path) == proof["sha256"], "Prova mudou durante revalidação")
+    require(
+        object_hash(read_json(path)) == object_hash(result),
+        "Relatório não corresponde à prova recalculada",
+    )
+    require(result["passed"] is True, "Exigências atuais do artefato não atendidas")
+    source_ocr_inputs(root, manifest)
+    return result
+
+
+@controlled
+def freeze_artifact_contract(run_id, batch, contract_relative, trusted_sha256, references):
+    root, manifest = load_run(run_id)
+    engine = artifact_engine(manifest)
+    plan = frozen_plan(root, manifest)
+    require(
+        manifest["state"] == ("PLANNED" if batch == "pilot" else "PILOT_ACCEPTED"),
+        "Referência deve preceder o candidato",
+    )
+    require(
+        batch not in manifest.get("artifact_contracts", {}),
+        "Contrato já congelado; correção não troca referência",
+    )
+    require(
+        not translation_path(root, batch).parent.exists(),
+        "Candidato já existe; referência independente deve precedê-lo",
+    )
+    if batch == "full":
+        accepted_artifact_gate(root, manifest, "pilot")
+    gate = engine.checker()
+    contract_path = inside(contract_relative)
+    require(contract_path.is_relative_to(root / "coordenador"), "Contrato deve vir do coordenador")
+    raw = gate.bounded_read(contract_path, engine.MAX_BYTES)
+    require(
+        gate.sha_value(trusted_sha256) and gate.digest(raw) == trusted_sha256,
+        "Digest confiável externo diverge",
+    )
+    reference_bytes = {}
+    for profile, name in references.items():
+        path = inside(name)
+        require(path.is_relative_to(root / "coordenador"), "Referência fora do coordenador")
+        reference_bytes[profile] = gate.bounded_read(path, gate.MAX_BYTES)
+    source = gate.bounded_read(inside(manifest["source_path"]), gate.MAX_BYTES)
+    engine.verify_references(
+        raw, manifest, plan, batch, source, reference_bytes, source_ocr_inputs(root, manifest)
+    )
+    contract = engine.validate(raw, manifest, plan, batch)
+    for blocks in contract["translations"].values():
+        validate_blocks(blocks)
+    artifact_engine(manifest)
+    load_run(run_id)
+    frozen_plan(root, manifest)
+    source_ocr_inputs(root, manifest)
+    require(
+        not translation_path(root, batch).parent.exists(), "Candidato surgiu durante congelamento"
+    )
+    path = root / "control" / f"artifact-contract-{batch}.json"
+    publish_control(path, contract)
+    manifest.setdefault("artifact_contracts", {})[batch] = {
+        "sha256": digest(path),
+        "trusted_input_sha256": trusted_sha256,
+    }
+    save_run(root, manifest, f"freeze-artifact-contract:{batch}")
+    return manifest
+
+
+@controlled
+def verify_artifacts(run_id, batch):
+    """Read-only applicability check, including historical runs; no state migration."""
+    try:
+        root, manifest = load_run(run_id)
+        if batch in manifest.get("accepted", {}):
+            result = accepted_artifact_gate(root, manifest, batch)
+        else:
+            result = compute_artifact_gate(root, manifest, batch)
+        return {
+            "run_id": run_id,
+            "batch": batch,
+            "passed": result["passed"],
+            "artifact_gate": result,
+            "state_changed": False,
+        }
+    except (
+        ValueError,
+        OSError,
+        KeyError,
+        TypeError,
+        RecursionError,
+        subprocess.SubprocessError,
+    ) as error:
+        return {
+            "run_id": run_id,
+            "batch": batch,
+            "passed": False,
+            "error": str(error),
+            "state_changed": False,
+        }
+
+
 @controlled
 def init_run(run_id, source_relative, source_language, target_language):
     cfg = policy()
@@ -308,6 +645,7 @@ def init_run(run_id, source_relative, source_language, target_language):
         "agent_contracts_sha256": object_hash(contracts),
         "corrections": {"pilot": 0, "full": 0},
         "accepted": {},
+        "artifact_engine_sha256": artifact_engine_hashes(),
         "events": [],
     }
     save_run(root, value, "init")
@@ -363,6 +701,7 @@ def validate_blocks(blocks):
 @controlled
 def freeze_plan(run_id, plan_relative):
     root, manifest = load_run(run_id)
+    artifact_engine(manifest)
     require(manifest["state"] == "CREATED", "Plano só pode ser congelado em CREATED")
     plan = read_json(inside(plan_relative))
     require(plan.get("schema_version") == 1, "Versão de plano inválida")
@@ -464,6 +803,7 @@ def bundle(root, manifest, batch):
 @controlled
 def mark_translated(run_id, batch):
     root, manifest = load_run(run_id)
+    artifact_inputs(root, manifest, batch)
     frozen_plan(root, manifest)
     expected = "PLANNED" if batch == "pilot" else "PILOT_ACCEPTED"
     correcting = "PILOT_CORRECTING" if batch == "pilot" else "FULL_CORRECTING"
@@ -471,12 +811,10 @@ def mark_translated(run_id, batch):
         manifest["state"] in (expected, correcting), f"Estado esperado: {expected} ou {correcting}"
     )
     if batch == "full":
-        require(
-            manifest["accepted"]["pilot"] == bundle(root, manifest, "pilot"),
-            "Piloto mudou após aprovação",
-        )
+        accepted_artifact_gate(root, manifest, "pilot")
     read_json(translation_path(root, batch))
     manifest.setdefault("attempt_bundles", {})[batch] = bundle(root, manifest, batch)
+    source_ocr_inputs(root, manifest)
     manifest["state"] = "PILOT_TRANSLATED" if batch == "pilot" else "TRANSLATED"
     save_run(root, manifest, f"translated:{batch}")
     return manifest
@@ -494,10 +832,7 @@ def _evaluate(run_id, batch):
         "Lote não está pronto para auditoria",
     )
     if batch == "full":
-        require(
-            manifest["accepted"]["pilot"] == bundle(root, manifest, "pilot"),
-            "Piloto mudou após aprovação",
-        )
+        accepted_artifact_gate(root, manifest, "pilot")
     audit_bundle = bundle(root, manifest, batch)
     require(
         manifest["attempt_bundles"][batch] == audit_bundle, "Artefatos mudaram após mark-translated"
@@ -551,7 +886,14 @@ def _evaluate(run_id, batch):
             ):
                 errors.append(f"Termo obrigatório ausente: {key}: {term['source']}")
     report_path = root / "auditor" / batch / "review.json"
-    review = read_json(report_path)
+    hybrid_module = hybrid_engine()
+    review_bytes = hybrid_module.checker().bounded_read(
+        inside(report_path.relative_to(STAGE)), hybrid_module.MAX_BYTES
+    )
+    reviewed_sha256 = hashlib.sha256(review_bytes).hexdigest()
+    review = hybrid_module.checker().parse(review_bytes)
+    require(isinstance(review, dict), "hybrid review object required")
+    require(digest(report_path) == reviewed_sha256, "Auditoria mudou durante leitura")
     require(
         review.get("schema_version") == 1
         and review.get("role") == "auditor"
@@ -569,6 +911,10 @@ def _evaluate(run_id, batch):
         and set(reviewed) == set(expected),
         "Auditoria não cobriu todos os blocos do lote",
     )
+    hybrid_result = hybrid_engine().validate(
+        original, translation, audit_bundle, review.get("hybrid")
+    )
+    errors.extend(hybrid_result["errors"])
     checks = review.get("checks", {})
     for check in policy()["required_review_checks"]:
         if checks.get(check) is not True:
@@ -602,15 +948,25 @@ def _evaluate(run_id, batch):
         )
         if finding["status"] == "open":
             errors.append(f"Achado aberto: {finding['id']} ({finding['severity']})")
+    artifact_result = compute_artifact_gate(root, manifest, batch)
+    errors.extend(artifact_result["errors"])
+    proof_path = root / "control" / f"artifact-gate-{batch}-{manifest['corrections'][batch]}.json"
+    publish_control(proof_path, artifact_result)
     require(audit_bundle == bundle(root, manifest, batch), "Artefatos mudaram durante a auditoria")
+    load_run(run_id)
+    artifact_engine(manifest)
+    require(digest(report_path) == reviewed_sha256, "Auditoria mudou durante o gate")
+    source_ocr_inputs(root, manifest)
     result = {
         "run_id": run_id,
         "stage": "traducao",
         "batch": batch,
         "bundle_sha256": audit_bundle,
-        "review_sha256": digest(report_path),
+        "review_sha256": reviewed_sha256,
+        "hybrid_review": hybrid_result,
         "passed": not errors,
         "errors": errors,
+        "artifact_gate": {"path": str(proof_path.relative_to(STAGE)), "sha256": digest(proof_path)},
         "limits": "Checks sintáticos e declaração de auditoria; não prova equivalência semântica ou identidade humana.",
     }
     write_json(root / "control" / f"gate-{batch}.json", result)
@@ -622,9 +978,11 @@ def _evaluate(run_id, batch):
     if result["passed"]:
         manifest["accepted"][batch] = result["bundle_sha256"]
         manifest.setdefault("accepted_reviews", {})[batch] = result["review_sha256"]
+        manifest.setdefault("accepted_artifact_gates", {})[batch] = result["artifact_gate"]
         manifest["state"] = "PILOT_ACCEPTED" if batch == "pilot" else "ACCEPTED"
     else:
         manifest["state"] = "PILOT_FAILED" if batch == "pilot" else "FULL_FAILED"
+    source_ocr_inputs(root, manifest)
     save_run(root, manifest, f"gate:{batch}:{result['passed']}")
     return result
 
@@ -632,13 +990,21 @@ def _evaluate(run_id, batch):
 @controlled
 def evaluate(run_id, batch):
     root, manifest = load_run(run_id)
+    artifact_engine(manifest)
     require(
         manifest["state"] == ("PILOT_TRANSLATED" if batch == "pilot" else "TRANSLATED"),
         "Lote fora da etapa de auditoria",
     )
     try:
         return _evaluate(run_id, batch)
-    except (GateError, OSError, KeyError, TypeError, json.JSONDecodeError) as error:
+    except (
+        ValueError,
+        OSError,
+        KeyError,
+        TypeError,
+        RecursionError,
+        subprocess.SubprocessError,
+    ) as error:
         manifest["state"] = "PILOT_FAILED" if batch == "pilot" else "FULL_FAILED"
         manifest["last_gate"] = {"batch": batch, "passed": False, "error": str(error)}
         save_run(root, manifest, f"invalid-gate:{batch}")
@@ -648,7 +1014,9 @@ def evaluate(run_id, batch):
 @controlled
 def correct(run_id, batch, reason):
     root, manifest = load_run(run_id)
+    artifact_engine(manifest)
     frozen_plan(root, manifest)
+    source_ocr_inputs(root, manifest)
     require(
         manifest["state"] == ("PILOT_FAILED" if batch == "pilot" else "FULL_FAILED"),
         "Correção exige lote reprovado",
@@ -687,9 +1055,11 @@ def correct(run_id, batch, reason):
 @controlled
 def deliver(run_id):
     root, manifest = load_run(run_id)
+    artifact_engine(manifest)
     frozen_plan(root, manifest)
     require(manifest["state"] == "ACCEPTED", "Entrega exige ACCEPTED")
     for batch in ("pilot", "full"):
+        accepted_artifact_gate(root, manifest, batch)
         require(
             manifest["accepted"][batch] == bundle(root, manifest, batch),
             f"Tradução {batch} mudou após auditoria",
@@ -703,6 +1073,7 @@ def deliver(run_id):
             == manifest["accepted"][batch],
             "Revisão não corresponde ao bundle aceito",
         )
+    source_ocr_inputs(root, manifest)
     manifest["state"] = "DELIVERED"
     save_run(root, manifest, "deliver-structured-bundle")
     return manifest
@@ -723,6 +1094,7 @@ def docker_base():
 
 def launch_command(run_id, role, command):
     root, manifest = load_run(run_id)
+    artifact_engine(manifest)
     require(role in ROLES, "Papel inválido")
     allowed = {
         "coordenador": ("CREATED", "PLANNED"),
@@ -730,6 +1102,11 @@ def launch_command(run_id, role, command):
         "auditor": ("PILOT_TRANSLATED", "TRANSLATED"),
     }
     require(manifest["state"] in allowed[role], "Papel não autorizado neste estado")
+    if role == "tradutor":
+        batch = "full" if manifest["state"] in ("PILOT_ACCEPTED", "FULL_CORRECTING") else "pilot"
+        artifact_inputs(root, manifest, batch)
+        if batch == "full":
+            accepted_artifact_gate(root, manifest, "pilot")
     if not (role == "coordenador" and manifest["state"] == "CREATED"):
         frozen_plan(root, manifest)
     require(command and all(isinstance(c, str) for c in command), "Comando obrigatório")
@@ -764,6 +1141,13 @@ def launch_command(run_id, role, command):
             for name in ("MASTER-AGENTES.md", "MASTER-PROJETO-TRADUCAO.md")
         },
     }
+    if source_ocr_inputs(root, manifest) is not None:
+        context["source_ocr"] = {
+            "contract": str((root / "control/source-ocr.json").relative_to(STAGE)),
+            "observations": str((root / "control/source-ocr-observation.json").relative_to(STAGE)),
+            **manifest["source_ocr"],
+            "limits": "Reviewed OCR reference; original remains authoritative. Hashes do not prove transcription truth.",
+        }
     require(
         object_hash(context["project_governance"]) == manifest["project_governance_sha256"],
         "Governança geral mudou durante preparação do contexto",
@@ -1002,7 +1386,25 @@ def main():
     p = sub.add_parser("freeze-plan")
     p.add_argument("--run-id", required=True)
     p.add_argument("--plan", required=True)
-    for name in ("mark-translated", "bundle", "gate", "correct"):
+    p = sub.add_parser("freeze-source-ocr")
+    p.add_argument("--run-id", required=True)
+    p.add_argument("--contract", required=True)
+    p.add_argument("--observations", required=True)
+    p.add_argument("--trusted-contract-sha256", required=True)
+    p = sub.add_parser("verify-source-ocr")
+    p.add_argument("--run-id", required=True)
+    p = sub.add_parser("freeze-artifact-contract")
+    p.add_argument("--run-id", required=True)
+    p.add_argument("--batch", choices=("pilot", "full"), required=True)
+    p.add_argument("--contract", required=True)
+    p.add_argument("--trusted-contract-sha256", required=True)
+    p.add_argument(
+        "--reference",
+        action="append",
+        required=True,
+        help="PROFILE=stage-relative PDF path; independently reviewed",
+    )
+    for name in ("mark-translated", "bundle", "gate", "correct", "verify-artifacts"):
         p = sub.add_parser(name)
         p.add_argument("--run-id", required=True)
         p.add_argument("--batch", choices=("pilot", "full"), required=True)
@@ -1024,8 +1426,28 @@ def main():
             result = init_run(args.run_id, args.source, args.source_language, args.target_language)
         elif args.cmd == "freeze-plan":
             result = freeze_plan(args.run_id, args.plan)
+        elif args.cmd == "freeze-source-ocr":
+            result = freeze_source_ocr(
+                args.run_id, args.contract, args.observations, args.trusted_contract_sha256
+            )
+        elif args.cmd == "verify-source-ocr":
+            result = verify_source_ocr(args.run_id)
         elif args.cmd == "mark-translated":
             result = mark_translated(args.run_id, args.batch)
+        elif args.cmd == "freeze-artifact-contract":
+            references = {}
+            for entry in args.reference:
+                profile, separator, name = entry.partition("=")
+                require(
+                    bool(separator and profile and name) and profile not in references,
+                    "Referência inválida/duplicada",
+                )
+                references[profile] = name
+            result = freeze_artifact_contract(
+                args.run_id, args.batch, args.contract, args.trusted_contract_sha256, references
+            )
+        elif args.cmd == "verify-artifacts":
+            result = verify_artifacts(args.run_id, args.batch)
         elif args.cmd == "bundle":
             root, manifest = load_run(args.run_id)
             frozen_plan(root, manifest)
@@ -1040,9 +1462,15 @@ def main():
             command = args.command[1:] if args.command[:1] == ["--"] else args.command
             return launch(args.run_id, args.role, command)
         print(json.dumps(result, ensure_ascii=False, indent=2))
-        return 1 if args.cmd == "gate" and not result["passed"] else 0
+        return (
+            1
+            if args.cmd in ("gate", "verify-artifacts", "verify-source-ocr")
+            and not result["passed"]
+            else 0
+        )
     except (
-        GateError,
+        ValueError,
+        RecursionError,
         OSError,
         KeyError,
         TypeError,

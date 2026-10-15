@@ -1,0 +1,754 @@
+{
+  "schema_version": 1,
+  "configuration": "controlled-challenge-v1",
+  "cases": 40,
+  "negative_cases": 24,
+  "valid_controls": 16,
+  "procedural_blind": "reviewer-declared; not independently authenticated",
+  "hard_information_barrier": false,
+  "auditor_first_pass": {
+    "tp": 24,
+    "fn": 0,
+    "fp": 1,
+    "tn": 15,
+    "recall": 1.0,
+    "precision": 0.96,
+    "false_positive_rate": 0.0625,
+    "criterion_passed": false
+  },
+  "rules": {
+    "tp": 11,
+    "fn": 13,
+    "fp": 3,
+    "tn": 13,
+    "recall": 0.4583333333333333,
+    "precision": 0.7857142857142857,
+    "false_positive_rate": 0.1875,
+    "criterion_passed": false
+  },
+  "text_channel": {
+    "tp": 21,
+    "fn": 0,
+    "fp": 0,
+    "tn": 19,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "criterion_passed": true
+  },
+  "visual_channel": {
+    "tp": 3,
+    "fn": 0,
+    "fp": 1,
+    "tn": 36,
+    "recall": 1.0,
+    "precision": 0.75,
+    "false_positive_rate": 0.02702702702702703,
+    "criterion_passed": false
+  },
+  "families": {
+    "action_condition": {
+      "auditor": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 1,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 0.75,
+        "false_positive_rate": 0.5,
+        "criterion_passed": false
+      }
+    },
+    "coverage": {
+      "auditor": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 3,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "formula_code": {
+      "auditor": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 1,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 0.75,
+        "false_positive_rate": 0.5,
+        "criterion_passed": false
+      }
+    },
+    "logic_modality": {
+      "auditor": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 1,
+        "fn": 2,
+        "fp": 1,
+        "tn": 1,
+        "recall": 0.3333333333333333,
+        "precision": 0.5,
+        "false_positive_rate": 0.5,
+        "criterion_passed": false
+      }
+    },
+    "table_relation": {
+      "auditor": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 2,
+        "fn": 1,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.6666666666666666,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "terminology_glyph": {
+      "auditor": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 1,
+        "fn": 2,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.3333333333333333,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "values_units": {
+      "auditor": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 1,
+        "fn": 2,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.3333333333333333,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "visual": {
+      "auditor": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 1,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 0.75,
+        "false_positive_rate": 0.5,
+        "criterion_passed": false
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 3,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "21acbaf82f",
+      "family": "formula_code",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "a1e27ee02d",
+      "family": "visual",
+      "expected_error": true,
+      "expected_text_error": false,
+      "expected_visual_error": true,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": false,
+      "visual_error": true,
+      "rules": []
+    },
+    {
+      "id": "b4ce7e72e4",
+      "family": "coverage",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "e50c304616",
+      "family": "action_condition",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "operator_binding"
+      ]
+    },
+    {
+      "id": "51738a9fab",
+      "family": "coverage",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "6e9e04cd72",
+      "family": "table_relation",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "table_shape"
+      ]
+    },
+    {
+      "id": "330c7c5ce9",
+      "family": "action_condition",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "negation_binding"
+      ]
+    },
+    {
+      "id": "9985e4968a",
+      "family": "visual",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "cd2f95200f",
+      "family": "values_units",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "eb11ed4cf4",
+      "family": "coverage",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "a50fb6a9c2",
+      "family": "formula_code",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "preserved_content",
+        "operators"
+      ]
+    },
+    {
+      "id": "50ccd59f3b",
+      "family": "visual",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": false,
+      "visual_error": true,
+      "rules": []
+    },
+    {
+      "id": "2ba2dafc8d",
+      "family": "table_relation",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "9e95c45201",
+      "family": "terminology_glyph",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "2ddd785978",
+      "family": "logic_modality",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "c9337cb0e4",
+      "family": "action_condition",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": [
+        "above"
+      ]
+    },
+    {
+      "id": "3f3136357b",
+      "family": "terminology_glyph",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "510c03872a",
+      "family": "formula_code",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "preserved_content",
+        "buy"
+      ]
+    },
+    {
+      "id": "535fb8453d",
+      "family": "coverage",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "ab6e235c9c",
+      "family": "table_relation",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "9d1fd40ae4",
+      "family": "table_relation",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "5d1f4f9add",
+      "family": "visual",
+      "expected_error": true,
+      "expected_text_error": false,
+      "expected_visual_error": true,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": false,
+      "visual_error": true,
+      "rules": []
+    },
+    {
+      "id": "3bfd8bd9ef",
+      "family": "terminology_glyph",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "numbers",
+        "corrupt_glyph"
+      ]
+    },
+    {
+      "id": "705a416a72",
+      "family": "terminology_glyph",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "c318ababbc",
+      "family": "action_condition",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "action_condition_binding"
+      ]
+    },
+    {
+      "id": "46c19b90f8",
+      "family": "action_condition",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "9c5efd5e19",
+      "family": "table_relation",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "table_numbers"
+      ]
+    },
+    {
+      "id": "049e3c049e",
+      "family": "values_units",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "592dd2d2f2",
+      "family": "coverage",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "f6bc1445d3",
+      "family": "formula_code",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": [
+        "buy"
+      ]
+    },
+    {
+      "id": "46fb5207e8",
+      "family": "visual",
+      "expected_error": true,
+      "expected_text_error": false,
+      "expected_visual_error": true,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": false,
+      "visual_error": true,
+      "rules": []
+    },
+    {
+      "id": "0fa446e353",
+      "family": "logic_modality",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "negation"
+      ]
+    },
+    {
+      "id": "dce34a1158",
+      "family": "formula_code",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "preserved_content"
+      ]
+    },
+    {
+      "id": "4aa59579ff",
+      "family": "terminology_glyph",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "ef0690dfd0",
+      "family": "logic_modality",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "7523892f19",
+      "family": "values_units",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "89e642f683",
+      "family": "values_units",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "276f1502c6",
+      "family": "logic_modality",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": [
+        "negation"
+      ]
+    },
+    {
+      "id": "3fa0d0d58f",
+      "family": "logic_modality",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "ddd4774c80",
+      "family": "values_units",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    }
+  ],
+  "inputs": {
+    "packet_sha256": "52084d119f82c16594c3b3d003fda53345015c870a37625f44ee44b64d59386d",
+    "gold_sha256": "cd92904579f8ccabd9aeb11f17016bf479db7efc78ddc9bb6104b60acad314fe",
+    "review_sha256": "b5d5a724ad33237ad8dd955154e5d271cf731f3b984023f63ad06b1364c4ec52",
+    "detector_sha256": "199be0e8403634415f4e71266539e5f5c53c6991c98c9229efd67bc474754152",
+    "harness_sha256": "41747bdd9cc1419efc02c1898f638fb2da87a6ad27a8fa8338e005b6cfcf6f69",
+    "scorer_sha256": "37b526705dc47bc8f8f77966feefbe40eff0c164642103b562812e73c7f05c4b"
+  },
+  "limitations": [
+    "40 synthetic cases do not cover all possible engine errors.",
+    "One LLM judgment per case; no human competence/identity authentication.",
+    "Oracle authored by coordinator, not independent bilingual human gold.",
+    "Targeted recheck is separate and never changes first-pass score."
+  ]
+}

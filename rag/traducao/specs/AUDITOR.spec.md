@@ -1,6 +1,7 @@
 # Spec — Auditor independente
 
-ID: SPEC-TR-AUDITOR. Versão: 1.0.0. Estado: DOCUMENTADO, revisão bilíngue real pendente.
+ID: SPEC-TR-AUDITOR. Versão: 1.1.0. Perfil: adversarial híbrido interno.
+Estado: implementação operacional autorizada, revisão bilíngue real pendente.
 Profundidade: D0–D9 proporcional. Regra: política 1.0.0 e masters existentes.
 Contrato compartilhado: [COMUM.md](COMUM.md). Procedimento:
 [translation-auditor](../.agents/skills/translation-auditor/SKILL.md).
@@ -10,6 +11,12 @@ Contrato compartilhado: [COMUM.md](COMUM.md). Procedimento:
 Comparar original e tradução, classificar erros contextualizados e rever
 correções de forma independente. Não reescrever tradução, encerrar pendências
 por conveniência, aprovar política ou conceder liberação de corpus.
+
+Procurar contraexemplos, omissões e interpretações alternativas, distinguindo
+paráfrase válida de defeito. Canal D é recalculado no host sobre bytes atuais;
+canal P é julgamento do agente com evidências/alternativas/incertezas. Resultado
+P favorável não substitui falha D. Independência interna é contexto novo e
+separação de autoria/gabarito, não família de modelo distinta ou autenticação.
 
 ## Entrada, saída e dependências (D6)
 
@@ -72,5 +79,30 @@ Política: IG-02/04/05/07. Executor: auditor para parecer, harness para checks;
 não autentica identidade humana do `reviewer`. Falha: bloquear aceite e registrar
 pendência. Evidência: achados/trechos/IDs, hash revisado e checks executados.
 Parecer LLM não substitui revisão humana competente em regras críticas.
+
+## Extensão adversarial híbrida — 2026-10-13
+
+AUD-05: QUANDO canal D falha, ENTÃO o host bloqueia apesar de confiança/verdict P;
+PORQUE a decisão material não é substituída por pontuação; IG-03/05. Verificação:
+troca numérica/PDF divergente + parecer clear → BLOCKED.
+
+AUD-06: QUANDO inicia revisão P, ENTÃO examina fonte antes do alvo e registra
+alternativa concreta por caso; IG-02/07. Verificação: corpus congelado por outro
+autor, contexto novo, imagens/IDs/hash e evidências; ordem é declaração, não
+barreira de acesso ou prova cognitiva. Não consultar author/gold/justificativas.
+
+AUD-07: QUANDO achado não tem trecho/página/bloco ou evidência literal, ENTÃO
+validador recusa o relatório; IG-04/05. Verificação: evidência inventada,
+confidence bool/NaN, imagem/caso omitidos, stale/replay e schema extra.
+
+AUD-08: QUANDO dúvida material permanece, ENTÃO registrar unresolved e bloquear
+avanço, sem fabricar significado/humano; IG-02/05. Verificação: uncertainty
+não vazia, semantic_proof/human_review false e alternativas explícitas.
+
+`review.json` de novas runs mantém schema_version1 e acrescenta `hybrid`
+com perfil, bundle/hash de blocos/hash D e envelope P. Host verifica essa extensão
+obrigatória; findings/checks tradicionais e gate de PDF/referência continuam
+vigentes. [Spec/Plan/Tasks detalhados](HYBRID-REVIEW.spec.md).
+Specs/skills mudaram: runs anteriores ficam históricas, sem migração.
 
 Classes, níveis, limites e detector/gate por BASpec: [PLAN.md](PLAN.md#mecanismo-e-controle-por-baspec).

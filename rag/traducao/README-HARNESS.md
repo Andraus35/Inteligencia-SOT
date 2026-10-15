@@ -12,11 +12,24 @@ O host confere os documentos gerais em `docs/governanca/registro.json` contra a 
   readonly com contrato comum, spec, skill comum e skill do papel. Manifesto
   vincula o conjunto dos três contratos; ausência, vazio, symlink ou alteração
   bloqueiam a operação. Legado sem vínculo exige nova execução, sem migração.
+- Preparação OCR no host: `benchmarks/ocr_review_packet.py` gera pacote local
+  rascunho com páginas/recortes, TXT/TSV brutos e HTML/Markdown. Consulta de
+  integridade confere arquivos e recompõe PNG/linhas/crops sem aprovar fonte.
+  [Operação e skill](../../docs/PREPARACAO-OCR-PILOTOS-2026-10-13.md).
 - Validação de caminhos relativos, traversal e links simbólicos; escrita atômica de JSON.
 - Hash do PDF original, da política, do plano congelado e do conjunto de artefatos de cada lote. Mudanças invalidam a revisão anterior.
 - Inventário original congelado pelo coordenador; cobertura e IDs, páginas e tipos de bloco conferidos contra esse inventário.
 - Comparação lexical de números, tokens protegidos e termos obrigatórios; preservação literal de fórmulas/código e valores por célula de tabela.
 - Auditoria identificada, cobertura integral declarada e checks obrigatórios. Erros críticos/maiores não podem ser dispensados; menores precisam estar resolvidos ou aceitos explicitamente.
+- Auditor adversarial híbrido: envelope obrigatório `hybrid` liga fonte,
+  alvo, bundle e cálculo D atual. O host recalcula D, limita o parecer a 2 MB
+  e bloqueia inconsistências ou questões P pendentes. O auditor transporta
+  também `HYBRID-REVIEW.spec.md` (cinco documentos); os outros papéis mantêm
+  quatro. [Procedimento, testes e limites](../../docs/REVISOR-ADVERSARIAL-HIBRIDO-2026-10-13.md).
+- Gate de artefato obrigatório no host: contrato/referências independentes congelados
+  antes do candidato, fonte/blocos/JSON e PDF real vinculados, perfis globais e
+  prova recalculada no avanço/entrega. Execuções antigas sem vínculo não avançam.
+  Procedimento e limites em [integração](../../docs/INTEGRACAO-GATE-TRADUCAO.md).
 - Estados `CREATED → PLANNED → PILOT_TRANSLATED → PILOT_ACCEPTED → TRANSLATED → ACCEPTED → DELIVERED`, sem pular piloto. Reprovação passa para `PILOT_FAILED`/`FULL_FAILED`; somente `correct` abre `PILOT_CORRECTING`/`FULL_CORRECTING`, seguido de novo `mark-translated`. Até duas correções por lote, com snapshot anterior e motivo.
 - Sandbox Docker: etapa montada somente leitura, escrita liberada apenas no diretório do papel e scratch, sem rede, sem socket Docker montado, usuário não privilegiado, capabilities removidas, recursos limitados e imagem fixada por digest. Nenhum token do host é passado pelo launcher.
 - Locks no host: este fluxo lança jobs sequencialmente (limite mais restrito que o time de três agentes). Controles não competem com jobs e não há escritores concorrentes. Timeout de 900 segundos com remoção explícita do container; cleanup não confirmado coloca runtime em quarentena. Containers órfãos bloqueiam novos jobs. Encerramento por limite não equivale a tradução concluída.
@@ -30,7 +43,13 @@ O gate usa locks exclusivos contra os jobs, confere o mesmo bundle antes/depois 
 
 O runtime base tem Python, não um tradutor instalado. Este harness **não traduz PDFs**, não implementa RAG e não prova equivalência semântica. Comparação lexical não detecta todas as alterações de significado, unidades não anotadas ou inversões de regras: isso depende da auditoria contextual. O inventário exige revisão contra o PDF, pois cobertura perfeita de um inventário incompleto não comprova cobertura da fonte.
 
-A verificação de PDF confere assinatura e integridade, não validade completa, OCR, paginação ou renderização. Esses aspectos devem ser conferidos pelo auditor e, quando necessário, ferramentas específicas instaladas na imagem aprovada do piloto. A revisão registra `layout=true` somente após inspeção real. Hash do bundle inclui PDF e todos os arquivos do lote; novos arquivos ou alterações após revisão requerem novo hash e nova auditoria.
+A verificação de PDF exige assinatura, integridade e identidade de texto/raster
+com referências independentes congeladas. Não certifica validade completa,
+acurácia do OCR, segurança PDF ou equivalência semântica. Fonte escaneada sem
+camada textual bloqueia o perfil nativo v1; o caminho v2 exige o contrato de
+fonte OCR revisada descrito abaixo. O auditor registra
+`layout=true` somente após inspeção real. Hash do bundle inclui todos os arquivos;
+alteração exige nova auditoria. Ver [contrato e comandos novos](../../docs/INTEGRACAO-GATE-TRADUCAO.md).
 
 São declarações registradas, e não autenticação de consentimento humano: `glossary_approved_by`, `reviewer` e `accepted_by`. O coordenador deve registrar apenas decisões efetivamente dadas pelo usuário. O runtime é offline por padrão. Tradução remota, imagem com modelos e mudanças de política exigem escopo próprio; não há fallback remoto nem bypass sem sandbox.
 
@@ -81,7 +100,11 @@ docker pull python@sha256:05cda9777409a9c3ffddd94a4c476b79f0769a0b4857f0c7ed9226
 
 ## Execução do PDF real
 
-Ainda não há PDF ou par de idiomas. O exemplo abaixo usa um arquivo e ID deliberadamente ilustrativos e **não foi executado**; substituí-los conforme o documento real. Criar/importar o PDF em `input/` com autorização, e não publicar seu conteúdo por inferência.
+Os pilotos existentes e seus bloqueios atuais estão registrados no catálogo e
+na [verificação de integração](../../docs/translation-verification-production-integration.json).
+O exemplo abaixo usa arquivo/ID ilustrativos e **não foi executado**; substituir
+pelos dados reais. Criar/importar o PDF em `input/` com autorização, sem publicar
+seu conteúdo por inferência.
 
 ```sh
 python3 -B harness/harness.py init-run --run-id documento-001 --source input/documento.pdf --source-language en --target-language pt-BR
@@ -91,6 +114,17 @@ Preencher `templates/plan.json` em `runs/documento-001/coordenador/plan.json`. R
 
 ```sh
 python3 -B harness/harness.py freeze-plan --run-id documento-001 --plan runs/documento-001/coordenador/plan.json
+```
+
+Antes de criar o candidato ou lançar o tradutor, preparar referência independente
+revisada e executar `freeze-artifact-contract`, conforme
+[contrato e comando completo](../../docs/INTEGRACAO-GATE-TRADUCAO.md).
+Sem esse passo, `launch` e `mark-translated` bloqueiam. Scans sem texto extraível
+exigem também `freeze-source-ocr` e contrato v2, conforme a seção de fonte OCR
+revisada; a preparação de rascunhos não satisfaz a revisão competente. O procedimento exige nova execução;
+não migrar um aceite antigo para preencher evidências ausentes.
+
+```sh
 python3 -B harness/harness.py launch --run-id documento-001 --role tradutor -- python -c 'import os; print(os.environ["TRANSLATION_CONTEXT"])'
 ```
 
@@ -102,6 +136,17 @@ python3 -B harness/harness.py bundle --run-id documento-001 --batch pilot
 ```
 
 O auditor usa o hash retornado em seu `review.json`, preenche todos os checks após revisão e relaciona todos os blocos. Para cada achado: `id`, `block_id`, `severity` (`critical|major|minor`), `status` (`open|resolved|accepted`), `source_evidence`, `translation_evidence`, `reason`; resolvidos requerem `resolution_evidence`, menores aceitos requerem `accepted_by`.
+
+Preencher também o envelope `hybrid` do template vigente: registrar modelo
+efetivamente usado, hash do prompt, nove eixos, hipóteses alternativas e dúvidas.
+Usar `envelope(source_blocks, target_blocks, bundle_sha256, probabilistic)` de
+`scripts/translation_hybrid_review.py` no host para construir os bindings dos
+blocos atuais; o gate recalcula os mesmos valores e não aceita digest fornecido
+como prova. `source_first` e independência só podem ser declarados após o
+procedimento real da skill do auditor. Identidade interna não exposta deve ser
+relatada como desconhecida. Não preencher checks ou booleans por ausência de
+achados. D pode passar uma inversão de significado com os mesmos números;
+P não dispensa referência independente ou revisão competente.
 
 ```sh
 python3 -B harness/harness.py gate --run-id documento-001 --batch pilot
@@ -140,5 +185,20 @@ Score da raiz e Score local têm escopos diferentes. Execução remota de CI exi
 evidência própria; presença do workflow não comprova execução.
 
 ## Prevenção e correção de regressões
+
+### Fonte scan com OCR revisado
+
+[Contrato OCR integrado](../../docs/CONTRATO-OCR-IMPLEMENTADO.md) e
+[Spec/Plan/Tasks](specs/OCR-SOURCE.spec.md). Depois de `freeze-plan`, uma nova
+run pode usar `freeze-source-ocr --run-id ID --contract CAMINHO --observations
+CAMINHO --trusted-contract-sha256 SHA`, antes do freeze do contrato de destino
+e de qualquer candidato. Contrato cobre todo plano, páginas físicas, regiões,
+células, crops e observação bruta; aprovação externa e revisão competente
+continuam necessárias. `verify-source-ocr --run-id ID` é consulta sem avanço.
+
+Destino v2 exige `source_ocr_sha256` pinado. Original não é substituído por
+camada OCR; v1 continua exigindo texto nativo. Gate/avanço/entrega recalculam
+prova; não migrar execuções anteriores. Strings/hash/review não autenticam
+humano nem provam acurácia da transcrição. Nenhum modelo novo nos jobs.
 
 Reproduzir erro com fixture sem conteúdo do PDF → corrigir o mecanismo responsável → executar testes afetados → auditoria independente → suíte completa e avaliação de infraestrutura. Não alterar fontes upstream vendorizadas; adaptações são implementadas no harness local e atribuídas. Nunca apagar achados para melhorar nota. Configurações, scripts e masters são revisados como artefatos do projeto, e não por agentes de tradução com permissão de escrita na governança.

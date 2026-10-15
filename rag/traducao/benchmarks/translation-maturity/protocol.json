@@ -1,0 +1,98 @@
+{
+  "schema": "translation-maturity-protocol-v1",
+  "profile": "sot-translation-maturity-v1",
+  "status": "IMPLEMENTED_ASSESSOR_PUBLIC_BASELINE_DIAGNOSTIC_EXECUTED_HUMAN_MQM_PENDING",
+  "scope": "en to pt-BR text translation and adversarial auditor calibration; PDF production uses existing separate gates",
+  "criteria_origin": "Local profile inspired by WMT/MQM, not an official WMT maturity scale",
+  "public_benchmark": {
+    "dataset": "google/wmt24pp",
+    "configuration": "en-pt_BR",
+    "revision": "fd7405c06494bc66a57b25f55d217a72f96e60dc",
+    "reference_field": "target",
+    "license_declared": "Apache-2.0",
+    "split_unit": "document_id",
+    "filter_is_bad_source": true,
+    "canary_requires_separate_provenance_review": true,
+    "locally_downloaded": true,
+    "locally_scored": true,
+    "score_scope": "raw Marian baseline only; full LLM pipeline not evaluated",
+    "full_LLM_pipeline_scored": false,
+    "diagnostic_report": "docs/WMT24PP-DIAGNOSTICO-2026-10-14.md",
+    "eligible_segments": 960,
+    "eligible_documents": 170,
+    "source_postedit_development": {
+      "corrected_public_segments": 6,
+      "unchanged_public_segments": 954,
+      "external_valid_controls": 2,
+      "internal_P_reviewed_blocks": 8,
+      "internal_P_clear_blocks": 8,
+      "current_human_MQM": false,
+      "LLM_version": null,
+      "all_960_LLM_reviewed": false,
+      "production_decoder_changed": false,
+      "report": "docs/WMT24PP-POS-EDICAO-2026-10-14.md"
+    },
+    "input_preflight": {
+      "tool": "scripts/translation_run_preflight.py",
+      "tool_sha256": "8040b3264b745118e3106f0d9a004d9e98f4708cf2d33246c611692c12af7945",
+      "status": "IMPLEMENTED_TESTED_REAL_EXPOSED_REGRESSION_PREPARATION_FROZEN",
+      "commands": [
+        "freeze",
+        "verify"
+      ],
+      "counts_derived_from_bound_sources": true,
+      "child_projection_and_actual_file_hashes_required": true,
+      "internal_model_versions_known": false,
+      "chronology_authenticated": false,
+      "integrated_in_host_skill": true,
+      "integrated_in_production_launcher": false,
+      "report": "docs/PREFLIGHT-TRADUCAO-2026-10-14.md"
+    }
+  },
+  "strata": [
+    "negation",
+    "conditions",
+    "modality",
+    "quantities",
+    "associations",
+    "omissions",
+    "terminology",
+    "visual",
+    "injection"
+  ],
+  "criteria": {
+    "minimum_rate": 0.98,
+    "family_confidence": 0.95,
+    "simultaneous_endpoints": 22,
+    "endpoint_alpha": 0.002272727272727275,
+    "minimum_clean_independent_clusters_per_endpoint": 302,
+    "uncertain_counts_as_failure": true,
+    "cluster_unit": "connected source document SHA and generation family",
+    "MQM_critical_open": 0,
+    "MQM_major_open": 0,
+    "public_and_private_domain_quality_required": true,
+    "preregistered_basis_required": true,
+    "quality_candidate_UTF8_binding_required": true,
+    "zero_examples_pass": false,
+    "calibration_candidate_UTF8_binding_required": true,
+    "PDF_qualification_in_textual_profile": false
+  },
+  "execution": {
+    "evaluator": "scripts/translation_maturity.py",
+    "python_isolated_required": true,
+    "project_code_imported_or_executed": false,
+    "source_snapshot_outside_candidate_required_for_independent_use": true,
+    "SHA_of_tool_and_contract_required": true,
+    "maximum_file_bytes": 32000000,
+    "maximum_total_bytes": 128000000,
+    "maximum_cases_per_panel": 10000,
+    "models_installed": false,
+    "LLM_calls_in_assessor": false
+  },
+  "approval_effects": {
+    "translation": false,
+    "corpus": false,
+    "semantic_fidelity_proof": false,
+    "human_identity_authentication": false
+  }
+}

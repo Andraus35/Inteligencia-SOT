@@ -1,0 +1,25 @@
+{
+  "schema": "translation-production-contract-v1",
+  "run_id": "PREENCHER",
+  "batch": "pilot",
+  "plan_sha256": "PREENCHER",
+  "source_language": "en",
+  "target_language": "pt-BR",
+  "artifact_contract": {
+    "schema": "artifact-identity-profiles-v2",
+    "source_sha256": "PREENCHER",
+    "target_pages": 0,
+    "runtime": {"text": "PREENCHER", "raster": "PREENCHER"},
+    "profiles": ["referencia-revisada"],
+    "requirements": []
+  },
+  "translations": {"referencia-revisada": []},
+  "reference_review": {
+    "role": "auditor",
+    "reviewer": "",
+    "independent_of_candidate": false,
+    "evidence": "",
+    "checks": {"bilingual": false, "source_coverage": false, "target_coverage": false, "layout": false},
+    "reference_sha256": {"referencia-revisada": "PREENCHER"}
+  }
+}

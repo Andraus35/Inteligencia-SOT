@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "configuration": "stress-98-freeze-v1",
+  "approval": false,
+  "role": "host coordinator",
+  "development_correction_applied": true,
+  "development_full_result_pending": true,
+  "independent_cases_not_yet_authored": true,
+  "files": {
+    "scripts/translation_artifact_gate.py": "8641cc114256f160379b20b24e6277daaa367118d624b6d004c57227704df758",
+    "scripts/translation_stress_loop.py": "b24d3add8bbbae675cd5f44f8e284603de55966ba86e44c1ad13ddba731204ce",
+    "scripts/translation_artifact_stress.py": "94cd39b651dbcd0b715c686ae32722136cfdb8b965e833241ebe822b6317b8dc",
+    "docs/STRESS-META-98-PROTOCOLO.json": "21f81c8ed2810aa7c7f3b26140a822dfda79507f43a98cfd622c9e1f4d463158",
+    "tests/test_translation_profiles_gate.py": "39764c3fdaa3101c2ad28f539f0ad69d7f133d015e1d1d471f93ac12cb0939d7"
+  }
+}

@@ -92,3 +92,49 @@ Definir número de repetições e orçamento antes de executar; registrar execu�
 Após revisão da tradução e liberação explícita do corpus, uma comparação separada pode avaliar os frameworks como orquestradores de recuperação e resposta. Fixar corpus/manifesto, chunking, embeddings, índice, modelo e conjunto de perguntas; variar somente a orquestração. Medir qualidade de recuperação quando houver referência, cobertura/correção de citações, respostas sem suporte, apresentação de conflitos com citações, custo e latência. A inclusão do framework não escolhe a arquitetura RAG nem instala ou autoriza sua execução nesta etapa.
 
 O relatório de seleção deve distinguir resultados de parsing, tradução, orquestração e recuperação. A escolha de framework depende de evidência do experimento e decisão sobre sua adoção; sua documentação e popularidade não concedem aprovação ao corpus nem certificam a tradução.
+
+## Detalhamento de T2
+
+O [protocolo BENCH-TR-002](specs/BENCHMARK-T2.md) detalha configurações candidatas,
+workloads/oráculos, repetições, tetos locais, registro e seleção. É desenho
+documental: não instala motores/frameworks e não contém resultados experimentais.
+
+## Atualização dirigida de repositórios — 2026-10-11
+
+A pesquisa anterior é histórica. O [comparativo atual](../../docs/PESQUISA-REPOS-OCR-TRADUCAO-2026-10-11.md)
+e o [ledger](../../docs/PESQUISA-REPOS-OCR-TRADUCAO-FONTES.json) registram
+41 endereços consultados/40 commits resolvidos. Revisão inclui OmniDocBench,
+olmOCR-bench, OCRFlux, DocFailBench, métricas MQM/COMET/SacreBLEU, parsers CPU/VLM,
+tradução PDF e proveniência. Licenças de código, pesos e datasets são separadas.
+Não comparar diretamente versões/splits/hardware diferentes nem usar stars
+para escolher qualidade. Marker/Surya atuais têm código Apache e pesos com
+condições próprias; MinerU tem licença própria baseada em Apache com adições.
+
+[BENCH-TR-OCR-003](specs/BENCHMARK-OCR-PROVENIENCIA.md) complementa T2 sem
+alterar corpus congelado. [Smoke Tesseract local](../../docs/BENCHMARK-OCR-SMOKE-2026-10-11.json)
+executou 192 tentativas em duas campanhas com 16 imagens sintéticas distintas.
+Resultados diagnosticam falhas e repetibilidade; não selecionam SOTA nem
+homologam OCR real, runtime ou referência de tradução. Outros motores e
+benchmarks públicos permanecem NÃO EXECUTADOS. Prioridade: contrato rastreável
+para fonte scan, gold OCR independente e referência bilíngue competente.
+
+## Benchmark de maturidade en→pt-BR — 2026-10-14
+
+[Pesquisa e procedimento](../../docs/BENCHMARK-MATURIDADE-TRADUCAO-LLM.md):
+WMT24++ `en-pt_BR`, revisão pinada, contexto documental e referência humana
+`target`; MQM competente do candidato é uma etapa adicional. COMET/MetricX/GEMBA
+servem como sinais auxiliares, sem conversão para porcentagem de fidelidade.
+[Protocolo](benchmarks/translation-maturity/protocol.json) e
+[avaliador independente permanente](specs/MATURITY-EVALUATOR.spec.md)
+implementados no host; benchmark público ainda não baixado/pontuado.
+[Auditoria atual](../../docs/AUDITORIA-MATURIDADE-2026-10-14.md) NOT_QUALIFIED
+com o corpus sintético existente. Não seleciona motor/framework nem homologa T3/T5/T6.
+
+## Execução pública posterior — 2026-10-14
+
+[Diagnóstico, correções e limites](../../docs/WMT24PP-DIAGNOSTICO-2026-10-14.md):960 segmentos/170documentos
+do Marian bruto, BLEU33,70/chrF2 57,65, seis caps/repetição observados. No-repeat3
+eliminou caps, mas perdeu identificadores em2controles válidos e D recusou;
+sem adoção em produção. Helper final37tests/88com maturidade e revisão
+independente passaram. MQM960samples/1132assets está null/PENDING; avaliação
+da cadeia LLM completa e holdout privado continuam pendentes.

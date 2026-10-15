@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "original_review_sha256": "8a4feb825ef9cb7a903da7266a5d8e95df8a546746a431a793df89b9f98587a7",
+  "mutated_review_report_sha256": "89970228c8cd23f6ea54b024bf8603a424ff830eee5c8510afc89adb714613b3",
+  "mutation": "false justification with valid quotes and unchanged decisions",
+  "structurally_accepted": true,
+  "meaning_verified": false,
+  "production_approval": false,
+  "limitation": "Scorer checks provenance/shape/citations, not truth of the reason; this exposed case is not a new LLM judgment."
+}

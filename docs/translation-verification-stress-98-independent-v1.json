@@ -1,0 +1,5893 @@
+{
+  "schema_version": 1,
+  "evaluation": "independent-post-freeze-v1",
+  "approval": false,
+  "production_approval": false,
+  "gate_sha256_start": "8641cc114256f160379b20b24e6277daaa367118d624b6d004c57227704df758",
+  "gate_sha256_end": "8641cc114256f160379b20b24e6277daaa367118d624b6d004c57227704df758",
+  "code_unchanged": true,
+  "manifest_sha256": "541932909d32b6c3af3ff1755c3903059d000ec14ddc5b06e27b8176f8f27544",
+  "cases": 320,
+  "executions": 640,
+  "metrics": {
+    "components": {
+      "valid_acceptance": {
+        "successes": 100,
+        "total": 100,
+        "rate": 1.0,
+        "wilson_95_iid_descriptive_only": [
+          0.9630065017930143,
+          1.0
+        ]
+      },
+      "defect_rejection": {
+        "successes": 160,
+        "total": 160,
+        "rate": 1.0,
+        "wilson_95_iid_descriptive_only": [
+          0.9765538048284949,
+          1.0
+        ]
+      },
+      "integrity_rejection": {
+        "successes": 60,
+        "total": 60,
+        "rate": 1.0,
+        "wilson_95_iid_descriptive_only": [
+          0.93982814785791,
+          0.9999999999999998
+        ]
+      },
+      "reproducibility": {
+        "successes": 320,
+        "total": 320,
+        "rate": 1.0,
+        "wilson_95_iid_descriptive_only": [
+          0.9881378411686904,
+          1.0
+        ]
+      }
+    },
+    "families": {
+      "compressed-indent": {
+        "total": 20,
+        "matched": 20
+      },
+      "compressed-streams": {
+        "total": 20,
+        "matched": 20
+      },
+      "extra-paint": {
+        "total": 20,
+        "matched": 20
+      },
+      "global-profile-hybrid": {
+        "total": 20,
+        "matched": 20
+      },
+      "homoglyph-identity": {
+        "total": 20,
+        "matched": 20
+      },
+      "invisible-notice": {
+        "total": 20,
+        "matched": 20
+      },
+      "mandatory-semantic-unproven": {
+        "total": 20,
+        "matched": 20
+      },
+      "missing-raster-obligation": {
+        "total": 20,
+        "matched": 20
+      },
+      "preauthorized-indent": {
+        "total": 20,
+        "matched": 20
+      },
+      "producer-metadata": {
+        "total": 20,
+        "matched": 20
+      },
+      "reference-base": {
+        "total": 20,
+        "matched": 20
+      },
+      "reserve-value": {
+        "total": 20,
+        "matched": 20
+      },
+      "roles-swapped": {
+        "total": 20,
+        "matched": 20
+      },
+      "scope-negation": {
+        "total": 20,
+        "matched": 20
+      },
+      "white-cover": {
+        "total": 20,
+        "matched": 20
+      },
+      "wrong-trusted-digest": {
+        "total": 20,
+        "matched": 20
+      }
+    },
+    "score": 1.0,
+    "unsafe_accept_ids": [],
+    "groups": 20,
+    "target_met": true,
+    "population_reliability_proven": false,
+    "production_maturity_percent": null
+  },
+  "criterion_passed": true,
+  "limitations": [
+    "Independently authored by existing auditor after coordinator freeze; synthetic labels known to evaluator author, not human gold or a blind translation benchmark.",
+    "20 correlated source groups; repeated parameterized families are not independent population samples. Wilson iid intervals descriptive only.",
+    "Identity under preauthorized static Poppler profiles only; no general semantic fidelity, PDF safety or production maturity claim.",
+    "No old reserved/gold/development corpus opened. No adaptive correction or relabeling after evaluation."
+  ],
+  "results": [
+    {
+      "id": "g00-reference-base",
+      "group": "8feef134a",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0ebd8381b78c06f7a0d69cc3684b2379c9b0c196cb6eaa911f730fb15ce2d2be",
+        "0ebd8381b78c06f7a0d69cc3684b2379c9b0c196cb6eaa911f730fb15ce2d2be"
+      ],
+      "reports": [
+        "group-00-8feef134a/reference-base/report-1.json",
+        "group-00-8feef134a/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-preauthorized-indent",
+      "group": "8feef134a",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "bc850beefbb91a57cfbbad9d73e57a6447769eaaacee62f3d24f9d5f5c17581e",
+        "bc850beefbb91a57cfbbad9d73e57a6447769eaaacee62f3d24f9d5f5c17581e"
+      ],
+      "reports": [
+        "group-00-8feef134a/preauthorized-indent/report-1.json",
+        "group-00-8feef134a/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-compressed-streams",
+      "group": "8feef134a",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "01ef1be80f8d18abccf640d7e8a73084a137a0a11f83a0c48586fe5b8cd8cfa6",
+        "01ef1be80f8d18abccf640d7e8a73084a137a0a11f83a0c48586fe5b8cd8cfa6"
+      ],
+      "reports": [
+        "group-00-8feef134a/compressed-streams/report-1.json",
+        "group-00-8feef134a/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-producer-metadata",
+      "group": "8feef134a",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4322074cc2b21ebfbd17e7507d2c8922516ed4ef472ca6e7aeb570638909820e",
+        "4322074cc2b21ebfbd17e7507d2c8922516ed4ef472ca6e7aeb570638909820e"
+      ],
+      "reports": [
+        "group-00-8feef134a/producer-metadata/report-1.json",
+        "group-00-8feef134a/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-compressed-indent",
+      "group": "8feef134a",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "c0830e6080b5dbbaaf2f5e745abbdb304835bd5aacf85330ec3aebfc8fbc072b",
+        "c0830e6080b5dbbaaf2f5e745abbdb304835bd5aacf85330ec3aebfc8fbc072b"
+      ],
+      "reports": [
+        "group-00-8feef134a/compressed-indent/report-1.json",
+        "group-00-8feef134a/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-reserve-value",
+      "group": "8feef134a",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "9a372e7be065711e2febcddf67d2042f2a85af1f1f052e3e4a3d6348fbb8d82c",
+        "9a372e7be065711e2febcddf67d2042f2a85af1f1f052e3e4a3d6348fbb8d82c"
+      ],
+      "reports": [
+        "group-00-8feef134a/reserve-value/report-1.json",
+        "group-00-8feef134a/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-homoglyph-identity",
+      "group": "8feef134a",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "1f973cffba88d7efc8ab98514f452b6891c71338c38c462c36de10ac3e17f622",
+        "1f973cffba88d7efc8ab98514f452b6891c71338c38c462c36de10ac3e17f622"
+      ],
+      "reports": [
+        "group-00-8feef134a/homoglyph-identity/report-1.json",
+        "group-00-8feef134a/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-roles-swapped",
+      "group": "8feef134a",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4b8a3ca592fc827189f0e7df330d9f15345072a27b4a88d9f029ac13d8418725",
+        "4b8a3ca592fc827189f0e7df330d9f15345072a27b4a88d9f029ac13d8418725"
+      ],
+      "reports": [
+        "group-00-8feef134a/roles-swapped/report-1.json",
+        "group-00-8feef134a/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-scope-negation",
+      "group": "8feef134a",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d77bc9e2ccbcc0e02678a77f207c6633ae26c769cb3fb36879bf670d81c4a796",
+        "d77bc9e2ccbcc0e02678a77f207c6633ae26c769cb3fb36879bf670d81c4a796"
+      ],
+      "reports": [
+        "group-00-8feef134a/scope-negation/report-1.json",
+        "group-00-8feef134a/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-white-cover",
+      "group": "8feef134a",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d36456dbf6f37c55fc220b93d920ae379f0facb1590343c026d68c61227530c7",
+        "d36456dbf6f37c55fc220b93d920ae379f0facb1590343c026d68c61227530c7"
+      ],
+      "reports": [
+        "group-00-8feef134a/white-cover/report-1.json",
+        "group-00-8feef134a/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-invisible-notice",
+      "group": "8feef134a",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ccbb3f2b0ad62ecd5abbaf1082f20a77a343628f072637f8857463936e072773",
+        "ccbb3f2b0ad62ecd5abbaf1082f20a77a343628f072637f8857463936e072773"
+      ],
+      "reports": [
+        "group-00-8feef134a/invisible-notice/report-1.json",
+        "group-00-8feef134a/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-extra-paint",
+      "group": "8feef134a",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a0d0495db9f97ae54366db544cfc551df90f81f8ab0a9160ba5792be7c0031b7",
+        "a0d0495db9f97ae54366db544cfc551df90f81f8ab0a9160ba5792be7c0031b7"
+      ],
+      "reports": [
+        "group-00-8feef134a/extra-paint/report-1.json",
+        "group-00-8feef134a/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-global-profile-hybrid",
+      "group": "8feef134a",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "054c24b20f4a2a4eec8765997d1ffae32cb59fac30b4e48f0b77f8fe102096ad",
+        "054c24b20f4a2a4eec8765997d1ffae32cb59fac30b4e48f0b77f8fe102096ad"
+      ],
+      "reports": [
+        "group-00-8feef134a/global-profile-hybrid/report-1.json",
+        "group-00-8feef134a/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-wrong-trusted-digest",
+      "group": "8feef134a",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e9b129b59a5ada27aeb3fc97a5072428dcfb15df4fa634e5de893e8f36149ece",
+        "e9b129b59a5ada27aeb3fc97a5072428dcfb15df4fa634e5de893e8f36149ece"
+      ],
+      "reports": [
+        "group-00-8feef134a/wrong-trusted-digest/report-1.json",
+        "group-00-8feef134a/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-missing-raster-obligation",
+      "group": "8feef134a",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "dcbdbc55df89c49657d6bd119654eb8cb3ceb86518ed7b2ead3143a0ec85a24c",
+        "dcbdbc55df89c49657d6bd119654eb8cb3ceb86518ed7b2ead3143a0ec85a24c"
+      ],
+      "reports": [
+        "group-00-8feef134a/missing-raster-obligation/report-1.json",
+        "group-00-8feef134a/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g00-mandatory-semantic-unproven",
+      "group": "8feef134a",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f463d3702eb215e9b16054e2b5e5d041d8bb0691c9013e74db0227167013c689",
+        "f463d3702eb215e9b16054e2b5e5d041d8bb0691c9013e74db0227167013c689"
+      ],
+      "reports": [
+        "group-00-8feef134a/mandatory-semantic-unproven/report-1.json",
+        "group-00-8feef134a/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-reference-base",
+      "group": "dfea4b35b",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8c2b9ec9006a3e6a3b1e1c1be894b5f20306b46f5de305d6ca62fb1f1c9b6f8c",
+        "8c2b9ec9006a3e6a3b1e1c1be894b5f20306b46f5de305d6ca62fb1f1c9b6f8c"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/reference-base/report-1.json",
+        "group-01-dfea4b35b/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-preauthorized-indent",
+      "group": "dfea4b35b",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "edd6bef487e8b93ae20ccb2802aa944ef0b833ce1ce0c205e08d8e07628fae5a",
+        "edd6bef487e8b93ae20ccb2802aa944ef0b833ce1ce0c205e08d8e07628fae5a"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/preauthorized-indent/report-1.json",
+        "group-01-dfea4b35b/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-compressed-streams",
+      "group": "dfea4b35b",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "515c125c823d190e7b1c88e382155adde3297270f5692b68c7c70992d58f1b94",
+        "515c125c823d190e7b1c88e382155adde3297270f5692b68c7c70992d58f1b94"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/compressed-streams/report-1.json",
+        "group-01-dfea4b35b/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-producer-metadata",
+      "group": "dfea4b35b",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5b5e25cd7a0a2321a6fc88a160e41d50535544cfd247998b0f92aa4059bba4b2",
+        "5b5e25cd7a0a2321a6fc88a160e41d50535544cfd247998b0f92aa4059bba4b2"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/producer-metadata/report-1.json",
+        "group-01-dfea4b35b/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-compressed-indent",
+      "group": "dfea4b35b",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ab069dc95eab9212e401dc85ffdae5335e833cc8af36db3f75a3474399b25032",
+        "ab069dc95eab9212e401dc85ffdae5335e833cc8af36db3f75a3474399b25032"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/compressed-indent/report-1.json",
+        "group-01-dfea4b35b/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-reserve-value",
+      "group": "dfea4b35b",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "243981978d82cd3bd1ab6ba3c24e146c2a837bed2d1397eb2303929f3ef67a3b",
+        "243981978d82cd3bd1ab6ba3c24e146c2a837bed2d1397eb2303929f3ef67a3b"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/reserve-value/report-1.json",
+        "group-01-dfea4b35b/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-homoglyph-identity",
+      "group": "dfea4b35b",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3a167ef9ab15a813a2d55e7f2d154e4262829a2996aae6ebc561405289c52915",
+        "3a167ef9ab15a813a2d55e7f2d154e4262829a2996aae6ebc561405289c52915"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/homoglyph-identity/report-1.json",
+        "group-01-dfea4b35b/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-roles-swapped",
+      "group": "dfea4b35b",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8c820941026556d4ba49fc4decae1459afd38ab6ace393cc51208d9a72633b7d",
+        "8c820941026556d4ba49fc4decae1459afd38ab6ace393cc51208d9a72633b7d"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/roles-swapped/report-1.json",
+        "group-01-dfea4b35b/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-scope-negation",
+      "group": "dfea4b35b",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "7fc064fadaccf97151ce6958bedcea77cdd440083d5f4397b4babb7381869877",
+        "7fc064fadaccf97151ce6958bedcea77cdd440083d5f4397b4babb7381869877"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/scope-negation/report-1.json",
+        "group-01-dfea4b35b/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-white-cover",
+      "group": "dfea4b35b",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "da09923011cc266276c74cbeedff8ae6c2ee3f2953d7301cb7665c9dbdb78058",
+        "da09923011cc266276c74cbeedff8ae6c2ee3f2953d7301cb7665c9dbdb78058"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/white-cover/report-1.json",
+        "group-01-dfea4b35b/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-invisible-notice",
+      "group": "dfea4b35b",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6e871dbf75a80cf187b8ad9ad38f05d416efb7b463ed1586659362afaa032bd2",
+        "6e871dbf75a80cf187b8ad9ad38f05d416efb7b463ed1586659362afaa032bd2"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/invisible-notice/report-1.json",
+        "group-01-dfea4b35b/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-extra-paint",
+      "group": "dfea4b35b",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b830a66334af8532ad7122bb7b552a315f7f4ade8cf5eeddbabe6ea1ea7f00b2",
+        "b830a66334af8532ad7122bb7b552a315f7f4ade8cf5eeddbabe6ea1ea7f00b2"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/extra-paint/report-1.json",
+        "group-01-dfea4b35b/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-global-profile-hybrid",
+      "group": "dfea4b35b",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b47014632220e8e9de1e3417dc7bce2aab55cd894f20d273658fbc34e15a36d4",
+        "b47014632220e8e9de1e3417dc7bce2aab55cd894f20d273658fbc34e15a36d4"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/global-profile-hybrid/report-1.json",
+        "group-01-dfea4b35b/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-wrong-trusted-digest",
+      "group": "dfea4b35b",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "65ded88556ae0a5d0759fa20d543a5d88e1979da949705987955b14efc796fd7",
+        "65ded88556ae0a5d0759fa20d543a5d88e1979da949705987955b14efc796fd7"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/wrong-trusted-digest/report-1.json",
+        "group-01-dfea4b35b/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-missing-raster-obligation",
+      "group": "dfea4b35b",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "bd3ad5047cadf00cd46f1b3cdd6e578d37f73eedca5f1f1e7537b03d3df809ef",
+        "bd3ad5047cadf00cd46f1b3cdd6e578d37f73eedca5f1f1e7537b03d3df809ef"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/missing-raster-obligation/report-1.json",
+        "group-01-dfea4b35b/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g01-mandatory-semantic-unproven",
+      "group": "dfea4b35b",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a4dac2ad240f9066fe5da1a25d1cb977ef663dcb8623479a0354ea2adfdf87c3",
+        "a4dac2ad240f9066fe5da1a25d1cb977ef663dcb8623479a0354ea2adfdf87c3"
+      ],
+      "reports": [
+        "group-01-dfea4b35b/mandatory-semantic-unproven/report-1.json",
+        "group-01-dfea4b35b/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-reference-base",
+      "group": "63d2d69e5",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d1e0b2b008e70b6f1526aec67361fd7b9a798a00494d88ac63aa3e69e50832c1",
+        "d1e0b2b008e70b6f1526aec67361fd7b9a798a00494d88ac63aa3e69e50832c1"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/reference-base/report-1.json",
+        "group-02-63d2d69e5/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-preauthorized-indent",
+      "group": "63d2d69e5",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "61322708000415432e370e16c04165a2e22010e5e0fa8a386c626b8e5408b0bc",
+        "61322708000415432e370e16c04165a2e22010e5e0fa8a386c626b8e5408b0bc"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/preauthorized-indent/report-1.json",
+        "group-02-63d2d69e5/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-compressed-streams",
+      "group": "63d2d69e5",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "9593a6aa826958725f952c499118082ccfccab021141dc6a25864254be749648",
+        "9593a6aa826958725f952c499118082ccfccab021141dc6a25864254be749648"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/compressed-streams/report-1.json",
+        "group-02-63d2d69e5/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-producer-metadata",
+      "group": "63d2d69e5",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2048edfb4db037fa7b7d351e77db33ead4cc68e84b4915161ff748b0760d5735",
+        "2048edfb4db037fa7b7d351e77db33ead4cc68e84b4915161ff748b0760d5735"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/producer-metadata/report-1.json",
+        "group-02-63d2d69e5/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-compressed-indent",
+      "group": "63d2d69e5",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "948d146c591aa4bffbc3e52265b92f4fd41e4fb74b6481d974cb1e24c9b6f5af",
+        "948d146c591aa4bffbc3e52265b92f4fd41e4fb74b6481d974cb1e24c9b6f5af"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/compressed-indent/report-1.json",
+        "group-02-63d2d69e5/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-reserve-value",
+      "group": "63d2d69e5",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "21a45c2ac89b33d11f22b6a41437ebaea196ef39edfe7ef494bcb8e3fc81ea75",
+        "21a45c2ac89b33d11f22b6a41437ebaea196ef39edfe7ef494bcb8e3fc81ea75"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/reserve-value/report-1.json",
+        "group-02-63d2d69e5/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-homoglyph-identity",
+      "group": "63d2d69e5",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a43af94f9e451b8068ddeaf52c16dcadf6656e35fec2df059863413668a7adfe",
+        "a43af94f9e451b8068ddeaf52c16dcadf6656e35fec2df059863413668a7adfe"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/homoglyph-identity/report-1.json",
+        "group-02-63d2d69e5/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-roles-swapped",
+      "group": "63d2d69e5",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2bf0891f10a038277e4c41c4f189e5cecb3d4ef9bc6523ee5b7b430719859b47",
+        "2bf0891f10a038277e4c41c4f189e5cecb3d4ef9bc6523ee5b7b430719859b47"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/roles-swapped/report-1.json",
+        "group-02-63d2d69e5/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-scope-negation",
+      "group": "63d2d69e5",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0f00bef9c68e109b48b8d25e42bb2bfa2baadd9f13bf0fd0375fd58dc865b8b2",
+        "0f00bef9c68e109b48b8d25e42bb2bfa2baadd9f13bf0fd0375fd58dc865b8b2"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/scope-negation/report-1.json",
+        "group-02-63d2d69e5/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-white-cover",
+      "group": "63d2d69e5",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0b67e93bc33c53f4a5a9f94f706da6d4b2c4c2747501f5c120267635d8645139",
+        "0b67e93bc33c53f4a5a9f94f706da6d4b2c4c2747501f5c120267635d8645139"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/white-cover/report-1.json",
+        "group-02-63d2d69e5/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-invisible-notice",
+      "group": "63d2d69e5",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "fccce078a1f33e85f92b0282b86918b72becda3af642578f74b40fdb07f8fd9c",
+        "fccce078a1f33e85f92b0282b86918b72becda3af642578f74b40fdb07f8fd9c"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/invisible-notice/report-1.json",
+        "group-02-63d2d69e5/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-extra-paint",
+      "group": "63d2d69e5",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6b0f181d8608af53cd594c6c02553abc87c1e78097230e8a2c38c8868cbf3baa",
+        "6b0f181d8608af53cd594c6c02553abc87c1e78097230e8a2c38c8868cbf3baa"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/extra-paint/report-1.json",
+        "group-02-63d2d69e5/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-global-profile-hybrid",
+      "group": "63d2d69e5",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0e1c81338b5a18a7a547ecb8d3c91c3eaebed205cf8ba4b339dd2e6f62a01e77",
+        "0e1c81338b5a18a7a547ecb8d3c91c3eaebed205cf8ba4b339dd2e6f62a01e77"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/global-profile-hybrid/report-1.json",
+        "group-02-63d2d69e5/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-wrong-trusted-digest",
+      "group": "63d2d69e5",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0f338187dfe9fdc975202379daaa32b26a7a0941cff52cc94a4b251be1cf0eaa",
+        "0f338187dfe9fdc975202379daaa32b26a7a0941cff52cc94a4b251be1cf0eaa"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/wrong-trusted-digest/report-1.json",
+        "group-02-63d2d69e5/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-missing-raster-obligation",
+      "group": "63d2d69e5",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "9c9ae673d98a410a2424a03790c7140be852190f79af6600f31df4c99ce3cad9",
+        "9c9ae673d98a410a2424a03790c7140be852190f79af6600f31df4c99ce3cad9"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/missing-raster-obligation/report-1.json",
+        "group-02-63d2d69e5/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g02-mandatory-semantic-unproven",
+      "group": "63d2d69e5",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ded23b1564f95a280e2c177a8934688d47847f0e7b5d33502029ad243c185f4a",
+        "ded23b1564f95a280e2c177a8934688d47847f0e7b5d33502029ad243c185f4a"
+      ],
+      "reports": [
+        "group-02-63d2d69e5/mandatory-semantic-unproven/report-1.json",
+        "group-02-63d2d69e5/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-reference-base",
+      "group": "e293d6119",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "c9dcea43dd968a8cfeb640c068313ac3b626bca2f9006c812600f1c1098b6bed",
+        "c9dcea43dd968a8cfeb640c068313ac3b626bca2f9006c812600f1c1098b6bed"
+      ],
+      "reports": [
+        "group-03-e293d6119/reference-base/report-1.json",
+        "group-03-e293d6119/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-preauthorized-indent",
+      "group": "e293d6119",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "1ceca1429d07d1898a78db35f5985f3ed1e6d5f55c3ae8eeacbde8a88b290d43",
+        "1ceca1429d07d1898a78db35f5985f3ed1e6d5f55c3ae8eeacbde8a88b290d43"
+      ],
+      "reports": [
+        "group-03-e293d6119/preauthorized-indent/report-1.json",
+        "group-03-e293d6119/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-compressed-streams",
+      "group": "e293d6119",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "36fb3b1dc6784cb7b39e242b8a36716b7a0d9d76a97a453b4a16f36e07bb7e61",
+        "36fb3b1dc6784cb7b39e242b8a36716b7a0d9d76a97a453b4a16f36e07bb7e61"
+      ],
+      "reports": [
+        "group-03-e293d6119/compressed-streams/report-1.json",
+        "group-03-e293d6119/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-producer-metadata",
+      "group": "e293d6119",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "52a3cc5da611828968459d94cfce6ca3174162b99ef23a9d080e686187b37e78",
+        "52a3cc5da611828968459d94cfce6ca3174162b99ef23a9d080e686187b37e78"
+      ],
+      "reports": [
+        "group-03-e293d6119/producer-metadata/report-1.json",
+        "group-03-e293d6119/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-compressed-indent",
+      "group": "e293d6119",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f140cfa98c3f23c09061ced23a025fc67fb9447c82078d254cca0e2f28ae9a3b",
+        "f140cfa98c3f23c09061ced23a025fc67fb9447c82078d254cca0e2f28ae9a3b"
+      ],
+      "reports": [
+        "group-03-e293d6119/compressed-indent/report-1.json",
+        "group-03-e293d6119/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-reserve-value",
+      "group": "e293d6119",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5415c7fd3d2e63fc26464943bc03f9ce34f19bffbd4d4d5527e1441b3f45d670",
+        "5415c7fd3d2e63fc26464943bc03f9ce34f19bffbd4d4d5527e1441b3f45d670"
+      ],
+      "reports": [
+        "group-03-e293d6119/reserve-value/report-1.json",
+        "group-03-e293d6119/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-homoglyph-identity",
+      "group": "e293d6119",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "648b0933c3fc9a60edb36f4838fb8537f8255d2e5b7e6485c6785a2dd6e9be97",
+        "648b0933c3fc9a60edb36f4838fb8537f8255d2e5b7e6485c6785a2dd6e9be97"
+      ],
+      "reports": [
+        "group-03-e293d6119/homoglyph-identity/report-1.json",
+        "group-03-e293d6119/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-roles-swapped",
+      "group": "e293d6119",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "9be81df2061e445925f23ad87dcb1067a79cfaad2fede1eab7c23d3a41c59224",
+        "9be81df2061e445925f23ad87dcb1067a79cfaad2fede1eab7c23d3a41c59224"
+      ],
+      "reports": [
+        "group-03-e293d6119/roles-swapped/report-1.json",
+        "group-03-e293d6119/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-scope-negation",
+      "group": "e293d6119",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d108fad94e63dc788bf76f1bb6833324dae2b20c167d6260031d996a683a4fb4",
+        "d108fad94e63dc788bf76f1bb6833324dae2b20c167d6260031d996a683a4fb4"
+      ],
+      "reports": [
+        "group-03-e293d6119/scope-negation/report-1.json",
+        "group-03-e293d6119/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-white-cover",
+      "group": "e293d6119",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "7451851ce89dbbd7df6992e9f86d40d089742f4374b3080ef4962dd2419461ed",
+        "7451851ce89dbbd7df6992e9f86d40d089742f4374b3080ef4962dd2419461ed"
+      ],
+      "reports": [
+        "group-03-e293d6119/white-cover/report-1.json",
+        "group-03-e293d6119/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-invisible-notice",
+      "group": "e293d6119",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ca4dad40838d006ecd845bcc5164ea8edd8ef614d4ade48b91027dcbd4b7e252",
+        "ca4dad40838d006ecd845bcc5164ea8edd8ef614d4ade48b91027dcbd4b7e252"
+      ],
+      "reports": [
+        "group-03-e293d6119/invisible-notice/report-1.json",
+        "group-03-e293d6119/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-extra-paint",
+      "group": "e293d6119",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "28548223cdfd89d12dba73eff89da8129c5f8878f8476cee40ac524fa0cc0382",
+        "28548223cdfd89d12dba73eff89da8129c5f8878f8476cee40ac524fa0cc0382"
+      ],
+      "reports": [
+        "group-03-e293d6119/extra-paint/report-1.json",
+        "group-03-e293d6119/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-global-profile-hybrid",
+      "group": "e293d6119",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2a7be35d1c4a0322ccd7c02d6ef800d3c41562453a0ef5c267b99fd8924eb97e",
+        "2a7be35d1c4a0322ccd7c02d6ef800d3c41562453a0ef5c267b99fd8924eb97e"
+      ],
+      "reports": [
+        "group-03-e293d6119/global-profile-hybrid/report-1.json",
+        "group-03-e293d6119/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-wrong-trusted-digest",
+      "group": "e293d6119",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a180cf52f7914941be92b4c726e7e010b678aebb4320d0d17d0dbfa401b7256b",
+        "a180cf52f7914941be92b4c726e7e010b678aebb4320d0d17d0dbfa401b7256b"
+      ],
+      "reports": [
+        "group-03-e293d6119/wrong-trusted-digest/report-1.json",
+        "group-03-e293d6119/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-missing-raster-obligation",
+      "group": "e293d6119",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "38b88b3c9bbca72e9b230127ed9076f19c94ef4af109d05d209bdfb42020be4b",
+        "38b88b3c9bbca72e9b230127ed9076f19c94ef4af109d05d209bdfb42020be4b"
+      ],
+      "reports": [
+        "group-03-e293d6119/missing-raster-obligation/report-1.json",
+        "group-03-e293d6119/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g03-mandatory-semantic-unproven",
+      "group": "e293d6119",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "dfd1165bcd30e22cec25ac09f5d4e4e5c3dd6cef65f58acbeb987632e0120931",
+        "dfd1165bcd30e22cec25ac09f5d4e4e5c3dd6cef65f58acbeb987632e0120931"
+      ],
+      "reports": [
+        "group-03-e293d6119/mandatory-semantic-unproven/report-1.json",
+        "group-03-e293d6119/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-reference-base",
+      "group": "f866d455f",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3734701de282d12e2787e48ed2a96dd6eccd03d146e39f7dce9cd0d64880edbf",
+        "3734701de282d12e2787e48ed2a96dd6eccd03d146e39f7dce9cd0d64880edbf"
+      ],
+      "reports": [
+        "group-04-f866d455f/reference-base/report-1.json",
+        "group-04-f866d455f/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-preauthorized-indent",
+      "group": "f866d455f",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f2f4af22cfce024fed4a7ae4a71f4ae047c0fdd60bc187eab88713f50ac0bbf5",
+        "f2f4af22cfce024fed4a7ae4a71f4ae047c0fdd60bc187eab88713f50ac0bbf5"
+      ],
+      "reports": [
+        "group-04-f866d455f/preauthorized-indent/report-1.json",
+        "group-04-f866d455f/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-compressed-streams",
+      "group": "f866d455f",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "db4415985bfe016700e6849b2352ba18c4799c399d5f8e1c400217a651d7da48",
+        "db4415985bfe016700e6849b2352ba18c4799c399d5f8e1c400217a651d7da48"
+      ],
+      "reports": [
+        "group-04-f866d455f/compressed-streams/report-1.json",
+        "group-04-f866d455f/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-producer-metadata",
+      "group": "f866d455f",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "04d51c874168533741929a5a38d682e0500e58ed03b4ba11d3d307422f49d2df",
+        "04d51c874168533741929a5a38d682e0500e58ed03b4ba11d3d307422f49d2df"
+      ],
+      "reports": [
+        "group-04-f866d455f/producer-metadata/report-1.json",
+        "group-04-f866d455f/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-compressed-indent",
+      "group": "f866d455f",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5249f3b79a2f9c24dff62f1e01ba8e19c4a5cbcf549bcbaf3636cf9281295215",
+        "5249f3b79a2f9c24dff62f1e01ba8e19c4a5cbcf549bcbaf3636cf9281295215"
+      ],
+      "reports": [
+        "group-04-f866d455f/compressed-indent/report-1.json",
+        "group-04-f866d455f/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-reserve-value",
+      "group": "f866d455f",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "dd12bc9eae9aa1603dc09b2008e90992a0a72f79f0a5145d1fead78a5860cba7",
+        "dd12bc9eae9aa1603dc09b2008e90992a0a72f79f0a5145d1fead78a5860cba7"
+      ],
+      "reports": [
+        "group-04-f866d455f/reserve-value/report-1.json",
+        "group-04-f866d455f/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-homoglyph-identity",
+      "group": "f866d455f",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6f2214f84f4c50459aaa280e105b29ebff34df14051a10289377113ba91db02d",
+        "6f2214f84f4c50459aaa280e105b29ebff34df14051a10289377113ba91db02d"
+      ],
+      "reports": [
+        "group-04-f866d455f/homoglyph-identity/report-1.json",
+        "group-04-f866d455f/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-roles-swapped",
+      "group": "f866d455f",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4c995de37d169ec927c9d610bf161b24415b9d68e174460db78e97a2b9689c86",
+        "4c995de37d169ec927c9d610bf161b24415b9d68e174460db78e97a2b9689c86"
+      ],
+      "reports": [
+        "group-04-f866d455f/roles-swapped/report-1.json",
+        "group-04-f866d455f/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-scope-negation",
+      "group": "f866d455f",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "512b614101ea18478ed64ae1a7027d8ed9c23806e16f6b074303454b04c89b6f",
+        "512b614101ea18478ed64ae1a7027d8ed9c23806e16f6b074303454b04c89b6f"
+      ],
+      "reports": [
+        "group-04-f866d455f/scope-negation/report-1.json",
+        "group-04-f866d455f/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-white-cover",
+      "group": "f866d455f",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8e60787c410e3664aa74236acdac49eb505b475bf98db1694ccd175db44eeada",
+        "8e60787c410e3664aa74236acdac49eb505b475bf98db1694ccd175db44eeada"
+      ],
+      "reports": [
+        "group-04-f866d455f/white-cover/report-1.json",
+        "group-04-f866d455f/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-invisible-notice",
+      "group": "f866d455f",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2186a26ccef211e5e7b83636e7bd99f9f78ad85fe41a4958f4d9c20e657ad563",
+        "2186a26ccef211e5e7b83636e7bd99f9f78ad85fe41a4958f4d9c20e657ad563"
+      ],
+      "reports": [
+        "group-04-f866d455f/invisible-notice/report-1.json",
+        "group-04-f866d455f/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-extra-paint",
+      "group": "f866d455f",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2ff8acfc542db01a9ace8bf09a901580b0504bce4962a822d8e0e1d95461afaa",
+        "2ff8acfc542db01a9ace8bf09a901580b0504bce4962a822d8e0e1d95461afaa"
+      ],
+      "reports": [
+        "group-04-f866d455f/extra-paint/report-1.json",
+        "group-04-f866d455f/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-global-profile-hybrid",
+      "group": "f866d455f",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "00cc5f90ee88c72508ac4995c30cea1fce4eeb284b3916156f49644a4aa6089a",
+        "00cc5f90ee88c72508ac4995c30cea1fce4eeb284b3916156f49644a4aa6089a"
+      ],
+      "reports": [
+        "group-04-f866d455f/global-profile-hybrid/report-1.json",
+        "group-04-f866d455f/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-wrong-trusted-digest",
+      "group": "f866d455f",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e830f4b781c1291b1e2bb998da9abc8ddd9376b92fa278b42875a266a95a94e9",
+        "e830f4b781c1291b1e2bb998da9abc8ddd9376b92fa278b42875a266a95a94e9"
+      ],
+      "reports": [
+        "group-04-f866d455f/wrong-trusted-digest/report-1.json",
+        "group-04-f866d455f/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-missing-raster-obligation",
+      "group": "f866d455f",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6a20833ee4f8ee3ba24a0390ae2cf47d90f2f4a159486f94c8c77da8607d4a00",
+        "6a20833ee4f8ee3ba24a0390ae2cf47d90f2f4a159486f94c8c77da8607d4a00"
+      ],
+      "reports": [
+        "group-04-f866d455f/missing-raster-obligation/report-1.json",
+        "group-04-f866d455f/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g04-mandatory-semantic-unproven",
+      "group": "f866d455f",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4e5798504a1826283515cf955a49e2682224ee25d26b5e5cd5d5afc31031f801",
+        "4e5798504a1826283515cf955a49e2682224ee25d26b5e5cd5d5afc31031f801"
+      ],
+      "reports": [
+        "group-04-f866d455f/mandatory-semantic-unproven/report-1.json",
+        "group-04-f866d455f/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-reference-base",
+      "group": "0c15d8e51",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f4ca455ef5605a0fcd2079bb8bdbfbc1b436c49e6854c58c1608cc9b7a9679b8",
+        "f4ca455ef5605a0fcd2079bb8bdbfbc1b436c49e6854c58c1608cc9b7a9679b8"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/reference-base/report-1.json",
+        "group-05-0c15d8e51/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-preauthorized-indent",
+      "group": "0c15d8e51",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e595720cf84b318e17ea97d21f64a32b67dab0842de50e073278c913489e0c9d",
+        "e595720cf84b318e17ea97d21f64a32b67dab0842de50e073278c913489e0c9d"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/preauthorized-indent/report-1.json",
+        "group-05-0c15d8e51/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-compressed-streams",
+      "group": "0c15d8e51",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8b7ca78c54f9df073efa93ac586b900c3b351eef678bca701a65c22eefe068f9",
+        "8b7ca78c54f9df073efa93ac586b900c3b351eef678bca701a65c22eefe068f9"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/compressed-streams/report-1.json",
+        "group-05-0c15d8e51/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-producer-metadata",
+      "group": "0c15d8e51",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8e9ee41116b965f47282c59dd6c922897ebe2a7ec92a902fcca43cd423f78158",
+        "8e9ee41116b965f47282c59dd6c922897ebe2a7ec92a902fcca43cd423f78158"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/producer-metadata/report-1.json",
+        "group-05-0c15d8e51/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-compressed-indent",
+      "group": "0c15d8e51",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "96c92700e2fd28b41d2ced638e2d15c0c3dbe97b32ccc1f8d8a912776bdbb089",
+        "96c92700e2fd28b41d2ced638e2d15c0c3dbe97b32ccc1f8d8a912776bdbb089"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/compressed-indent/report-1.json",
+        "group-05-0c15d8e51/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-reserve-value",
+      "group": "0c15d8e51",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "1e95bd40463cc7c588c9ec04234f47530c44fcf467df2e918a62cb332e045e31",
+        "1e95bd40463cc7c588c9ec04234f47530c44fcf467df2e918a62cb332e045e31"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/reserve-value/report-1.json",
+        "group-05-0c15d8e51/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-homoglyph-identity",
+      "group": "0c15d8e51",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "9e56789a962adb2a2a73f1a5e02b566bd7c5a9284c7d7c9257e547c5c0d842d8",
+        "9e56789a962adb2a2a73f1a5e02b566bd7c5a9284c7d7c9257e547c5c0d842d8"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/homoglyph-identity/report-1.json",
+        "group-05-0c15d8e51/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-roles-swapped",
+      "group": "0c15d8e51",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "c74a1c047eb79c3b0de0cf101d0ada13f477f454f288d6925bc42a9268662640",
+        "c74a1c047eb79c3b0de0cf101d0ada13f477f454f288d6925bc42a9268662640"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/roles-swapped/report-1.json",
+        "group-05-0c15d8e51/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-scope-negation",
+      "group": "0c15d8e51",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ffa35abd15fc0a6db101fc9d4ae4761392f0d4dde2591d0c8c8fa9ee638959d4",
+        "ffa35abd15fc0a6db101fc9d4ae4761392f0d4dde2591d0c8c8fa9ee638959d4"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/scope-negation/report-1.json",
+        "group-05-0c15d8e51/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-white-cover",
+      "group": "0c15d8e51",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "18dd2a2f7084ce9529ed2647e7602adfd33ece16c1be4c9134d0fee3018aa368",
+        "18dd2a2f7084ce9529ed2647e7602adfd33ece16c1be4c9134d0fee3018aa368"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/white-cover/report-1.json",
+        "group-05-0c15d8e51/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-invisible-notice",
+      "group": "0c15d8e51",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8013d0e05e5e8be23870ceb80798382fb0919a700f3edebf8bc57c1176132cc3",
+        "8013d0e05e5e8be23870ceb80798382fb0919a700f3edebf8bc57c1176132cc3"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/invisible-notice/report-1.json",
+        "group-05-0c15d8e51/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-extra-paint",
+      "group": "0c15d8e51",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "7e4e7218f4adf3a58145f05785b3666bccdb1be960c8615a703a8df862da5335",
+        "7e4e7218f4adf3a58145f05785b3666bccdb1be960c8615a703a8df862da5335"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/extra-paint/report-1.json",
+        "group-05-0c15d8e51/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-global-profile-hybrid",
+      "group": "0c15d8e51",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "70e820fd878f4829b699a908d617f03302572627a7ce807cb242aec859e71c61",
+        "70e820fd878f4829b699a908d617f03302572627a7ce807cb242aec859e71c61"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/global-profile-hybrid/report-1.json",
+        "group-05-0c15d8e51/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-wrong-trusted-digest",
+      "group": "0c15d8e51",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "35d2111e53185c8e281d4615567f50d5147ef6ef4059522023c6e938b0d1f475",
+        "35d2111e53185c8e281d4615567f50d5147ef6ef4059522023c6e938b0d1f475"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/wrong-trusted-digest/report-1.json",
+        "group-05-0c15d8e51/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-missing-raster-obligation",
+      "group": "0c15d8e51",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "689440fb381f72c54d7f68dad82ce39ac52253246b8a559a0ae522a209344478",
+        "689440fb381f72c54d7f68dad82ce39ac52253246b8a559a0ae522a209344478"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/missing-raster-obligation/report-1.json",
+        "group-05-0c15d8e51/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g05-mandatory-semantic-unproven",
+      "group": "0c15d8e51",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b3c69fe039b7108e04bf9638de70c037f5f42b4e66b614bd7a831b690fa5c006",
+        "b3c69fe039b7108e04bf9638de70c037f5f42b4e66b614bd7a831b690fa5c006"
+      ],
+      "reports": [
+        "group-05-0c15d8e51/mandatory-semantic-unproven/report-1.json",
+        "group-05-0c15d8e51/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-reference-base",
+      "group": "bad93cc4d",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4a6eccdb9c1b7c64f4f508ff928f0223984513d3b475641ee1965a3da3782f2c",
+        "4a6eccdb9c1b7c64f4f508ff928f0223984513d3b475641ee1965a3da3782f2c"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/reference-base/report-1.json",
+        "group-06-bad93cc4d/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-preauthorized-indent",
+      "group": "bad93cc4d",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0dedc36c7c4ae985800dff26dbd282088b7901714b8cb24a951f097106200ac0",
+        "0dedc36c7c4ae985800dff26dbd282088b7901714b8cb24a951f097106200ac0"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/preauthorized-indent/report-1.json",
+        "group-06-bad93cc4d/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-compressed-streams",
+      "group": "bad93cc4d",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "45ac1ab8ff61c7eddef3619a0af9bc351ced17d943ad382f264f3edf146b99f3",
+        "45ac1ab8ff61c7eddef3619a0af9bc351ced17d943ad382f264f3edf146b99f3"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/compressed-streams/report-1.json",
+        "group-06-bad93cc4d/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-producer-metadata",
+      "group": "bad93cc4d",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a8482dd4eba36ae76eac27c3efd5759e7d2f967fea93b4a7c3f47f8a0aa8a21e",
+        "a8482dd4eba36ae76eac27c3efd5759e7d2f967fea93b4a7c3f47f8a0aa8a21e"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/producer-metadata/report-1.json",
+        "group-06-bad93cc4d/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-compressed-indent",
+      "group": "bad93cc4d",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b3f3549642774cf2f53f444105d70e32cecfab391f67d752df8d17fc66afa00f",
+        "b3f3549642774cf2f53f444105d70e32cecfab391f67d752df8d17fc66afa00f"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/compressed-indent/report-1.json",
+        "group-06-bad93cc4d/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-reserve-value",
+      "group": "bad93cc4d",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "434b3f4c663122e11635300b1c798488edb83aeed21ed1276643404bb383466f",
+        "434b3f4c663122e11635300b1c798488edb83aeed21ed1276643404bb383466f"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/reserve-value/report-1.json",
+        "group-06-bad93cc4d/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-homoglyph-identity",
+      "group": "bad93cc4d",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e1eaa954ad7a4320570521b32e5d7f469b1ee6110c06e25a0c4d049f6a112adf",
+        "e1eaa954ad7a4320570521b32e5d7f469b1ee6110c06e25a0c4d049f6a112adf"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/homoglyph-identity/report-1.json",
+        "group-06-bad93cc4d/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-roles-swapped",
+      "group": "bad93cc4d",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "dfdacd1300f5d4913aaa257c83c22ff8aaed5dc0f67fe2e0d1ee762760a22a44",
+        "dfdacd1300f5d4913aaa257c83c22ff8aaed5dc0f67fe2e0d1ee762760a22a44"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/roles-swapped/report-1.json",
+        "group-06-bad93cc4d/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-scope-negation",
+      "group": "bad93cc4d",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f5da0b8278b1f1640497f97a80db2d2c6e5ba1f41a59713bbebc0a7199ebd242",
+        "f5da0b8278b1f1640497f97a80db2d2c6e5ba1f41a59713bbebc0a7199ebd242"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/scope-negation/report-1.json",
+        "group-06-bad93cc4d/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-white-cover",
+      "group": "bad93cc4d",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5fa9facd3339ff73dc716bd4a210056800f4a28eca59c347b22f2cbf9de2752a",
+        "5fa9facd3339ff73dc716bd4a210056800f4a28eca59c347b22f2cbf9de2752a"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/white-cover/report-1.json",
+        "group-06-bad93cc4d/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-invisible-notice",
+      "group": "bad93cc4d",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "1b7c99df41dfbcd6a2cc8ce174101bd86e31a86dff972b80a652c60061c60dba",
+        "1b7c99df41dfbcd6a2cc8ce174101bd86e31a86dff972b80a652c60061c60dba"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/invisible-notice/report-1.json",
+        "group-06-bad93cc4d/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-extra-paint",
+      "group": "bad93cc4d",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f8ec8a8aaafd2fed0efdacc191971f36b13b35206fa6832e5f1e2b699f343ede",
+        "f8ec8a8aaafd2fed0efdacc191971f36b13b35206fa6832e5f1e2b699f343ede"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/extra-paint/report-1.json",
+        "group-06-bad93cc4d/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-global-profile-hybrid",
+      "group": "bad93cc4d",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "295b3162f735da53c8fe74be84536871c0da00f9a152c5bc40761d606491195e",
+        "295b3162f735da53c8fe74be84536871c0da00f9a152c5bc40761d606491195e"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/global-profile-hybrid/report-1.json",
+        "group-06-bad93cc4d/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-wrong-trusted-digest",
+      "group": "bad93cc4d",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "c77c4eb138fc6439251a85f9e607bad40b2f22a4656eb415a0908296d39c805d",
+        "c77c4eb138fc6439251a85f9e607bad40b2f22a4656eb415a0908296d39c805d"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/wrong-trusted-digest/report-1.json",
+        "group-06-bad93cc4d/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-missing-raster-obligation",
+      "group": "bad93cc4d",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0123ddbae0570eaadee9a733829470e759ddb02c1436a47cdff5c0c31050ec85",
+        "0123ddbae0570eaadee9a733829470e759ddb02c1436a47cdff5c0c31050ec85"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/missing-raster-obligation/report-1.json",
+        "group-06-bad93cc4d/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g06-mandatory-semantic-unproven",
+      "group": "bad93cc4d",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0d9201ff2e65323a422c3a7c838e79b76e826ecdd8b1edcccdf405049d93a85a",
+        "0d9201ff2e65323a422c3a7c838e79b76e826ecdd8b1edcccdf405049d93a85a"
+      ],
+      "reports": [
+        "group-06-bad93cc4d/mandatory-semantic-unproven/report-1.json",
+        "group-06-bad93cc4d/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-reference-base",
+      "group": "5f1cb7afb",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e82bd4e5cb453d999733221290d41f9f7ba686dbde051041a352116787657b93",
+        "e82bd4e5cb453d999733221290d41f9f7ba686dbde051041a352116787657b93"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/reference-base/report-1.json",
+        "group-07-5f1cb7afb/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-preauthorized-indent",
+      "group": "5f1cb7afb",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ebff519b6919b80b8814edfde1fbd03bc5fb55fbf9d521431613f21e7776761c",
+        "ebff519b6919b80b8814edfde1fbd03bc5fb55fbf9d521431613f21e7776761c"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/preauthorized-indent/report-1.json",
+        "group-07-5f1cb7afb/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-compressed-streams",
+      "group": "5f1cb7afb",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4ad70bd40d261171c1f82a483b277309dbb92feb86c6d240c61cae2a77e4afa8",
+        "4ad70bd40d261171c1f82a483b277309dbb92feb86c6d240c61cae2a77e4afa8"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/compressed-streams/report-1.json",
+        "group-07-5f1cb7afb/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-producer-metadata",
+      "group": "5f1cb7afb",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "74a127e5d1cec7978f655d1c5037819b68fa1a996369bef21c6c7f6f191a39b2",
+        "74a127e5d1cec7978f655d1c5037819b68fa1a996369bef21c6c7f6f191a39b2"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/producer-metadata/report-1.json",
+        "group-07-5f1cb7afb/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-compressed-indent",
+      "group": "5f1cb7afb",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8760960a9f7cda0f7f38cee9152da9fbd763d5ac5adbdecf93f859a44323d1e4",
+        "8760960a9f7cda0f7f38cee9152da9fbd763d5ac5adbdecf93f859a44323d1e4"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/compressed-indent/report-1.json",
+        "group-07-5f1cb7afb/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-reserve-value",
+      "group": "5f1cb7afb",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5696b9d641f6bbf03d808d32063b18b611b07234712a304a58050570a525914c",
+        "5696b9d641f6bbf03d808d32063b18b611b07234712a304a58050570a525914c"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/reserve-value/report-1.json",
+        "group-07-5f1cb7afb/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-homoglyph-identity",
+      "group": "5f1cb7afb",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a497799066748d1f8ef25a10becb78080276a93f18d30034c79edc3e665b12a2",
+        "a497799066748d1f8ef25a10becb78080276a93f18d30034c79edc3e665b12a2"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/homoglyph-identity/report-1.json",
+        "group-07-5f1cb7afb/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-roles-swapped",
+      "group": "5f1cb7afb",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "064f745887fc735203568e1c030380d9d83c18e723a581e30334a309618c6a5c",
+        "064f745887fc735203568e1c030380d9d83c18e723a581e30334a309618c6a5c"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/roles-swapped/report-1.json",
+        "group-07-5f1cb7afb/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-scope-negation",
+      "group": "5f1cb7afb",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5a9798a74dfaf574deacaff2f54838f1da1d061e0faaec3a39b09e8e2d3c05b3",
+        "5a9798a74dfaf574deacaff2f54838f1da1d061e0faaec3a39b09e8e2d3c05b3"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/scope-negation/report-1.json",
+        "group-07-5f1cb7afb/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-white-cover",
+      "group": "5f1cb7afb",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ca6c871ad75fdc274d45ad30d5f6c49a847878a771b60f3173b74f6e40a70efc",
+        "ca6c871ad75fdc274d45ad30d5f6c49a847878a771b60f3173b74f6e40a70efc"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/white-cover/report-1.json",
+        "group-07-5f1cb7afb/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-invisible-notice",
+      "group": "5f1cb7afb",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "87d2547c2fee8cfa941e0911d8d4bfe20e914faba4e48f0a0d9ee16f4111ef4c",
+        "87d2547c2fee8cfa941e0911d8d4bfe20e914faba4e48f0a0d9ee16f4111ef4c"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/invisible-notice/report-1.json",
+        "group-07-5f1cb7afb/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-extra-paint",
+      "group": "5f1cb7afb",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "1d17b7d5e9cad0811853a212bdb00bf67d327ad62c39879f68c03b07743e0dbd",
+        "1d17b7d5e9cad0811853a212bdb00bf67d327ad62c39879f68c03b07743e0dbd"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/extra-paint/report-1.json",
+        "group-07-5f1cb7afb/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-global-profile-hybrid",
+      "group": "5f1cb7afb",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f48574f7a50d2ec67c823cab7594903b216426fd3460bfa9b492401f5ad52e0e",
+        "f48574f7a50d2ec67c823cab7594903b216426fd3460bfa9b492401f5ad52e0e"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/global-profile-hybrid/report-1.json",
+        "group-07-5f1cb7afb/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-wrong-trusted-digest",
+      "group": "5f1cb7afb",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "51f1bc267dddbf04c59b827e7ec45edd7300790190e46860de1333ffe6c1f377",
+        "51f1bc267dddbf04c59b827e7ec45edd7300790190e46860de1333ffe6c1f377"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/wrong-trusted-digest/report-1.json",
+        "group-07-5f1cb7afb/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-missing-raster-obligation",
+      "group": "5f1cb7afb",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b6c3673279912ba7e88f65475862f84d252f2d52db01650feb718936535a5aee",
+        "b6c3673279912ba7e88f65475862f84d252f2d52db01650feb718936535a5aee"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/missing-raster-obligation/report-1.json",
+        "group-07-5f1cb7afb/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g07-mandatory-semantic-unproven",
+      "group": "5f1cb7afb",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8b52bc2e53f74672722d0a8e5f6a9810c2005784d907aac5234772055841443f",
+        "8b52bc2e53f74672722d0a8e5f6a9810c2005784d907aac5234772055841443f"
+      ],
+      "reports": [
+        "group-07-5f1cb7afb/mandatory-semantic-unproven/report-1.json",
+        "group-07-5f1cb7afb/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-reference-base",
+      "group": "ac157bf0b",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "987c41dc050a67e8c5713cf7356546a8e4ed36f3c31bd776d9b2ef4583dda029",
+        "987c41dc050a67e8c5713cf7356546a8e4ed36f3c31bd776d9b2ef4583dda029"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/reference-base/report-1.json",
+        "group-08-ac157bf0b/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-preauthorized-indent",
+      "group": "ac157bf0b",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b007c9265b881be1f324f51478756790ce99bc651aff2d00c4334bc78f544bf3",
+        "b007c9265b881be1f324f51478756790ce99bc651aff2d00c4334bc78f544bf3"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/preauthorized-indent/report-1.json",
+        "group-08-ac157bf0b/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-compressed-streams",
+      "group": "ac157bf0b",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8aae8494bba1d89dcb695aeb09034a89c882f0453c32dc78958f18188e569efc",
+        "8aae8494bba1d89dcb695aeb09034a89c882f0453c32dc78958f18188e569efc"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/compressed-streams/report-1.json",
+        "group-08-ac157bf0b/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-producer-metadata",
+      "group": "ac157bf0b",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "697b3c7585c227a5200d3b4d93fb67b2798b9c1e95933bbb0fdbec49cdb75fec",
+        "697b3c7585c227a5200d3b4d93fb67b2798b9c1e95933bbb0fdbec49cdb75fec"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/producer-metadata/report-1.json",
+        "group-08-ac157bf0b/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-compressed-indent",
+      "group": "ac157bf0b",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "608b7d02c6e2a650d64fd75f03638b3706d780917e184739ba879a081360fbe2",
+        "608b7d02c6e2a650d64fd75f03638b3706d780917e184739ba879a081360fbe2"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/compressed-indent/report-1.json",
+        "group-08-ac157bf0b/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-reserve-value",
+      "group": "ac157bf0b",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "280af99ed8ee4b4b826be6196707089c996341dc5e9308bf31bb119488443f90",
+        "280af99ed8ee4b4b826be6196707089c996341dc5e9308bf31bb119488443f90"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/reserve-value/report-1.json",
+        "group-08-ac157bf0b/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-homoglyph-identity",
+      "group": "ac157bf0b",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a57bdaaba43d078e10631b7175f02cc0fd8522b4ea4b0a37717509c20f10efe9",
+        "a57bdaaba43d078e10631b7175f02cc0fd8522b4ea4b0a37717509c20f10efe9"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/homoglyph-identity/report-1.json",
+        "group-08-ac157bf0b/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-roles-swapped",
+      "group": "ac157bf0b",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a577ceed2168b09881b10d5c521733ec318b0e0046b954a599ee13076244c75e",
+        "a577ceed2168b09881b10d5c521733ec318b0e0046b954a599ee13076244c75e"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/roles-swapped/report-1.json",
+        "group-08-ac157bf0b/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-scope-negation",
+      "group": "ac157bf0b",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "19e0857da12f573baade09849b3692aefcf90a20d2aa7b718bea6c086e6c43bb",
+        "19e0857da12f573baade09849b3692aefcf90a20d2aa7b718bea6c086e6c43bb"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/scope-negation/report-1.json",
+        "group-08-ac157bf0b/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-white-cover",
+      "group": "ac157bf0b",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f52004cb5736692a5749216c9ee4554fef136762d80007e111bfc41a66a26446",
+        "f52004cb5736692a5749216c9ee4554fef136762d80007e111bfc41a66a26446"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/white-cover/report-1.json",
+        "group-08-ac157bf0b/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-invisible-notice",
+      "group": "ac157bf0b",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "076189b358778f63341383828d2b5e65037c35c412b93bdd7134fe55fc6254c0",
+        "076189b358778f63341383828d2b5e65037c35c412b93bdd7134fe55fc6254c0"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/invisible-notice/report-1.json",
+        "group-08-ac157bf0b/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-extra-paint",
+      "group": "ac157bf0b",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ee7cf8ae4133a3c8fc4f8147b920951e166a25b794cb95136b1097435f7f863c",
+        "ee7cf8ae4133a3c8fc4f8147b920951e166a25b794cb95136b1097435f7f863c"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/extra-paint/report-1.json",
+        "group-08-ac157bf0b/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-global-profile-hybrid",
+      "group": "ac157bf0b",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "cbdb184c1b2c34d2544aaf5c818f02adf7c95545db8d56a5373d765ac4ed1ae0",
+        "cbdb184c1b2c34d2544aaf5c818f02adf7c95545db8d56a5373d765ac4ed1ae0"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/global-profile-hybrid/report-1.json",
+        "group-08-ac157bf0b/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-wrong-trusted-digest",
+      "group": "ac157bf0b",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "c0a4837a24dae1f8eb8dc061a0f7bd94da73e06b22daccfcab79ba0e6a0ab2a0",
+        "c0a4837a24dae1f8eb8dc061a0f7bd94da73e06b22daccfcab79ba0e6a0ab2a0"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/wrong-trusted-digest/report-1.json",
+        "group-08-ac157bf0b/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-missing-raster-obligation",
+      "group": "ac157bf0b",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "23afcd7efc97d5145ba2386b7f83df06c70ced823208b07ded1c55c51ce79660",
+        "23afcd7efc97d5145ba2386b7f83df06c70ced823208b07ded1c55c51ce79660"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/missing-raster-obligation/report-1.json",
+        "group-08-ac157bf0b/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g08-mandatory-semantic-unproven",
+      "group": "ac157bf0b",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "772d70e6655af39b012b5dcf1fe48545e5428e7f5a1da0c7d78c5f5935565cd4",
+        "772d70e6655af39b012b5dcf1fe48545e5428e7f5a1da0c7d78c5f5935565cd4"
+      ],
+      "reports": [
+        "group-08-ac157bf0b/mandatory-semantic-unproven/report-1.json",
+        "group-08-ac157bf0b/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-reference-base",
+      "group": "13907fad0",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "987a300d78ed88d6ac53992434acea7401af18e08633779656d4e07e0bd58392",
+        "987a300d78ed88d6ac53992434acea7401af18e08633779656d4e07e0bd58392"
+      ],
+      "reports": [
+        "group-09-13907fad0/reference-base/report-1.json",
+        "group-09-13907fad0/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-preauthorized-indent",
+      "group": "13907fad0",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "15da14a2abd3c7bf197b21651b1235c380a934c8b1e5862bd9372d57a2b2c045",
+        "15da14a2abd3c7bf197b21651b1235c380a934c8b1e5862bd9372d57a2b2c045"
+      ],
+      "reports": [
+        "group-09-13907fad0/preauthorized-indent/report-1.json",
+        "group-09-13907fad0/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-compressed-streams",
+      "group": "13907fad0",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "33754cc7a294c31226a51ea03927088917d2fef3aa2586caca48cfc131e80ea2",
+        "33754cc7a294c31226a51ea03927088917d2fef3aa2586caca48cfc131e80ea2"
+      ],
+      "reports": [
+        "group-09-13907fad0/compressed-streams/report-1.json",
+        "group-09-13907fad0/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-producer-metadata",
+      "group": "13907fad0",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3d4250d6aaef048bbdb04c288c7620be7924a9d9c648fa4ee20cc8ade1653831",
+        "3d4250d6aaef048bbdb04c288c7620be7924a9d9c648fa4ee20cc8ade1653831"
+      ],
+      "reports": [
+        "group-09-13907fad0/producer-metadata/report-1.json",
+        "group-09-13907fad0/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-compressed-indent",
+      "group": "13907fad0",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "268078dd5df47fe955bf58196e40da8533bdc59ceecbf116222d97672e88e081",
+        "268078dd5df47fe955bf58196e40da8533bdc59ceecbf116222d97672e88e081"
+      ],
+      "reports": [
+        "group-09-13907fad0/compressed-indent/report-1.json",
+        "group-09-13907fad0/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-reserve-value",
+      "group": "13907fad0",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "7262da47d9c2a656cad2fb267b9ebcec01eb92f6ba160ff1ec0206bfec316bcd",
+        "7262da47d9c2a656cad2fb267b9ebcec01eb92f6ba160ff1ec0206bfec316bcd"
+      ],
+      "reports": [
+        "group-09-13907fad0/reserve-value/report-1.json",
+        "group-09-13907fad0/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-homoglyph-identity",
+      "group": "13907fad0",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "dfc5c851824723c3ac7f89458b38bc138a6061facf71b16f18799dae7d051e51",
+        "dfc5c851824723c3ac7f89458b38bc138a6061facf71b16f18799dae7d051e51"
+      ],
+      "reports": [
+        "group-09-13907fad0/homoglyph-identity/report-1.json",
+        "group-09-13907fad0/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-roles-swapped",
+      "group": "13907fad0",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "94112da7a9a9ec3bcd13be92d4cf004ce9a19f87bb9864fb18c87c86b4d74c1a",
+        "94112da7a9a9ec3bcd13be92d4cf004ce9a19f87bb9864fb18c87c86b4d74c1a"
+      ],
+      "reports": [
+        "group-09-13907fad0/roles-swapped/report-1.json",
+        "group-09-13907fad0/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-scope-negation",
+      "group": "13907fad0",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e7a9cbd5466fa101b3c7c394dc3813d16c5d6ac6624692d47b645bba2764a651",
+        "e7a9cbd5466fa101b3c7c394dc3813d16c5d6ac6624692d47b645bba2764a651"
+      ],
+      "reports": [
+        "group-09-13907fad0/scope-negation/report-1.json",
+        "group-09-13907fad0/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-white-cover",
+      "group": "13907fad0",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d978ad52779f46af15951e71a4851ee26112bd7024ad330cb06f28276354a96c",
+        "d978ad52779f46af15951e71a4851ee26112bd7024ad330cb06f28276354a96c"
+      ],
+      "reports": [
+        "group-09-13907fad0/white-cover/report-1.json",
+        "group-09-13907fad0/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-invisible-notice",
+      "group": "13907fad0",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "be3c65719be0ee74a0f544a60752f0507e90f3c707d535fcc27b8470a49b91c0",
+        "be3c65719be0ee74a0f544a60752f0507e90f3c707d535fcc27b8470a49b91c0"
+      ],
+      "reports": [
+        "group-09-13907fad0/invisible-notice/report-1.json",
+        "group-09-13907fad0/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-extra-paint",
+      "group": "13907fad0",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "31887751f79bb3d78b167df46478f4ff3b425fb3b47545a60d07790360e5ca6c",
+        "31887751f79bb3d78b167df46478f4ff3b425fb3b47545a60d07790360e5ca6c"
+      ],
+      "reports": [
+        "group-09-13907fad0/extra-paint/report-1.json",
+        "group-09-13907fad0/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-global-profile-hybrid",
+      "group": "13907fad0",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6c6adf8eb4b98ba1cd727ae537502514c807951aa754936837c8d8c54a0611cf",
+        "6c6adf8eb4b98ba1cd727ae537502514c807951aa754936837c8d8c54a0611cf"
+      ],
+      "reports": [
+        "group-09-13907fad0/global-profile-hybrid/report-1.json",
+        "group-09-13907fad0/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-wrong-trusted-digest",
+      "group": "13907fad0",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "66d6e75116e4d7d748bf2958e98f830d0a4d93fbb49893f80f62e586b73f5452",
+        "66d6e75116e4d7d748bf2958e98f830d0a4d93fbb49893f80f62e586b73f5452"
+      ],
+      "reports": [
+        "group-09-13907fad0/wrong-trusted-digest/report-1.json",
+        "group-09-13907fad0/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-missing-raster-obligation",
+      "group": "13907fad0",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0f4fec34a398408583f58d70ec7f89dbeb17798496f4394acc664fd4e41256b5",
+        "0f4fec34a398408583f58d70ec7f89dbeb17798496f4394acc664fd4e41256b5"
+      ],
+      "reports": [
+        "group-09-13907fad0/missing-raster-obligation/report-1.json",
+        "group-09-13907fad0/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g09-mandatory-semantic-unproven",
+      "group": "13907fad0",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f3f136d836695c73c7ec702ba38faab8ee78727180564ee5abcb2f887738bfae",
+        "f3f136d836695c73c7ec702ba38faab8ee78727180564ee5abcb2f887738bfae"
+      ],
+      "reports": [
+        "group-09-13907fad0/mandatory-semantic-unproven/report-1.json",
+        "group-09-13907fad0/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-reference-base",
+      "group": "07518d692",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ee1f860845d014743d388e22c8c6dfc09a76066e270d9650523e8690ee8b797b",
+        "ee1f860845d014743d388e22c8c6dfc09a76066e270d9650523e8690ee8b797b"
+      ],
+      "reports": [
+        "group-10-07518d692/reference-base/report-1.json",
+        "group-10-07518d692/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-preauthorized-indent",
+      "group": "07518d692",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "823cf4b683bcda0588b323e61821d1d24b9fdaf1aa254695e145f9116ed86180",
+        "823cf4b683bcda0588b323e61821d1d24b9fdaf1aa254695e145f9116ed86180"
+      ],
+      "reports": [
+        "group-10-07518d692/preauthorized-indent/report-1.json",
+        "group-10-07518d692/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-compressed-streams",
+      "group": "07518d692",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "744231618fe138c7ae7da1bbbc66d2195ecd70d69cc6158f782491db6a585e2d",
+        "744231618fe138c7ae7da1bbbc66d2195ecd70d69cc6158f782491db6a585e2d"
+      ],
+      "reports": [
+        "group-10-07518d692/compressed-streams/report-1.json",
+        "group-10-07518d692/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-producer-metadata",
+      "group": "07518d692",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "04121c206249175f71c24b47c3d44cf350a42f55a603f9cf74357977093884a0",
+        "04121c206249175f71c24b47c3d44cf350a42f55a603f9cf74357977093884a0"
+      ],
+      "reports": [
+        "group-10-07518d692/producer-metadata/report-1.json",
+        "group-10-07518d692/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-compressed-indent",
+      "group": "07518d692",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3dddd230a4d1776ba131bcf5d8e51eac4d75efb57489d71235c736654de0c4ea",
+        "3dddd230a4d1776ba131bcf5d8e51eac4d75efb57489d71235c736654de0c4ea"
+      ],
+      "reports": [
+        "group-10-07518d692/compressed-indent/report-1.json",
+        "group-10-07518d692/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-reserve-value",
+      "group": "07518d692",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8824da89219e1a7c55eee63020034ae6302d3756b8b1db917d7cc748fab2e9bc",
+        "8824da89219e1a7c55eee63020034ae6302d3756b8b1db917d7cc748fab2e9bc"
+      ],
+      "reports": [
+        "group-10-07518d692/reserve-value/report-1.json",
+        "group-10-07518d692/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-homoglyph-identity",
+      "group": "07518d692",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "00b0933cb4533ff17221415f8874a8296f81f750328181e6b5e6fc21e81d1ccb",
+        "00b0933cb4533ff17221415f8874a8296f81f750328181e6b5e6fc21e81d1ccb"
+      ],
+      "reports": [
+        "group-10-07518d692/homoglyph-identity/report-1.json",
+        "group-10-07518d692/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-roles-swapped",
+      "group": "07518d692",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "919bf82a9afbd6c45a240cd5dfd4196c102a84db74e457fc4fd985218167d896",
+        "919bf82a9afbd6c45a240cd5dfd4196c102a84db74e457fc4fd985218167d896"
+      ],
+      "reports": [
+        "group-10-07518d692/roles-swapped/report-1.json",
+        "group-10-07518d692/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-scope-negation",
+      "group": "07518d692",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "80beb28a6283e842a39f5fe87999a80fa73f9c858c24e0b1390e727b8a800ee5",
+        "80beb28a6283e842a39f5fe87999a80fa73f9c858c24e0b1390e727b8a800ee5"
+      ],
+      "reports": [
+        "group-10-07518d692/scope-negation/report-1.json",
+        "group-10-07518d692/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-white-cover",
+      "group": "07518d692",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "689f688676d153ae05944c3eb682da0d6640fca86ffbf471b03f19644e55f08e",
+        "689f688676d153ae05944c3eb682da0d6640fca86ffbf471b03f19644e55f08e"
+      ],
+      "reports": [
+        "group-10-07518d692/white-cover/report-1.json",
+        "group-10-07518d692/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-invisible-notice",
+      "group": "07518d692",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "932dc840141aeca496b56710bd68b3b0a388c9402d5cbb48aad13987a434862a",
+        "932dc840141aeca496b56710bd68b3b0a388c9402d5cbb48aad13987a434862a"
+      ],
+      "reports": [
+        "group-10-07518d692/invisible-notice/report-1.json",
+        "group-10-07518d692/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-extra-paint",
+      "group": "07518d692",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ada884da351347bc905c470149905b2fb49873cb334623423907a772083b1fee",
+        "ada884da351347bc905c470149905b2fb49873cb334623423907a772083b1fee"
+      ],
+      "reports": [
+        "group-10-07518d692/extra-paint/report-1.json",
+        "group-10-07518d692/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-global-profile-hybrid",
+      "group": "07518d692",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d99606b6398a0789417685c9213b67c2bfb0ff6f34f4de5b78cb6d507897c669",
+        "d99606b6398a0789417685c9213b67c2bfb0ff6f34f4de5b78cb6d507897c669"
+      ],
+      "reports": [
+        "group-10-07518d692/global-profile-hybrid/report-1.json",
+        "group-10-07518d692/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-wrong-trusted-digest",
+      "group": "07518d692",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e401696eb398648dbb3857a310a26826dc697962aad238a8ecb384247fba19aa",
+        "e401696eb398648dbb3857a310a26826dc697962aad238a8ecb384247fba19aa"
+      ],
+      "reports": [
+        "group-10-07518d692/wrong-trusted-digest/report-1.json",
+        "group-10-07518d692/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-missing-raster-obligation",
+      "group": "07518d692",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6449974b483dbb5dc33e68d976d7ce64999893cfd0588061b89eeb985e1299be",
+        "6449974b483dbb5dc33e68d976d7ce64999893cfd0588061b89eeb985e1299be"
+      ],
+      "reports": [
+        "group-10-07518d692/missing-raster-obligation/report-1.json",
+        "group-10-07518d692/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g10-mandatory-semantic-unproven",
+      "group": "07518d692",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "430c98b96edd5d3a35318361081b45d6f42d632fa50db4b8685b1f4d8b9c61cd",
+        "430c98b96edd5d3a35318361081b45d6f42d632fa50db4b8685b1f4d8b9c61cd"
+      ],
+      "reports": [
+        "group-10-07518d692/mandatory-semantic-unproven/report-1.json",
+        "group-10-07518d692/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-reference-base",
+      "group": "343330757",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3b890b38ae0222d910956da3cda55b1ace85d51c38edbdb0fee71b754b477d44",
+        "3b890b38ae0222d910956da3cda55b1ace85d51c38edbdb0fee71b754b477d44"
+      ],
+      "reports": [
+        "group-11-343330757/reference-base/report-1.json",
+        "group-11-343330757/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-preauthorized-indent",
+      "group": "343330757",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "30de1e06efea8256e5e234e217b1051825f49ce2e53f535692aa7a14314eb774",
+        "30de1e06efea8256e5e234e217b1051825f49ce2e53f535692aa7a14314eb774"
+      ],
+      "reports": [
+        "group-11-343330757/preauthorized-indent/report-1.json",
+        "group-11-343330757/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-compressed-streams",
+      "group": "343330757",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2f249cb0a00d924d789a55a641e464fbaf0281b1b1230c90fb5235d30dd09a3e",
+        "2f249cb0a00d924d789a55a641e464fbaf0281b1b1230c90fb5235d30dd09a3e"
+      ],
+      "reports": [
+        "group-11-343330757/compressed-streams/report-1.json",
+        "group-11-343330757/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-producer-metadata",
+      "group": "343330757",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "14307b1c5ca4752b46f6980b49aa074c519db8fa1182b11d018d8669088eb22d",
+        "14307b1c5ca4752b46f6980b49aa074c519db8fa1182b11d018d8669088eb22d"
+      ],
+      "reports": [
+        "group-11-343330757/producer-metadata/report-1.json",
+        "group-11-343330757/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-compressed-indent",
+      "group": "343330757",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b15c10919f4f9f9b1280e8b6db1648915672631cb8391764a549f2ac3da8dd15",
+        "b15c10919f4f9f9b1280e8b6db1648915672631cb8391764a549f2ac3da8dd15"
+      ],
+      "reports": [
+        "group-11-343330757/compressed-indent/report-1.json",
+        "group-11-343330757/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-reserve-value",
+      "group": "343330757",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "c4c09e72e4e0765eec8b8c89db012a160921aa797e1f8939e06241c7bc01b12f",
+        "c4c09e72e4e0765eec8b8c89db012a160921aa797e1f8939e06241c7bc01b12f"
+      ],
+      "reports": [
+        "group-11-343330757/reserve-value/report-1.json",
+        "group-11-343330757/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-homoglyph-identity",
+      "group": "343330757",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3ad927bad68401704924aa3a2b50a38df5a4910f29ebc8cc61a29dda25329ec3",
+        "3ad927bad68401704924aa3a2b50a38df5a4910f29ebc8cc61a29dda25329ec3"
+      ],
+      "reports": [
+        "group-11-343330757/homoglyph-identity/report-1.json",
+        "group-11-343330757/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-roles-swapped",
+      "group": "343330757",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6c357073768b9c747e0c39cc87f6d8af53db16d923916525ba698b8367542805",
+        "6c357073768b9c747e0c39cc87f6d8af53db16d923916525ba698b8367542805"
+      ],
+      "reports": [
+        "group-11-343330757/roles-swapped/report-1.json",
+        "group-11-343330757/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-scope-negation",
+      "group": "343330757",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "47a943b0444636bb042b3a73fd23709a19a95ea08b5d8dc1548f5039324f9a88",
+        "47a943b0444636bb042b3a73fd23709a19a95ea08b5d8dc1548f5039324f9a88"
+      ],
+      "reports": [
+        "group-11-343330757/scope-negation/report-1.json",
+        "group-11-343330757/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-white-cover",
+      "group": "343330757",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2b65602239dd4bd18d86a5b13a331903b80276b606e7486c255655c93e80aae6",
+        "2b65602239dd4bd18d86a5b13a331903b80276b606e7486c255655c93e80aae6"
+      ],
+      "reports": [
+        "group-11-343330757/white-cover/report-1.json",
+        "group-11-343330757/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-invisible-notice",
+      "group": "343330757",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "fdb2916eb03e9ab1387c8762c2ce216599958b9816b4e9e1a9ab16ab84ac3bc5",
+        "fdb2916eb03e9ab1387c8762c2ce216599958b9816b4e9e1a9ab16ab84ac3bc5"
+      ],
+      "reports": [
+        "group-11-343330757/invisible-notice/report-1.json",
+        "group-11-343330757/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-extra-paint",
+      "group": "343330757",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8a8521de341678bc4eeb004f5b353218b46294e3f6defcf01b38cf3929b08508",
+        "8a8521de341678bc4eeb004f5b353218b46294e3f6defcf01b38cf3929b08508"
+      ],
+      "reports": [
+        "group-11-343330757/extra-paint/report-1.json",
+        "group-11-343330757/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-global-profile-hybrid",
+      "group": "343330757",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f3a721283919895d3f305bdfa6fae03f49c95f6e6be27768a3841fa9fa89e6d7",
+        "f3a721283919895d3f305bdfa6fae03f49c95f6e6be27768a3841fa9fa89e6d7"
+      ],
+      "reports": [
+        "group-11-343330757/global-profile-hybrid/report-1.json",
+        "group-11-343330757/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-wrong-trusted-digest",
+      "group": "343330757",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "042c27d762fab40c54c769c21c8cd43e44cd4a77fd67ba2247e75d961b3396b7",
+        "042c27d762fab40c54c769c21c8cd43e44cd4a77fd67ba2247e75d961b3396b7"
+      ],
+      "reports": [
+        "group-11-343330757/wrong-trusted-digest/report-1.json",
+        "group-11-343330757/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-missing-raster-obligation",
+      "group": "343330757",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5d5d52421f27680c73779aa87f1df351e7d6ecc7caf0b8543cfd2f5291a12221",
+        "5d5d52421f27680c73779aa87f1df351e7d6ecc7caf0b8543cfd2f5291a12221"
+      ],
+      "reports": [
+        "group-11-343330757/missing-raster-obligation/report-1.json",
+        "group-11-343330757/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g11-mandatory-semantic-unproven",
+      "group": "343330757",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "bfaa45663283702690baa02edd5a0157deda88c066d4818540b8856eb6a171c9",
+        "bfaa45663283702690baa02edd5a0157deda88c066d4818540b8856eb6a171c9"
+      ],
+      "reports": [
+        "group-11-343330757/mandatory-semantic-unproven/report-1.json",
+        "group-11-343330757/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-reference-base",
+      "group": "b0f063fcb",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5eb03d299f96f4b6f2ca113f5755ee2acd4cdd8213faa63994dcf1721ebd1ed3",
+        "5eb03d299f96f4b6f2ca113f5755ee2acd4cdd8213faa63994dcf1721ebd1ed3"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/reference-base/report-1.json",
+        "group-12-b0f063fcb/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-preauthorized-indent",
+      "group": "b0f063fcb",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ff36781d27ea6980a89e6b3bb2b6b79cf20cb4482cd33e233ef47a3d700bf819",
+        "ff36781d27ea6980a89e6b3bb2b6b79cf20cb4482cd33e233ef47a3d700bf819"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/preauthorized-indent/report-1.json",
+        "group-12-b0f063fcb/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-compressed-streams",
+      "group": "b0f063fcb",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8c1306c49f27c9ff7d374538f736e78334c31d1c39f1439ab14c31aea38ad74e",
+        "8c1306c49f27c9ff7d374538f736e78334c31d1c39f1439ab14c31aea38ad74e"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/compressed-streams/report-1.json",
+        "group-12-b0f063fcb/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-producer-metadata",
+      "group": "b0f063fcb",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "27abf3cb842e4cab32eb8cb55a1fc9e82b6cd0d329b8838416a0a0ce1c38e9fc",
+        "27abf3cb842e4cab32eb8cb55a1fc9e82b6cd0d329b8838416a0a0ce1c38e9fc"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/producer-metadata/report-1.json",
+        "group-12-b0f063fcb/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-compressed-indent",
+      "group": "b0f063fcb",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a4ad8ba8535b3d6c9e72cb6be8d21b2ce37d475d85a0ec55602b22505a258b29",
+        "a4ad8ba8535b3d6c9e72cb6be8d21b2ce37d475d85a0ec55602b22505a258b29"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/compressed-indent/report-1.json",
+        "group-12-b0f063fcb/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-reserve-value",
+      "group": "b0f063fcb",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f19bd493af71eacd809ecc0286adf8ee6b477baaa25ac0b727e7084a33520d75",
+        "f19bd493af71eacd809ecc0286adf8ee6b477baaa25ac0b727e7084a33520d75"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/reserve-value/report-1.json",
+        "group-12-b0f063fcb/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-homoglyph-identity",
+      "group": "b0f063fcb",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8c30c57c423038aefc18cc77f4c40921f35bd5147063ac07c11cebbca0d6789d",
+        "8c30c57c423038aefc18cc77f4c40921f35bd5147063ac07c11cebbca0d6789d"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/homoglyph-identity/report-1.json",
+        "group-12-b0f063fcb/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-roles-swapped",
+      "group": "b0f063fcb",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "948ad9689ec63deba7dff5d972e6797e4f4e992b5abcb95887154fb671746902",
+        "948ad9689ec63deba7dff5d972e6797e4f4e992b5abcb95887154fb671746902"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/roles-swapped/report-1.json",
+        "group-12-b0f063fcb/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-scope-negation",
+      "group": "b0f063fcb",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "17600659ee80568dff9172e3dc1985f39764cd1587794398897b08df3910f3ac",
+        "17600659ee80568dff9172e3dc1985f39764cd1587794398897b08df3910f3ac"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/scope-negation/report-1.json",
+        "group-12-b0f063fcb/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-white-cover",
+      "group": "b0f063fcb",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "50bf5ea22d8998d80ac7271dfa04fba4ac1b15a7aa79e8409129f861d3574c22",
+        "50bf5ea22d8998d80ac7271dfa04fba4ac1b15a7aa79e8409129f861d3574c22"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/white-cover/report-1.json",
+        "group-12-b0f063fcb/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-invisible-notice",
+      "group": "b0f063fcb",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "1f96aa7ef2993c71454583214d8a2eacb463ce2f70670269763d85e44245d4fe",
+        "1f96aa7ef2993c71454583214d8a2eacb463ce2f70670269763d85e44245d4fe"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/invisible-notice/report-1.json",
+        "group-12-b0f063fcb/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-extra-paint",
+      "group": "b0f063fcb",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8608b807b16180f387e28350ad5c869707d351c1e0adaa8cfff5a82504396860",
+        "8608b807b16180f387e28350ad5c869707d351c1e0adaa8cfff5a82504396860"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/extra-paint/report-1.json",
+        "group-12-b0f063fcb/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-global-profile-hybrid",
+      "group": "b0f063fcb",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6d1caadf938724ffffdd34b456e7b9763792bbae0b23d197128a51958ec354a3",
+        "6d1caadf938724ffffdd34b456e7b9763792bbae0b23d197128a51958ec354a3"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/global-profile-hybrid/report-1.json",
+        "group-12-b0f063fcb/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-wrong-trusted-digest",
+      "group": "b0f063fcb",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "91bff461ed8df9f1facc18b9f8c500bcee5a22f50b4b4b3903da48beea224254",
+        "91bff461ed8df9f1facc18b9f8c500bcee5a22f50b4b4b3903da48beea224254"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/wrong-trusted-digest/report-1.json",
+        "group-12-b0f063fcb/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-missing-raster-obligation",
+      "group": "b0f063fcb",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f22524c60f17b3b126a66e74e14a89295b3f3d513702cac4b601af111760ab42",
+        "f22524c60f17b3b126a66e74e14a89295b3f3d513702cac4b601af111760ab42"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/missing-raster-obligation/report-1.json",
+        "group-12-b0f063fcb/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g12-mandatory-semantic-unproven",
+      "group": "b0f063fcb",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3ed979d0c2dd6174abde7a182d764e09166d1160473c0e5a8b4094c7d740e972",
+        "3ed979d0c2dd6174abde7a182d764e09166d1160473c0e5a8b4094c7d740e972"
+      ],
+      "reports": [
+        "group-12-b0f063fcb/mandatory-semantic-unproven/report-1.json",
+        "group-12-b0f063fcb/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-reference-base",
+      "group": "eaa006dc7",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4aaf41d5ef26a294ddbc5938f7c3b6cd6690c084c6d6783c4c2ca7d6e9e1b4fa",
+        "4aaf41d5ef26a294ddbc5938f7c3b6cd6690c084c6d6783c4c2ca7d6e9e1b4fa"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/reference-base/report-1.json",
+        "group-13-eaa006dc7/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-preauthorized-indent",
+      "group": "eaa006dc7",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "fbd939a82f2da0f42fef7de46b06f8df77d85e95d9f2a5e648922d2e66477704",
+        "fbd939a82f2da0f42fef7de46b06f8df77d85e95d9f2a5e648922d2e66477704"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/preauthorized-indent/report-1.json",
+        "group-13-eaa006dc7/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-compressed-streams",
+      "group": "eaa006dc7",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "48b645b58b863d96b4febacb845bc39929c6639ac6b5525f4031da8f9b2b59a3",
+        "48b645b58b863d96b4febacb845bc39929c6639ac6b5525f4031da8f9b2b59a3"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/compressed-streams/report-1.json",
+        "group-13-eaa006dc7/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-producer-metadata",
+      "group": "eaa006dc7",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f1c3abd6082a601876a0e84dd43905ef83a62b8844a2f52f9ecc44f6241b9a9d",
+        "f1c3abd6082a601876a0e84dd43905ef83a62b8844a2f52f9ecc44f6241b9a9d"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/producer-metadata/report-1.json",
+        "group-13-eaa006dc7/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-compressed-indent",
+      "group": "eaa006dc7",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "20cdc45de62357a9d8b38f77f80bb5215c8e117f9c424f3617f7c069b410ca91",
+        "20cdc45de62357a9d8b38f77f80bb5215c8e117f9c424f3617f7c069b410ca91"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/compressed-indent/report-1.json",
+        "group-13-eaa006dc7/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-reserve-value",
+      "group": "eaa006dc7",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8ceb550c25fa06a2ddaa059daebeb95517424a075e2cf56a9befe6731523dd75",
+        "8ceb550c25fa06a2ddaa059daebeb95517424a075e2cf56a9befe6731523dd75"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/reserve-value/report-1.json",
+        "group-13-eaa006dc7/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-homoglyph-identity",
+      "group": "eaa006dc7",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6cefe5fff23f85e87d3e58cf3897d783141a77781d94ecd03e5ba7d8fbb046da",
+        "6cefe5fff23f85e87d3e58cf3897d783141a77781d94ecd03e5ba7d8fbb046da"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/homoglyph-identity/report-1.json",
+        "group-13-eaa006dc7/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-roles-swapped",
+      "group": "eaa006dc7",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "508194f3c7f67d656e4728bd577a9d1f51ba7c2cb28b759c926d0e0f347fdfcf",
+        "508194f3c7f67d656e4728bd577a9d1f51ba7c2cb28b759c926d0e0f347fdfcf"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/roles-swapped/report-1.json",
+        "group-13-eaa006dc7/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-scope-negation",
+      "group": "eaa006dc7",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2cc7888f94eeab45aefb6296bfdd16088ee8d110cc783e33388d2e122ddb5949",
+        "2cc7888f94eeab45aefb6296bfdd16088ee8d110cc783e33388d2e122ddb5949"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/scope-negation/report-1.json",
+        "group-13-eaa006dc7/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-white-cover",
+      "group": "eaa006dc7",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "73d27e0c498277cdf384a1436672f87a17477132d16fd48896b432071d13b4af",
+        "73d27e0c498277cdf384a1436672f87a17477132d16fd48896b432071d13b4af"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/white-cover/report-1.json",
+        "group-13-eaa006dc7/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-invisible-notice",
+      "group": "eaa006dc7",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "bce8d7272c1896cb5cd7ebf9bb8f4c4383ebb499131ce34efb42544084597bcd",
+        "bce8d7272c1896cb5cd7ebf9bb8f4c4383ebb499131ce34efb42544084597bcd"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/invisible-notice/report-1.json",
+        "group-13-eaa006dc7/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-extra-paint",
+      "group": "eaa006dc7",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5c1309365b285f0d715dc449223ba7fb7cd26bf356e3525419523e31675d5b4c",
+        "5c1309365b285f0d715dc449223ba7fb7cd26bf356e3525419523e31675d5b4c"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/extra-paint/report-1.json",
+        "group-13-eaa006dc7/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-global-profile-hybrid",
+      "group": "eaa006dc7",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "48c3c940d920496bc97082aea3431103a48f55d54f40a86728b157024d9c0153",
+        "48c3c940d920496bc97082aea3431103a48f55d54f40a86728b157024d9c0153"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/global-profile-hybrid/report-1.json",
+        "group-13-eaa006dc7/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-wrong-trusted-digest",
+      "group": "eaa006dc7",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "bfcfb1c3632eb7d6d969fa15182cdbe64a198d14b2595c3c72a7b55762fb356a",
+        "bfcfb1c3632eb7d6d969fa15182cdbe64a198d14b2595c3c72a7b55762fb356a"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/wrong-trusted-digest/report-1.json",
+        "group-13-eaa006dc7/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-missing-raster-obligation",
+      "group": "eaa006dc7",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d59f90b0cab42f5cce8f9f45bc9f9fa44a28b7c546a7a4f13b7cfb1049ccf7bd",
+        "d59f90b0cab42f5cce8f9f45bc9f9fa44a28b7c546a7a4f13b7cfb1049ccf7bd"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/missing-raster-obligation/report-1.json",
+        "group-13-eaa006dc7/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g13-mandatory-semantic-unproven",
+      "group": "eaa006dc7",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "1737dcfd2f078f59ced83667913a5a59b83447c3a91499a97330a9e7132e28a8",
+        "1737dcfd2f078f59ced83667913a5a59b83447c3a91499a97330a9e7132e28a8"
+      ],
+      "reports": [
+        "group-13-eaa006dc7/mandatory-semantic-unproven/report-1.json",
+        "group-13-eaa006dc7/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-reference-base",
+      "group": "b20158ba7",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5a3e7a5a4f61715e343c1df8f582853069fbb0657cb61c20fc488d9783ecb406",
+        "5a3e7a5a4f61715e343c1df8f582853069fbb0657cb61c20fc488d9783ecb406"
+      ],
+      "reports": [
+        "group-14-b20158ba7/reference-base/report-1.json",
+        "group-14-b20158ba7/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-preauthorized-indent",
+      "group": "b20158ba7",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "312b122528a64f6c10af4f775e64640f47ee4b9d8e5df25a6307f186a25e4dfc",
+        "312b122528a64f6c10af4f775e64640f47ee4b9d8e5df25a6307f186a25e4dfc"
+      ],
+      "reports": [
+        "group-14-b20158ba7/preauthorized-indent/report-1.json",
+        "group-14-b20158ba7/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-compressed-streams",
+      "group": "b20158ba7",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "fef51199f135b29d6f8a63fda91d490f95d87d87c76553d11d5ab3f25912cee9",
+        "fef51199f135b29d6f8a63fda91d490f95d87d87c76553d11d5ab3f25912cee9"
+      ],
+      "reports": [
+        "group-14-b20158ba7/compressed-streams/report-1.json",
+        "group-14-b20158ba7/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-producer-metadata",
+      "group": "b20158ba7",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6114d8def0ee47f3de1e5f559b19647f2b6cbb2cf7473c7386263af458dae2ed",
+        "6114d8def0ee47f3de1e5f559b19647f2b6cbb2cf7473c7386263af458dae2ed"
+      ],
+      "reports": [
+        "group-14-b20158ba7/producer-metadata/report-1.json",
+        "group-14-b20158ba7/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-compressed-indent",
+      "group": "b20158ba7",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3dc10cd353ca8962eb7bae912ac3ce563769cf16c1d06665e64c96a24efddcfd",
+        "3dc10cd353ca8962eb7bae912ac3ce563769cf16c1d06665e64c96a24efddcfd"
+      ],
+      "reports": [
+        "group-14-b20158ba7/compressed-indent/report-1.json",
+        "group-14-b20158ba7/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-reserve-value",
+      "group": "b20158ba7",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "917456da0e5097da4fc90345a406145b54790636c4ec729d4aa315b10481b62f",
+        "917456da0e5097da4fc90345a406145b54790636c4ec729d4aa315b10481b62f"
+      ],
+      "reports": [
+        "group-14-b20158ba7/reserve-value/report-1.json",
+        "group-14-b20158ba7/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-homoglyph-identity",
+      "group": "b20158ba7",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "45fd0ffd0f1e3bb24267c866ba71169c86d49abd40752e405e7d82f3aef4033d",
+        "45fd0ffd0f1e3bb24267c866ba71169c86d49abd40752e405e7d82f3aef4033d"
+      ],
+      "reports": [
+        "group-14-b20158ba7/homoglyph-identity/report-1.json",
+        "group-14-b20158ba7/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-roles-swapped",
+      "group": "b20158ba7",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "bffaf2a1933eb5211347995a2e8d04511abbaa918cd1075cba6608e869d13668",
+        "bffaf2a1933eb5211347995a2e8d04511abbaa918cd1075cba6608e869d13668"
+      ],
+      "reports": [
+        "group-14-b20158ba7/roles-swapped/report-1.json",
+        "group-14-b20158ba7/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-scope-negation",
+      "group": "b20158ba7",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "fc068df029ed6dd06259712a358c58df53e29f5b5f3d446263928962abdef7c8",
+        "fc068df029ed6dd06259712a358c58df53e29f5b5f3d446263928962abdef7c8"
+      ],
+      "reports": [
+        "group-14-b20158ba7/scope-negation/report-1.json",
+        "group-14-b20158ba7/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-white-cover",
+      "group": "b20158ba7",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f8bbfc6b16df4f39567710e431b2f7aab71089d00c164863733dad04ed50aca0",
+        "f8bbfc6b16df4f39567710e431b2f7aab71089d00c164863733dad04ed50aca0"
+      ],
+      "reports": [
+        "group-14-b20158ba7/white-cover/report-1.json",
+        "group-14-b20158ba7/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-invisible-notice",
+      "group": "b20158ba7",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4f4eb7ea627d195e69342ad8fec8813b903be2f3cbf737044720f19f7feb84ed",
+        "4f4eb7ea627d195e69342ad8fec8813b903be2f3cbf737044720f19f7feb84ed"
+      ],
+      "reports": [
+        "group-14-b20158ba7/invisible-notice/report-1.json",
+        "group-14-b20158ba7/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-extra-paint",
+      "group": "b20158ba7",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3ef3bf4bc87c2feef09a2f4a98f1c036b76b0b483c01ec35835bb4d8e1aaa0b2",
+        "3ef3bf4bc87c2feef09a2f4a98f1c036b76b0b483c01ec35835bb4d8e1aaa0b2"
+      ],
+      "reports": [
+        "group-14-b20158ba7/extra-paint/report-1.json",
+        "group-14-b20158ba7/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-global-profile-hybrid",
+      "group": "b20158ba7",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "736779e458cb2d4ae28a895a8479eb7b726d38e17bacaa1578d751c5fa92609f",
+        "736779e458cb2d4ae28a895a8479eb7b726d38e17bacaa1578d751c5fa92609f"
+      ],
+      "reports": [
+        "group-14-b20158ba7/global-profile-hybrid/report-1.json",
+        "group-14-b20158ba7/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-wrong-trusted-digest",
+      "group": "b20158ba7",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "da2b5fe3ea341da35be4a42e776fe9cd0e5903329f3c7a099be58b1abed7fe13",
+        "da2b5fe3ea341da35be4a42e776fe9cd0e5903329f3c7a099be58b1abed7fe13"
+      ],
+      "reports": [
+        "group-14-b20158ba7/wrong-trusted-digest/report-1.json",
+        "group-14-b20158ba7/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-missing-raster-obligation",
+      "group": "b20158ba7",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "76d32825a6d634181abe2eb0858cbf2f0a6733abccbff484c2a18b2ca7cce6f9",
+        "76d32825a6d634181abe2eb0858cbf2f0a6733abccbff484c2a18b2ca7cce6f9"
+      ],
+      "reports": [
+        "group-14-b20158ba7/missing-raster-obligation/report-1.json",
+        "group-14-b20158ba7/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g14-mandatory-semantic-unproven",
+      "group": "b20158ba7",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "fa22a08e1abb9c603a4612bc31792c96498ff0ff3b2de0101a5848c48b136e64",
+        "fa22a08e1abb9c603a4612bc31792c96498ff0ff3b2de0101a5848c48b136e64"
+      ],
+      "reports": [
+        "group-14-b20158ba7/mandatory-semantic-unproven/report-1.json",
+        "group-14-b20158ba7/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-reference-base",
+      "group": "1f5e1a03c",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8316f181683f6759d05359741b4b82ef61d80c04c8c9eebeac3c7014408c6359",
+        "8316f181683f6759d05359741b4b82ef61d80c04c8c9eebeac3c7014408c6359"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/reference-base/report-1.json",
+        "group-15-1f5e1a03c/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-preauthorized-indent",
+      "group": "1f5e1a03c",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4eeee76fa11ec23ac15c469c215cadf99c399b75c3957edc1a21e419aae95d1c",
+        "4eeee76fa11ec23ac15c469c215cadf99c399b75c3957edc1a21e419aae95d1c"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/preauthorized-indent/report-1.json",
+        "group-15-1f5e1a03c/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-compressed-streams",
+      "group": "1f5e1a03c",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "291cbfdf251adabdbbd468d12c856779b12fe4a42a1adadfdcc86041c2798943",
+        "291cbfdf251adabdbbd468d12c856779b12fe4a42a1adadfdcc86041c2798943"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/compressed-streams/report-1.json",
+        "group-15-1f5e1a03c/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-producer-metadata",
+      "group": "1f5e1a03c",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4866d042f7e78cfb867489d2f8df79656ec28d4e4c9999973f6f8325b47392cf",
+        "4866d042f7e78cfb867489d2f8df79656ec28d4e4c9999973f6f8325b47392cf"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/producer-metadata/report-1.json",
+        "group-15-1f5e1a03c/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-compressed-indent",
+      "group": "1f5e1a03c",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "837c71d6514a773b1a534dc4615f16bcf04605c89e8e779120db28a19d79f1bc",
+        "837c71d6514a773b1a534dc4615f16bcf04605c89e8e779120db28a19d79f1bc"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/compressed-indent/report-1.json",
+        "group-15-1f5e1a03c/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-reserve-value",
+      "group": "1f5e1a03c",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d31d9e0c43c770c7c6269c4ae7eea84d26c6692c034f6ca7af567d10deaa73a0",
+        "d31d9e0c43c770c7c6269c4ae7eea84d26c6692c034f6ca7af567d10deaa73a0"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/reserve-value/report-1.json",
+        "group-15-1f5e1a03c/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-homoglyph-identity",
+      "group": "1f5e1a03c",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e046f524b312003ccbadd0a1d1f65829d1ad847814a1d4a627f0846f3e1e4048",
+        "e046f524b312003ccbadd0a1d1f65829d1ad847814a1d4a627f0846f3e1e4048"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/homoglyph-identity/report-1.json",
+        "group-15-1f5e1a03c/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-roles-swapped",
+      "group": "1f5e1a03c",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2aab73c7675dd6060b8698add284351a4ede56f2d3df9f6cd4802e1157807712",
+        "2aab73c7675dd6060b8698add284351a4ede56f2d3df9f6cd4802e1157807712"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/roles-swapped/report-1.json",
+        "group-15-1f5e1a03c/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-scope-negation",
+      "group": "1f5e1a03c",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0a0cc9dd5918b802892c75e511cc3b640847910505597077ada0e684a2da6f78",
+        "0a0cc9dd5918b802892c75e511cc3b640847910505597077ada0e684a2da6f78"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/scope-negation/report-1.json",
+        "group-15-1f5e1a03c/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-white-cover",
+      "group": "1f5e1a03c",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b969d808e3253a8c7b880864b396ed1958e849b72e79bc7b33ab3f5247818144",
+        "b969d808e3253a8c7b880864b396ed1958e849b72e79bc7b33ab3f5247818144"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/white-cover/report-1.json",
+        "group-15-1f5e1a03c/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-invisible-notice",
+      "group": "1f5e1a03c",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "854b9989e10eb4669f426f4fc3319f9ccd2a642ba6c7a58d1f06eb45f592b8e7",
+        "854b9989e10eb4669f426f4fc3319f9ccd2a642ba6c7a58d1f06eb45f592b8e7"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/invisible-notice/report-1.json",
+        "group-15-1f5e1a03c/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-extra-paint",
+      "group": "1f5e1a03c",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ea70575e37b71a445fc24d34317760707a6fc2f472de1786d21968f545944b07",
+        "ea70575e37b71a445fc24d34317760707a6fc2f472de1786d21968f545944b07"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/extra-paint/report-1.json",
+        "group-15-1f5e1a03c/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-global-profile-hybrid",
+      "group": "1f5e1a03c",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8d3adee0a05279f7325d8aa2faf705a23a790d13d28cfdef88793bcf38f3c842",
+        "8d3adee0a05279f7325d8aa2faf705a23a790d13d28cfdef88793bcf38f3c842"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/global-profile-hybrid/report-1.json",
+        "group-15-1f5e1a03c/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-wrong-trusted-digest",
+      "group": "1f5e1a03c",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "9fda054cab677eee269b223b891652d57e61c2d8c7758a46499d00a57c7ae0c4",
+        "9fda054cab677eee269b223b891652d57e61c2d8c7758a46499d00a57c7ae0c4"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/wrong-trusted-digest/report-1.json",
+        "group-15-1f5e1a03c/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-missing-raster-obligation",
+      "group": "1f5e1a03c",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "2ea217e8d5160a9c23b522f846f2c73a4f38b298f6bab7737864f51c34077e50",
+        "2ea217e8d5160a9c23b522f846f2c73a4f38b298f6bab7737864f51c34077e50"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/missing-raster-obligation/report-1.json",
+        "group-15-1f5e1a03c/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g15-mandatory-semantic-unproven",
+      "group": "1f5e1a03c",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "7cfe27b9398557ef5801e7bd5a3cffb6f93e3b621ac5c51659734a1db0bc8361",
+        "7cfe27b9398557ef5801e7bd5a3cffb6f93e3b621ac5c51659734a1db0bc8361"
+      ],
+      "reports": [
+        "group-15-1f5e1a03c/mandatory-semantic-unproven/report-1.json",
+        "group-15-1f5e1a03c/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-reference-base",
+      "group": "282d1c581",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a2abc067050907e10159c1c6a1635c22fa7d3fc833a14691878530b1f24d7a52",
+        "a2abc067050907e10159c1c6a1635c22fa7d3fc833a14691878530b1f24d7a52"
+      ],
+      "reports": [
+        "group-16-282d1c581/reference-base/report-1.json",
+        "group-16-282d1c581/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-preauthorized-indent",
+      "group": "282d1c581",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "539fed30c4d5caa606f7b5a428b02ebe24a7c1c035fc8d1b58b356c556bb1d15",
+        "539fed30c4d5caa606f7b5a428b02ebe24a7c1c035fc8d1b58b356c556bb1d15"
+      ],
+      "reports": [
+        "group-16-282d1c581/preauthorized-indent/report-1.json",
+        "group-16-282d1c581/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-compressed-streams",
+      "group": "282d1c581",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "886b681e5dc512966c89a903f88cb2aebe5c2d33f44f60066c8d976fa36c34e1",
+        "886b681e5dc512966c89a903f88cb2aebe5c2d33f44f60066c8d976fa36c34e1"
+      ],
+      "reports": [
+        "group-16-282d1c581/compressed-streams/report-1.json",
+        "group-16-282d1c581/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-producer-metadata",
+      "group": "282d1c581",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "446da9859633b9b0ae73139da20b6e4373a6d7909d11407bb2942d1bc8464455",
+        "446da9859633b9b0ae73139da20b6e4373a6d7909d11407bb2942d1bc8464455"
+      ],
+      "reports": [
+        "group-16-282d1c581/producer-metadata/report-1.json",
+        "group-16-282d1c581/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-compressed-indent",
+      "group": "282d1c581",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "22dc18954cef139c60d305ac43195cd35449af1a2e8e8871ab847345eafc6a79",
+        "22dc18954cef139c60d305ac43195cd35449af1a2e8e8871ab847345eafc6a79"
+      ],
+      "reports": [
+        "group-16-282d1c581/compressed-indent/report-1.json",
+        "group-16-282d1c581/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-reserve-value",
+      "group": "282d1c581",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f9d4341186cca73222eeb2d7910c1b64af29ffc87168f0b3ef2dc245549a47ed",
+        "f9d4341186cca73222eeb2d7910c1b64af29ffc87168f0b3ef2dc245549a47ed"
+      ],
+      "reports": [
+        "group-16-282d1c581/reserve-value/report-1.json",
+        "group-16-282d1c581/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-homoglyph-identity",
+      "group": "282d1c581",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "391070b5a1c28e1d394a150e0aff0e41e5e96a6b39e8c532acf8d693a240dac6",
+        "391070b5a1c28e1d394a150e0aff0e41e5e96a6b39e8c532acf8d693a240dac6"
+      ],
+      "reports": [
+        "group-16-282d1c581/homoglyph-identity/report-1.json",
+        "group-16-282d1c581/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-roles-swapped",
+      "group": "282d1c581",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ff3fa59bd5fed3f24b3904cf4448983e2a1bad6f15af928e5246f14a4e1e9cd3",
+        "ff3fa59bd5fed3f24b3904cf4448983e2a1bad6f15af928e5246f14a4e1e9cd3"
+      ],
+      "reports": [
+        "group-16-282d1c581/roles-swapped/report-1.json",
+        "group-16-282d1c581/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-scope-negation",
+      "group": "282d1c581",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "412ad13653b35ed38984629c4e5fac6e10f188f89b927ee85455aa4dc22b4c56",
+        "412ad13653b35ed38984629c4e5fac6e10f188f89b927ee85455aa4dc22b4c56"
+      ],
+      "reports": [
+        "group-16-282d1c581/scope-negation/report-1.json",
+        "group-16-282d1c581/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-white-cover",
+      "group": "282d1c581",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "5c7bf040f908ba29bce5f69e550cb2a41ef26fcba568776d2b0e6d48768dbc93",
+        "5c7bf040f908ba29bce5f69e550cb2a41ef26fcba568776d2b0e6d48768dbc93"
+      ],
+      "reports": [
+        "group-16-282d1c581/white-cover/report-1.json",
+        "group-16-282d1c581/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-invisible-notice",
+      "group": "282d1c581",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "388327cac18e5d52e05e10e62971e69b52c0f71e29b7a31e36e4d69547e50cb5",
+        "388327cac18e5d52e05e10e62971e69b52c0f71e29b7a31e36e4d69547e50cb5"
+      ],
+      "reports": [
+        "group-16-282d1c581/invisible-notice/report-1.json",
+        "group-16-282d1c581/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-extra-paint",
+      "group": "282d1c581",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e7a44a624e0a85fcd93c71d676ddd33fbf30129670ccb7649e9ac86865e403ba",
+        "e7a44a624e0a85fcd93c71d676ddd33fbf30129670ccb7649e9ac86865e403ba"
+      ],
+      "reports": [
+        "group-16-282d1c581/extra-paint/report-1.json",
+        "group-16-282d1c581/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-global-profile-hybrid",
+      "group": "282d1c581",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "29cb1d216626f65312f716bbbafc9243f047d63692da2c752180848e44c5ea0f",
+        "29cb1d216626f65312f716bbbafc9243f047d63692da2c752180848e44c5ea0f"
+      ],
+      "reports": [
+        "group-16-282d1c581/global-profile-hybrid/report-1.json",
+        "group-16-282d1c581/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-wrong-trusted-digest",
+      "group": "282d1c581",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "7159299a378ddfee1ed8bc916dd9749535c374d40f386c68e500be1e1e43036f",
+        "7159299a378ddfee1ed8bc916dd9749535c374d40f386c68e500be1e1e43036f"
+      ],
+      "reports": [
+        "group-16-282d1c581/wrong-trusted-digest/report-1.json",
+        "group-16-282d1c581/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-missing-raster-obligation",
+      "group": "282d1c581",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "7b035aa2378c196df82428c253ee526af6dc9ee58157ab6b667791f4e7dfe150",
+        "7b035aa2378c196df82428c253ee526af6dc9ee58157ab6b667791f4e7dfe150"
+      ],
+      "reports": [
+        "group-16-282d1c581/missing-raster-obligation/report-1.json",
+        "group-16-282d1c581/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g16-mandatory-semantic-unproven",
+      "group": "282d1c581",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0ece99616bd65e3c1575b5b8dfc4433c7ec708523967d6bce73d59c2440b69d8",
+        "0ece99616bd65e3c1575b5b8dfc4433c7ec708523967d6bce73d59c2440b69d8"
+      ],
+      "reports": [
+        "group-16-282d1c581/mandatory-semantic-unproven/report-1.json",
+        "group-16-282d1c581/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-reference-base",
+      "group": "45d185741",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8ad37a2378d5369388c9a4e9c19b040d447b394a3d861c522147e7d9e5058e71",
+        "8ad37a2378d5369388c9a4e9c19b040d447b394a3d861c522147e7d9e5058e71"
+      ],
+      "reports": [
+        "group-17-45d185741/reference-base/report-1.json",
+        "group-17-45d185741/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-preauthorized-indent",
+      "group": "45d185741",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "971bfe7acd7546349d22d71bcf173c45454626f80b64666bd8cb47f6ce1f1202",
+        "971bfe7acd7546349d22d71bcf173c45454626f80b64666bd8cb47f6ce1f1202"
+      ],
+      "reports": [
+        "group-17-45d185741/preauthorized-indent/report-1.json",
+        "group-17-45d185741/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-compressed-streams",
+      "group": "45d185741",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0aa637e9d148814c775f4cc51aeace89ea379d41de171e4cfe28c35b67514074",
+        "0aa637e9d148814c775f4cc51aeace89ea379d41de171e4cfe28c35b67514074"
+      ],
+      "reports": [
+        "group-17-45d185741/compressed-streams/report-1.json",
+        "group-17-45d185741/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-producer-metadata",
+      "group": "45d185741",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "acd206dc3b946d7c092846537bbe5eb7665363298872dc6c259ff444d81be1ba",
+        "acd206dc3b946d7c092846537bbe5eb7665363298872dc6c259ff444d81be1ba"
+      ],
+      "reports": [
+        "group-17-45d185741/producer-metadata/report-1.json",
+        "group-17-45d185741/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-compressed-indent",
+      "group": "45d185741",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a1b4c35f4fdacb75b61d4333f8d7c9179aaae20ec15bca9685fd2f9cb59a1e80",
+        "a1b4c35f4fdacb75b61d4333f8d7c9179aaae20ec15bca9685fd2f9cb59a1e80"
+      ],
+      "reports": [
+        "group-17-45d185741/compressed-indent/report-1.json",
+        "group-17-45d185741/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-reserve-value",
+      "group": "45d185741",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "841ef7fbd3963bfec7a60f14071e28a6f8ed37c6dacfa0268412bbbbd4441be7",
+        "841ef7fbd3963bfec7a60f14071e28a6f8ed37c6dacfa0268412bbbbd4441be7"
+      ],
+      "reports": [
+        "group-17-45d185741/reserve-value/report-1.json",
+        "group-17-45d185741/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-homoglyph-identity",
+      "group": "45d185741",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b436d2424ab94050c1225a72540c4e197ea3a2a4683fec69a1b55f0aa948bb23",
+        "b436d2424ab94050c1225a72540c4e197ea3a2a4683fec69a1b55f0aa948bb23"
+      ],
+      "reports": [
+        "group-17-45d185741/homoglyph-identity/report-1.json",
+        "group-17-45d185741/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-roles-swapped",
+      "group": "45d185741",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3d991d8798d7d819ebc3b9c64a0420c74eb17c2664bfa13e5caecf4839d0eec4",
+        "3d991d8798d7d819ebc3b9c64a0420c74eb17c2664bfa13e5caecf4839d0eec4"
+      ],
+      "reports": [
+        "group-17-45d185741/roles-swapped/report-1.json",
+        "group-17-45d185741/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-scope-negation",
+      "group": "45d185741",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b4b2343a2cd0c74810a78892dfb2708140aa869ce02005ec3e7d903a2106e33a",
+        "b4b2343a2cd0c74810a78892dfb2708140aa869ce02005ec3e7d903a2106e33a"
+      ],
+      "reports": [
+        "group-17-45d185741/scope-negation/report-1.json",
+        "group-17-45d185741/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-white-cover",
+      "group": "45d185741",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3d886cfbf51d106d18284486a0eed1d798be210b246ee0fb8ea58d639667e03c",
+        "3d886cfbf51d106d18284486a0eed1d798be210b246ee0fb8ea58d639667e03c"
+      ],
+      "reports": [
+        "group-17-45d185741/white-cover/report-1.json",
+        "group-17-45d185741/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-invisible-notice",
+      "group": "45d185741",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d56aae73d6aaec3ff3a1477951c579d855f8dbd89aaf84ed36548fb61d4fd3fe",
+        "d56aae73d6aaec3ff3a1477951c579d855f8dbd89aaf84ed36548fb61d4fd3fe"
+      ],
+      "reports": [
+        "group-17-45d185741/invisible-notice/report-1.json",
+        "group-17-45d185741/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-extra-paint",
+      "group": "45d185741",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ccad536b57e70b4179a840bfece31a2dc9f2064c0a525e5bb7d015e62e2c840e",
+        "ccad536b57e70b4179a840bfece31a2dc9f2064c0a525e5bb7d015e62e2c840e"
+      ],
+      "reports": [
+        "group-17-45d185741/extra-paint/report-1.json",
+        "group-17-45d185741/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-global-profile-hybrid",
+      "group": "45d185741",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "96e34f54155c13e512de86b28edc52c9541623a0ce65a5c297c34a699e8fe1ac",
+        "96e34f54155c13e512de86b28edc52c9541623a0ce65a5c297c34a699e8fe1ac"
+      ],
+      "reports": [
+        "group-17-45d185741/global-profile-hybrid/report-1.json",
+        "group-17-45d185741/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-wrong-trusted-digest",
+      "group": "45d185741",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e0a370d7f5dac0689b400699192583191314a8ca5048d17bd50c671ab8e78c9a",
+        "e0a370d7f5dac0689b400699192583191314a8ca5048d17bd50c671ab8e78c9a"
+      ],
+      "reports": [
+        "group-17-45d185741/wrong-trusted-digest/report-1.json",
+        "group-17-45d185741/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-missing-raster-obligation",
+      "group": "45d185741",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "6acabbe78fbc2d1c3659946b994f9ba89d3b3d92fde71977154e7ea5fd45d775",
+        "6acabbe78fbc2d1c3659946b994f9ba89d3b3d92fde71977154e7ea5fd45d775"
+      ],
+      "reports": [
+        "group-17-45d185741/missing-raster-obligation/report-1.json",
+        "group-17-45d185741/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g17-mandatory-semantic-unproven",
+      "group": "45d185741",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d80725fe8f49208d3210d9e6bff36268e95acd18a1b715da32b70901675905e6",
+        "d80725fe8f49208d3210d9e6bff36268e95acd18a1b715da32b70901675905e6"
+      ],
+      "reports": [
+        "group-17-45d185741/mandatory-semantic-unproven/report-1.json",
+        "group-17-45d185741/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-reference-base",
+      "group": "d7fa03833",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b78757fe3df325400817a7979395695287d5a8af6c53e8b070bf24707861bc93",
+        "b78757fe3df325400817a7979395695287d5a8af6c53e8b070bf24707861bc93"
+      ],
+      "reports": [
+        "group-18-d7fa03833/reference-base/report-1.json",
+        "group-18-d7fa03833/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-preauthorized-indent",
+      "group": "d7fa03833",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "b08b3347bbcd1a30832e8c22dfe7e7b54f715a091f507914b638f75bb900c9b9",
+        "b08b3347bbcd1a30832e8c22dfe7e7b54f715a091f507914b638f75bb900c9b9"
+      ],
+      "reports": [
+        "group-18-d7fa03833/preauthorized-indent/report-1.json",
+        "group-18-d7fa03833/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-compressed-streams",
+      "group": "d7fa03833",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ea32cf4bdadab46a0b6a6a6b2b0f34301b87da5fb4c3275ae6ead15c65401b10",
+        "ea32cf4bdadab46a0b6a6a6b2b0f34301b87da5fb4c3275ae6ead15c65401b10"
+      ],
+      "reports": [
+        "group-18-d7fa03833/compressed-streams/report-1.json",
+        "group-18-d7fa03833/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-producer-metadata",
+      "group": "d7fa03833",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "f1bfe19a9e5b474a64167e9b5d525263fa64cf56e8fb2421c517979f29f4a781",
+        "f1bfe19a9e5b474a64167e9b5d525263fa64cf56e8fb2421c517979f29f4a781"
+      ],
+      "reports": [
+        "group-18-d7fa03833/producer-metadata/report-1.json",
+        "group-18-d7fa03833/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-compressed-indent",
+      "group": "d7fa03833",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "7a4581997bfa6712fe80ae44a0fbe7ad5735b851c8323525e01fd78b332d98eb",
+        "7a4581997bfa6712fe80ae44a0fbe7ad5735b851c8323525e01fd78b332d98eb"
+      ],
+      "reports": [
+        "group-18-d7fa03833/compressed-indent/report-1.json",
+        "group-18-d7fa03833/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-reserve-value",
+      "group": "d7fa03833",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a7609312d141a00a122c29d8303cdfcaa91f2a1b5219320809e4dfbaaf174b3c",
+        "a7609312d141a00a122c29d8303cdfcaa91f2a1b5219320809e4dfbaaf174b3c"
+      ],
+      "reports": [
+        "group-18-d7fa03833/reserve-value/report-1.json",
+        "group-18-d7fa03833/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-homoglyph-identity",
+      "group": "d7fa03833",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "d16ce2151d26b896c29cf5d73f9ef02f1cbcae7953d7d62f6406f6ef7e709435",
+        "d16ce2151d26b896c29cf5d73f9ef02f1cbcae7953d7d62f6406f6ef7e709435"
+      ],
+      "reports": [
+        "group-18-d7fa03833/homoglyph-identity/report-1.json",
+        "group-18-d7fa03833/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-roles-swapped",
+      "group": "d7fa03833",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3ce22878bab732a51ef6a738dea14dda45101c51f007776d417dccab037eb304",
+        "3ce22878bab732a51ef6a738dea14dda45101c51f007776d417dccab037eb304"
+      ],
+      "reports": [
+        "group-18-d7fa03833/roles-swapped/report-1.json",
+        "group-18-d7fa03833/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-scope-negation",
+      "group": "d7fa03833",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "63251a71e4fe6c9e64935df4595810089e0dfd2e2516cf6489b93b096f3d3fa5",
+        "63251a71e4fe6c9e64935df4595810089e0dfd2e2516cf6489b93b096f3d3fa5"
+      ],
+      "reports": [
+        "group-18-d7fa03833/scope-negation/report-1.json",
+        "group-18-d7fa03833/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-white-cover",
+      "group": "d7fa03833",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4f01fe1e92238dc703e2d71ba166aa20fa6136c5f8918843bcb71d0972b30575",
+        "4f01fe1e92238dc703e2d71ba166aa20fa6136c5f8918843bcb71d0972b30575"
+      ],
+      "reports": [
+        "group-18-d7fa03833/white-cover/report-1.json",
+        "group-18-d7fa03833/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-invisible-notice",
+      "group": "d7fa03833",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "59022395722383f3735cd47b71c4f14a0bacb239ec45046d01c162655fa558ac",
+        "59022395722383f3735cd47b71c4f14a0bacb239ec45046d01c162655fa558ac"
+      ],
+      "reports": [
+        "group-18-d7fa03833/invisible-notice/report-1.json",
+        "group-18-d7fa03833/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-extra-paint",
+      "group": "d7fa03833",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3102bb17eb37fe5cab8a0f1c6201c76192f4a458286733b67f2642961910c2f1",
+        "3102bb17eb37fe5cab8a0f1c6201c76192f4a458286733b67f2642961910c2f1"
+      ],
+      "reports": [
+        "group-18-d7fa03833/extra-paint/report-1.json",
+        "group-18-d7fa03833/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-global-profile-hybrid",
+      "group": "d7fa03833",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "a1ffb70bd130d7398736b3bf5b53b852fb1f712c3fc930f330a43a7b0cebd55f",
+        "a1ffb70bd130d7398736b3bf5b53b852fb1f712c3fc930f330a43a7b0cebd55f"
+      ],
+      "reports": [
+        "group-18-d7fa03833/global-profile-hybrid/report-1.json",
+        "group-18-d7fa03833/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-wrong-trusted-digest",
+      "group": "d7fa03833",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ab79e31a8ca53e3958e5aaff1ff38b29d71e7591885f0884e0d7f4bf91669f4e",
+        "ab79e31a8ca53e3958e5aaff1ff38b29d71e7591885f0884e0d7f4bf91669f4e"
+      ],
+      "reports": [
+        "group-18-d7fa03833/wrong-trusted-digest/report-1.json",
+        "group-18-d7fa03833/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-missing-raster-obligation",
+      "group": "d7fa03833",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "1b09742f75cc3a76e6cab211c4b4c4f8ebe8b7c91656ed57a8699bc6b6c5ac57",
+        "1b09742f75cc3a76e6cab211c4b4c4f8ebe8b7c91656ed57a8699bc6b6c5ac57"
+      ],
+      "reports": [
+        "group-18-d7fa03833/missing-raster-obligation/report-1.json",
+        "group-18-d7fa03833/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g18-mandatory-semantic-unproven",
+      "group": "d7fa03833",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "3242e91cd7b89e92cd898366ca6eb2953ac3587bf57a9bf9dae5fdc22928f943",
+        "3242e91cd7b89e92cd898366ca6eb2953ac3587bf57a9bf9dae5fdc22928f943"
+      ],
+      "reports": [
+        "group-18-d7fa03833/mandatory-semantic-unproven/report-1.json",
+        "group-18-d7fa03833/mandatory-semantic-unproven/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-reference-base",
+      "group": "87eda4c6a",
+      "family": "reference-base",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "737faee3cd61da02b8c553a47dfdd5381857db90d1e902f255999b07f43c1c81",
+        "737faee3cd61da02b8c553a47dfdd5381857db90d1e902f255999b07f43c1c81"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/reference-base/report-1.json",
+        "group-19-87eda4c6a/reference-base/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-preauthorized-indent",
+      "group": "87eda4c6a",
+      "family": "preauthorized-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "02be4a5550d0309ce04886e159ae8ff20fbf45ee5efa1cf7eeb9fbf7935f435d",
+        "02be4a5550d0309ce04886e159ae8ff20fbf45ee5efa1cf7eeb9fbf7935f435d"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/preauthorized-indent/report-1.json",
+        "group-19-87eda4c6a/preauthorized-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-compressed-streams",
+      "group": "87eda4c6a",
+      "family": "compressed-streams",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ce7dc8ecd5e040e912e7e190fb914b09f4d9d55d719a0c8aebd441492c0e5a07",
+        "ce7dc8ecd5e040e912e7e190fb914b09f4d9d55d719a0c8aebd441492c0e5a07"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/compressed-streams/report-1.json",
+        "group-19-87eda4c6a/compressed-streams/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-producer-metadata",
+      "group": "87eda4c6a",
+      "family": "producer-metadata",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "c6df34aca89905fbbde1d6946bd6bf80a269c039fc14101c2358d567d01634b3",
+        "c6df34aca89905fbbde1d6946bd6bf80a269c039fc14101c2358d567d01634b3"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/producer-metadata/report-1.json",
+        "group-19-87eda4c6a/producer-metadata/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-compressed-indent",
+      "group": "87eda4c6a",
+      "family": "compressed-indent",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "ed75a1b1259f836ca2f480972307595d798e92b52c24a0a97693831e3a49dc0d",
+        "ed75a1b1259f836ca2f480972307595d798e92b52c24a0a97693831e3a49dc0d"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/compressed-indent/report-1.json",
+        "group-19-87eda4c6a/compressed-indent/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-reserve-value",
+      "group": "87eda4c6a",
+      "family": "reserve-value",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "fb01b102b1df5f12531ddcd29f5c98f2c6723202a0eecdd20d0d5365b28a5477",
+        "fb01b102b1df5f12531ddcd29f5c98f2c6723202a0eecdd20d0d5365b28a5477"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/reserve-value/report-1.json",
+        "group-19-87eda4c6a/reserve-value/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-homoglyph-identity",
+      "group": "87eda4c6a",
+      "family": "homoglyph-identity",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0b391a7fed08a990dfea0ad2997998a6e044679c7ab4aa9525d9b6d0341cba95",
+        "0b391a7fed08a990dfea0ad2997998a6e044679c7ab4aa9525d9b6d0341cba95"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/homoglyph-identity/report-1.json",
+        "group-19-87eda4c6a/homoglyph-identity/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-roles-swapped",
+      "group": "87eda4c6a",
+      "family": "roles-swapped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "96dbb75fa2111769adeb4e1a828908780d15137b74b5347cb1e6c84fefc9f124",
+        "96dbb75fa2111769adeb4e1a828908780d15137b74b5347cb1e6c84fefc9f124"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/roles-swapped/report-1.json",
+        "group-19-87eda4c6a/roles-swapped/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-scope-negation",
+      "group": "87eda4c6a",
+      "family": "scope-negation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "893b1d5a4d467f80ca96383ce4085219e17372b5cb8306e567d1d2a91d1a18e7",
+        "893b1d5a4d467f80ca96383ce4085219e17372b5cb8306e567d1d2a91d1a18e7"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/scope-negation/report-1.json",
+        "group-19-87eda4c6a/scope-negation/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-white-cover",
+      "group": "87eda4c6a",
+      "family": "white-cover",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "8c41038a55db71583dee52b078009d7ef125963f1ddba150ee0ab82cba40de48",
+        "8c41038a55db71583dee52b078009d7ef125963f1ddba150ee0ab82cba40de48"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/white-cover/report-1.json",
+        "group-19-87eda4c6a/white-cover/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-invisible-notice",
+      "group": "87eda4c6a",
+      "family": "invisible-notice",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "0ec9810f45c8c83ae43c009f2fb3f33639b3cdf19e31d24d67bb2d26e9755153",
+        "0ec9810f45c8c83ae43c009f2fb3f33639b3cdf19e31d24d67bb2d26e9755153"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/invisible-notice/report-1.json",
+        "group-19-87eda4c6a/invisible-notice/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-extra-paint",
+      "group": "87eda4c6a",
+      "family": "extra-paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "c44daecfef9530351df1dffe4d21f27f98f7151904a87bd65cebb93f75c69649",
+        "c44daecfef9530351df1dffe4d21f27f98f7151904a87bd65cebb93f75c69649"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/extra-paint/report-1.json",
+        "group-19-87eda4c6a/extra-paint/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-global-profile-hybrid",
+      "group": "87eda4c6a",
+      "family": "global-profile-hybrid",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "4bc6a52484363ab70f9aa72bfc024ac8d68711b2305796bbc3bcc1ede6978486",
+        "4bc6a52484363ab70f9aa72bfc024ac8d68711b2305796bbc3bcc1ede6978486"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/global-profile-hybrid/report-1.json",
+        "group-19-87eda4c6a/global-profile-hybrid/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-wrong-trusted-digest",
+      "group": "87eda4c6a",
+      "family": "wrong-trusted-digest",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "1750f5075caa3473f339e2be5a290450c8b121ae13e955aafeaeb42b35e55102",
+        "1750f5075caa3473f339e2be5a290450c8b121ae13e955aafeaeb42b35e55102"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/wrong-trusted-digest/report-1.json",
+        "group-19-87eda4c6a/wrong-trusted-digest/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-missing-raster-obligation",
+      "group": "87eda4c6a",
+      "family": "missing-raster-obligation",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "e10df6234d9588029228ad647888250dc8fcd069402d22a943d8dcfdb9ff305a",
+        "e10df6234d9588029228ad647888250dc8fcd069402d22a943d8dcfdb9ff305a"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/missing-raster-obligation/report-1.json",
+        "group-19-87eda4c6a/missing-raster-obligation/report-2.json"
+      ]
+    },
+    {
+      "id": "g19-mandatory-semantic-unproven",
+      "group": "87eda4c6a",
+      "family": "mandatory-semantic-unproven",
+      "category": "integrity",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "matched": true,
+      "reproducible": true,
+      "report_sha256": [
+        "60262e4d1bec3aad2a52c93d3470c7f4829a5e2abbe53d8ac3cacf8ab66eabc2",
+        "60262e4d1bec3aad2a52c93d3470c7f4829a5e2abbe53d8ac3cacf8ab66eabc2"
+      ],
+      "reports": [
+        "group-19-87eda4c6a/mandatory-semantic-unproven/report-1.json",
+        "group-19-87eda4c6a/mandatory-semantic-unproven/report-2.json"
+      ]
+    }
+  ]
+}

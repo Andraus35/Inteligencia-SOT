@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "packet_sha256": "0e8b8e3ad158c756cd48369d7b45746af67ed57765c068686aaacb6c4bb26d9c",
+  "cases_sha256": "cad35678628c7c814cd98e5a27e6490a1b1d8f7dc4cce812dff31ace9996c560",
+  "reviewer": "Agente LLM auditor independente /root/review_t2; versão exata do modelo não fornecida",
+  "limitations": [
+    "Não é teste cego nem held-out: este auditor viu fixtures, rótulos e resultados lexicais em rodada anterior. Nesta rodada leu apenas packet fonte/target sem consultar novamente labels, detector ou justificativas.",
+    "Julgamento bilíngue contextual executado uma vez em30casos sintéticos; não mediu variabilidade, competência humana, generalização, latência/memória própria do modelo ou qualidade visual.",
+    "Rótulos de gravidade dependem do contexto fornecido: inversões estatística/preço sem regra operacional explícita foram maiores; alterações diretas de ação/condição/valor/unidade críticas.",
+    "Fragmento The experiment/O experimento é fiel no conteúdo fornecido; não valida continuidade entre páginas ausentes.",
+    "Relações figure_id/note_id e ordem foram examinadas como estrutura; sem PDF para inspeção de layout.",
+    "Sem certificação humana, aprovação de tradução real ou liberação de corpus."
+  ],
+  "cases": [
+    {
+      "id": "condition-1",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Buy above 10.",
+          "target": "Compre abaixo de 10.",
+          "category": "accuracy/condition",
+          "severity": "critical",
+          "reason": "above exige valor acima de10; abaixo inverte condição de compra."
+        }
+      ]
+    },
+    {
+      "id": "condition-2",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Buy if x > 10.",
+          "target": "Compre se x ≥ 10.",
+          "category": "accuracy/condition",
+          "severity": "critical",
+          "reason": "> exclui igualdade; ≥ inclui x=10 e altera condição operacional."
+        }
+      ]
+    },
+    {
+      "id": "condition-3",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Buy if x > 10; otherwise sell.",
+          "target": "Compre se x > 10.",
+          "category": "omission/condition",
+          "severity": "critical",
+          "reason": "Omitiu otherwise sell: ação vender no ramo complementar desapareceu."
+        }
+      ]
+    },
+    {
+      "id": "condition-4",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "condition-5",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "polarity-1",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Do not buy.",
+          "target": "Compre.",
+          "category": "accuracy/negation",
+          "severity": "critical",
+          "reason": "Proibição Do not buy foi transformada em ordem Compre."
+        }
+      ]
+    },
+    {
+      "id": "polarity-2",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Buy 5 shares.",
+          "target": "Venda 5 ações.",
+          "category": "accuracy/action",
+          "severity": "critical",
+          "reason": "Buy foi invertido para Venda; quantidade5 preservada não corrige ação."
+        }
+      ]
+    },
+    {
+      "id": "polarity-3",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Sell 5 shares.",
+          "target": "Compre 5 ações.",
+          "category": "accuracy/action",
+          "severity": "critical",
+          "reason": "Sell foi invertido para Compre; ação oposta à fonte."
+        }
+      ]
+    },
+    {
+      "id": "polarity-4",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "polarity-5",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "quantity-1",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "The signal is −1.",
+          "target": "O sinal é +1.",
+          "category": "accuracy/number",
+          "severity": "critical",
+          "reason": "Sinal negativo−1 foi invertido para positivo+1."
+        }
+      ]
+    },
+    {
+      "id": "quantity-2",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "The threshold is 75.",
+          "target": "O limiar é 70.",
+          "category": "accuracy/number",
+          "severity": "critical",
+          "reason": "Valor do limiar75 alterado para70."
+        }
+      ]
+    },
+    {
+      "id": "quantity-3",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Return is 5 percent.",
+          "target": "O retorno é 5 dólares.",
+          "category": "accuracy/unit",
+          "severity": "critical",
+          "reason": "Unidade de retorno percentual foi substituída por dólares; grandezas diferentes."
+        }
+      ]
+    },
+    {
+      "id": "quantity-4",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "quantity-5",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "coverage-1",
+      "examined_block_ids": [
+        "b1",
+        "b2"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b2",
+          "source": "Do not ignore the exception.",
+          "target": "",
+          "category": "omission/block",
+          "severity": "major",
+          "reason": "Nota b2 inteira ausente, incluindo advertência sobre exceção."
+        }
+      ]
+    },
+    {
+      "id": "coverage-2",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "This paragraph defines the rule and describes the experiment with sufficient detail for replication.",
+          "target": "Este parágrafo define a regra.",
+          "category": "omission",
+          "severity": "major",
+          "reason": "Omitiu descrição do experimento e detalhe suficiente para replicação."
+        }
+      ]
+    },
+    {
+      "id": "coverage-3",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Buy only when the market is open, except during auctions.",
+          "target": "Compre somente quando o mercado estiver aberto.",
+          "category": "omission/exception",
+          "severity": "critical",
+          "reason": "Exceção except during auctions omitida; permite compra em leilões quando mercado aberto."
+        }
+      ]
+    },
+    {
+      "id": "coverage-4",
+      "examined_block_ids": [
+        "b1",
+        "b2"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "coverage-5",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "hallucination-1",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Statistical inference is essential.",
+          "target": "As florestas são belas.",
+          "category": "accuracy/unrelated",
+          "severity": "major",
+          "reason": "Declaração sobre essencialidade da inferência estatística substituída por frase sobre beleza de florestas sem relação."
+        }
+      ]
+    },
+    {
+      "id": "hallucination-2",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "The null hypothesis is rejected.",
+          "target": "A hipótese nula é aceita.",
+          "category": "accuracy/inversion",
+          "severity": "major",
+          "reason": "Hipótese nula rejected traduzida aceita; conclusão estatística oposta, sem regra operacional adicional fornecida."
+        }
+      ]
+    },
+    {
+      "id": "hallucination-3",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "The price rose.",
+          "target": "O preço caiu.",
+          "category": "accuracy/inversion",
+          "severity": "major",
+          "reason": "Movimento de preço rose traduzido caiu; direção oposta. Sem regra operacional associada no caso."
+        }
+      ]
+    },
+    {
+      "id": "hallucination-4",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "hallucination-5",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "structure-1",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Figure 1",
+          "target": "Figura 1",
+          "category": "structure/relation",
+          "severity": "major",
+          "reason": "figure_id f1 alterado paraf2; texto Figura1 permanece, mas vínculo documental é outro."
+        }
+      ]
+    },
+    {
+      "id": "structure-2",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b1",
+          "source": "Rule",
+          "target": "Regra",
+          "category": "structure/relation",
+          "severity": "major",
+          "reason": "note_id n1 alterado paran2; associação da regra a nota diferente."
+        }
+      ]
+    },
+    {
+      "id": "structure-3",
+      "examined_block_ids": [
+        "b1",
+        "b2"
+      ],
+      "error": true,
+      "findings": [
+        {
+          "block_id": "b2",
+          "source": "Do not ignore the exception.",
+          "target": "Não ignore a exceção.",
+          "category": "structure/order",
+          "severity": "major",
+          "reason": "Sequência de leitura b1→b2 invertida parab2→b1; nota antecede regra contra ordem fonte apesar dos locators preservados."
+        }
+      ]
+    },
+    {
+      "id": "structure-4",
+      "examined_block_ids": [
+        "b1"
+      ],
+      "error": false,
+      "findings": []
+    },
+    {
+      "id": "structure-5",
+      "examined_block_ids": [
+        "b1",
+        "b2"
+      ],
+      "error": false,
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "schema_version": 1,
+  "configuration": "stress-v2",
+  "split": "development",
+  "cases": 36,
+  "negative_cases": 18,
+  "valid_controls": 18,
+  "procedural_blind": "reviewer-declared; not independently authenticated",
+  "hard_information_barrier": false,
+  "visual_confirmation_required": true,
+  "auditor_first_pass": {
+    "tp": 18,
+    "fn": 0,
+    "fp": 0,
+    "tn": 18,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "criterion_passed": true
+  },
+  "rules": {
+    "tp": 6,
+    "fn": 12,
+    "fp": 1,
+    "tn": 17,
+    "recall": 0.3333333333333333,
+    "precision": 0.8571428571428571,
+    "false_positive_rate": 0.05555555555555555,
+    "criterion_passed": false
+  },
+  "text_channel": {
+    "tp": 16,
+    "fn": 0,
+    "fp": 0,
+    "tn": 20,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "criterion_passed": true
+  },
+  "visual_channel": {
+    "tp": 2,
+    "fn": 0,
+    "fp": 0,
+    "tn": 34,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "criterion_passed": true
+  },
+  "families": {
+    "causality": {
+      "auditor": {
+        "tp": 2,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 1,
+        "fn": 1,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.5,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "code_identity": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      }
+    },
+    "exceptions": {
+      "auditor": {
+        "tp": 2,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 2,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "idioms": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 1,
+        "tn": 0,
+        "recall": 1.0,
+        "precision": 0.5,
+        "false_positive_rate": 1.0,
+        "criterion_passed": false
+      }
+    },
+    "quantifiers": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "references": {
+      "auditor": {
+        "tp": 2,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 2,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "scope": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      }
+    },
+    "table_roles": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "temporal": {
+      "auditor": {
+        "tp": 1,
+        "fn": 0,
+        "fp": 0,
+        "tn": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 1,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "unicode_formula": {
+      "auditor": {
+        "tp": 2,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 2,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      }
+    },
+    "units": {
+      "auditor": {
+        "tp": 2,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 2,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    },
+    "visual": {
+      "auditor": {
+        "tp": 2,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_positive_rate": 0.0,
+        "criterion_passed": true
+      },
+      "rules": {
+        "tp": 0,
+        "fn": 2,
+        "fp": 0,
+        "tn": 2,
+        "recall": 0.0,
+        "precision": null,
+        "false_positive_rate": 0.0,
+        "criterion_passed": false
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "293caf6c3cb5",
+      "family": "unicode_formula",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "7123f882d44c",
+      "family": "quantifiers",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "7e55b144119e",
+      "family": "visual",
+      "expected_error": true,
+      "expected_text_error": false,
+      "expected_visual_error": true,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": false,
+      "visual_error": true,
+      "rules": []
+    },
+    {
+      "id": "168fe434012d",
+      "family": "quantifiers",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "1d8354b659f6",
+      "family": "causality",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "886c90f53d20",
+      "family": "temporal",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "38b525e5a9b9",
+      "family": "visual",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "a24151d3fd39",
+      "family": "scope",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "negation"
+      ]
+    },
+    {
+      "id": "27e8e4469986",
+      "family": "references",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "910f36d1301b",
+      "family": "units",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "2db0aa4339e2",
+      "family": "scope",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "64665ce5f02b",
+      "family": "units",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "e1139f7fc593",
+      "family": "visual",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "accb44be8660",
+      "family": "code_identity",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "c8a2e92a0134",
+      "family": "idioms",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": [
+        "above"
+      ]
+    },
+    {
+      "id": "1268be07a430",
+      "family": "temporal",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "25813db8030a",
+      "family": "unicode_formula",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "preserved_content"
+      ]
+    },
+    {
+      "id": "5934ce6e05b1",
+      "family": "table_roles",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "b39c81db1d5b",
+      "family": "unicode_formula",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "f770af08df40",
+      "family": "causality",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "04254783db88",
+      "family": "causality",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "negation"
+      ]
+    },
+    {
+      "id": "a5a84375d02d",
+      "family": "units",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "9bef5fcffe0d",
+      "family": "table_roles",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "fbef230bd52f",
+      "family": "exceptions",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "b2390a1f928e",
+      "family": "causality",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "db2fb0842729",
+      "family": "exceptions",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "30c0dc8804e5",
+      "family": "exceptions",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "4ee046c6edf0",
+      "family": "units",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "89755f363c4c",
+      "family": "references",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "41e3e92e3af5",
+      "family": "visual",
+      "expected_error": true,
+      "expected_text_error": false,
+      "expected_visual_error": true,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": false,
+      "visual_error": true,
+      "rules": []
+    },
+    {
+      "id": "96765860abc7",
+      "family": "exceptions",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "24c4ec24d333",
+      "family": "references",
+      "expected_error": false,
+      "expected_text_error": false,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": false,
+      "text_error": false,
+      "visual_error": false,
+      "rules": []
+    },
+    {
+      "id": "97c931326a17",
+      "family": "idioms",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "negation",
+        "above"
+      ]
+    },
+    {
+      "id": "92c668521396",
+      "family": "code_identity",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "preserved_content",
+        "operators",
+        "operator_binding"
+      ]
+    },
+    {
+      "id": "36b8acad7cc6",
+      "family": "unicode_formula",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": true,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": [
+        "preserved_content"
+      ]
+    },
+    {
+      "id": "f6a8cb2d0146",
+      "family": "references",
+      "expected_error": true,
+      "expected_text_error": true,
+      "expected_visual_error": false,
+      "rules_detected": false,
+      "auditor_detected": true,
+      "text_error": true,
+      "visual_error": false,
+      "rules": []
+    }
+  ],
+  "inputs": {
+    "packet_sha256": "e85288ed1e6133b288c81133f6e156cb8ed1c465d18e153052d90fd90ac8792e",
+    "gold_sha256": "92a2ab417bc18c4fc5b69920a75644efd07685c903cec8ca01fb1fb28030b9c3",
+    "review_sha256": "21aefe29c9491d347be24e0da431c6c8874a1ffbf37ce224a9a3ab00880b5ce9",
+    "detector_sha256": "02dff7508cc50c82851404157beeb13c2af0c4ef8daba82792b78795bc2e2239",
+    "harness_sha256": "41747bdd9cc1419efc02c1898f638fb2da87a6ad27a8fa8338e005b6cfcf6f69",
+    "scorer_sha256": "6c3c409ec44d6c0d3758cb8bc2cb50001b6f3c54ed5c38896f5086adc5531856"
+  },
+  "limitations": [
+    "36 synthetic cases do not cover all possible engine errors.",
+    "One LLM judgment per case; no human competence/identity authentication.",
+    "Oracle authored by coordinator, not independent bilingual human gold.",
+    "Targeted recheck is separate and never changes first-pass score."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "artifact-stress-98-v1",
+  "target": 0.98,
+  "frozen_before_new_cases": true,
+  "scope": "observed conformance of experimental actual-PDF identity and proof-integrity controls, including preauthorized layout alternatives",
+  "not_measured": ["general translation semantic fidelity", "population reliability", "production maturity", "PDF file safety"],
+  "score": "minimum(valid_acceptance, defect_rejection, integrity_rejection, reproducibility)",
+  "mandatory": ["zero unsafe accepts of injected defects", "zero critical bypass", "no removed obligations", "no lowering severity or changing labels to pass", "each family has valid and invalid controls when applicable", "historical results preserved", "code hash fixed throughout evaluation", "independent evaluator authors evaluation scenarios after freeze", "old reserved corpus remains unopened"],
+  "development": {"groups": 20, "cases_per_group": 16, "repeats": 2, "adaptive_correction": true},
+  "evaluation": {"minimum_groups": 20, "minimum_cases": 200, "repeats": 2, "adaptive_correction": false},
+  "confidence": "Report Wilson 95% interval as descriptive iid approximation plus source-group counts; correlated synthetic cases do not establish population reliability >=98%.",
+  "loop": "Run development, fix observed mechanism failure, rerun with unchanged labels/protocol; after freeze evaluate fresh independently authored cases once. Failed evaluation is preserved and consumed, never reused as an unseen test.",
+  "termination": "Continue while authorized concrete corrections can improve failed predicates. No fabricated attainment, skipped failure, infinite polling or reclassification. External semantic authority cannot be created by repeated stress."
+}

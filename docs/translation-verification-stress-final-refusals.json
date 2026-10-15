@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "review_sha256": "21aefe29c9491d347be24e0da431c6c8874a1ffbf37ce224a9a3ab00880b5ce9",
+  "scorer_sha256": "6c3c409ec44d6c0d3758cb8bc2cb50001b6f3c54ed5c38896f5086adc5531856",
+  "injector_sha256": "90c6d94814f5d762e87837216340f78634a246180b80b7e3b70d38bd4cc2e027",
+  "tests": [
+    {
+      "mutation": "stale_packet",
+      "expected_refusal": "Packet changed or review stale",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "stale_pdf",
+      "expected_refusal": "PDF changed or review stale",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "missing_visual_page",
+      "expected_refusal": "Incomplete visual coverage",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "empty_visual_region",
+      "expected_refusal": "Reinspection requires normalized nonempty image region",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "forged_quote",
+      "expected_refusal": "Missing or forged literal evidence",
+      "returncode": 1,
+      "passed": true
+    },
+    {
+      "mutation": "duplicate_case",
+      "expected_refusal": "Case coverage/duplicates invalid",
+      "returncode": 1,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "limitations": [
+    "Integrity refusal does not prove semantic or visual correctness."
+  ]
+}

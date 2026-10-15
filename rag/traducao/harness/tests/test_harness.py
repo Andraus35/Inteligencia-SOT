@@ -10,6 +10,11 @@ import shutil
 import tempfile
 import unittest
 from unittest import mock
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts"))
+import translation_artifact_gate as artifact
+import translation_artifact_stress as fixture
 
 MODULE = Path(__file__).resolve().parents[1] / "harness.py"
 spec = importlib.util.spec_from_file_location("translation_harness", MODULE)
@@ -43,10 +48,11 @@ class HarnessTests(unittest.TestCase):
             target = self.stage.parent.parent / name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(REAL_STAGE.parent.parent / name, target)
+        for name in h.ARTIFACT_ENGINE_FILES:
+            target = self.stage.parent.parent / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(REAL_STAGE.parent.parent / name, target)
         h.STAGE = self.stage
-        (self.stage / "input/source.pdf").write_bytes(
-            b"%PDF-1.7\nsynthetic fixture, not a document\n"
-        )
         self.original = [
             {
                 "id": "b1",
@@ -75,6 +81,7 @@ class HarnessTests(unittest.TestCase):
         self.translated[1]["text"] = "Entrada 20, Saída 30"
         self.translated[1]["cells"] = [["Entrada", "20"], ["Saída", "30"]]
         self.translated[2]["text"] = "Risco = 2 * capital"
+        (self.stage / "input/source.pdf").write_bytes(self.pdf_blocks(self.original))
         self.plan = {
             "schema_version": 1,
             "source_language": "en",
@@ -98,6 +105,53 @@ class HarnessTests(unittest.TestCase):
     def freeze(self):
         h.write_json(self.root / "coordenador/plan.json", self.plan)
         h.freeze_plan("case", "runs/case/coordenador/plan.json")
+        self.freeze_artifact("pilot")
+
+    @staticmethod
+    def pdf_blocks(blocks):
+        pages = []
+        for page in range(1, max(b["page"] for b in blocks) + 1):
+            pages.append([b["text"] for b in blocks if b["page"] == page])
+        return fixture.pdf(pages)
+
+    def production_contract(self, batch="pilot"):
+        _, manifest = h.load_run("case")
+        source = (self.stage / "input/source.pdf").read_bytes()
+        target = self.pdf_blocks(self.translated)
+        return {
+            "schema": "translation-production-contract-v1",
+            "run_id": "case",
+            "batch": batch,
+            "plan_sha256": manifest["plan_sha256"],
+            "source_language": "en",
+            "target_language": "pt-BR",
+            "artifact_contract": fixture.freeze(source, target),
+            "translations": {"legacy": self.translated},
+            "reference_review": {
+                "role": "auditor",
+                "reviewer": "independent-synthetic-fixture-author",
+                "independent_of_candidate": True,
+                "evidence": "Synthetic bilingual gold only, no real document approval",
+                "checks": {
+                    k: True for k in ("bilingual", "source_coverage", "target_coverage", "layout")
+                },
+                "reference_sha256": {"legacy": artifact.digest(target)},
+            },
+        }
+
+    def freeze_artifact(self, batch):
+        contract = self.production_contract(batch)
+        path = self.root / f"coordenador/reference-{batch}.json"
+        reference = self.root / f"coordenador/reference-{batch}.pdf"
+        reference.write_bytes(self.pdf_blocks(self.translated))
+        h.write_json(path, contract)
+        h.freeze_artifact_contract(
+            "case",
+            batch,
+            str(path.relative_to(self.stage)),
+            h.digest(path),
+            {"legacy": str(reference.relative_to(self.stage))},
+        )
 
     def rewrite_registry(self, **changes):
         path = self.stage.parent.parent / "docs/governanca/registro.json"
@@ -239,7 +293,7 @@ class HarnessTests(unittest.TestCase):
                     h.object_hash(h.agent_contracts()),
                     manifest["agent_contracts_sha256"],
                 )
-                self.assertEqual(len(contract["documents"]), 4)
+                self.assertEqual(len(contract["documents"]), 5 if role == "auditor" else 4)
                 self.assertIn(f"specs/{h.ROLE_SPECS[role]}", contract["documents"])
                 for name, content in contract["documents"].items():
                     self.assertEqual(
@@ -250,16 +304,18 @@ class HarnessTests(unittest.TestCase):
     def prepare_from_frozen_plan(self):
         h.write_json(h.translation_path(self.root, "pilot"), self.translated)
         (h.translation_path(self.root, "pilot").parent / "translated.pdf").write_bytes(
-            b"%PDF-1.7\nsynthetic translated fixture\n"
+            self.pdf_blocks(self.translated)
         )
         h.mark_translated("case", "pilot")
 
     def prepare(self, batch="pilot", blocks=None):
         if batch == "pilot":
             self.freeze()
+        else:
+            self.freeze_artifact(batch)
         h.write_json(h.translation_path(self.root, batch), blocks or self.translated)
         (h.translation_path(self.root, batch).parent / "translated.pdf").write_bytes(
-            b"%PDF-1.7\nsynthetic translated fixture\n"
+            self.pdf_blocks(blocks or self.translated)
         )
         h.mark_translated("case", batch)
         self.review(batch)
@@ -277,6 +333,31 @@ class HarnessTests(unittest.TestCase):
             "findings": [],
             "limitations": "Fixture only",
         }
+        plan = h.frozen_plan(self.root, manifest)
+        source = [
+            b
+            for b in plan["source_blocks"]
+            if batch == "full" or b["id"] in plan["pilot_block_ids"]
+        ]
+        hybrid = h.hybrid_engine()
+        report["hybrid"] = hybrid.envelope(
+            source,
+            h.read_json(h.translation_path(self.root, batch)),
+            report["bundle_sha256"],
+            {
+                "model": "synthetic-test-no-model-call",
+                "prompt_sha256": "c" * 64,
+                "source_first": True,
+                "independent_of_author": True,
+                "examined_axes": hybrid.AXES,
+                "alternative_hypotheses": [
+                    "Synthetic fixture expectation only; no human or model review claimed"
+                ],
+                "unresolved_questions": [],
+                "human_review": False,
+                "semantic_proof": False,
+            },
+        )
         h.write_json(self.root / f"auditor/{batch}/review.json", report)
         return report
 
@@ -403,10 +484,11 @@ class HarnessTests(unittest.TestCase):
 
     def test_semantic_check_false_blocks(self):
         self.prepare()
-        original_manifest = h.read_json(self.root / "control/manifest.json")
-        for check in ("conditions", "layout"):
+        for index, check in enumerate(("conditions", "layout")):
             with self.subTest(check=check):
-                h.write_json(self.root / "control/manifest.json", original_manifest)
+                if index:
+                    h.correct("case", "pilot", "Independent synthetic check")
+                    h.mark_translated("case", "pilot")
                 review = self.review()
                 review["checks"][check] = False
                 h.write_json(self.root / "auditor/pilot/review.json", review)

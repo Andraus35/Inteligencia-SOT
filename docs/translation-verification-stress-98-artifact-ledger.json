@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "configuration": "independent-artifact-ledger-verification-v1",
+  "approval": false,
+  "artifacts_verified": 960,
+  "reviews_verified": 640,
+  "manifest_verified": true,
+  "evaluator_snapshot_verified": true,
+  "freeze_unchanged": true,
+  "statuses": {
+    "CONSTRAINTS_PASSED": 100,
+    "BLOCKED": 220
+  },
+  "failure_causes": {
+    "incoherent approved profile across pages/checkers": 20,
+    "untrusted contract digest": 40
+  },
+  "failed_requirement_kinds": {
+    "('exact_page_text', 'FAIL')": 80,
+    "('exact_page_raster', 'FAIL')": 120,
+    "('semantic_equivalence', 'UNPROVEN')": 20
+  }
+}

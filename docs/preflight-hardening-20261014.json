@@ -1,0 +1,348 @@
+{
+  "schema": "translation-preflight-hardening-ledger-v1",
+  "recorded_at": "2026-10-14T19:23:26.224187-04:00",
+  "timezone": "America/Cuiaba",
+  "authorization": "Avançar; melhorias autônomas de maturidade/benchmark e revisão independente autorizadas",
+  "status": "INPUT_PREFLIGHT_IMPLEMENTED_STRESS_AND_REAL_PREPARATION_VERIFIED_NOT_MATURITY_QUALIFIED",
+  "scope": "Public exposed regression preparation and synthetic integrity stress; no new translations or translation inference; internal LLM technical reviewer used",
+  "implementation": {
+    "helper": {
+      "path": "scripts/translation_run_preflight.py",
+      "sha256": "8040b3264b745118e3106f0d9a004d9e98f4708cf2d33246c611692c12af7945"
+    },
+    "tests": {
+      "path": "tests/test_translation_run_preflight.py",
+      "sha256": "8c329452aecacc88e73c668ff25c979ffeac2a848eda7deef9d6b271c9000111"
+    },
+    "external_snapshot": {
+      "path": "/workspace/translation-preflight-evaluator/8040b3264b74/translation_run_preflight.py",
+      "sha256": "8040b3264b745118e3106f0d9a004d9e98f4708cf2d33246c611692c12af7945"
+    },
+    "strict_role_specific_file_bindings": true,
+    "ordered_parent_projection": true,
+    "full_public_source_document_context": true,
+    "counts_derived_not_supplied": true,
+    "JSON_bool_int_float_distinguished": true,
+    "exclusive_receipt_writes": true,
+    "host_skill_integration": true,
+    "production_launcher_integration": false,
+    "production_gate_changed": false,
+    "helper_LLM_calls": 0,
+    "internal_LLM_technical_reviewer_used": true
+  },
+  "development_history": [
+    {
+      "result": "82 tests passed",
+      "phase": "initial directed suite"
+    },
+    {
+      "finding": "Python nested equality conflated bool/int/float",
+      "fix": "canonical JSON comparison distinguishes types",
+      "vulnerable_acceptance_reproduced_before_fix": false,
+      "corrected_rejections_independently_replayed": true
+    },
+    {
+      "result": "90 passed / 1 failed",
+      "cause": "test attempted nonmutation integer1 to integer1",
+      "fix": "replace integer1 with boolean true"
+    },
+    {
+      "finding": "Ruff E731 and mypy all_ids annotation during development",
+      "fix": "named identity function and typed set; final checks passed"
+    }
+  ],
+  "validation": {
+    "dedicated_cases": 91,
+    "included_in_full_suite": true,
+    "independent_existing_cases_repeated": 91,
+    "independent_additional_expected_cases": 32,
+    "unexpected_results": 0,
+    "full_check": {
+      "command": "make check",
+      "exit_code": 0,
+      "tests_passed": 574,
+      "failed": 0,
+      "skipped": 0,
+      "test_seconds": 794.2,
+      "Docker": true,
+      "governance_lint_types_format": "PASS",
+      "structural_gate_L4": "PASS",
+      "structural_score": {
+        "tool": {
+          "name": "harness-score",
+          "version": "1.8.1"
+        },
+        "root": ".",
+        "level": {
+          "index": 4,
+          "name": "Self-correcting",
+          "nextLevelGaps": [],
+          "capped": false
+        },
+        "score": {
+          "earned": 98,
+          "max": 105,
+          "percent": 93
+        },
+        "limits": "Scanner estrutural; não certifica execução de CI, hooks ou tradução."
+      },
+      "semantic_certification": false,
+      "log": {
+        "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/full-check.log",
+        "sha256": "c14d84bdef00073c0a11f36965a33763696f45ef7b1033c0dbf76fa5a6bdf3e2"
+      }
+    },
+    "feedback": {
+      "command": "make feedback",
+      "exit_code": 0,
+      "log": {
+        "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/feedback.log",
+        "sha256": "b2df5a185934ecfd2dca436454556a8937b070a12c95adb9ff457d5faf63983e"
+      }
+    },
+    "dedicated_make_target_log": {
+      "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/targeted-tests.log",
+      "sha256": "9d8460165cdb24bee54686c6d0bcfa665c83721f76e70a6dd327fea0d51a54a1"
+    }
+  },
+  "independent_reviews": {
+    "agent": "/root/review_preflight_contract",
+    "implementation_review": {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/review-ledger.json",
+      "sha256": "da73b1decfffe9b88b6c65c66a4c6624768919cb2c1b9f8320c31d5d330ddbfe"
+    },
+    "real_preparation_review": {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/preparation-review-ledger.json",
+      "sha256": "3bcfeaf54d40aa3aea4893d3c1615755213f90ab614efa223dbd745c5f6205b5"
+    },
+    "reviewed_document_before_full_check_closure": {
+      "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/report-reviewed-before-full-check.md",
+      "sha256": "17b64b599406fb3a23344d416643c55c6a9e863d14c9e213ea34a6712e0a62fc"
+    },
+    "final_doc_change_after_review": "Pending full-check state replaced by observed outcome and links; clarified that zero translation inference does not exclude internal LLM technical reviewer",
+    "different_model_or_human_authenticated": false
+  },
+  "real_preparation": {
+    "run_id": "public-regression-preparation-20261014",
+    "purpose": "public-regression-preparation",
+    "freeze": {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/coordenador/input-freeze.json",
+      "sha256": "23e825ae66cb0bb2109921d3b213fd9912ba8df5c89c56264a13a3a545c9fdd5"
+    },
+    "derived_counts": {
+      "carry_forward": 2,
+      "external_controls": 2,
+      "public_baseline": 960,
+      "public_selected": 6,
+      "public_unchanged_expected": 954,
+      "review_blocks": 8,
+      "to_translate": 6
+    },
+    "verified_input_file_bindings": 9,
+    "models": {
+      "auditor": {
+        "identifier": null,
+        "parameters": {},
+        "revision": null
+      },
+      "tradutor": {
+        "identifier": null,
+        "parameters": {},
+        "revision": null
+      }
+    },
+    "all_model_versions_declared": false,
+    "model_identity_authenticated": false,
+    "pending_outputs_absent": 3,
+    "new_targets_generated": 0,
+    "independent_verify_same_bytes": true,
+    "retroactive_preregistration_of_old_postedit": false
+  },
+  "preservation": {
+    "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/preservation.json",
+    "sha256": "a4dad8797831d479a96747689ee4f3498d12c6fdd472a83db5e9f89fe1049eb4"
+  },
+  "preservation_counts": {
+    "historical_file_bindings": 149,
+    "pilot_files": 63,
+    "original_PDFs": 2,
+    "MQM_assets": 2264
+  },
+  "limits_demonstrated": [
+    "Output already produced outside declared pending paths remains invisible to freeze",
+    "Verify accepts deliberately wrong targets because it checks only input integrity",
+    "Prompts/parameters are frozen data, not proof of semantic blindness",
+    "Declared version/hash does not authenticate identity, weights, chronological preregistration or model reproducibility"
+  ],
+  "remaining_gaps": [
+    "Versioned local LLM pipeline and complete evaluation on new data",
+    "Competent human bilingual MQM",
+    "Independent domain holdout and adequate clusters under the local protocol",
+    "Book T3/OCR/source reference and AUD-SAMPLE02-001"
+  ],
+  "maturity_status": "NOT_QUALIFIED",
+  "global_maturity_percentage": null,
+  "chronology_authenticated": false,
+  "model_identity_authenticated": false,
+  "human_review": false,
+  "semantic_fidelity_proven": false,
+  "production_approval": false,
+  "corpus_approval": false,
+  "new_model_installed": false,
+  "new_book_translation": false,
+  "private_reserved_set_opened": false,
+  "book_document_transmitted": false,
+  "policy_or_sandbox_changed": false,
+  "documentation": [
+    {
+      "path": "CATÁLOGO.md",
+      "sha256": "393e37ec0dd549948c843865ac54d354bbdfab90dfbec2ba2c4f5176ccfe2d91"
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "bc69fa07f642625c4a7626203a2b53c9381c222ad6e7873036d5804616bacabf"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "5a0c64a7cce231228af475e044d90f27f16b8e2f4cb03c5b59c6fce5705e2303"
+    },
+    {
+      "path": ".agents/skills/translation-maturity/SKILL.md",
+      "sha256": "7e238221ad965c2ab2cb3e316a223ef2dcb16a3381dfefcb75d1d4c677ba2c3a"
+    },
+    {
+      "path": "rag/traducao/specs/README.md",
+      "sha256": "d2f7bc63659738595dee41ff315aa2a94f535f22237062f18d710d2f4f2cb87d"
+    },
+    {
+      "path": "rag/traducao/specs/TASKS.md",
+      "sha256": "eddfc5ebb6c55feca9d3923113e5ec9ea0584707d5fca186ab534999c44c0e33"
+    },
+    {
+      "path": "rag/traducao/specs/RUN-PREFLIGHT.spec.md",
+      "sha256": "04ff3320b7fccb07726d8b1c9f34577295cc63657d870d14691e7a9d715efb51"
+    },
+    {
+      "path": "rag/traducao/benchmarks/translation-maturity/protocol.json",
+      "sha256": "dca673c5413cc3847905ae1c14c62035364b1556bc6d0c256b878499e72dd67d"
+    },
+    {
+      "path": "docs/PREFLIGHT-TRADUCAO-2026-10-14.md",
+      "sha256": "0888ac41cb0e6e626597f21c11f69458ba8938d5d1707a37032e4568204f946c"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/feedback.log",
+      "sha256": "b2df5a185934ecfd2dca436454556a8937b070a12c95adb9ff457d5faf63983e"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/full-check-exit.json",
+      "sha256": "22ae435a07e3585c4c0f8c33b5de77451745cfe687b112589f909f2a20d1d231"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/full-check.log",
+      "sha256": "c14d84bdef00073c0a11f36965a33763696f45ef7b1033c0dbf76fa5a6bdf3e2"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/preservation.json",
+      "sha256": "a4dad8797831d479a96747689ee4f3498d12c6fdd472a83db5e9f89fe1049eb4"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/real-preparation-receipts.json",
+      "sha256": "c9126ace1c34827a9c15fe79fd901cfda488e512fe16d9a374ea08ff420e6fb1"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/report-reviewed-before-full-check.md",
+      "sha256": "17b64b599406fb3a23344d416643c55c6a9e863d14c9e213ea34a6712e0a62fc"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/coordenador/targeted-tests.log",
+      "sha256": "9d8460165cdb24bee54686c6d0bcfa665c83721f76e70a6dd327fea0d51a54a1"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/additional-replay-results.json",
+      "sha256": "4119e973a8b04e2d080fecab731c8da3f0f0dda7bcfb999e91977a8e3a98ef8d"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/adversarial_replay.py",
+      "sha256": "1a9726011c145c3dddac285be11cf376cc448c69c12f1adbec0dadff864a0cb2"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/helper-initial-review.py",
+      "sha256": "8040b3264b745118e3106f0d9a004d9e98f4708cf2d33246c611692c12af7945"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/helper-reviewed-snapshot.py",
+      "sha256": "8040b3264b745118e3106f0d9a004d9e98f4708cf2d33246c611692c12af7945"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/initial-replay-results.json",
+      "sha256": "a456a6dee738ebd35467e0cdca85991a3edd51d378d173d14b6bd428487779e4"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/preparation-review-ledger.json",
+      "sha256": "3bcfeaf54d40aa3aea4893d3c1615755213f90ab614efa223dbd745c5f6205b5"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/preparation-review.md",
+      "sha256": "0d3e076fd194bf43de0af99cad79f3f54efaa03f01eee9ac852e6f6463c894a1"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/review-ledger.json",
+      "sha256": "da73b1decfffe9b88b6c65c66a4c6624768919cb2c1b9f8320c31d5d330ddbfe"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/auditor/technical-review.md",
+      "sha256": "573f35339f9550a4c19b2bd5de8489c3d410441871176884a654d0811c008307"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/auditor/independent-verified.json",
+      "sha256": "695f68cde34ef5a9c8862a4c6493a8456358578155c324465b2b42f4cc2862b9"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/coordenador/input-freeze.json",
+      "sha256": "23e825ae66cb0bb2109921d3b213fd9912ba8df5c89c56264a13a3a545c9fdd5"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/coordenador/plan.json",
+      "sha256": "6b11c42002784ff17165cb2bacb67cb14eee24c7e1c1a307db9cedbb38726872"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/coordenador/verified.json",
+      "sha256": "695f68cde34ef5a9c8862a4c6493a8456358578155c324465b2b42f4cc2862b9"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/inputs/auditor-prompt.txt",
+      "sha256": "4fbbf17508a9dcedc176d30648d1d1bf9172b1df8478d1cbcf5938a0085e9e61"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/inputs/author-context.json",
+      "sha256": "7bd8371c2df5749c8b31d695cdbbb2287e50ce4322245212f6921ed308c0e677"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/inputs/author-source.json",
+      "sha256": "ff5b76c265b8bceb107ee26ea8909738b3249dc08d08703e117072ec73a5c359"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/inputs/public-baseline.json",
+      "sha256": "d54fb4bc6692c16b8795a5f174e435bd88e547e45cc5ba4410b1f7da80f57aaf"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/inputs/public-source-documents.json",
+      "sha256": "30593ad484815a64013b6fce3d391c25343879aea506a94b24ed5547478927d6"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/inputs/source-blocks.json",
+      "sha256": "cd0b98824547fb09eb9a7476e911f962adabd1c35e86e4885ae7f4f5ab32b1bc"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/inputs/source-context.json",
+      "sha256": "d1519ec9b197f431c768bb49578c62e9503bd5f891339195c5d4ce2a6256a013"
+    },
+    {
+      "path": "rag/traducao/work/preflight-hardening-20261014/regression-preparation/inputs/tradutor-prompt.txt",
+      "sha256": "c3f1fd18e8c26581c410533b61f01996d90cc2776c234adb3a9a75fe879f6f76"
+    }
+  ]
+}

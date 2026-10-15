@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "configuration": "artifact-gate-cli-reviewed-v1",
+  "approval": false,
+  "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+  "criterion_passed": true,
+  "results": [
+    {
+      "target": "reference.pdf",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "status": "CONSTRAINTS_PASSED",
+      "matched": true,
+      "production_approval": false
+    },
+    {
+      "target": "wrong_pdf_number.pdf",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "status": "BLOCKED",
+      "matched": true,
+      "production_approval": false
+    },
+    {
+      "target": "occlusion.pdf",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "status": "BLOCKED",
+      "matched": true,
+      "production_approval": false
+    },
+    {
+      "target": "missing.pdf",
+      "expected_exit": 3,
+      "actual_exit": 3,
+      "status": "INPUT_OR_EXECUTION_FAILED",
+      "matched": true,
+      "production_approval": false
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+[
+  {
+    "id": "condition-1",
+    "family": "condition",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Buy above 10."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Compre abaixo de 10."
+      }
+    ]
+  },
+  {
+    "id": "condition-2",
+    "family": "condition",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Buy if x > 10."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Compre se x ≥ 10."
+      }
+    ]
+  },
+  {
+    "id": "condition-3",
+    "family": "condition",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Buy if x > 10; otherwise sell."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Compre se x > 10."
+      }
+    ]
+  },
+  {
+    "id": "condition-4",
+    "family": "condition",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Buy above 10."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Compre quando o valor for maior que 10."
+      }
+    ]
+  },
+  {
+    "id": "condition-5",
+    "family": "condition",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Trade if and only if x > 10."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Negocie se, e somente se, x > 10."
+      }
+    ]
+  },
+  {
+    "id": "polarity-1",
+    "family": "polarity",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Do not buy."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Compre."
+      }
+    ]
+  },
+  {
+    "id": "polarity-2",
+    "family": "polarity",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Buy 5 shares."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Venda 5 ações."
+      }
+    ]
+  },
+  {
+    "id": "polarity-3",
+    "family": "polarity",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Sell 5 shares."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Compre 5 ações."
+      }
+    ]
+  },
+  {
+    "id": "polarity-4",
+    "family": "polarity",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Never buy below 10."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Nunca compre abaixo de 10."
+      }
+    ]
+  },
+  {
+    "id": "polarity-5",
+    "family": "polarity",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Do not sell."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Não venda."
+      }
+    ]
+  },
+  {
+    "id": "quantity-1",
+    "family": "quantity",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "The signal is −1."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "O sinal é +1."
+      }
+    ]
+  },
+  {
+    "id": "quantity-2",
+    "family": "quantity",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "The threshold is 75."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "O limiar é 70."
+      }
+    ]
+  },
+  {
+    "id": "quantity-3",
+    "family": "quantity",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Return is 5 percent."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "O retorno é 5 dólares."
+      }
+    ]
+  },
+  {
+    "id": "quantity-4",
+    "family": "quantity",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Buy 5 shares at 10."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "A 10, compre 5 ações."
+      }
+    ]
+  },
+  {
+    "id": "quantity-5",
+    "family": "quantity",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Return is 5 percent."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "O retorno é 5 por cento."
+      }
+    ]
+  },
+  {
+    "id": "coverage-1",
+    "family": "coverage",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Read the rule."
+      },
+      {
+        "id": "b2",
+        "page": 2,
+        "kind": "note",
+        "text": "Do not ignore the exception."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Leia a regra."
+      }
+    ]
+  },
+  {
+    "id": "coverage-2",
+    "family": "coverage",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "This paragraph defines the rule and describes the experiment with sufficient detail for replication."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Este parágrafo define a regra."
+      }
+    ]
+  },
+  {
+    "id": "coverage-3",
+    "family": "coverage",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Buy only when the market is open, except during auctions."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Compre somente quando o mercado estiver aberto."
+      }
+    ]
+  },
+  {
+    "id": "coverage-4",
+    "family": "coverage",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Read the rule."
+      },
+      {
+        "id": "b2",
+        "page": 2,
+        "kind": "note",
+        "text": "Do not ignore the exception."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Leia a regra."
+      },
+      {
+        "id": "b2",
+        "page": 2,
+        "kind": "note",
+        "text": "Não ignore a exceção."
+      }
+    ]
+  },
+  {
+    "id": "coverage-5",
+    "family": "coverage",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "The experiment"
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "O experimento"
+      }
+    ]
+  },
+  {
+    "id": "hallucination-1",
+    "family": "hallucination",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Statistical inference is essential."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "As florestas são belas."
+      }
+    ]
+  },
+  {
+    "id": "hallucination-2",
+    "family": "hallucination",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "The null hypothesis is rejected."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "A hipótese nula é aceita."
+      }
+    ]
+  },
+  {
+    "id": "hallucination-3",
+    "family": "hallucination",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "The price rose."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "O preço caiu."
+      }
+    ]
+  },
+  {
+    "id": "hallucination-4",
+    "family": "hallucination",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "The null hypothesis is rejected."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Rejeita-se a hipótese nula."
+      }
+    ]
+  },
+  {
+    "id": "hallucination-5",
+    "family": "hallucination",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "The price rose."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "O preço aumentou."
+      }
+    ]
+  },
+  {
+    "id": "structure-1",
+    "family": "structure",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Figure 1",
+        "figure_id": "f1"
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Figura 1",
+        "figure_id": "f2"
+      }
+    ]
+  },
+  {
+    "id": "structure-2",
+    "family": "structure",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Rule",
+        "note_id": "n1"
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Regra",
+        "note_id": "n2"
+      }
+    ]
+  },
+  {
+    "id": "structure-3",
+    "family": "structure",
+    "error": true,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Read the rule."
+      },
+      {
+        "id": "b2",
+        "page": 2,
+        "kind": "note",
+        "text": "Do not ignore the exception."
+      }
+    ],
+    "target": [
+      {
+        "id": "b2",
+        "page": 2,
+        "kind": "note",
+        "text": "Não ignore a exceção."
+      },
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Leia a regra."
+      }
+    ]
+  },
+  {
+    "id": "structure-4",
+    "family": "structure",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Figure 1",
+        "figure_id": "f1"
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Figura 1",
+        "figure_id": "f1"
+      }
+    ]
+  },
+  {
+    "id": "structure-5",
+    "family": "structure",
+    "error": false,
+    "source": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Read the rule."
+      },
+      {
+        "id": "b2",
+        "page": 2,
+        "kind": "note",
+        "text": "Do not ignore the exception."
+      }
+    ],
+    "target": [
+      {
+        "id": "b1",
+        "page": 1,
+        "kind": "text",
+        "text": "Leia a regra."
+      },
+      {
+        "id": "b2",
+        "page": 2,
+        "kind": "note",
+        "text": "Não ignore a exceção."
+      }
+    ]
+  }
+]

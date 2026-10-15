@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "configuration": "artifact-gate-cli-v1",
+  "approval": false,
+  "criterion_passed": true,
+  "results": [
+    {
+      "target": "reference.pdf",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "status": "CONSTRAINTS_PASSED",
+      "report_sha256": "9af41723dd15e2a46abca12013c9e7f139d9b3e9bb48010b1d5e2e58cf47995b",
+      "matched": true,
+      "production_approval": false
+    },
+    {
+      "target": "wrong_pdf_number.pdf",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "status": "BLOCKED",
+      "report_sha256": "55ecc4c780af7e8133718134ccbd1991da8d64feeba6f53baf2a1cab780f74ab",
+      "matched": true,
+      "production_approval": false
+    },
+    {
+      "target": "occlusion.pdf",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "status": "BLOCKED",
+      "report_sha256": "7b9e4a24cb89267a4bec9b3ba01bbc0f13c5b280ac2d949f94360103a9b7fcde",
+      "matched": true,
+      "production_approval": false
+    }
+  ]
+}

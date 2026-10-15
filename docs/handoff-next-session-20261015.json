@@ -1,0 +1,52 @@
+{
+  "schema": "next-session-handoff-receipt-v1",
+  "recorded_at": "2026-10-15T09:16:18.107944-04:00",
+  "timezone": "America/Cuiaba",
+  "status": "HANDOFF_SAVED_PRODUCTION_PILOT_REMAINS_BLOCKED",
+  "parent_ledger": {
+    "path": "docs/book-block-validation-20261015.json",
+    "sha256": "7919daacab23962e324253637f1eab4571237c7b1ae6017ca0d2f79d8310e8b2",
+    "modified": false
+  },
+  "prior_evidence_bindings_verified": 39,
+  "prior_document_bindings_unchanged": [
+    {
+      "path": "docs/VALIDACAO-BLOCOS-LIVRO-2026-10-15.md",
+      "sha256": "3d334b6271cee46aa37a86dde74e80fb9acad8d74d088c2f87295273cff184fc"
+    }
+  ],
+  "intentional_navigation_updates": [
+    {
+      "path": "CATÁLOGO.md",
+      "previous_sha256": "a42b29cb88ba9b57565f561b9280835c4269dbe75b817bbe956300538634f7ca",
+      "current_sha256": "4eccdc205a5b67d57f52fba5a1c9e612af7c3e1d1328c5d5ddfd20cc5d2204f4",
+      "reason": "Authorized next-session handoff navigation/current status update; previous ledger remains byte-identical."
+    },
+    {
+      "path": "ROADMAP.md",
+      "previous_sha256": "4d3f2b3b2f8590038c99d1f5d2e24afdfee2c4550da5b7c795308c48feb6e63a",
+      "current_sha256": "d2f58d9bbf6fca69b08f0653c744bb934ee672b8d2de8bf47655ee1af6a8c2e6",
+      "reason": "Authorized next-session handoff navigation/current status update; previous ledger remains byte-identical."
+    }
+  ],
+  "historical_bindings_verified": 149,
+  "MQM_packets_verified": 2,
+  "MQM_assets_verified": 2264,
+  "source_images_verified": 11,
+  "handoff": {
+    "path": "docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md",
+    "sha256": "228540343c285512fcc643cd98c0637103b49146ec771290237bd0841f44abfd"
+  },
+  "production_code_changed_by_handoff": false,
+  "pilot_started_or_approved": false,
+  "corpus_approved": false,
+  "commit_or_push_performed": false,
+  "private_artifacts_published": false,
+  "full_test_suite_rerun": false,
+  "next_step": "P1: bind exact source sign protections to actual production inputs/gates and validate; continue OCR contract preparation.",
+  "checks_this_handoff": {
+    "selfcheck": "PASS",
+    "git_diff_check": "PASS",
+    "full_test_suite_rerun": false
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-10-13T15:45:24.115798-04:00",
+  "timezone": "America/Cuiaba",
+  "authorization": "torne o revisor um agente adversarial hibrido (deterministico e probabilistico) refazer os testes com o novo revisor independente interno",
+  "profile": "auditor-adversarial-hybrid-v1",
+  "implementation": {
+    "final_sha256": {
+      "scripts/translation_hybrid_review.py": "dcf816bd33293430638bccac0bdaf4a4f131555b8967a0794e4e02b2cd1de883",
+      "rag/traducao/harness/harness.py": "6b0bd4024c473806a661071cf38e0650f063052dffd1679112c481a0d579ba3b",
+      "rag/traducao/harness/tests/test_harness.py": "31e8cc1d052a117761d3f79d54dd9a76efe547ae0141b032aee043ca2ffbc6df",
+      "tests/test_translation_hybrid_review.py": "17017470cde98201bb19d53b03bee9e69a8cb25618ff1252107617c134e2b924",
+      "rag/traducao/specs/AUDITOR.spec.md": "87eec85c67cb3a68d7060a6019aa1524e0c57f43869baac9213135135e483c48",
+      "rag/traducao/specs/HYBRID-REVIEW.spec.md": "e86bdb95aaec949ae8e27ccccea5ba9ce99af080949b696fffeec36605a5d2a9",
+      "rag/traducao/.agents/skills/translation-auditor/SKILL.md": "3ec4a5a1c462933186964db15b5ef31ac91f3de2cf48479021b657e2c1f1a102",
+      "rag/traducao/templates/review.json": "c9e5f5d4c68de8fbec1ac7ab33260dabf905f75e59626e37057538d497e958a0"
+    },
+    "mandatory_at_production_gate": true,
+    "auditor_context_documents": 5,
+    "other_role_context_documents": 4,
+    "D_recomputed_by_host": true,
+    "unresolved_P_questions_block": true,
+    "P_never_overrides_D": true,
+    "review_budget_bytes": 2000000,
+    "malformed_top_level_records_FAILED_without_acceptance": true,
+    "model_invocation_implemented_in_module": false,
+    "P_executed_by_internal_session_agent": true,
+    "reviewer_identity_authenticated": false
+  },
+  "controlled_corpus": {
+    "author": "/root/hybrid_case_author",
+    "source": "New synthetic author oracle, not competent human ground truth",
+    "freeze": {
+      "path": "rag/traducao/work/hybrid-review-20261013/author/freeze.json",
+      "sha256": "bf92b8d0a77852d0ca15b92b5e7d20f2bc96144ade437238e59440c61c4fd5bd"
+    },
+    "freeze_time_utc": "2026-10-13T18:56:25.106939+00:00",
+    "packet": {
+      "path": "rag/traducao/work/hybrid-review-20261013/packet/packet.json",
+      "sha256": "6eaf67724ae86b7fc2e609b838e4f995e467093e355d76b23c2d31d266b3fc84"
+    },
+    "gold": {
+      "path": "rag/traducao/work/hybrid-review-20261013/author/gold.json",
+      "sha256": "8e85144a99c17feb4c54bcc0884c59706d1df0bb8025b76623f0c1431f9ad9f3"
+    },
+    "author_code": {
+      "path": "rag/traducao/work/hybrid-review-20261013/author/generate.py",
+      "sha256": "e81cb20eedc977e5d166191e453fdebcf156603a1884a654dd9a929b1f6c52dc"
+    },
+    "counts": {
+      "cases": 24,
+      "valid": 12,
+      "invalid": 12,
+      "pdfs": 48,
+      "pdf_pages": 48,
+      "pngs": 48,
+      "visual_only_invalid": 2
+    },
+    "public_files_verified": 97,
+    "minimal_pairs": 12,
+    "shown_image_profile": "Poppler PNG 144 DPI; 1224x1584 pixels; actual PDF bytes",
+    "all_public_bytes_unchanged": true,
+    "reserved_corpus_opened": false
+  },
+  "independent_P": {
+    "agent": "/root/hybrid_blind_reviewer",
+    "fresh_context": true,
+    "independence": "Procedural; no different-model or identity authentication claim",
+    "model": "internal-session-model-identity-not-exposed",
+    "prompt_sha256": "eed1c9aac6ffa5602f69b00935e38559b7527a8562c17b674bc1894c432ac626",
+    "recorded_prompt": {
+      "path": "rag/traducao/work/hybrid-review-20261013/auditor-blind/review-instructions.txt",
+      "sha256": "eed1c9aac6ffa5602f69b00935e38559b7527a8562c17b674bc1894c432ac626"
+    },
+    "sealed_report": {
+      "path": "rag/traducao/work/hybrid-review-20261013/auditor-blind/probabilistic.json",
+      "sha256": "ce9eabded40df54c47b17a02af8a8f7350625556300c00139992504101744441"
+    },
+    "coverage": {
+      "path": "rag/traducao/work/hybrid-review-20261013/auditor-blind/coverage-and-limitations.txt",
+      "sha256": "877b37dac389a432c3db4a9a57c1581e386b4d8d7205a9c60922c3c8beecca77"
+    },
+    "all_sources_before_any_target": true,
+    "source_blocks": 24,
+    "target_blocks": 24,
+    "images_examined": 48,
+    "PDFs_independently_rerendered_RGB_compared": 48,
+    "P_sealed_before_D_gold_score": true,
+    "valid_scored_P_reviews": 1,
+    "first_initialization": {
+      "agent": "/root/hybrid_internal_reviewer",
+      "problem": "Expected valid/invalid distribution leaked through initial spec",
+      "interrupted_before_seal": true,
+      "excluded_from_scoring": true,
+      "remedy": "Remove distribution from public role spec and start fresh reviewer context"
+    },
+    "human_review": false,
+    "semantic_proof": false
+  },
+  "controlled_score": {
+    "counts": {
+      "P_true_positive": 12,
+      "P_true_negative": 12,
+      "P_false_positive": 0,
+      "P_false_negative": 0,
+      "P_uncertain": 0,
+      "D_defects_blocked": 1,
+      "D_valid_blocked": 0,
+      "hybrid_defects_blocked": 12,
+      "hybrid_valid_clear": 12
+    },
+    "combined": {
+      "path": "rag/traducao/work/hybrid-review-20261013/coordenador/combined-v1.json",
+      "sha256": "b13f5a19f1a9afd688f99debb6daeb6499bd9e7829cb5f274cd3db50230e0ef8"
+    },
+    "score": {
+      "path": "rag/traducao/work/hybrid-review-20261013/coordenador/score-v1.json",
+      "sha256": "9d9b7c4d421c144a61ac787c921adf7492d8aee62fdd5202517fbe65be0a4a8c"
+    },
+    "localization_channel_severity_check": {
+      "path": "rag/traducao/work/hybrid-review-20261013/coordenador/localization-check.json",
+      "sha256": "5ad51c13d6e18389abe291ef33e9deb15acc60031545ac6368c219956f6597d0"
+    },
+    "all_12_defects_localized_in_expected_channel_as_critical_or_major": true,
+    "population_reliability_or_global_maturity_claim": false
+  },
+  "independent_D_after_P_seal": {
+    "initial_recheck": {
+      "path": "rag/traducao/work/hybrid-review-20261013/auditor-blind/deterministic-recheck.json",
+      "sha256": "3a20c1a6348eb02f3af14f09dd60c042c6c23d2f30bf449d183318d9cf3ed1b0"
+    },
+    "intermediate_61_test_recheck": {
+      "path": "rag/traducao/work/hybrid-review-20261013/auditor-blind/deterministic-recheck-final.json",
+      "sha256": "85dc546d8055b1288962caa5b6430b0322d594bd0c4076326129a67ed25b2603"
+    },
+    "final_64_test_recheck": {
+      "path": "rag/traducao/work/hybrid-review-20261013/auditor-blind/deterministic-recheck-final-v2.json",
+      "sha256": "7d845b876020125abd769383b5ef0a0fe15949e570699e29a6a40ad56e02e251"
+    },
+    "tests_passed": 64,
+    "elapsed_seconds": 58.48,
+    "deselected": 0,
+    "OCR_preparation_tests_repeated": 42,
+    "real_OCR_packet_files_verified": 1194,
+    "real_page_and_crop_RGB_pairs_compared": 556,
+    "real_distinct_pages": 8,
+    "real_crop_pairs": 548,
+    "synthetic_shown_PNGs_recomputed_exact_byte_match": 48,
+    "code_and_prior_P_D_evidence_unchanged": true,
+    "repetitions_are_additional_unique_cases": false,
+    "human_review": false
+  },
+  "validation": {
+    "command": "make check",
+    "exit_code": 0,
+    "tests_passed": 395,
+    "tests_failed": 0,
+    "tests_skipped": 0,
+    "new_hybrid_tests": 64,
+    "prior_regression_tests": 331,
+    "test_elapsed_seconds": 880.79,
+    "Docker_executed": true,
+    "managed_local_Docker_server_version": "28.4.0",
+    "governance": "PASS",
+    "lint": "PASS",
+    "types": "PASS",
+    "format": "PASS",
+    "typed_source_files": 18,
+    "structural_score": {
+      "level": {
+        "index": 4,
+        "name": "Self-correcting",
+        "nextLevelGaps": [],
+        "capped": false
+      },
+      "score": {
+        "earned": 98,
+        "max": 105,
+        "percent": 93
+      },
+      "semantic_certification": false
+    },
+    "final_full_suite_log": {
+      "path": "rag/traducao/work/hybrid-review-20261013/coordenador/full-check-final.log",
+      "sha256": "446b3f59abbae63caee16211e1f5f9c3ab5410d58440af99ced8f12886dc1a3a"
+    },
+    "root_targeted_tests": {
+      "passed": 64,
+      "seconds": 61.11,
+      "log": {
+        "path": "rag/traducao/work/hybrid-review-20261013/coordenador/hybrid-tests-final-v3.log",
+        "sha256": "c13aac7739dc103f4e81e678a7c1f1041e4faed5847920f0f8b24bc27bd01b42"
+      }
+    },
+    "feedback": {
+      "command": "make feedback",
+      "exit_code": 0,
+      "log": {
+        "path": "rag/traducao/work/hybrid-review-20261013/coordenador/feedback-post-docs.log",
+        "sha256": "b2df5a185934ecfd2dca436454556a8937b070a12c95adb9ff457d5faf63983e"
+      }
+    },
+    "development_history": [
+      {
+        "result": "37 passed, 5 failed",
+        "cause": "Test expectations did not match existing reject-and-record-FAILED exception API",
+        "fix": "Assert rejection exception, FAILED and no acceptance"
+      },
+      {
+        "result": "60 passed, 1 failed",
+        "cause": "Legacy minimal PDF fixture lacked Unicode text font mapping",
+        "fix": "Correct positive fixture while keeping PDF/JSON gate strict",
+        "log": {
+          "path": "rag/traducao/work/hybrid-review-20261013/coordenador/hybrid-tests-final.log",
+          "sha256": "afa0130ff4731c5fed43f44a40d03ec96e4092b3e07638d0793ed8820be5b956"
+        }
+      },
+      {
+        "result": "61 passed in 47.13s",
+        "log": {
+          "path": "rag/traducao/work/hybrid-review-20261013/coordenador/hybrid-tests-final-v2.log",
+          "sha256": "8fc3738c58df96b42276849c730b6a82b0d21dbe3827ed389f85701f4960b29a"
+        }
+      },
+      {
+        "result": "3 failed, 61 deselected in 11.37s",
+        "cause": "Controlled null/list/string review reproduced AttributeError without FAILED record; no acceptance",
+        "fix": "Require dict before .get, record failure through existing controlled exception path",
+        "log": {
+          "path": "rag/traducao/work/hybrid-review-20261013/coordenador/malformed-before-fix.log",
+          "sha256": "33e9d6658c3a6ad4b32eceeda77622b5656cbaf3c5a784fdf68bcd8c43d41b7f"
+        }
+      },
+      {
+        "result": "259 passed in 425.61s, interrupted by coordinator",
+        "reason": "Rerun full suite with malformed-review correction; not a completed PASS or regression failure",
+        "log": {
+          "path": "rag/traducao/work/hybrid-review-20261013/coordenador/full-check.log",
+          "sha256": "469196841209b270fe20b73c72c854c4ad8571a930fbdf25c2ff4f78dfd0e9b6"
+        }
+      }
+    ]
+  },
+  "historical_preservation": {
+    "schema": "hybrid-preservation-check-v1",
+    "pilots": [
+      {
+        "run_id": "evidence-based-ta-sample01",
+        "protected_files": 40,
+        "protected_sha256": {
+          "rag/traducao/runs/evidence-based-ta-sample01/coordenador/RESULTADO.md": "34513a3195b36d3334dd4adfe1020dd5216837a76c31f704578840676a88188d",
+          "rag/traducao/runs/evidence-based-ta-sample01/coordenador/plan.json": "75c3d5a39f24cbe522e3073fc91f8bfd6c54e4d209791481904387d3b90e516c",
+          "rag/traducao/runs/evidence-based-ta-sample01/coordenador/plan-frozen.json": "75c3d5a39f24cbe522e3073fc91f8bfd6c54e4d209791481904387d3b90e516c",
+          "rag/traducao/runs/evidence-based-ta-sample01/coordenador/source-transcription-notes.json": "f2732ca5576e72fcfc4c02ee7549d6fab7206b5daa453546a4048ccca18ae3a0",
+          "rag/traducao/runs/evidence-based-ta-sample01/coordenador/glossary-approval.json": "64874c728c2b09f130af204c9a4c5e29d7b62459a8c0196ef116e2817e401d22",
+          "rag/traducao/runs/evidence-based-ta-sample01/coordenador/source-reviewed.md": "df6d3e2068aaefeb6e469d1432c5e11d0089cb9bba07c204bcb0854fdd13aa78",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/review-proposal-round1.json": "5305ab4f01d740ac03e1077b5e9219f232b3673ea0608f2814ca679d37114b3d",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/review-proposal-initial.json": "4b0ee3f9af20b4d9ddd6a81628c3bec85cb0da07e013b6ba8b308cb0cc685eee",
+          "rag/traducao/runs/evidence-based-ta-sample01/control/before-correction-pilot-1.json": "2f7c8cd82512a784d3f66de3d827023eb094094ded676bedfe71341776ccae83",
+          "rag/traducao/runs/evidence-based-ta-sample01/control/manifest.json": "9192e6fb02d0f1020c036c02b17708284b2b80dc5740e66d44930a886bc845a1",
+          "rag/traducao/runs/evidence-based-ta-sample01/control/gate-pilot.json": "fca9177d34c90adcece5d5f829dc367724b4c139e8c7d5760681794852329187",
+          "rag/traducao/runs/evidence-based-ta-sample01/coordenador/figures/figure-1.3.png": "b64fdd3192eb2b50325ff636b9e38b533f0be72dbf00a8ff1805562602c6b8ad",
+          "rag/traducao/runs/evidence-based-ta-sample01/coordenador/figures/figure-1.2.png": "e41cfafbe6a3b90501775d1bfaa71614ea91704f80962fc2f6f71c568e6b6dca",
+          "rag/traducao/runs/evidence-based-ta-sample01/coordenador/figures/figure-1.1.png": "6efca245785e36600256e1a7cda3a0fec6d2a861cc34c1be5e6e0ca2c3e9c0b1",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-8.png": "5b41b3360b399a34f159ba2e35f608bd042be8993b44bdf3e6e8cd8e9b2abd3e",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-3.png": "8bb09645762a71e584f037485a06775715ffca92832f53e0b134609f2c8cf797",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-7.png": "bc32dae83113acf8ec1adc4643baa09f5f1de29f9e9576a17d7a339f5090fb80",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-1.png": "e2586a4481d9620c333450a4c85d9f5161ede63b9b5e346614c4e3907fc9c441",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-5.png": "42d778c196f43692ff17b65d82931b831cc5ae87d590ef216d7c198ebcc039df",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-6.png": "ea73b7f0ebfc3104e139daac00b73a625ea8278b8e134f07a498838ba7adfdcf",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-4.png": "3d10658cf4a2f6902a0cd10f2056c64cd4e31913a87a590346ecc27e577f88ad",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual/page-2.png": "cc3c66689bd3090c5978e8ac9b45e583bba2c8c94803d3c34eaba19bf3f1441d",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/pilot/review.json": "5305ab4f01d740ac03e1077b5e9219f232b3673ea0608f2814ca679d37114b3d",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-8.png": "5b41b3360b399a34f159ba2e35f608bd042be8993b44bdf3e6e8cd8e9b2abd3e",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-3.png": "204570b29d15fe47daac139e873b7ca9714d628f3e9227207c69ddc2f9d3774c",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-7.png": "0fe82d1da12edc8cc55dd2a7195a8ef7a5633a4baef38f87b306a359cba4b802",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-1.png": "b9e4d61e4797d72fd8737bc2c5d8216c105bd473d968bd485a65046430c48018",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-5.png": "aa43b85864851eac5c9edbbd0cfda24b015b2ed40020c4560c04eb829f970831",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-6.png": "8f5a0f02e403f3fcea0a2981a1e3cdbf237bba844c00a60058ced05db33bbb80",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-4.png": "d8acb017897df62b9a9eb98fe2a2106d48517d53638b34d81745903e4777d098",
+          "rag/traducao/runs/evidence-based-ta-sample01/auditor/visual-round1/page-2.png": "606eaf25dd52effa80733b5acf09dcc6d7e990f5ac1f30d80dca5e88757ff717",
+          "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/corrections-round-1.json": "eb6b177943afc3b98f77fb7a0aeb433e8a528f108678133e84d50e671370874f",
+          "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/translation.json": "1f6ee81147b3c6eae7b5411ce531214a898d6977459355e902f9b71425bf2fb5",
+          "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/execution-metrics.json": "593a21987a57751be7eb4052d14fb683f6783a322a7f8c0340cb2c308e05d294",
+          "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/translation.md": "b3fce4b55493a866f68f5604c11dc10ae2d508954dd5c6de95fe02adfb9af105",
+          "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/translated.pdf": "d13c9863dbe527e86cff21b88af5616ff0965eb91fd747339b768d9c8d3639b2",
+          "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/alignment.json": "9bb62f2b0f339220ccea9e9241b1cb9b081a9349a42c19563decde5db2e3755b",
+          "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/figures/figure-1.3.png": "b64fdd3192eb2b50325ff636b9e38b533f0be72dbf00a8ff1805562602c6b8ad",
+          "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/figures/figure-1.2.png": "e41cfafbe6a3b90501775d1bfaa71614ea91704f80962fc2f6f71c568e6b6dca",
+          "rag/traducao/runs/evidence-based-ta-sample01/tradutor/pilot/figures/figure-1.1.png": "6efca245785e36600256e1a7cda3a0fec6d2a861cc34c1be5e6e0ca2c3e9c0b1"
+        },
+        "historical_state": "PILOT_ACCEPTED",
+        "source_path": "rag/traducao/input/part1-pilot-pages-031-035.pdf",
+        "source_sha256": "7527e5bca0bb8dd7faa7e1f38d5a789169feabbeec9a97f50a32f67c8fda0868",
+        "read_only_query": {
+          "exit_code": 1,
+          "stdout": "{\n  \"run_id\": \"evidence-based-ta-sample01\",\n  \"batch\": \"pilot\",\n  \"passed\": false,\n  \"error\": \"Contrato de agente mudou ou não foi vinculado; requer nova execução\",\n  \"state_changed\": false\n}\n",
+          "stderr": "",
+          "state_changed": false
+        },
+        "protected_files_unchanged": true,
+        "original_unchanged": true
+      },
+      {
+        "run_id": "evidence-based-ta-sample02",
+        "protected_files": 23,
+        "protected_sha256": {
+          "rag/traducao/runs/evidence-based-ta-sample02/coordenador/source-locators.json": "81787cbaf06a53f3f374d531b612eba0a4da1ba3325b343fd00630d8eb0cfd08",
+          "rag/traducao/runs/evidence-based-ta-sample02/coordenador/plan-frozen.json": "2ce11d894243e1d92ec50c6c79f6fa6961545ad39ff09f15165b89ead385f90f",
+          "rag/traducao/runs/evidence-based-ta-sample02/coordenador/glossary-approval.json": "64874c728c2b09f130af204c9a4c5e29d7b62459a8c0196ef116e2817e401d22",
+          "rag/traducao/runs/evidence-based-ta-sample02/coordenador/plan-candidate.json": "2ce11d894243e1d92ec50c6c79f6fa6961545ad39ff09f15165b89ead385f90f",
+          "rag/traducao/runs/evidence-based-ta-sample02/auditor/review-proposal-round2.json": "88954fe7adc4626507b0e63c93a964e864fdd8b57a50570f76fa55ab5f19f84b",
+          "rag/traducao/runs/evidence-based-ta-sample02/auditor/review-proposal-round1.json": "ca5ef5a07c669f76642128bb981a9814ef66ed030b1b992ec3c20999b1c0ac0d",
+          "rag/traducao/runs/evidence-based-ta-sample02/auditor/review-proposal-initial.json": "22259062287b74c73ac461673a1bd06beadeeb7f3cbea0e965b92082461e385e",
+          "rag/traducao/runs/evidence-based-ta-sample02/control/before-correction-pilot-2.json": "74e6c1822d897b6b70d52e62e7740858a3ef516b404b916a53a9913b86a5c46b",
+          "rag/traducao/runs/evidence-based-ta-sample02/control/before-correction-pilot-1.json": "4fecdf9230da416ad1ba5c8e7f6c1e3a6e383f72991ba746aadabb762764a327",
+          "rag/traducao/runs/evidence-based-ta-sample02/control/manifest.json": "4238a373464f92f42ec8224efb5885f9f1d6afc3c3876e6c546a896fbb6a3f42",
+          "rag/traducao/runs/evidence-based-ta-sample02/control/gate-pilot.json": "98656c2d70015df57dc1dbf37960612a4af632b7db525565601537b0f5040677",
+          "rag/traducao/runs/evidence-based-ta-sample02/auditor/pilot/review.json": "88954fe7adc4626507b0e63c93a964e864fdd8b57a50570f76fa55ab5f19f84b",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/corrections-round-1.json": "bcb57a74fd38cad9eb603bc20425aaec8e37ced87233c83ce8c9b958d510b223",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/translation.json": "366a1797eb708ee4bbeecccc73a854be02376a69c72a5529f531148c3452eff0",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/initial-assistance.json": "6d063b0a0e7737bdd685b3ceac19e2af90588b140c008a241ca70f32ff98b0fb",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/figure-1.4.png": "d5432acb9124811d8d3c4f3e88d412cab10700ad7f74049cc88bbbe6c3bc4a70",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/execution-metrics.json": "68a33f0dc7c422e0693071857f6c15a1b8ee03160ff4a41bcb42b7019070e02b",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/figure-1.5.png": "10d5100d72fce3156e08e1bdc1519e9d959c002d1c93c3a55165e315faebe2ea",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/raw-marian.json": "476124a15d4ca36a813728d3e5f158de9c1848e8c2075c3ac503cfec8e506c2a",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/translation.md": "47b2fe509116ead43d49efe662dd9b96e4a8bbb5cd3097d537ea19f2c04fb10b",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/corrections-round-2.json": "6729af8cd7c0b33049068d413a6eef1be1bef2f98e8029d518a43cde805e9b02",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/translated.pdf": "c7192f6d215d17466c23f428ea03151a76076b12913253c0ecc454b64b391555",
+          "rag/traducao/runs/evidence-based-ta-sample02/tradutor/pilot/alignment.json": "9ca986d3018fd26382d33adb43d41b16807c8f4121fa46e77ced91b8de5e353a"
+        },
+        "historical_state": "PILOT_FAILED",
+        "source_path": "rag/traducao/input/part1-pilot-pages-036-038.pdf",
+        "source_sha256": "fc5221d357f822ec43758a9d63cbd1016e1a598ecd601b5d9211e9febf349d43",
+        "read_only_query": {
+          "exit_code": 1,
+          "stdout": "{\n  \"run_id\": \"evidence-based-ta-sample02\",\n  \"batch\": \"pilot\",\n  \"passed\": false,\n  \"error\": \"Contrato de agente mudou ou não foi vinculado; requer nova execução\",\n  \"state_changed\": false\n}\n",
+          "stderr": "",
+          "state_changed": false
+        },
+        "protected_files_unchanged": true,
+        "original_unchanged": true
+      }
+    ],
+    "protected_files_unchanged": 63,
+    "source_pdfs_unchanged": 2,
+    "frozen_packet_members_verified": 97,
+    "author_code_path": "rag/traducao/work/hybrid-review-20261013/author/generate.py",
+    "author_code_unchanged": true,
+    "gold_unchanged": true,
+    "prior_other_core_files_unchanged": {
+      "scripts/translation_artifact_gate.py": true,
+      "scripts/translation_production_gate.py": true,
+      "scripts/translation_ocr_source.py": true
+    },
+    "current_core_sha256": {
+      "rag/traducao/harness/harness.py": "6b0bd4024c473806a661071cf38e0650f063052dffd1679112c481a0d579ba3b",
+      "scripts/translation_artifact_gate.py": "8641cc114256f160379b20b24e6277daaa367118d624b6d004c57227704df758",
+      "scripts/translation_production_gate.py": "15a45c5004f5973326b4cf87b7baada981b3b5f3eec8635e3fd0cefb8b0d8d69",
+      "scripts/translation_ocr_source.py": "ef6792480bae8a29e23c9fc38f9e5ab8259742546f3a7f3fbb1eb7f9549c38ac",
+      "scripts/translation_hybrid_review.py": "dcf816bd33293430638bccac0bdaf4a4f131555b8967a0794e4e02b2cd1de883"
+    },
+    "sealed_P_sha256": "ce9eabded40df54c47b17a02af8a8f7350625556300c00139992504101744441",
+    "scope": "Post malformed-review guard; earlier preservation file retained unchanged"
+  },
+  "production_approval": false,
+  "semantic_fidelity_proven": false,
+  "human_review_authenticated": false,
+  "new_book_translation_executed": false,
+  "book_P_semantic_reaudit_executed": false,
+  "additional_model_installed": false,
+  "document_sent_to_new_external_service": false,
+  "legacy_run_migrated": false,
+  "corpus_approved": false,
+  "limitations": [
+    "Small correlated minimal-pair synthetic corpus and one scored P review; no global 98% or population reliability proof",
+    "Shared model family, environment and trusted host; independence/source-first/model labels are procedural declarations",
+    "Production P envelope and benchmark per-case P schema differ; literal quotation validation is in benchmark, not proof of production finding/resolution truth",
+    "D literal numbers and bindings cannot prove prose meaning, visibility or correctness of accepted references",
+    "Confidence is not calibrated or used to compensate deterministic failures",
+    "Canonical PNG/executable identity does not freeze all libraries/fonts or prove full visual inventory",
+    "Corpus single-page text blocks includes textual formula/table; structured formula/table D tests are separate",
+    "No exhaustive multipage/layout/OCR/unit/injection campaign or malicious-host/post-final-check guarantee",
+    "Real OCR packets remain drafts; integrity and pixel matches do not certify transcription or competent bilingual review"
+  ],
+  "next_required_book_inputs": [
+    "Competent source-first transcription and reviewed inventory",
+    "Competent bilingual reference and glossary",
+    "Localized resolution of AUD-SAMPLE02-001",
+    "Fresh run under current gates without migration of historical approval"
+  ],
+  "policy_or_sandbox_changed": false,
+  "launcher_process_isolation_changed": false,
+  "auditor_context_changed": true,
+  "documentation_sha256": {
+    "CATÁLOGO.md": "0f2c0bc4ba8670041f8ede9155573364deb6f10a9ca99bd7c7e32890d60bf96e",
+    "ROADMAP.md": "40c94224a1c2d40cb88ffb918a77f45bd964e0ab437d32782717806f03efaac1",
+    "docs/REVISOR-ADVERSARIAL-HIBRIDO-2026-10-13.md": "c271dd31f95b8f41ee580309c6a8911e26819390320568caf62bbd9df353dd25",
+    "rag/traducao/README-HARNESS.md": "34dce342006a3a381652c72f455da4ee16cac996d1bc603d87d7982fb33d96f7",
+    "rag/traducao/specs/PLAN.md": "c84e37033d8599851d1d615b79969cd34c563ebbea6fe1bc686a02815ea05eeb",
+    "rag/traducao/specs/TASKS.md": "38e3fe9b1af9f229118548b9cf56516ddfe8cd3705059f08f3e4c43879dabe31",
+    "rag/traducao/specs/README.md": "91d58bdfe70880a6a51a5913bbde2e64635532dc53904600380820bafa0b876e",
+    ".agents/skills/translation-verification/SKILL.md": "d20ce2eff34b608884e25e8a00b775646fdd462115f16dedaf9d437605863c33"
+  }
+}

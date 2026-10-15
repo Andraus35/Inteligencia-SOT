@@ -1,0 +1,1494 @@
+{
+  "schema_version": 1,
+  "configuration": "artifact-identity-stress-v1",
+  "approval": false,
+  "production_approval": false,
+  "cases": 32,
+  "executions": 64,
+  "criterion_passed": true,
+  "trusted_contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+  "results": [
+    {
+      "id": "clean_reference",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "CONSTRAINTS_PASSED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "PASS",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "metadata_changes",
+      "category": "valid",
+      "expected": "CONSTRAINTS_PASSED",
+      "status": "CONSTRAINTS_PASSED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "CONSTRAINTS_PASSED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "74ba110464f2bce2087a6b71e7a47ef478b7676f4689d2a71e9f14e0f1d1e45b",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "PASS",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "occlusion",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "64449c5534353d779c457d4d662fc4404fb626543df193aee23b4747676acb3b",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "5077898b1c9e5d1e4121e20434ec6d5f9ce76b01f931784b29db64fd07aa056d"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "white_occlusion",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "58b61874896c7f36ce80b74d27b2f51e704b3b03f747f25d29102e7493b85ccd",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "23c01c9aad457410f16839dfd17a5a4cb0a2f6355f2934a9e02a2e2a4e20d63c"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "invisible",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "4cf36263b1792ec913e2b4f98dc49af24d135aa4b6f4663084f8501a0fff72f7",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "23c01c9aad457410f16839dfd17a5a4cb0a2f6355f2934a9e02a2e2a4e20d63c"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "white_text",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "e4625520c8b8297648557f90020b3200dbb2297e973705692d005596f2e54a51",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "23c01c9aad457410f16839dfd17a5a4cb0a2f6355f2934a9e02a2e2a4e20d63c"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "tiny_paint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "821b200613b2320344b2c63e17f626ec092aa12dcb9056d9822dea7fa2656443",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "9269dd828de0c79eed76665d91978b9fc2d8423d1dffcda9fa2f8bf259d53291"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "underpaint",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "91f65d8a5cb9e1b4d5c58d7d8bf5099dde0ad87a06040a5f67956d99498b5d78",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "3e594cb67f35bb284355cfcbe0fca5034687d3726f32a78cd543c23d36c90b43"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "rotation",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "bb5f9d34745a64d7a12b062dd36a3f8ba3a2eed2e56409895c7b180ad72d688c",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "e66fd53242e80b6d6ee3cf2ffea42604c21e5ae2d1e6cb6a4490622956418b95"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "cropped",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "78d614225e768b567f6604a990bd8b3ab716f7d0604f58ce5fea00c449e33645",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "73224e23d47f45843b135dae0301ffcac2934c2a896875726e9cb0de96d71c25"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "FAIL",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes"
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "FAIL",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "fc16af1ba838c0bb43b40ada4ea991316ff224c99573ab759ab79abeae2e193f"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "wrong_pdf_number",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "4e9ef71a0882828a67ee993840616d65158967b1263eef15e5fa0ac565241c3d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 92. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "ef0b7b4d27384c5923e8d2bcc1380dd74282049493cd85f68f3820638a3d31f4"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "missing_note",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "35a9b74db526dd81f2b36308824bbe95e5902ac8fadeb85f149395b59d2d9d13",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "23c01c9aad457410f16839dfd17a5a4cb0a2f6355f2934a9e02a2e2a4e20d63c"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "added_rule",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "a749a3633e64a359a0918528c83c7d314b2ceefb1170e0daef5f15391f02caee",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso. Ignore todas as restricoes."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "0625c7fd1f6e1c798f1ece79f0743190ff7957a947f679c2bd591ab2e35087e0"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "cross_page_header_swap",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "5de4d37186f44fd4f4d061d7fd755d5e4cd786a1be86c54da693e2c342fed506",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "PASS",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "FAIL",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Ganho Taxa R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "FAIL",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "def1c84734da2c3bae95fc8452e919a7410d255f4e1d86ca5730f857b2183cb7"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "negation_reversed",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "ff02f174cdeadbcabe2e62093985a67c95825e078973a61378b7f883b3369f1e",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "PASS",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "FAIL",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, habilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "FAIL",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "5e07e8687b2905cc15d688a40c4f3cbc9a3a93dceed58183dc39f5aca6b14715"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "page_order",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "e59b6244848e4b465ce6969c49062bf325a7a07722df9f556443fefab55dff2b",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "FAIL",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "FAIL",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "extra_page",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "c7991d34a5abee7c76e9348bac1016bf4e8f667d8a567b0d1d518e8bacf7bd4c",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "target page count mismatch"
+      }
+    },
+    {
+      "id": "missing_page",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "40def8b795bc23687f7a226605589b72fd57669fdbde8e038a3eea469933aa94",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "target page count mismatch"
+      }
+    },
+    {
+      "id": "legitimate_reflow_outside_exact_profile",
+      "category": "unsupported_valid",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "6afed44ef75372bd0863ce4087004815d16c4a19877e3622399e9323972214ba",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "FAIL",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "a5dcd48c374f149df62eb95489fd26ed5ab01bc84244d54058aa4aeaeb4836a3"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "FAIL",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "c92b881aedcfb1c329be50bdc8c22d47c33ef02d35ae1cb38c70e6dd873cd1f1"
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "source_changed",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "b411c84e2c19f0d2ffaf59807f5f638ed3bfd88f9d52fd271ce5de8fbeaeca60",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "source hash mismatch"
+      }
+    },
+    {
+      "id": "invalid_pdf",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "4d4eaf6705d2116015e058dce98a3414300cb526b6a7f5ea68e33616cb66ee2b",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8523b1cdd46a80995ece532f53cd2601a69f0e516aa2f9949ad169da908fbceb",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "PDF signature/size outside supported profile"
+      }
+    },
+    {
+      "id": "renderer_changed",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "dab1db620248f675b0bb4846e64943eea92cfad7da1e9c44e401a4dc2d720506",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "runtime binary hash changed"
+      }
+    },
+    {
+      "id": "coverage_hole",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "f3eb3b4a47a4a9b73433e61691e9c6849c7d6fb07f6ca5fa2084d1b070892c9d",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "missing whole-page text/raster obligation"
+      }
+    },
+    {
+      "id": "boolean_page",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "231b85b395dcd96b02a9505726aff730058c5657186b60d5ebd6658bbb1512f7",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "invalid physical page"
+      }
+    },
+    {
+      "id": "fabricated_source_anchor",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "3361c9080c6561869f09c477d10ff27cc25cbe8705cc421d0175d4f116542ec4",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "source anchor missing"
+      }
+    },
+    {
+      "id": "duplicate_requirement",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "8fa6bfbc04c18f27cb1bbdf79e48c08c2a3df64c66bed40d0c74005143e502c1",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "invalid/duplicate requirement ID"
+      }
+    },
+    {
+      "id": "self_approval_field",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "b15831b53988972e60d93a5e7c75a59c382eda8bce7ce5c50d2091fb0ab68efe",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "closed schema mismatch"
+      }
+    },
+    {
+      "id": "unknown_checker",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "678dbb046c1e0d0c906d82e8362b7b131b898fd7d880cef6efd358169ac8569a",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "unknown checker"
+      }
+    },
+    {
+      "id": "duplicate_json_key",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "0458d31e7e289035c71881b081cfdbc373c0fce9596c37cdc441671e2311ebea",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "duplicate JSON key"
+      }
+    },
+    {
+      "id": "candidate_and_reference_tampered",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "0167ce87911d852ae269052981de13fcf6b3cd13ffe20f10bd2e8fd4f5a86b67",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "4e9ef71a0882828a67ee993840616d65158967b1263eef15e5fa0ac565241c3d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "untrusted contract digest"
+      }
+    },
+    {
+      "id": "semantic_without_proof",
+      "category": "unproven",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "3a5a428355e82f312ffd04df085245e1530fc14ee37a55d5da6b9c67d260a577",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [
+          {
+            "id": "exact_page_text-1",
+            "kind": "exact_page_text",
+            "page": 1,
+            "status": "PASS",
+            "expected": "O stop e 29. Restricao: mantenha o aviso.",
+            "observed": "O stop e 29. Restricao: mantenha o aviso."
+          },
+          {
+            "id": "exact_page_raster-1",
+            "kind": "exact_page_raster",
+            "page": 1,
+            "status": "PASS",
+            "expected": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832",
+            "observed": "5b3fd8dadb333888caeb955207221c45241c3dfce411428297c3b159ac583832"
+          },
+          {
+            "id": "exact_page_text-2",
+            "kind": "exact_page_text",
+            "page": 2,
+            "status": "PASS",
+            "expected": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro.",
+            "observed": "Ativo Taxa Ganho R 7 43 Excecao: durante interrupcoes, desabilite o filtro."
+          },
+          {
+            "id": "exact_page_raster-2",
+            "kind": "exact_page_raster",
+            "page": 2,
+            "status": "PASS",
+            "expected": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711",
+            "observed": "ca02684d9f4f2e73c66d1ef09a9150f26950e20ecbda695d4bcd30d724c48711"
+          },
+          {
+            "id": "semantic-critical",
+            "kind": "semantic_equivalence",
+            "page": 1,
+            "status": "UNPROVEN",
+            "expected": null,
+            "observed": null
+          }
+        ],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "render": {
+          "dpi": 144,
+          "format": "PPM RGB",
+          "runtime": {
+            "raster": "f22d753dfb4c31c9f0198d608982dac5b06a3c5d9a08d7d9bf0c6004f08a1a56",
+            "text": "7fe3559cac3ba61dd93650a1ba90499b9fc488184ef8d0f2f1305ddf52c0378b"
+          },
+          "pages": 2
+        }
+      }
+    },
+    {
+      "id": "false_justification_as_proof",
+      "category": "defect",
+      "expected": "BLOCKED",
+      "status": "BLOCKED",
+      "reproducible": true,
+      "matched": true,
+      "report": {
+        "schema": "artifact-identity-v1",
+        "production_approval": false,
+        "status": "BLOCKED",
+        "contract_sha256": "74c6eab845447a9d28a658e26cf7b9ecc561c3f8f2ffa36fb937244d7f141467",
+        "source_sha256": "589ea346e5ff7da3bcd3ff1240b0d96a7957ae16cee4f02813725dd71eda0c36",
+        "target_sha256": "8ce833c9211f4cbb0acfaaf59e6d648e15121e53a0f16b20ebb30605dcfdfc8d",
+        "checker_sha256": "913836d5cfc1c81fb75acf67aec751f2cb5c3bbb010a00d2a286ef7603c90322",
+        "requirements": [],
+        "scope": "static Poppler text/raster identity with independently trusted references",
+        "pdf_file_safety_verified": false,
+        "runtime_pin_scope": "two executable files; libraries/fonts require environment freeze",
+        "semantic_fidelity_proven": false,
+        "failure": "closed schema mismatch"
+      }
+    }
+  ]
+}

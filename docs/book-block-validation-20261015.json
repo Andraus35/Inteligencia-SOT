@@ -1,0 +1,219 @@
+{
+  "schema": "book-block-validation-closure-ledger-v1",
+  "recorded_at_utc": "2026-10-15T04:45:25.496804+00:00",
+  "status": "INTERNAL_PREPARATION_REVIEWED_USER_WORDING_SELECTED_PRODUCTION_PILOT_BLOCKED",
+  "scope": "PDF31–38, notes1–9 and outgoing paragraph continuation; not full part1",
+  "reviewed_source_images": 11,
+  "inventory_entries": 137,
+  "textual_entries_current": 132,
+  "figure_parent_entries": 5,
+  "source_gold_approved": false,
+  "changed_target_entries": 2,
+  "unchanged_other_targets": 135,
+  "existing_glossary_terms_preserved": 9,
+  "new_technical_terms_proposed": 60,
+  "name_code_candidates": 8,
+  "new_glossary_approval": false,
+  "wording_decision_received": true,
+  "historical_AUD_SAMPLE02_001_record_changed": false,
+  "prior_correction_counts_changed": false,
+  "internal_model_versions": {
+    "author": null,
+    "reviewer": null
+  },
+  "all_versions_pinned": false,
+  "review_contexts_distinct": true,
+  "different_models_authenticated": false,
+  "human_review_authenticated": false,
+  "base_D132_passed": true,
+  "base_D_en_dash_sign_mutation_missed": true,
+  "explicit_source_literal_diagnostic_candidate_passed": true,
+  "explicit_source_literal_mutation_rejected": true,
+  "literal_diagnostic_integrated_in_production": false,
+  "PDF_pages": 40,
+  "production_pilot_started": false,
+  "production_pilot_approved": false,
+  "semantic_fidelity_proven": false,
+  "maturity_status": "NOT_QUALIFIED",
+  "global_maturity_percentage": null,
+  "corpus_approval": false,
+  "external_book_transmission_performed": false,
+  "production_code_changed": false,
+  "policy_or_sandbox_changed": false,
+  "preserved_prior_bindings": 149,
+  "preserved_MQM_assets": 2264,
+  "agent_SHA_sidecars_verified": 36,
+  "full_574_test_suite_rerun": false,
+  "evidence": [
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/source-plan-frozen.json",
+      "sha256": "3574c6a2c2643772fba5bed71052b5daf8264cbbb66628f188cddb3062074567"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/source-extension-plan-frozen.json",
+      "sha256": "59d56ef864e07662c92bae16ea804894b1bbc3f62d75af3a037e2132e22bb954"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/source-packet-verification.json",
+      "sha256": "4876f26445cf7be7dc4373d482903a58386c44d24a7c7a672c92a77d526d3b29"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/source-inventory-draft.json",
+      "sha256": "085e23f7aa112d2d4310db51bd98920079e9f298db24f3405bc38a7d4aea761b"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/source-extension-draft.json",
+      "sha256": "4f994e23d0f785a8eb2d257640595fe93dbf94a67f487152f004e4b12a8fbb02"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/glossary-candidate.json",
+      "sha256": "5f7edd4d26e95ee23912b1729768ea5ab23bd9e7e0a88e68961e12d677b3a686"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/bilingual-reference-draft.json",
+      "sha256": "0ddeb2320f5c6d7b06a5fc27981e0391c6ab6c6a9cbea9f5be998971aaa6c973"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/bilingual-reference-revision1.json",
+      "sha256": "7b143369fc6e27e7fa5f837dc490e77bec470d6675384d4b9a82a6f7d3bb4e74"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/source-reading-sealed.json",
+      "sha256": "97997ca1c2a26517442267b88e6a57ba0f429dac27190c2a012e82fb741c855b"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/source-extension-reading-sealed.json",
+      "sha256": "10487e8f6fb571599419ecf4ba757331b4127fd9b36e903dd24ea3d471a4b056"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/inventory-review-sealed.json",
+      "sha256": "5e9e51fdebf02030c7d02a30eedaf02351f666c413fdac21a8aa1b948d98e59d"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/inventory-review-classification-addendum.json",
+      "sha256": "467890cf4b9fa854fa2de11c05a6ec584ad71ab2d4beae76265174e5a2474fba"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/ocr-historical-comparison.json",
+      "sha256": "23ae38a313be5d3da39cb4d50ffd86f1079420514549e7091f3db68bbcd8b219"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/bilingual-review-sealed.json",
+      "sha256": "eb9e1debadb76d265ddd800e9c0a09d6f46b43af3427b6ece72b926d7b01e475"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/glossary-review.json",
+      "sha256": "4b76fc8267f5c979c7e35d51d5af11e6a7eddc784052c2aac64c9d25d6603555"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/bilingual-review-post-disclosure-addendum.json",
+      "sha256": "646facbd87c00c2da2ebf42cbfbfd20affcc6bc38b76c412b97eb93ace77d260"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/bilingual-review-revision1-p-sealed.json",
+      "sha256": "ae83b3978c23a96d713164fc5bf652d5ecd8e4efe18c920d8ed3abf5bc57fa04"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/bilingual-review-revision1.json",
+      "sha256": "777df59d2df04cea899b6b20f8c86845abab98bd81a9b01a2c2a965f03261b05"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/pdf-review-revision1.json",
+      "sha256": "90c3cbd2aece263bdc0f6c7d64404bec54ef7d18c4acda95e7d04bc291018c2b"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/ambiguity-user-decision.json",
+      "sha256": "017dba914007473a9e3db0a763c1eaf25a7598f2a3688d66487eb7cfe985f3de"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/user-translation-alternative.json",
+      "sha256": "3e0aa3ec6436593627488247b82ad7d5e8df4c72861e25175b7520f55c56f1a4"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/chain-configuration-frozen.json",
+      "sha256": "1ea80413eefd4e4d95975ca7342058d09a133d6bba1de48f54cd6995be7f6b3f"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/chain-configuration-literal-protection-addendum.json",
+      "sha256": "254c1bdaf8d9d998d83a97efe205da674d62357dd2150dc400e85fba3c683e88"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/deterministic-initial.json",
+      "sha256": "49d8f3a4a2ce4da638efa27e8348c5351eb83ad40bc0047ac32164c67615ffec"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/deterministic-revision1.json",
+      "sha256": "54df3d34c1b36bd760ddd1dda5d0e518fe6fe89e32c14fba306c025995bae868"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/deterministic-revision1-receipt.json",
+      "sha256": "4b88fece49624c163b3f4b6b1b5ec105e35880342ecaffa08f3869ea1e7d4f45"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/deterministic-dash-coverage.json",
+      "sha256": "9850b1857804267b6009c59feb94bdcc9a09ce3909a695510fe5699fec016aed"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/deterministic-inputs-literal-protected.json",
+      "sha256": "df20323248d462124bb7ee71299d2769cd90beaead458e575bea90c7873454e9"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/block-review-revision1.pdf",
+      "sha256": "8651ba14b725b4b5e7a8d68260a0c17de3382ca6b1df9c45efca4988d021c210"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/block-review-revision1.html",
+      "sha256": "2c1fbf3a84c211b085005688c1c3d16888e7f23c8a861103f1a2c640a31ed6fe"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/glossary-review.html",
+      "sha256": "c549bf9bbf18f73aab3b85b0a8948e52b7b82903f376487a1bc1afd497477f14"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/review-packet-render-receipt.json",
+      "sha256": "30699894945b967975de98622c4f59d9d1fea8c74dd6204c80878e3406cbaff5"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/production-readiness.json",
+      "sha256": "78163d52179c2092f45cd41aea8eb86c885f0a88fafce5aaca8b76baf7d1d1c1"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/preservation.json",
+      "sha256": "a16eb2d9bc716952c54c195fca3881e1f5dc5af5b56973be0613a99117a69a22"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/local-packet-validation.json",
+      "sha256": "ba50d7bf67d60b017cd292a551ac14f077322318804800e8961206a06dde0ae8"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/final-development-checks.json",
+      "sha256": "0297f9e0eb724f87d32cef0ed4a3cf6030f446773105ab249f07138f95c959e1"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/render-attempts.json",
+      "sha256": "b59f85adbabcfee5f7bc24171cec9186c4da39def070a1add54c84874f048a58"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/coordenador/pdf-navigation-disposition.json",
+      "sha256": "78eddd6e7108efe28819c894154cd74557e8b25793d73e79bfd00237cba8b237"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/auditor/deterministic-dash-review.json",
+      "sha256": "fdbd7cbf83473ae20ea2d11e42b86f997b5412044891a176166ed789c6ca29cb"
+    }
+  ],
+  "documentation": [
+    {
+      "path": "docs/VALIDACAO-BLOCOS-LIVRO-2026-10-15.md",
+      "sha256": "3d334b6271cee46aa37a86dde74e80fb9acad8d74d088c2f87295273cff184fc"
+    },
+    {
+      "path": "CATÁLOGO.md",
+      "sha256": "a42b29cb88ba9b57565f561b9280835c4269dbe75b817bbe956300538634f7ca"
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "4d3f2b3b2f8590038c99d1f5d2e24afdfee2c4550da5b7c795308c48feb6e63a"
+    }
+  ]
+}

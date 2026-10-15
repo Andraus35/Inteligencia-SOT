@@ -17,5 +17,24 @@
     "source_locators": false
   },
   "findings": [],
+  "hybrid": {
+    "schema": "internal-adversarial-review-v1",
+    "profile": "auditor-adversarial-hybrid-v1",
+    "bundle_sha256": "",
+    "source_blocks_sha256": "",
+    "target_blocks_sha256": "",
+    "deterministic_sha256": "",
+    "probabilistic": {
+      "model": "",
+      "prompt_sha256": "",
+      "source_first": false,
+      "independent_of_author": false,
+      "examined_axes": [],
+      "alternative_hypotheses": [],
+      "unresolved_questions": [],
+      "human_review": false,
+      "semantic_proof": false
+    }
+  },
   "limitations": "Preencher com o escopo realmente revisado. Parecer LLM não equivale a certificação humana."
 }
