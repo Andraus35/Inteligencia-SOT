@@ -655,3 +655,18 @@ têm escopos distintos.149 vínculos históricos/2264 assetsMQM preservados.
 Próximo: contrato OCR compatível, referência/glossário competentes aprovados e
 nova run/piloto. Pilotos antigos/limites intactos; sem aprovação de produção,
 corpus ou98% global. Sem alteração dos motores nesta rodada.
+
+## PDF traduzido em Markdown — pesquisa de 15/10/2026
+
+[Capacidades, fontes e protocolo](docs/retomada/PDF-MARKDOWN-TRADUCAO-2026-10-15.md):
+19 repositórios consultados, incluindo skills upstream Docling/MinerU/PaddleOCR.
+Há skills locais de OCR/tradução/auditoria e Markdown bilíngue de revisão;
+falta integração de export Markdown para produção. Oito páginas dos scans
+retornaram zero caracteres nativos. Pandoc3.1.11.1 foi observado em três perfis
+sintéticos; CommonMark puro não produziu nós tipados de notas/tabelas/matemática.
+Isso não é benchmark de OCR/tradução. Nenhum novo conversor instalado ou
+benchmark público de parsing executado. Recomendação de protótipo: Docling+OCR
+local+JSON revisável+tradutor/auditor existentes+export determinístico; comparar
+PP-DocTranslation/PP-StructureV3 e demais candidatos por evidência. Saída Markdown
+pt-BR registrada no manifesto, integração pendente. P1 sinais, contrato OCR,
+referência/glossário competentes e novo piloto continuam requisitos de produção.

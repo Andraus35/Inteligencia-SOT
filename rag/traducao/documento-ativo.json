@@ -82,5 +82,12 @@
     "downloaded_reuploads_byte_identical_to_existing": true,
     "new_book_content_ingested": false
   },
-  "docs_resumption_index": "docs/retomada/README.md"
+  "docs_resumption_index": "docs/retomada/README.md",
+  "requested_translation_output": {
+    "primary_format": "markdown",
+    "target_language": "pt-BR",
+    "structured_alignment_and_original_assets_retained": true,
+    "production_export_adapter_status": "pending_implementation_and_validation",
+    "research_and_benchmark_protocol": "docs/retomada/PDF-MARKDOWN-TRADUCAO-2026-10-15.md"
+  }
 }

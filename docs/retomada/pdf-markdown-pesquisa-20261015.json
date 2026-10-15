@@ -1,0 +1,1307 @@
+{
+  "schema": "pdf-markdown-research-ledger-v1",
+  "recorded_at": "2026-10-15T16:14:47.502323-04:00",
+  "timezone": "America/Cuiaba",
+  "status": "CAPABILITIES_AUDITED_RESEARCH_AND_PROTOCOL_ONLY",
+  "unique_repositories_consulted": 19,
+  "repositories": [
+    {
+      "requested_repository": "docling-project/docling",
+      "accessed_at_utc": "2026-10-15T20:05:24.049451+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/docling-project/docling",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--repository.json",
+          "sha256": "5c7b4772e5910846fd57767683f4c61cc13103b36052006a4cf2b651e67e2019"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/docling-project/docling/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--commit.json",
+          "sha256": "cb35b3676af67ff4c4bfec8b7b32304ca24a8f21379d7c30c18103e81afd5cc2"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/docling-project/docling/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--release.json",
+          "sha256": "ae3a84a943fc9b27a13296eb79064b480a1210c6adc0096dbd6ada6ceb6cd308"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/docling-project/docling/6fadbae317b09c4dd4051c0f1fc1746c6baf04bc/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--README.md",
+          "sha256": "ce605634509dc87d79182131ad001e5fddf6053963b9045b971c6e87e6b9bfa1"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/docling-project/docling/6fadbae317b09c4dd4051c0f1fc1746c6baf04bc/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--LICENSE",
+          "sha256": "edb765d1e3e60d0c7a7d5fba5f2bb2c3c29f7465cecb5c22cf1185c884954e4c"
+        }
+      ],
+      "repository": "docling-project/docling",
+      "html_url": "https://github.com/docling-project/docling",
+      "description": "Get your documents ready for gen AI",
+      "license_api": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "default_branch": "main",
+      "commit": "6fadbae317b09c4dd4051c0f1fc1746c6baf04bc",
+      "latest_release": {
+        "tag": "v2.139.0",
+        "published_at": "2026-10-14T12:18:27Z",
+        "url": "https://github.com/docling-project/docling/releases/tag/v2.139.0"
+      }
+    },
+    {
+      "requested_repository": "pymupdf/pymupdf4llm",
+      "accessed_at_utc": "2026-10-15T20:05:24.050451+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/pymupdf/pymupdf4llm",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__pymupdf4llm--repository.json",
+          "sha256": "9ae0a9ed575b986d812928582b2c5a1fd7733c201decc71f5dea8e995e61f972"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/pymupdf/pymupdf4llm/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__pymupdf4llm--commit.json",
+          "sha256": "d0cc908ad9ca251f8120d83eacbd9639634af9fdc47f7826f5b026fa0c38a7b6"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/pymupdf/pymupdf4llm/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__pymupdf4llm--release.json",
+          "sha256": "2762bb3a4c763d52a0cdecf1d48315399ac8cc0daacc412602cb6fe35aacef12"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/pymupdf/pymupdf4llm/d9b212b737dd27550401a2691a5bc1719b2fef2c/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__pymupdf4llm--README.md",
+          "sha256": "46b3856fa2d29704872784638e278c77f5c1c2ea7a120dcf3f81161c9b90c901"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/pymupdf/pymupdf4llm/d9b212b737dd27550401a2691a5bc1719b2fef2c/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__pymupdf4llm--LICENSE",
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+        }
+      ],
+      "repository": "pymupdf/pymupdf4llm",
+      "html_url": "https://github.com/pymupdf/pymupdf4llm",
+      "description": "PyMuPDF4LLM",
+      "license_api": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "default_branch": "main",
+      "commit": "d9b212b737dd27550401a2691a5bc1719b2fef2c",
+      "latest_release": {
+        "tag": "v0.3.4",
+        "published_at": "2026-02-14T10:24:37Z",
+        "url": "https://github.com/pymupdf/pymupdf4llm/releases/tag/v0.3.4"
+      }
+    },
+    {
+      "requested_repository": "datalab-to/marker",
+      "accessed_at_utc": "2026-10-15T20:05:24.050959+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/datalab-to/marker",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/datalab-to__marker--repository.json",
+          "sha256": "d0b98d56b0d1fcf81ffe0895823883415384b2c779ce423eea5e38f5588cd457"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/datalab-to/marker/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/datalab-to__marker--commit.json",
+          "sha256": "f4168866fde078d6790e08b9216929e403bec1ac19846d5ba6b18e9c4ab768f0"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/datalab-to/marker/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/datalab-to__marker--release.json",
+          "sha256": "b996284a74f726477843ee68cf8d1b44345ca2946b941992e3d9c58d0a4c2319"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/datalab-to/marker/ad1b414d846653f4048cdc527993f6c09b829869/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/datalab-to__marker--README.md",
+          "sha256": "1b874b82efc709d55d3a251cc631c13f695ed08935241fb4cce995e964fd00e4"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/datalab-to/marker/ad1b414d846653f4048cdc527993f6c09b829869/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/datalab-to__marker--LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "repository": "datalab-to/marker",
+      "html_url": "https://github.com/datalab-to/marker",
+      "description": "Convert PDF to markdown + JSON quickly with high accuracy",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "default_branch": "master",
+      "commit": "ad1b414d846653f4048cdc527993f6c09b829869",
+      "latest_release": {
+        "tag": "v2.0.0",
+        "published_at": "2026-07-20T19:41:39Z",
+        "url": "https://github.com/datalab-to/marker/releases/tag/v2.0.0"
+      }
+    },
+    {
+      "requested_repository": "opendatalab/MinerU",
+      "accessed_at_utc": "2026-10-15T20:05:24.051489+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/opendatalab/MinerU",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__MinerU--repository.json",
+          "sha256": "c37c4615db5c9bbf8607319177dc3692f8c327d19e75d9ea61e2070c10d33435"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/opendatalab/MinerU/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__MinerU--commit.json",
+          "sha256": "07458457bb2e91ce96a26ccd9d05aaa40918874c39578eb9aae93afc94fb719c"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/opendatalab/MinerU/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__MinerU--release.json",
+          "sha256": "e2e56e699a21a959612c0ea05158794c9753c424fd2f4446942519e5ef3899c7"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/b7f3dd0c5f6e6d66a298239ffd02b328b873918e/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__MinerU--README.md",
+          "sha256": "69c967e98536be101b5dc3420703d28cc1e0250eeca3b5bf156b060ac4ccfacb"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/b7f3dd0c5f6e6d66a298239ffd02b328b873918e/LICENSE",
+          "status": 404,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__MinerU--LICENSE",
+          "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+        }
+      ],
+      "repository": "opendatalab/MinerU",
+      "html_url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "license_api": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "default_branch": "master",
+      "commit": "b7f3dd0c5f6e6d66a298239ffd02b328b873918e",
+      "latest_release": {
+        "tag": "mineru-4.0.12-released",
+        "published_at": "2026-10-11T02:21:42Z",
+        "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.0.12-released"
+      }
+    },
+    {
+      "requested_repository": "PaddlePaddle/PaddleOCR",
+      "accessed_at_utc": "2026-10-15T20:05:24.051908+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--repository.json",
+          "sha256": "05402d35f45bd3e264014286b0469b90345e04229b4bedba2097f76a163e4869"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--commit.json",
+          "sha256": "e52edc888ee3aaaa531833689e471267893c7b986e630b64f7daa9c78f08cec0"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--release.json",
+          "sha256": "48481dea9cd3a6a830acb26524ed7ef9897bfed5622c5277a60e46c911d06324"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--README.md",
+          "sha256": "63d76041f1dcb84e1dd141d45dc8dec5d86a3e357fe98bf8432ad2721c0ced90"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--LICENSE",
+          "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e"
+        }
+      ],
+      "repository": "PaddlePaddle/PaddleOCR",
+      "html_url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "default_branch": "main",
+      "commit": "dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf",
+      "latest_release": {
+        "tag": "v3.7.0",
+        "published_at": "2026-06-11T12:09:14Z",
+        "url": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.7.0"
+      }
+    },
+    {
+      "requested_repository": "allenai/olmocr",
+      "accessed_at_utc": "2026-10-15T20:05:24.052374+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/allenai/olmocr",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/allenai__olmocr--repository.json",
+          "sha256": "c2476ac6d525c9adee905e6f0c2787fff10504494980924f1c9f8e0af170a3da"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/allenai/olmocr/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/allenai__olmocr--commit.json",
+          "sha256": "41f7f86fa15a99a0c22bfb503f14088c1e82433abf2e77e2131554a9aa2cd5ed"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/allenai/olmocr/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/allenai__olmocr--release.json",
+          "sha256": "4dc706a2c63c1132a4de01c29b48fe3085fc545c0dc884317e5771d8a1c00428"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/allenai__olmocr--README.md",
+          "sha256": "1383b3f0f5a10cc9a7eebab46e929cddaedf370a80d17b379d21dc380b31ada3"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/allenai__olmocr--LICENSE",
+          "sha256": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3"
+        }
+      ],
+      "repository": "allenai/olmocr",
+      "html_url": "https://github.com/allenai/olmocr",
+      "description": "Toolkit for linearizing PDFs for LLM datasets/training",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "default_branch": "main",
+      "commit": "f7cfe4c22098b154c76b6ec950d1c0a464eecf8d",
+      "latest_release": {
+        "tag": "v0.4.27",
+        "published_at": "2026-03-12T16:39:28Z",
+        "url": "https://github.com/allenai/olmocr/releases/tag/v0.4.27"
+      }
+    },
+    {
+      "requested_repository": "opendatalab/OmniDocBench",
+      "accessed_at_utc": "2026-10-15T20:05:26.054148+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/opendatalab/OmniDocBench",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__OmniDocBench--repository.json",
+          "sha256": "a1d5d9ef086ca2f5e9ad4d56961ac968287170b1b66d84ac299b5a19cdf6ff40"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/opendatalab/OmniDocBench/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__OmniDocBench--commit.json",
+          "sha256": "2455d6fd7c799a68ac1d5513b07c1359cc7ad84f9c40b1278f30bc30c6bf9a49"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/opendatalab/OmniDocBench/releases/latest",
+          "status": 404,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__OmniDocBench--release.json",
+          "sha256": "d9e37600354c1839f6b22cebde497e9d14750d2401a06c9a51b1619baf991613"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/f133a71e9e91c3621c7ce8994200a7b394a06eb3/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__OmniDocBench--README.md",
+          "sha256": "a799f3dabee0d8e2be9f990fc325c3fefadb8d7f8d0cf56148406547d495a3ad"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/f133a71e9e91c3621c7ce8994200a7b394a06eb3/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__OmniDocBench--LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "repository": "opendatalab/OmniDocBench",
+      "html_url": "https://github.com/opendatalab/OmniDocBench",
+      "description": "[CVPR 2025] A Comprehensive Benchmark for Document Parsing and Evaluation",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "default_branch": "main",
+      "commit": "f133a71e9e91c3621c7ce8994200a7b394a06eb3"
+    },
+    {
+      "requested_repository": "bytedance/Dolphin",
+      "accessed_at_utc": "2026-10-15T20:05:26.080402+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/bytedance/Dolphin",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/bytedance__Dolphin--repository.json",
+          "sha256": "221d5cfaae20094b505038063033952c7f405f2817ba93c4bc4fa70116baf8f8"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/bytedance/Dolphin/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/bytedance__Dolphin--commit.json",
+          "sha256": "7bd3fc8b7c8c377a54cefc04682eba663903e489f4dec640f096f48da8ba8893"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/bytedance/Dolphin/releases/latest",
+          "status": 404,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/bytedance__Dolphin--release.json",
+          "sha256": "d9e37600354c1839f6b22cebde497e9d14750d2401a06c9a51b1619baf991613"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/bytedance/Dolphin/befa5dad986f86396b73cbd8c37e557b5770c902/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/bytedance__Dolphin--README.md",
+          "sha256": "cb7ca4406cdc1a1c978a930ff56898490853a42e1955636a603d5bc8119527d0"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/bytedance/Dolphin/befa5dad986f86396b73cbd8c37e557b5770c902/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/bytedance__Dolphin--LICENSE",
+          "sha256": "ef52482bb785733093dc9a2e8edd8e764c77d12d8e9d8f10a80c9b547d32d0f9"
+        }
+      ],
+      "repository": "bytedance/Dolphin",
+      "html_url": "https://github.com/bytedance/Dolphin",
+      "description": "The official repo for “Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting”, ACL, 2025.",
+      "license_api": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "default_branch": "master",
+      "commit": "befa5dad986f86396b73cbd8c37e557b5770c902"
+    },
+    {
+      "requested_repository": "microsoft/markitdown",
+      "accessed_at_utc": "2026-10-15T20:05:26.090498+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/microsoft/markitdown",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/microsoft__markitdown--repository.json",
+          "sha256": "607be2ab31aa9a788a75704bb76838d5ff8008da3e3d0c6ef87009dee5913d14"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/microsoft/markitdown/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/microsoft__markitdown--commit.json",
+          "sha256": "07846d458cdc7b13ca4a039a54a61c9a98edbdcc2310fa0a2a94969d67c7ff10"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/microsoft/markitdown/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/microsoft__markitdown--release.json",
+          "sha256": "f57286f92ee5ce27cdc26866adad81166f618f57b7d138ab478275e28b47cd3d"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/microsoft/markitdown/4cc9fa17653d695d64fb9eee5b33d4de55ff84e8/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/microsoft__markitdown--README.md",
+          "sha256": "9f9dc0e582d066e8ac671a1f63b3a73c70a7be9909e8be51a7f5aeb5a7c04af2"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/microsoft/markitdown/4cc9fa17653d695d64fb9eee5b33d4de55ff84e8/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/microsoft__markitdown--LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ],
+      "repository": "microsoft/markitdown",
+      "html_url": "https://github.com/microsoft/markitdown",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "license_api": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "default_branch": "main",
+      "commit": "4cc9fa17653d695d64fb9eee5b33d4de55ff84e8",
+      "latest_release": {
+        "tag": "v0.1.8",
+        "published_at": "2026-09-21T21:22:51Z",
+        "url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.8"
+      }
+    },
+    {
+      "requested_repository": "chatdoc-com/OCRFlux",
+      "accessed_at_utc": "2026-10-15T20:05:26.143479+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/chatdoc-com/OCRFlux",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/chatdoc-com__OCRFlux--repository.json",
+          "sha256": "94cfa55771abc667163292762cbf6880b0b54271c7d441126a4c49e7d3517da2"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/chatdoc-com/OCRFlux/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/chatdoc-com__OCRFlux--commit.json",
+          "sha256": "bbf420b5c8e1f4c67cc37e4a0c2170543bead1165a7197b7f3e70f6dba70dcde"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/chatdoc-com/OCRFlux/releases/latest",
+          "status": 404,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/chatdoc-com__OCRFlux--release.json",
+          "sha256": "d9e37600354c1839f6b22cebde497e9d14750d2401a06c9a51b1619baf991613"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/chatdoc-com/OCRFlux/c1b315aa4c8309f8dc436a5d90fc4977bcf0d865/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/chatdoc-com__OCRFlux--README.md",
+          "sha256": "c55f34c4b2fc6de00002a494baac30ba7b34c7cd826b522941c1c0ab21f638eb"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/chatdoc-com/OCRFlux/c1b315aa4c8309f8dc436a5d90fc4977bcf0d865/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/chatdoc-com__OCRFlux--LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "repository": "chatdoc-com/OCRFlux",
+      "html_url": "https://github.com/chatdoc-com/OCRFlux",
+      "description": "OCRFlux is a lightweight yet powerful multimodal toolkit that significantly advances PDF-to-Markdown conversion, excelling in complex layout handling, complicated table parsing and cross-page content merging.",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "default_branch": "main",
+      "commit": "c1b315aa4c8309f8dc436a5d90fc4977bcf0d865"
+    },
+    {
+      "requested_repository": "funstory-ai/BabelDOC",
+      "accessed_at_utc": "2026-10-15T20:05:26.169504+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/funstory-ai/BabelDOC",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/funstory-ai__BabelDOC--repository.json",
+          "sha256": "3c45893ee372103f1a85ff8a45b0361de0fad0f72907e49aa4c2816ca92f0548"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/funstory-ai/BabelDOC/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/funstory-ai__BabelDOC--commit.json",
+          "sha256": "01d1a0e1d284b7b6ba5d2649e0d111dfe19e95385af3f04728d0c2a57c488ec8"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/funstory-ai/BabelDOC/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/funstory-ai__BabelDOC--release.json",
+          "sha256": "356e5f5e972e6188045593d32e2fb2e7f9bb363dc29f421133ae5723be27a4fd"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/funstory-ai/BabelDOC/38d3896dcde9b5a940c62cf5563cadea673a64d3/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/funstory-ai__BabelDOC--README.md",
+          "sha256": "2d1c352a3dee4e90ad6e2866bbbaaab1c954a70177ab89cea6a113fa1be1117f"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/funstory-ai/BabelDOC/38d3896dcde9b5a940c62cf5563cadea673a64d3/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/funstory-ai__BabelDOC--LICENSE",
+          "sha256": "afca41723b45e26069f68d485bf906a202f892f90c801d3052f8e6296bb41454"
+        }
+      ],
+      "repository": "funstory-ai/BabelDOC",
+      "html_url": "https://github.com/funstory-ai/BabelDOC",
+      "description": "Yet Another Document Translator",
+      "license_api": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "default_branch": "main",
+      "commit": "38d3896dcde9b5a940c62cf5563cadea673a64d3",
+      "latest_release": {
+        "tag": "v0.6.4",
+        "published_at": "2026-07-16T18:59:52Z",
+        "url": "https://github.com/funstory-ai/BabelDOC/releases/tag/v0.6.4"
+      }
+    },
+    {
+      "requested_repository": "PDFMathTranslate/PDFMathTranslate-next",
+      "accessed_at_utc": "2026-10-15T20:05:26.224320+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate-next",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PDFMathTranslate__PDFMathTranslate-next--repository.json",
+          "sha256": "55a59e0c35b6612711597618de1710a48814f971d60cfdc43c886b01bbbadeb0"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate-next/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PDFMathTranslate__PDFMathTranslate-next--commit.json",
+          "sha256": "53a1cb8a8952a4c3b4a959b62db4a2fa6042acafa350ab0d8294d696e04614a0"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/PDFMathTranslate/PDFMathTranslate-next/releases/latest",
+          "status": 404,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PDFMathTranslate__PDFMathTranslate-next--release.json",
+          "sha256": "d9e37600354c1839f6b22cebde497e9d14750d2401a06c9a51b1619baf991613"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate-next/3538a8195d8379fe3fb4a0117c88d15c5b7b5e89/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PDFMathTranslate__PDFMathTranslate-next--README.md",
+          "sha256": "76d0f1b5b3258fdb384f32c75d991d2269d896b2b0e98c6e51f0e10eb720f642"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate-next/3538a8195d8379fe3fb4a0117c88d15c5b7b5e89/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PDFMathTranslate__PDFMathTranslate-next--LICENSE",
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+        }
+      ],
+      "repository": "PDFMathTranslate/PDFMathTranslate-next",
+      "html_url": "https://github.com/PDFMathTranslate/PDFMathTranslate-next",
+      "description": "PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/Docker",
+      "license_api": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "default_branch": "main",
+      "commit": "3538a8195d8379fe3fb4a0117c88d15c5b7b5e89"
+    },
+    {
+      "requested_repository": "Unbabel/COMET",
+      "accessed_at_utc": "2026-10-15T20:05:27.818890+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/Unbabel/COMET",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/Unbabel__COMET--repository.json",
+          "sha256": "02fa4e9f4a20c4762b6e210bad2594542d09562cf7962c409b30fa0076125408"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/Unbabel/COMET/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/Unbabel__COMET--commit.json",
+          "sha256": "d46d132a26fbc1d8e533ecf6a7c384f43fc78d8df8b78121fa7f206d72f2b9b6"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/Unbabel/COMET/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/Unbabel__COMET--release.json",
+          "sha256": "37c2f0c0269d4fd0e4257c3594f7399a7001f57d2cb416dcd5aee4ed782cc9b9"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/Unbabel__COMET--README.md",
+          "sha256": "2373140a5f1fef44acf17fcaaeb385c4bf5baedf66594b6237512fc7032bf11f"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/Unbabel/COMET/da61b810ea06f67bbd5d96031f55082167a16e80/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/Unbabel__COMET--LICENSE",
+          "sha256": "33022594d5a8c22ae79dde9cd4e7ce7cb56a89e72da2bab386bb10dfa2621a41"
+        }
+      ],
+      "repository": "Unbabel/COMET",
+      "html_url": "https://github.com/Unbabel/COMET",
+      "description": " A Neural Framework for MT Evaluation",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "default_branch": "master",
+      "commit": "da61b810ea06f67bbd5d96031f55082167a16e80",
+      "latest_release": {
+        "tag": "v2.2.7",
+        "published_at": "2025-09-01T17:28:34Z",
+        "url": "https://github.com/Unbabel/COMET/releases/tag/v2.2.7"
+      }
+    },
+    {
+      "requested_repository": "mjpost/sacrebleu",
+      "accessed_at_utc": "2026-10-15T20:05:27.858848+00:00",
+      "sources": [
+        {
+          "kind": "repository",
+          "url": "https://api.github.com/repos/mjpost/sacrebleu",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/mjpost__sacrebleu--repository.json",
+          "sha256": "eb3fa056c6c5307e17874b071308d8892a6440313eecc2dce25135130aab309a"
+        },
+        {
+          "kind": "commit",
+          "url": "https://api.github.com/repos/mjpost/sacrebleu/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/mjpost__sacrebleu--commit.json",
+          "sha256": "777305006788ad6d4b1dead5154e7265ab7c30f5b2f60791f28d8d5eba53cbba"
+        },
+        {
+          "kind": "release",
+          "url": "https://api.github.com/repos/mjpost/sacrebleu/releases/latest",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/mjpost__sacrebleu--release.json",
+          "sha256": "da535afd080a32626a7028bf1dcd85e1b17425ddc1899dac303ca45ee2dffc00"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/mjpost/sacrebleu/c596d9d2072a8f84200574a7a5c56c618e8d37e8/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/mjpost__sacrebleu--README.md",
+          "sha256": "098e9d1283d53ecc672e9255f726e0cc45a0a19e7958a7b5c3375da88c5aa56e"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/mjpost/sacrebleu/c596d9d2072a8f84200574a7a5c56c618e8d37e8/LICENSE",
+          "status": 404,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/mjpost__sacrebleu--LICENSE",
+          "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+        }
+      ],
+      "repository": "mjpost/sacrebleu",
+      "html_url": "https://github.com/mjpost/sacrebleu",
+      "description": "Reference BLEU implementation that auto-downloads test sets and reports a version string to facilitate cross-lab comparisons",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "default_branch": "master",
+      "commit": "c596d9d2072a8f84200574a7a5c56c618e8d37e8",
+      "latest_release": {
+        "tag": "v2.6.0",
+        "published_at": "2026-01-12T17:13:21Z",
+        "url": "https://github.com/mjpost/sacrebleu/releases/tag/v2.6.0"
+      }
+    },
+    {
+      "requested_repository": "pymupdf/PyMuPDF",
+      "sources": [
+        {
+          "kind": "repository.json",
+          "url": "https://api.github.com/repos/pymupdf/PyMuPDF",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__PyMuPDF--repository.json",
+          "sha256": "d0371b06d9fda34f3f1c296bdcd6bde76e31d0dcd790b77dca0da96d8a62b7b8"
+        },
+        {
+          "kind": "commit.json",
+          "url": "https://api.github.com/repos/pymupdf/PyMuPDF/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__PyMuPDF--commit.json",
+          "sha256": "455c573c0f67ee025714e303e67390b084732304e7578fd0c3a4c80da0a296b2"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/pymupdf/PyMuPDF/a2fa1fe7c95bac2acb9f9acfb066d79dbcbdbc7b/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__PyMuPDF--README.md",
+          "sha256": "27171944cd3cb425fdc5424d09bcf8aaf3a6b21a5bcaa0adedacafba48e9d2f3"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/pymupdf/PyMuPDF/a2fa1fe7c95bac2acb9f9acfb066d79dbcbdbc7b/LICENSE",
+          "status": 404,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__PyMuPDF--LICENSE",
+          "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+        }
+      ],
+      "repository": "pymupdf/PyMuPDF",
+      "commit": "a2fa1fe7c95bac2acb9f9acfb066d79dbcbdbc7b",
+      "html_url": "https://github.com/pymupdf/PyMuPDF",
+      "license_api": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      }
+    },
+    {
+      "requested_repository": "Travor278/DocFailBench",
+      "sources": [
+        {
+          "kind": "repository.json",
+          "url": "https://api.github.com/repos/Travor278/DocFailBench",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/Travor278__DocFailBench--repository.json",
+          "sha256": "95506d0b192912a21c6d1592a2496684ae9acd0fe890689640983bb847fdeded"
+        },
+        {
+          "kind": "commit.json",
+          "url": "https://api.github.com/repos/Travor278/DocFailBench/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/Travor278__DocFailBench--commit.json",
+          "sha256": "cfbf3c9cb12b47b0cd7179a6b88020382ebedad6e9a28254708c27ed79807d9a"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/Travor278/DocFailBench/271e01c6932fcd0b5c4c894a0abb6f6fa29b6d4a/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/Travor278__DocFailBench--README.md",
+          "sha256": "3f7a14fb502bf6593fc9a0e6ce3fd315dac3318ad8d03be82b467ef8d73c7a61"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/Travor278/DocFailBench/271e01c6932fcd0b5c4c894a0abb6f6fa29b6d4a/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/Travor278__DocFailBench--LICENSE",
+          "sha256": "4ca5264a099d9b90c0b2d357bdca914ee581d4a0d1bccba880ceeee7787d1ec5"
+        }
+      ],
+      "repository": "Travor278/DocFailBench",
+      "commit": "271e01c6932fcd0b5c4c894a0abb6f6fa29b6d4a",
+      "html_url": "https://github.com/Travor278/DocFailBench",
+      "license_api": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      }
+    },
+    {
+      "requested_repository": "pdfmarkdownapp/pdf-to-markdown-benchmark",
+      "sources": [
+        {
+          "kind": "repository.json",
+          "url": "https://api.github.com/repos/pdfmarkdownapp/pdf-to-markdown-benchmark",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pdfmarkdownapp__pdf-to-markdown-benchmark--repository.json",
+          "sha256": "ddd9b018e7ff30361c2d53349b4793d9ea6b4b3fedde6f5a2cd9038ee80107a7"
+        },
+        {
+          "kind": "commit.json",
+          "url": "https://api.github.com/repos/pdfmarkdownapp/pdf-to-markdown-benchmark/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pdfmarkdownapp__pdf-to-markdown-benchmark--commit.json",
+          "sha256": "84ba6d6da8afab023124399c1d2cfa5ff2092f06abfb6b1a23388185a11a524f"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/pdfmarkdownapp/pdf-to-markdown-benchmark/d1a9d07bd64b18429887770a5d04bfe920b1efb3/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pdfmarkdownapp__pdf-to-markdown-benchmark--README.md",
+          "sha256": "d938c612e0f97d1c73054b3e5a11e6c23162c0de2be63d7f85c7780651689c7b"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/pdfmarkdownapp/pdf-to-markdown-benchmark/d1a9d07bd64b18429887770a5d04bfe920b1efb3/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pdfmarkdownapp__pdf-to-markdown-benchmark--LICENSE",
+          "sha256": "94dda6797785e7ffef0e64d28faeca398d8a6c67fb0a0e4f0aa66146cae76238"
+        }
+      ],
+      "repository": "pdfmarkdownapp/pdf-to-markdown-benchmark",
+      "commit": "d1a9d07bd64b18429887770a5d04bfe920b1efb3",
+      "html_url": "https://github.com/pdfmarkdownapp/pdf-to-markdown-benchmark",
+      "license_api": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      }
+    },
+    {
+      "requested_repository": "wmt-conference/wmt25-mteval",
+      "sources": [
+        {
+          "kind": "repository.json",
+          "url": "https://api.github.com/repos/wmt-conference/wmt25-mteval",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/wmt-conference__wmt25-mteval--repository.json",
+          "sha256": "a4534f7d4be7026598026e7ae6c54816411eb5a38f38de366806c95b61617c33"
+        },
+        {
+          "kind": "commit.json",
+          "url": "https://api.github.com/repos/wmt-conference/wmt25-mteval/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/wmt-conference__wmt25-mteval--commit.json",
+          "sha256": "49df103f76dda0becabf7225f50040a8ea4cb47a9cad63f99e76ff1f0d57cad1"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/wmt-conference/wmt25-mteval/d1f6ab9a58d2fb64a88ba5b260dc371f142d7e1c/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/wmt-conference__wmt25-mteval--README.md",
+          "sha256": "febc2833aaef386c774b95ef07397d955dfae34073f869f8c6086790b3acf60e"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/wmt-conference/wmt25-mteval/d1f6ab9a58d2fb64a88ba5b260dc371f142d7e1c/LICENSE",
+          "status": 404,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/wmt-conference__wmt25-mteval--LICENSE",
+          "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+        }
+      ],
+      "repository": "wmt-conference/wmt25-mteval",
+      "commit": "d1f6ab9a58d2fb64a88ba5b260dc371f142d7e1c",
+      "html_url": "https://github.com/wmt-conference/wmt25-mteval",
+      "license_api": null
+    },
+    {
+      "requested_repository": "docling-project/docling-core",
+      "sources": [
+        {
+          "kind": "repository.json",
+          "url": "https://api.github.com/repos/docling-project/docling-core",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling-core--repository.json",
+          "sha256": "e6f0b01435a0c785d58df1598a007af2fa2abe5f2f81d045f32ac8045bb84724"
+        },
+        {
+          "kind": "commit.json",
+          "url": "https://api.github.com/repos/docling-project/docling-core/commits/HEAD",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling-core--commit.json",
+          "sha256": "eeaa2409eaa21046ccbbf9cfdf01c43d60d8ad04fb50db23dde8f02c2914c51a"
+        },
+        {
+          "kind": "README.md",
+          "url": "https://raw.githubusercontent.com/docling-project/docling-core/a2bf024b43916cd0a43b330fb0510abb262214fe/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling-core--README.md",
+          "sha256": "f1058d3e5bd9abd5108eb360f1ee535bbf104804045acd2ba5091651bb5e3270"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/docling-project/docling-core/a2bf024b43916cd0a43b330fb0510abb262214fe/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling-core--LICENSE",
+          "sha256": "d8cf7ee84a10d6cc45ced4ce917180b7050326f9d66801dd07d058595c06908c"
+        }
+      ],
+      "repository": "docling-project/docling-core",
+      "commit": "a2bf024b43916cd0a43b330fb0510abb262214fe",
+      "html_url": "https://github.com/docling-project/docling-core",
+      "license_api": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      }
+    }
+  ],
+  "additional_pinned_details": [
+    {
+      "repository": "opendatalab/MinerU",
+      "commit": "b7f3dd0c5f6e6d66a298239ffd02b328b873918e",
+      "tree_source": {
+        "kind": "tree.json",
+        "url": "https://api.github.com/repos/opendatalab/MinerU/git/trees/b7f3dd0c5f6e6d66a298239ffd02b328b873918e?recursive=1",
+        "status": 200,
+        "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__MinerU--tree.json",
+        "sha256": "b3a5690c0c1d0f4ee1ad406212558822ec83941fdba0c31ca6efa2eb36f2a755"
+      },
+      "matched_paths": [
+        "LICENSE.md",
+        "skills/mineru/SKILL.md"
+      ],
+      "files": [
+        {
+          "kind": "LICENSE.md",
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/b7f3dd0c5f6e6d66a298239ffd02b328b873918e/LICENSE.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__MinerU--LICENSE.md",
+          "sha256": "2d9aeb5d15159329a20dd804f251c64860ba954fbd26ec02f802220e6d71cf5c"
+        },
+        {
+          "kind": "skills/mineru/SKILL.md",
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/b7f3dd0c5f6e6d66a298239ffd02b328b873918e/skills/mineru/SKILL.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__MinerU--skills__mineru__SKILL.md",
+          "sha256": "dec330a3549d232fed44db2b0c9bc0b64505a11d2526008ddf044b3f94681d96"
+        }
+      ]
+    },
+    {
+      "repository": "PaddlePaddle/PaddleOCR",
+      "commit": "dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf",
+      "tree_source": {
+        "kind": "tree.json",
+        "url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR/git/trees/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf?recursive=1",
+        "status": 200,
+        "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--tree.json",
+        "sha256": "7a538a743fbebb6cb97d0c44af5638f67f2c8a4c24b3ba9b5b702fe569b190c3"
+      },
+      "matched_paths": [
+        "LICENSE",
+        "docs/version3.x/pipeline_usage/PP-DocTranslation.en.md",
+        "docs/version3.x/pipeline_usage/PP-DocTranslation.md",
+        "skills/paddleocr-doc-parsing/SKILL.md",
+        "skills/paddleocr-text-recognition/SKILL.md"
+      ],
+      "files": [
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--LICENSE",
+          "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e"
+        },
+        {
+          "kind": "docs/version3.x/pipeline_usage/PP-DocTranslation.en.md",
+          "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/docs/version3.x/pipeline_usage/PP-DocTranslation.en.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--docs__version3.x__pipeline_usage__PP-DocTranslation.en.md",
+          "sha256": "455a7fb9144cd090f9a8e163256e4d79a20b5c350e33ae5e2f3b8d821cdcf737"
+        },
+        {
+          "kind": "docs/version3.x/pipeline_usage/PP-DocTranslation.md",
+          "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/docs/version3.x/pipeline_usage/PP-DocTranslation.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--docs__version3.x__pipeline_usage__PP-DocTranslation.md",
+          "sha256": "abacf73adb960de42bc23b581f5c6d7bb9af1a2cc51a99c68e1179b57162a331"
+        },
+        {
+          "kind": "skills/paddleocr-doc-parsing/SKILL.md",
+          "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/skills/paddleocr-doc-parsing/SKILL.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--skills__paddleocr-doc-parsing__SKILL.md",
+          "sha256": "16f943b1e47f317e8c73ae33bacd63cbc872190baac6a86a868bcbac9b8815c0"
+        },
+        {
+          "kind": "skills/paddleocr-text-recognition/SKILL.md",
+          "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/skills/paddleocr-text-recognition/SKILL.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/PaddlePaddle__PaddleOCR--skills__paddleocr-text-recognition__SKILL.md",
+          "sha256": "7696b3c79521d71c483391904524b0da2fd4051e574566140c72ec023dbfe1b3"
+        }
+      ]
+    },
+    {
+      "repository": "docling-project/docling",
+      "commit": "6fadbae317b09c4dd4051c0f1fc1746c6baf04bc",
+      "tree_source": {
+        "kind": "tree.json",
+        "url": "https://api.github.com/repos/docling-project/docling/git/trees/6fadbae317b09c4dd4051c0f1fc1746c6baf04bc?recursive=1",
+        "status": 200,
+        "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--tree.json",
+        "sha256": "fec42aafaab409d01e44fe891685b54110f95a8a13f6a6b6611b6cb1ebba253e"
+      },
+      "matched_paths": [
+        ".agents/skills/building-pydantic-ai-agents/SKILL.md",
+        ".agents/skills/dignified-python/SKILL.md",
+        ".agents/skills/review/SKILL.md",
+        "LICENSE",
+        "docling/.agents/skills/docling/SKILL.md"
+      ],
+      "files": [
+        {
+          "kind": ".agents/skills/building-pydantic-ai-agents/SKILL.md",
+          "url": "https://raw.githubusercontent.com/docling-project/docling/6fadbae317b09c4dd4051c0f1fc1746c6baf04bc/.agents/skills/building-pydantic-ai-agents/SKILL.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--.agents__skills__building-pydantic-ai-agents__SKILL.md",
+          "sha256": "4fed3c0a468cbd92a8ee9bd973d25f3fd5064787d7a90d7651e979d186c8a2ca"
+        },
+        {
+          "kind": ".agents/skills/dignified-python/SKILL.md",
+          "url": "https://raw.githubusercontent.com/docling-project/docling/6fadbae317b09c4dd4051c0f1fc1746c6baf04bc/.agents/skills/dignified-python/SKILL.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--.agents__skills__dignified-python__SKILL.md",
+          "sha256": "355d9a47059b02059e2631f4daeaba06ddfa227c68527cb78722aafc484591ef"
+        },
+        {
+          "kind": ".agents/skills/review/SKILL.md",
+          "url": "https://raw.githubusercontent.com/docling-project/docling/6fadbae317b09c4dd4051c0f1fc1746c6baf04bc/.agents/skills/review/SKILL.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--.agents__skills__review__SKILL.md",
+          "sha256": "5954f3f31ce90d4eef9f718af2f41594ea8a753688debd191d8b9e4b749bd34a"
+        },
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/docling-project/docling/6fadbae317b09c4dd4051c0f1fc1746c6baf04bc/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--LICENSE",
+          "sha256": "edb765d1e3e60d0c7a7d5fba5f2bb2c3c29f7465cecb5c22cf1185c884954e4c"
+        },
+        {
+          "kind": "docling/.agents/skills/docling/SKILL.md",
+          "url": "https://raw.githubusercontent.com/docling-project/docling/6fadbae317b09c4dd4051c0f1fc1746c6baf04bc/docling/.agents/skills/docling/SKILL.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-project__docling--docling__.agents__skills__docling__SKILL.md",
+          "sha256": "d5e0b1c0c108850621c33dab1fa3da83bcefc52351e93028752f6df973f90998"
+        }
+      ]
+    },
+    {
+      "repository": "pymupdf/PyMuPDF",
+      "commit": "a2fa1fe7c95bac2acb9f9acfb066d79dbcbdbc7b",
+      "tree_source": {
+        "kind": "tree.json",
+        "url": "https://api.github.com/repos/pymupdf/PyMuPDF/git/trees/a2fa1fe7c95bac2acb9f9acfb066d79dbcbdbc7b?recursive=1",
+        "status": 200,
+        "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf__PyMuPDF--tree.json",
+        "sha256": "f349814e70a05e654368dabceb9b4099b8309dd30c64b5378a8ca42d43049937"
+      },
+      "matched_paths": [],
+      "files": []
+    },
+    {
+      "repository": "allenai/olmocr",
+      "commit": "f7cfe4c22098b154c76b6ec950d1c0a464eecf8d",
+      "tree_source": {
+        "kind": "tree.json",
+        "url": "https://api.github.com/repos/allenai/olmocr/git/trees/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d?recursive=1",
+        "status": 200,
+        "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/allenai__olmocr--tree.json",
+        "sha256": "85b6a55f7c3426d32db752010052cbe44c46225cdd92f5cb80857581ef68bd9d"
+      },
+      "matched_paths": [
+        "LICENSE",
+        "olmocr/bench/README.md"
+      ],
+      "files": [
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/allenai__olmocr--LICENSE",
+          "sha256": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3"
+        },
+        {
+          "kind": "olmocr/bench/README.md",
+          "url": "https://raw.githubusercontent.com/allenai/olmocr/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/olmocr/bench/README.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/allenai__olmocr--olmocr__bench__README.md",
+          "sha256": "4d723db5c1e630ba773bc57d2e63bcb6943b5068a1914c8dc0ef857a357a20bf"
+        }
+      ]
+    },
+    {
+      "repository": "opendatalab/OmniDocBench",
+      "commit": "f133a71e9e91c3621c7ce8994200a7b394a06eb3",
+      "tree_source": {
+        "kind": "tree.json",
+        "url": "https://api.github.com/repos/opendatalab/OmniDocBench/git/trees/f133a71e9e91c3621c7ce8994200a7b394a06eb3?recursive=1",
+        "status": 200,
+        "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__OmniDocBench--tree.json",
+        "sha256": "e6e76f2e31e2f66773c0886c5dd2b2443e1c5779f4b8a649420962f6d568425e"
+      },
+      "matched_paths": [
+        "LICENSE",
+        "skills/SKILL.md"
+      ],
+      "files": [
+        {
+          "kind": "LICENSE",
+          "url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/f133a71e9e91c3621c7ce8994200a7b394a06eb3/LICENSE",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__OmniDocBench--LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "kind": "skills/SKILL.md",
+          "url": "https://raw.githubusercontent.com/opendatalab/OmniDocBench/f133a71e9e91c3621c7ce8994200a7b394a06eb3/skills/SKILL.md",
+          "status": 200,
+          "local_path": "rag/traducao/work/research-pdf-markdown-20261015/sources/opendatalab__OmniDocBench--skills__SKILL.md",
+          "sha256": "b807a487b0911c3b2c3c8b73157fe74406e40fc802e343e931a771ec55632d58"
+        }
+      ]
+    }
+  ],
+  "specifications": [
+    {
+      "id": "pandoc",
+      "url": "https://pandoc.org/MANUAL.html",
+      "status": 200,
+      "path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pandoc.html",
+      "sha256": "e3979907651b0d3cb92ee0a831c6a2c0134a5f1f238117acc7c424ffa6544de9"
+    },
+    {
+      "id": "commonmark",
+      "url": "https://spec.commonmark.org/0.31.2/",
+      "status": 200,
+      "path": "rag/traducao/work/research-pdf-markdown-20261015/sources/commonmark.html",
+      "sha256": "c85f56cc2101f761cc94215c677cd2c7c1ecca9c47be016479fdfe718af60f0d"
+    },
+    {
+      "id": "gfm",
+      "url": "https://github.github.com/gfm/",
+      "status": 200,
+      "path": "rag/traducao/work/research-pdf-markdown-20261015/sources/gfm.html",
+      "sha256": "b153d814fdfc8624bb6da7449162c1cd707a637f7d1c1b636eb44b9cf63fa220"
+    },
+    {
+      "id": "wmt24pp",
+      "url": "https://huggingface.co/datasets/google/wmt24pp/raw/main/README.md",
+      "status": 200,
+      "path": "rag/traducao/work/research-pdf-markdown-20261015/sources/wmt24pp.md",
+      "sha256": "0481632f24c7f1aab971631a5bcdd5c974777cf5fea58ae86df247b8260be7c7"
+    },
+    {
+      "id": "docling-markdown",
+      "url": "https://docling-project.github.io/docling/usage/supported_formats/",
+      "status": 200,
+      "path": "rag/traducao/work/research-pdf-markdown-20261015/sources/docling-markdown.html",
+      "sha256": "d9d76c814ecdd2deac886c00bbee1046fb355642f861b8810ce47e91492c5c67"
+    },
+    {
+      "id": "pymupdf4llm-docs",
+      "url": "https://pymupdf.readthedocs.io/en/latest/pymupdf4llm/",
+      "status": 200,
+      "path": "rag/traducao/work/research-pdf-markdown-20261015/sources/pymupdf4llm-docs.html",
+      "sha256": "24285d6a15dc18c30b27129727d4ff03e3a25f89e7fb8d476afc356411584d77"
+    }
+  ],
+  "source_records_verified": 118,
+  "successful_HTTP_records": 110,
+  "HTTP_not_found_records": 8,
+  "other_HTTP_records": 0,
+  "local_observations": [
+    {
+      "path": "rag/traducao/work/research-pdf-markdown-20261015/local-capability-audit.json",
+      "sha256": "000284a0e3bbf432dc099de21a55f4106792c65fbed715eff11fbc67ec211977"
+    },
+    {
+      "path": "rag/traducao/work/research-pdf-markdown-20261015/native-extraction-observation.json",
+      "sha256": "d2138484ce44ebf579f73ddf4482530d0b1e851bdd8aaecc70c24b5e53f9f3c2"
+    },
+    {
+      "path": "rag/traducao/work/research-pdf-markdown-20261015/synthetic-markdown-dialect-observation.json",
+      "sha256": "264289f92a4afb07e8755b1e413f5b82e8e6af0cd6533bbaf992f13fb867d386"
+    }
+  ],
+  "local_results": {
+    "scan_pages_observed": 8,
+    "native_text_characters_each_page": 0,
+    "synthetic_markdown_parser_profiles": 3,
+    "advanced_converter_candidates_executed": 0,
+    "new_translation_executed": false,
+    "public_parser_benchmark_executed": false,
+    "new_converter_installed": false,
+    "upstream_skill_adopted": false,
+    "book_sent_to_external_OCR_or_translation_service": false
+  },
+  "recommendation": "Prototype Docling+local OCR+structured JSON+existing translation/audit+deterministic Markdown exporter; compare PP-DocTranslation and PP-StructureV3; evaluate MinerU/VLM subject to resources. No selected benchmark winner.",
+  "production_markdown_export_integration": "pending",
+  "production_pilot_approved": false,
+  "human_review_authenticated": false,
+  "corpus_approval": false,
+  "global_fidelity_or_maturity_percentage": null
+}

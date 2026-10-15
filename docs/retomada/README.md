@@ -3,6 +3,10 @@
 Documento: **Evidence-Based Technical Analysis**.
 Idiomas confirmados: **inglês (`en`) → português do Brasil (`pt-BR`)**.
 
+Saída de tradução requerida: **Markdown pt-BR**, com alinhamento estruturado e
+assets preservados. Ver [capacidades, ferramentas e benchmark](PDF-MARKDOWN-TRADUCAO-2026-10-15.md).
+O adaptador de produção ainda precisa de implementação/validação.
+
 Esta pasta reúne os metadados e instruções da retomada no mesmo repositório.
 O Git contém somente documentação/metadados nesta pasta. Para o trabalho em
 nuvem, a organização recomendada mantém PDFs, modelos e evidências no snapshot
