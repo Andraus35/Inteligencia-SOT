@@ -1,0 +1,334 @@
+{
+  "schema": "ocr-projection-validation-ledger-v1",
+  "recorded_at_utc": "2026-10-16T01:57:38.582727+00:00",
+  "development_parent_commit": "7dc715fb3a5cdaa22869bd3fe8941687597bef12",
+  "scope": "Host-only source preparation and traceable OCR draft, no new production run",
+  "publication_scope": "Technical metadata only; no PDF/OCR raw/translation/model data in public Git",
+  "coverage": {
+    "canonical_ids": 137,
+    "incorporated_ids": 58,
+    "pages": 11,
+    "primary_regions": 79
+  },
+  "package": {
+    "path": "rag/traducao/work/ocr-region-projection-20261015/package-v1/manifest.json",
+    "sha256": "32ce4bcc63793831fdf18669ad89a18785935e602942e32135394fd70328ebcf",
+    "bytes": 48532
+  },
+  "private_evidence": [
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/layout-seeds.json",
+      "sha256": "41b75656603660000372e2b9966a0d068bd96fb2997a5ca8d375c91f78acf460",
+      "bytes": 107769
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/autor/measurements.json",
+      "sha256": "6049959b021d33588787a85aa814de5c6b814aa3163086768244817593e5a860",
+      "bytes": 50012
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/auditor/final-audit.json",
+      "sha256": "8a12750125dac9f40ad74bdab31056a16b737b0563ed8ec0026de6d1b013beab",
+      "bytes": 77642
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/auditor/audit-report.md",
+      "sha256": "422b778c2405f3b04e41d4a714c3cbea81011ad8d0d1e4ba9c56200b6a3278db",
+      "bytes": 3665
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/auditor/geometry-seal.json",
+      "sha256": "3f371a2b72fa13e737be1c8b8ba803bd1f26ef753ce3815fe01cdee4f3805ef8",
+      "bytes": 360
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/auditor/transcription-diagnostic.json",
+      "sha256": "e5549c9e4d1181057203792a97acce919beea5d75b77c69145178bae5d075d73",
+      "bytes": 101719
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/auditor/transcription-diagnostic.md",
+      "sha256": "b3960f89b8dc52854411a5df28dcb28dce311bab54b33d681860b2a42f7ec372",
+      "bytes": 5611
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/auditor/transcription-equal50-diagnostic.json",
+      "sha256": "2ef86c54091d0dd7e60a6f2ede750facc5296b067290a5cfa129ef2a63c4d5fe",
+      "bytes": 85148
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/auditor/transcription-equal50-diagnostic.md",
+      "sha256": "a1e03fa0951a72f38bb21961bd5c5aee315642e4f2ea2103b1a08050b0a5387c",
+      "bytes": 8989
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/auditor/transcription-equal50-seal.json",
+      "sha256": "c068ba34feb4838ced21f119efe7523be6c378dbcbf4e3826cbbffe52f650720",
+      "bytes": 763
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/package-v1/manifest.json",
+      "sha256": "32ce4bcc63793831fdf18669ad89a18785935e602942e32135394fd70328ebcf",
+      "bytes": 48532
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/package-v1/projection.json",
+      "sha256": "ef71a1b9a4cb4c4d6ec7efd82f692984238643c429beaeb0b399586350129627",
+      "bytes": 216384
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/package-v1/observations.json",
+      "sha256": "fa4d7954c2fe76a082374515c0b11d5e9f94a174da44eeb9c514d91113ac6d15",
+      "bytes": 30624
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/package-v1/source-contract-draft.json",
+      "sha256": "afe9c8b2636368408af8fcd7d021f4ee807a324cae8e182eea072866f563c1fc",
+      "bytes": 70205
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/build.log",
+      "sha256": "f4d33004743014913b6c6a6506eca8e3b4b0fd23b631682828cb1a3dc6589df6",
+      "bytes": 229
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/verify.log",
+      "sha256": "3babc05815169036ffe2dd274c639ce0ec4da6468e185f17651d9883bbd1a90b",
+      "bytes": 229
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/production-refusal-proof.json",
+      "sha256": "2849eae830ef558d9eacf97795c60f2906fa2c9c004798365f1b9ab1fd160b99",
+      "bytes": 652
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/ocr-comparison.json",
+      "sha256": "31d4581502808a9fc7cf5d0b4468d2b64990f6c461588f482ceda0e2d81eee84",
+      "bytes": 11869
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/txt-tsv-comparison.json",
+      "sha256": "0b9df6732611388c3b62e4ba858881fe177399a68e7c65a0df9396cae8a96f00",
+      "bytes": 6143
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/raw-ocr-literal-diagnostic.json",
+      "sha256": "78f8378724752bca62faa3ccccee4adcba60d8acf2b377c0d28a15521bbe972b",
+      "bytes": 5609
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/D-P-comparison.json",
+      "sha256": "d9719c0f0e0b8c1f13758d7ac8f2a3932ffc810aeb4409aa7d090c1c879a1e55",
+      "bytes": 4550
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/source-spot-checks.json",
+      "sha256": "7466765ea0300c7915cbc64d1ea76051a1207411e7c77f3d25f5abcf5150d876",
+      "bytes": 991
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/chain-current-components.json",
+      "sha256": "775aaaf4c952940c3fb0b4afbf2824556b2d4e9e637f72dfe9413aa9ffa3e369",
+      "bytes": 4222
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/doctor-final.json",
+      "sha256": "0feddde904f00d766849e9005325f7b98d494740eb5512800589c530e7548ac3",
+      "bytes": 155
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/projection-tests.log",
+      "sha256": "d68dc732544bd5ec8f725c6e4afc875f649e5bd586d01f9e8909ab4bcad72c0c",
+      "bytes": 100
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/make-check.log",
+      "sha256": "8741aede645a055cba17b334f62ec000725c6c5e1a24fe2e94c61febdec2cfe9",
+      "bytes": 5755
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/make-check-final.log",
+      "sha256": "617e36c053d6d7c2cc11b940d18cb83d6f6bd07b535a40f01e17a8e5a30c84e5",
+      "bytes": 4103
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/static-final.log",
+      "sha256": "6480cc346e9e0f5ca2d2eb4e6abc69232484878e7ada61885e74e3903272bb18",
+      "bytes": 378
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/eval-a.log",
+      "sha256": "e7520721d2b65237895aa9d19d915154887cf0e9afb7580472428c0e853756aa",
+      "bytes": 957
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/coordenador/eval-a-final.log",
+      "sha256": "b3f3c0b811106a5286d427a9605073d67744647623e92a7175be805951e88213",
+      "bytes": 957
+    }
+  ],
+  "public_files": [
+    {
+      "path": "scripts/translation_ocr_projection.py",
+      "sha256": "471eb7621f574478d89a98bd8ffc5281e9e7ec35cc477ba9e369030edc8daef5",
+      "bytes": 39098
+    },
+    {
+      "path": "tests/test_translation_ocr_projection.py",
+      "sha256": "c0b903a6e21d2ab67791f41954d8290a4741f82d7b3e277606424f49ada58cc3",
+      "bytes": 16966
+    },
+    {
+      "path": "docs/retomada/OCR-PROJECTION-SPEC.md",
+      "sha256": "5b21e72d8cf37a6a2ab8dd2b44c8d23bf79a5549ff4002dc42c3207bfd08658d",
+      "bytes": 3216
+    },
+    {
+      "path": "docs/retomada/OCR-PROJECTION-PLAN.md",
+      "sha256": "2f09551e76b797521241c0adc23e479b826463ca2b6b1e02468eaa1d15d3996b",
+      "bytes": 1683
+    },
+    {
+      "path": "docs/retomada/OCR-PROJECTION-TASKS.md",
+      "sha256": "5cd456959e9ce469d490e703395198241a8f6bf31dc6d36fdd18eb14cb83d565",
+      "bytes": 503
+    },
+    {
+      "path": "docs/retomada/OCR-PROJECTION-2026-10-16.md",
+      "sha256": "edf2d8f5b534000f1a4725143086fa7126058d189649613811a72a468fd47a47",
+      "bytes": 10587
+    },
+    {
+      "path": "CATÁLOGO.md",
+      "sha256": "56df630d8d461795e20249cb0bb1da7711cf9da33498632a4b6aed20c85edddc",
+      "bytes": 46712
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "80aa1e0f80f7cc6e8190524ac1da121f4d32768674c1a993ce34cd9b2321ae42",
+      "bytes": 9868
+    },
+    {
+      "path": "docs/retomada/README.md",
+      "sha256": "a196ec93ee8efe4825fe9385f41e8d874896089282999effedb17aeacd09f93d",
+      "bytes": 2984
+    },
+    {
+      "path": "docs/retomada/pendencias.md",
+      "sha256": "531d02427af4c6259ec15f50823b6310eb7e22c551c6ea3bd8ab0ca227856827",
+      "bytes": 2623
+    },
+    {
+      "path": "docs/retomada/documento.json",
+      "sha256": "d49905916efd40485e37fb73d5c016043c7654c84c60311a21b9ddfd72a1069a",
+      "bytes": 5094
+    },
+    {
+      "path": "rag/traducao/documento-ativo.json",
+      "sha256": "dfcd411547f7c5c31d319d8c1225f78dee8f3f4f60d5e1771383095350dbd840",
+      "bytes": 5290
+    }
+  ],
+  "checks": {
+    "dedicated_projection": {
+      "passed": 52,
+      "failed": 0,
+      "skipped": 0,
+      "actual_poppler_tesseract": true
+    },
+    "independent_projection_rerun": {
+      "passed": 52,
+      "failed": 0,
+      "skipped": 0
+    },
+    "preliminary_full_make_check": {
+      "passed": 875,
+      "failed": 1,
+      "cause": "Helper edited during active preparation test; runtime changed guard correctly refused; not a passing run",
+      "retained": true
+    },
+    "final_make_check": {
+      "passed": 888,
+      "failed": 0,
+      "skipped": 0,
+      "seconds": 655.95,
+      "docker_tests_enabled": true
+    },
+    "real_package_build": "PASS_DRAFT_ONLY",
+    "real_package_verify": "PASS_RECONSTRUCTION_ONLY",
+    "actual_production_validator": "EXPECTED_REFUSAL_DRAFT_SCHEMA",
+    "run_control_manifests_unchanged": 3,
+    "eval_A": {
+      "run_id": "ocr-projection-20261016-a2",
+      "broken": 0
+    },
+    "official_L4": {
+      "earned": 98,
+      "maximum": 105,
+      "percent": 93,
+      "translation_fidelity_certified": false
+    }
+  },
+  "independent_geometry": {
+    "pages": 11,
+    "regions": 79,
+    "adjusted_from_seeds": 51,
+    "open_geometry_findings": 0,
+    "source_first": true,
+    "model_version": null,
+    "human_review": false
+  },
+  "raw_ocr_diagnostic": {
+    "whitespace_equal": 50,
+    "other_differences": 29,
+    "empty_raw": 1,
+    "P_observed_ocr_defects": 20,
+    "P_critical_numeric": 2,
+    "P_major": 11,
+    "P_minor": 7,
+    "P_dash_representation_only": 9,
+    "candidate_material_discrepancies_observed_within_29": 0,
+    "additional50_candidate_material_discrepancies_observed": 0,
+    "all79_137internally_examined": true,
+    "additional50_prior_canonical_exposure_disclosed": true,
+    "candidate_regions_approved": 0,
+    "D_pass": 59,
+    "D_block": 19,
+    "D_invalid_refused": 1,
+    "both_P_critical_numeric_D_blocked": true,
+    "P_observed_defects_passing_D_numeric": 9,
+    "all_79_TXT_TSV_whitespace_agree": true,
+    "human_gold": false,
+    "population_error_rate_claimed": false
+  },
+  "closed_helper_issues": [
+    "Unresolved/contradictory/ambiguous outgoing continuations rejected; unique reciprocal source required",
+    "Strict integer source metadata prevents HTML injection on build/verify path"
+  ],
+  "review_panel_sequence_not_final_editorial_order": true,
+  "remaining": [
+    "Validate final editorial reading order for new plan; notes appended before continuation panel in review package",
+    "Competent source/transcription/inventory review and explicit handling of representation uncertainties",
+    "Approved competent bilingual reference and glossary",
+    "New current plan/phase prompts and pilot through launcher; no critical/major findings open",
+    "Internal exact LLM identifiers/revisions/sampling unavailable; full chain reproducibility not proven",
+    "Production Markdown adapter and structured tables/formulas remain pending",
+    "New managed snapshot publication and fresh-task restoration not verified"
+  ],
+  "gold_reference": false,
+  "human_review": false,
+  "production_approval": false,
+  "corpus_approval": false,
+  "maturity_98_percent_qualified": false,
+  "saved_cloud_startup_draft": {
+    "status": "saved",
+    "requires_publish": true,
+    "snapshot_published_by_this_action": false
+  },
+  "limits": [
+    "Geometry and hashes do not prove language truth, human competence or cognitive independence",
+    "Raw OCR defects preserved rather than silently corrected",
+    "Strict numeric refusals include conservative dash codepoint mismatches, not just material numeric errors",
+    "No full-book coverage and no changes to original source/translation candidates/historical runs"
+  ]
+}

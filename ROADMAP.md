@@ -5,7 +5,8 @@ depois**. Posição atual e histórico: [CATÁLOGO.md](CATÁLOGO.md). Método:
 [atomic-spec.md](atomic-spec.md). Atualizar o catálogo após entregas/impedimentos
 relevantes; este roadmap define sequência, não inventa datas ou progresso.
 
-Retomada operacional: [Markdown e controles atuais](docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md),
+Retomada operacional: [geometria e OCR atuais](docs/retomada/OCR-PROJECTION-2026-10-16.md),
+com [Markdown e controles anteriores](docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md),
 complementando o [handoff histórico](docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md).
 Prioridade imediata: contrato OCR revisado; proteção literal de sinais já corrigida
 no gate de produção, com regressões de julgamento favorável falso e PDF real.

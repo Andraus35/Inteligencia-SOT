@@ -1,6 +1,6 @@
 # Catálogo e timeline — Inteligência SOT
 
-Atualização: 2026-10-15, America/Cuiaba. Este é o handoff de sessão; ler junto ao
+Atualização: 2026-10-16, UTC. Este é o handoff de sessão; ler junto ao
 [ROADMAP.md](ROADMAP.md), à política vigente e à matriz. Não concede aprovação,
 não substitui evidência nem traz cópias de PDFs/dados privados.
 
@@ -15,7 +15,8 @@ Continuidade entre ambientes: [documento ativo](rag/traducao/documento-ativo.jso
 **inglês → português do Brasil**, e [diagnóstico/procedimento](docs/CONTINUIDADE-NUVEM-2026-10-15.md).
 PDF ausente em clone é pendência de restauração; não reiniciar a coleta dos idiomas.
 
-**Retomada atual: T3, preparação do novo piloto ainda bloqueada.** Ler primeiro o
+**Retomada atual: T3, preparação do novo piloto ainda bloqueada.** Ler primeiro a
+[preparação OCR atual](docs/retomada/OCR-PROJECTION-2026-10-16.md), seguida da
 [atualização de Markdown/controles](docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md);
 o [handoff histórico](docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md) conserva
 pendências P1–P6, critérios de fechamento, arquivos e cuidados de preservação.
@@ -53,6 +54,17 @@ sintéticos têm TP12/TN12/FP0/FN0, mas amostra, gold e proveniência não suste
 a cadeia LLM completa, MQM humano, holdout e resolução do piloto02 seguem pendentes.
 
 ## Timeline e entregas
+
+Atualização de16/10UTC: projeção fonte137 IDs→79 regiões/58 incorporados,
+11 painéis com raster idêntico aos originais e medições revisadas por auditor
+interno independente.51 caixas ajustadas; quatro cabeçalhos antes vazios.
+Continuações ambíguas agora recusadas no novo helper, com três ataques
+independentes repetidos. Pacote real reconstruído e contrato draft recusado pelo
+gate vigente.50 OCRs coincidem após espaços;29 divergem. Revisão competente,
+gold, referência/glossário e novo piloto continuam pendentes; detalhes no relatório.
+Os79 grupos/137 IDs receberam diagnóstico textual interno, sem discrepância
+material candidata observada; raw OCR tem20 defeitos observados.52 testes novos
+e888 na rodada final completa passaram com Docker; Eval A zeroBROKEN, L4 98/105.
 
 Atualização de15/10: [Markdown e controles de julgamento](docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md).
 Exportador/skill local de rascunho,137 IDs/132 textos/5 figuras, escopo de fontes

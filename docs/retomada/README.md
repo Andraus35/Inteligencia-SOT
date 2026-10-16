@@ -18,7 +18,7 @@ autorização de publicação desses dados brutos no Git público.
 
 ## Começar por aqui
 
-1. Conferir [documento.json](documento.json): partes disponíveis, hashes e ausências.
+1. Ler a [preparação OCR atual](OCR-PROJECTION-2026-10-16.md) e conferir [documento.json](documento.json): partes disponíveis, hashes e ausências.
 2. Ler a [atualização atual](MARKDOWN-E-JULGAMENTOS-2026-10-15.md), o
    [handoff histórico](../HANDOFF-PROXIMA-SESSAO-2026-10-15.md) e as
    [pendências atuais](pendencias.md).

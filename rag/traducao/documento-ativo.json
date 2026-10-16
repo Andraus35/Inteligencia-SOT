@@ -93,6 +93,26 @@
     "latest_private_draft_output": "rag/traducao/work/markdown-pilot-20261015-v3/parte-1.pt-BR.md",
     "source_scope_sha256": "1d0074c592e7f5ef60777f88245f8b416d954cd33666a5baa443b6757c732fca"
   },
-  "latest_technical_update": "docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md",
-  "literal_sign_gate_status": "implemented_in_production_harness_and_hybrid; new_documentary_run_pending"
+  "latest_technical_update": "docs/retomada/OCR-PROJECTION-2026-10-16.md",
+  "literal_sign_gate_status": "implemented_in_production_harness_and_hybrid; new_documentary_run_pending",
+  "ocr_projection_preparation": {
+    "status": "DRAFT_AWAITING_COMPETENT_REVIEW",
+    "report": "docs/retomada/OCR-PROJECTION-2026-10-16.md",
+    "private_dir": "rag/traducao/work/ocr-region-projection-20261015",
+    "package": "rag/traducao/work/ocr-region-projection-20261015/package-v1",
+    "manifest_sha256": "32ce4bcc63793831fdf18669ad89a18785935e602942e32135394fd70328ebcf",
+    "canonical_ids": 137,
+    "primary_regions": 79,
+    "pages": 11,
+    "geometry_review": "independent_internal_LLM_no_open_geometry_findings",
+    "human_review": false,
+    "gold_reference_approved": false,
+    "production_approval": false,
+    "raw_ocr_whitespace_equal_regions": 50,
+    "raw_ocr_other_difference_regions": 29,
+    "note": "Local draft source geometry and raw OCR only; no historical run rewritten.",
+    "reading_order_approved": false,
+    "panel_sequence": "review_order_not_final_editorial_reading_order",
+    "source_text_internal_review": "79 regions/137 canonical IDs examined across separately sealed29+50 diagnostics; no material candidate discrepancy observed; not human/gold approval"
+  }
 }
