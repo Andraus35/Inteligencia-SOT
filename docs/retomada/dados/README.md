@@ -23,6 +23,15 @@ A autenticação disponível permitiu Git e API de metadados, mas o envio de ane
 colocados neste ramo privado, sem alterar main/HEAD/índice/arquivos locais.
 Os maiores pacotes estão divididos em partes de no máximo24MiB. Conferir hashes.
 
+## Transferência conferida
+
+Conteúdo do commit9591bf4169269960da50c65c5140c8b6f1827872 baixado novamente
+por fetch em repositório bare temporário vazio:19 arquivos publicados conferidos,
+7 pacotes recompostos e789 membros internos reabertos e verificados por SHA256.
+Tentativa de reutilizar saída existente foi recusada sem alteração dos pacotes.
+Ver RECIBO-TRANSFERENCIA.json, que se refere ao commit do conteúdo validado;
+a inclusão posterior deste recibo/documentação não modifica os pacotes.
+
 ## Restaurar em outra sessão sem trocar de branch
 
 No checkout EXISTENTE, conferir privacidade e preservar git status. Requer Git

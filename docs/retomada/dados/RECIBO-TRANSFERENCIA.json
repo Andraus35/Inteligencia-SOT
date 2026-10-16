@@ -1,0 +1,28 @@
+{
+  "schema": "private-github-transfer-receipt-v1",
+  "repository": "Andraus35/Inteligencia-SOT",
+  "visibility": "private",
+  "branch": "dados/retomada-t3-20261016-v1",
+  "commit": "9591bf4169269960da50c65c5140c8b6f1827872",
+  "url": "https://github.com/Andraus35/Inteligencia-SOT/tree/dados/retomada-t3-20261016-v1/docs/retomada/dados",
+  "download_method": "fresh bare repository fetch; separate local object database",
+  "remote_regular_files": 19,
+  "sha256_verified_published_files": 18,
+  "recomposed_packages": 7,
+  "reopened_verified_archive_members": 789,
+  "existing_output_overwrite_rejected": true,
+  "source_checkout_preserved_during_push": true,
+  "model_cache_and_full_environment_included": false,
+  "human_review_or_pilot_approval": false,
+  "implementation_reviewer": "PAUSED_PENDING",
+  "checked_at_epoch": 1792187361.5070448,
+  "recomposed_sha256": {
+    "t3-review-ready-20261016-v2.zip": "5d272f77cf230c10be12d9b1cb9626b81e5e276f32844deb8b64a23a8c0db20d",
+    "ocr-referencia-t3-20261016.tar.gz": "ec69cda4a17d00b49723ae34f8cdb4d523ce99a2687263c880249fbb87ccddfc",
+    "inventario.json": "d21027dbb6122e34046a316ade5b488bbf2eeff4d9aadc7353e0c36ee2e4b4b4",
+    "fontes-pdf-20261016.tar.gz": "1973f2f82d400d8f7158bc81bedcbbb4c71fb465254fabc32f52f63d3bfac300",
+    "contexto-documental-origem-20261016.tar.gz": "8dadc12f2574e31d0ef0b16d45ebeb865b248e6ee41c442fe367cc6068dce369",
+    "SHA256SUMS": "71cf1914f7f2cc05e990f90ce30bb578df832c4496c68712625b45a807898349",
+    "RESTAURAR.md": "a312c43877892dc5e0829100bbda8fbfb2804b803d1f33be0d7f238e882c786d"
+  }
+}
