@@ -6,13 +6,13 @@ repos:
         entry: env UV_CACHE_DIR=.cache/uv uv run --frozen --offline ruff check
         language: system
         types: [python]
-        exclude: ^rag/traducao/(harness/vendor|runs|input)/
+        exclude: ^rag/traducao/(harness/vendor|runs|input|benchmarks/legacy-t4-20261015)/
       - id: ruff-format-check
         name: Ruff format check (locked)
         entry: env UV_CACHE_DIR=.cache/uv uv run --frozen --offline ruff format --check
         language: system
         types: [python]
-        exclude: ^rag/traducao/(harness/vendor|runs|input)/
+        exclude: ^rag/traducao/(harness/vendor|runs|input|benchmarks/legacy-t4-20261015)/
       - id: governance
         name: Governança e integridade
         entry: python3 -B rag/traducao/harness/harness.py selfcheck

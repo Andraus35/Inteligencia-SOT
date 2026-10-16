@@ -714,6 +714,17 @@ Tradução permanece NOT_QUALIFIED; consultar o [handoff ativo](docs/HANDOFF-ATU
 [procedimento](docs/CONTEXTO-OPERACAO.md). A auditoria anterior permanece histórica;
 estes controles não provam leitura cognitiva nem validação linguística.
 
+
+## Correção operacional de16/10 — sessão atual
+
+A árvore principal foi reconciliada linearmente com673e334. A linha local T4
+está preservada por hash em `rag/traducao/benchmarks/legacy-t4-20261015/`, sem
+reivindicar compatibilidade com os controles novos. A auditoria geral apontou
+a falta de Poppler/Pandoc no CI; workflow agora provisiona ferramentas e
+executa preflight explícito. [Plano de correção/progressão](docs/correcao/PLANO.md)
+em implantação; próximos passos são fila canônica, memória técnica e retomada.
+Nenhum dado privado ou manifestos históricos foram migrados.
+
 <!-- context-facts:start -->
 ```json
 {

@@ -1,0 +1,26 @@
+[
+  {
+    "repository": "actions/checkout",
+    "release": "v7.0.1",
+    "commit": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+    "runtime": [
+      "using: node24"
+    ]
+  },
+  {
+    "repository": "actions/setup-python",
+    "release": "v7.0.0",
+    "commit": "5fda3b95a4ea91299a34e894583c3862153e4b97",
+    "runtime": [
+      "using: 'node24'"
+    ]
+  },
+  {
+    "repository": "actions/setup-node",
+    "release": "v7.1.0",
+    "commit": "949feb2413d6458794dcd2491c4babbbce0c15c1",
+    "runtime": [
+      "using: 'node24'"
+    ]
+  }
+]

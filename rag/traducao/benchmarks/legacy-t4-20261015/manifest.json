@@ -1,0 +1,124 @@
+{
+  "schema": "historical-technical-snapshot-v1",
+  "base_commit": "ca5e4b5e0f0370fdea4969ca7ed7c242d762efac",
+  "status": "historical_not_current_production",
+  "files": {
+    "CATÁLOGO.md": {
+      "sha256": "f54f90f829b60ae7ce30752b4b37d8629258b7c292e50a62f847657e7e36d36b",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/CATÁLOGO.md"
+    },
+    "ROADMAP.md": {
+      "sha256": "238812defcdd5e41465c9451590774ff7bad14c60e2c00d3ce72ad12fc4d7ac1",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/ROADMAP.md"
+    },
+    "docs/AUDITORIA-GERAL-2026-10-16-componentes.csv": {
+      "sha256": "4d8979c06c605dc8ce7e75970d88bff7489011bc4a3cfde7eeec0f885c8ce31f",
+      "preserved_as": "docs/AUDITORIA-GERAL-2026-10-16-componentes.csv"
+    },
+    "docs/AUDITORIA-GERAL-2026-10-16.md": {
+      "sha256": "33126dc496f5f1c40942e1e88f6a76da9af78dda703810db771ec9de83d4d8b9",
+      "preserved_as": "docs/AUDITORIA-GERAL-2026-10-16.md"
+    },
+    "rag/traducao/BENCHMARK-E-SELECAO.md": {
+      "sha256": "3203e4a20e17d91ab582cde9f00e6f18c399c4d75a43bb2d092c9a40e9dd8ca7",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/BENCHMARK-E-SELECAO.md"
+    },
+    "rag/traducao/benchmarks/CAMPANHA-T4.md": {
+      "sha256": "64f4cf7160f92a4132fba5cbe50664d6081c364aa0416a09f46896c724030c7d",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/CAMPANHA-T4.md"
+    },
+    "rag/traducao/benchmarks/README.md": {
+      "sha256": "330909d8a1d4314f5c5357f8516923f572aea0c957dbfaeee2bbbc123d2ac9c9",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/README.md"
+    },
+    "rag/traducao/benchmarks/RESULTADO-SMOKE.md": {
+      "sha256": "e544ee174ed4a24d8cd969e7202934ffddd336747220895a87cefdb8dc85029b",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/RESULTADO-SMOKE.md"
+    },
+    "rag/traducao/benchmarks/RESULTADO-T4.md": {
+      "sha256": "afeee5fd3a6a9da853547dc91a2e31adab6bfd1a399038943c2c29d5cbb87a89",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/RESULTADO-T4.md"
+    },
+    "rag/traducao/benchmarks/campanha-t4-20261015.json": {
+      "sha256": "1e7204d802d411e0f4cd51a0d69bef5b5a2e68348aa972b165bc9b94bc980526",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/campanha-t4-20261015.json"
+    },
+    "rag/traducao/benchmarks/dependencies/langchain.in": {
+      "sha256": "e7efcc4bd13bf4d3ded911ab63396d8050bfc0ce2186183882d4c74d308482de",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/dependencies/langchain.in"
+    },
+    "rag/traducao/benchmarks/dependencies/langchain.lock": {
+      "sha256": "530c75705d93852b17bbf1e628d05e42ac2a1a5487bf48f063edbef88a61a4df",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/dependencies/langchain.lock"
+    },
+    "rag/traducao/benchmarks/dependencies/langgraph.in": {
+      "sha256": "d923f12057800d55bb0ed2d81d363ec2058f94fe388e8755f9434a3544c608bf",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/dependencies/langgraph.in"
+    },
+    "rag/traducao/benchmarks/dependencies/langgraph.lock": {
+      "sha256": "54de781c519b291610abbd6bdd3613f3182215f1437633fc69c2cbc4a5d67714",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/dependencies/langgraph.lock"
+    },
+    "rag/traducao/benchmarks/dependencies/provenance.json": {
+      "sha256": "2d1d458d05ad0b642b337390a0e5a47f1484d6f3c5c54f757a6f42a7a41da250",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/dependencies/provenance.json"
+    },
+    "rag/traducao/benchmarks/runtime/.dockerignore": {
+      "sha256": "f1b59270bbe8d32c4f2aaa8deb3a03c1ed4f4130c58ec4d343193abe1524d69c",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/runtime/.dockerignore"
+    },
+    "rag/traducao/benchmarks/runtime/Dockerfile": {
+      "sha256": "6654cf9ca616451f26896ca136853e748a17b56a1cb1b4c5d34a0d9cdaa20b62",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/runtime/Dockerfile"
+    },
+    "rag/traducao/benchmarks/smoke-20261015.json": {
+      "sha256": "f1e075f385d413325d7ec3d746896d157d7d5bd6246598ff08f9e76c8ab46bc4",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/benchmarks/smoke-20261015.json"
+    },
+    "rag/traducao/specs/AVALIACAO-T2.md": {
+      "sha256": "cccd44f3f350b481ad2f12bbf0f3cf5d9889719591917af1860fa392f1b52931",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/specs/AVALIACAO-T2.md"
+    },
+    "rag/traducao/specs/PLAN.md": {
+      "sha256": "2b07fe8da114ace07e60b9a8512d59d0af5871c7a7ddade6be20ea4b47333003",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/specs/PLAN.md"
+    },
+    "rag/traducao/specs/README.md": {
+      "sha256": "bca8077321ac5909fcc38fa7b163b8b02e321da91a808abe509ebbc468d02a16",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/specs/README.md"
+    },
+    "rag/traducao/specs/T3-PREPARACAO.md": {
+      "sha256": "0b41665b5a851316c40daa70cef3afe51bda25b8d0ec596ba4c8e9fcee111cb5",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/specs/T3-PREPARACAO.md"
+    },
+    "rag/traducao/specs/TASKS.md": {
+      "sha256": "59d1c97c90eee3b589408500b37dfb70e9c1ceb831d49149cf9d9c146031ab08",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/rag/traducao/specs/TASKS.md"
+    },
+    "scripts/translation_benchmark.py": {
+      "sha256": "f4dc426b21144be83129ef2dc8a1f5a7f66e22edbafecfc9eaac1a7fbc2e585d",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/scripts/translation_benchmark.py"
+    },
+    "scripts/translation_campaign.py": {
+      "sha256": "7f543549836bd78764f9b04b7695a5f30c68273c6cf5a0513cf919cd41a05c6b",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/scripts/translation_campaign.py"
+    },
+    "scripts/translation_campaign_worker.py": {
+      "sha256": "c8ac0e474bd0aec36035f79d074ac626cdc0399e9d662c39b9115b6226471aa5",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/scripts/translation_campaign_worker.py"
+    },
+    "scripts/translation_experiment.py": {
+      "sha256": "d6e3e631fda22dfa47dc027552986c1809bec318b65cd59aa8e0a74d32deca94",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/scripts/translation_experiment.py"
+    },
+    "scripts/translation_worker.py": {
+      "sha256": "dcfd03a160ec8bce70beda9ccbfad48c61fa34d1e632c0a56c1642fe5ee15d09",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/scripts/translation_worker.py"
+    },
+    "tests/test_translation_benchmark.py": {
+      "sha256": "89491b0897a07c96e235ac1930c69c6daba30b2cf49821b2fc2c625decddd5cc",
+      "preserved_as": "rag/traducao/benchmarks/legacy-t4-20261015/snapshot/tests/test_translation_benchmark.py"
+    }
+  },
+  "limits": "Frozen T4 source/evidence for old image seeds only; not a runnable adapter of the new production controls. Original raw PDFs/runs/work were not copied."
+}

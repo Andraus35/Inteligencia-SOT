@@ -23,6 +23,19 @@ Referências: [catálogo](../CATÁLOGO.md), [roadmap](../ROADMAP.md),
 [handoff histórico](HANDOFF-PROXIMA-SESSAO-2026-10-15.md),
 [auditoria de leitura](AUDITORIA-LEITURA-CONTINUIDADE-2026-10-15.md).
 
+
+## Sessão de correção/progressão — 16/10
+
+Base principal reconciliada com673e334; overlay T4 antigo preservado por hash.
+Primeira correção: provisionamento Poppler/Tesseract/Pandoc/fontes no CI, com
+preflight que recusa ausência. Próxima ação técnica: fila de achados/componentes,
+projeção no roadmap e memória/retomada por sessão, conforme o plano em
+[correcao/PLANO.md](correcao/PLANO.md). Livro/gold/corpus continuam sem aprovação.
+
+
+As três actions foram atualizadas para releases estáveis verificadas com Node24,
+fixadas pelos SHAs em `docs/correcao/actions-node24.json`; runner ubuntu-24.04.
+
 <!-- context-facts:start -->
 ```json
 {

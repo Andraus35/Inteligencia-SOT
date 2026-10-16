@@ -1,0 +1,4 @@
+# LangGraph transitivo fixado para comparação com O-LG.
+langchain==1.4.6
+langgraph==1.2.15
+langgraph-checkpoint-sqlite==3.1.2

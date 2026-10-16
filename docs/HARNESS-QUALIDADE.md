@@ -110,3 +110,14 @@ e gate de impacto no pre-commit e CI. A revisão independente deve tentar
 contornar esses gates com fixtures sintéticas e preservar reproducers privados.
 O Score oficial mede estrutura; testes funcionais e adversariais fornecem
 evidência própria sem converter o resultado em percentual de maturidade.
+
+## Provisionamento documental do CI
+
+O workflow usa ubuntu-24.04 e instala Poppler, Tesseract/eng, Pandoc e DejaVu
+antes da suíte. `python3 -B scripts/document_tools.py` confere executáveis,
+versões e dados exigidos e retorna erro quando faltam. A última falha remota
+foi ausência de pdftotext/Pandoc; esta correção precisa de nova run remota para
+ser considerada validada no GitHub. O preflight não traduz nem aprova OCR.
+
+As três actions foram atualizadas para releases estáveis verificadas com Node24,
+fixadas pelos SHAs em `docs/correcao/actions-node24.json`; runner ubuntu-24.04.

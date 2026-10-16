@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!dependencies/
+!dependencies/**
+!seed/
+!seed/**
+!scripts/
+!scripts/**

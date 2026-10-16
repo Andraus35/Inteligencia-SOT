@@ -132,6 +132,15 @@ O [procedimento operacional](docs/CONTEXTO-OPERACAO.md) define o gate por diff
 e a [entrada atual](docs/HANDOFF-ATUAL.md) registra pendências. Esta melhoria
 não conclui T3/T5/T6 nem aprova a tradução real.
 
+
+## Prioridade operacional — correção dos achados
+
+A solicitação de16/10 torna este roadmap o guia sequencial de agentes/sessões.
+[Plano D/P](docs/correcao/PLANO.md): reconciliação preservada; corrigir CI e
+confirmar execução remota; implementar fila canônica, componentes e memória
+persistida, seguida de revisão adversarial e checks. Pendências humanas/dados
+não recebem aceite automático. T3 continua bloqueada pela referência competente.
+
 <!-- context-facts:start -->
 ```json
 {

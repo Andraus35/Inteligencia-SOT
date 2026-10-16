@@ -1,0 +1,532 @@
+{
+  "date": "2026-10-15",
+  "timezone": "America/Cuiaba",
+  "scope": "preparatory synthetic smoke, not full T4 campaign",
+  "git_head": "ca5e4b5e0f0370fdea4969ca7ed7c242d762efac",
+  "working_tree_dirty": true,
+  "source_sha256": {
+    "scripts/translation_benchmark.py": "f4dc426b21144be83129ef2dc8a1f5a7f66e22edbafecfc9eaac1a7fbc2e585d",
+    "scripts/translation_experiment.py": "8ec93fb58a4c3811541c8bf7761d2e292ecd2bab38357d2c1c68d403d6601a0c",
+    "scripts/translation_worker.py": "18a48ab9836e2c0363964c5cc0138a658321cf2309ec5c2450d8fc62957a688b",
+    "rag/traducao/benchmarks/runtime/Dockerfile": "6654cf9ca616451f26896ca136853e748a17b56a1cb1b4c5d34a0d9cdaa20b62",
+    "tests/test_translation_benchmark.py": "6d907f454feef4f8e636d58883efae1ecfd8b8357fe540bd328ac4047fdddcaf"
+  },
+  "local_evidence_root": "rag/traducao/work/benchmarks/t2-runtime-20261015-r6",
+  "images": {
+    "python": "sha256:e5a38a69b4b708f94517135d015a0c182f799da56fcb252f721f7e0b0401c824",
+    "langgraph": "sha256:0e103986f4f45a2f6a698cebc717b7daf8a2874ce87a8621d57bc97424a40277",
+    "langchain": "sha256:834d1c0425d8d406727f287d3b215776a09d0821186acdf1d29c1f5a29b78b85"
+  },
+  "context_manifest_sha256": "d437294d3cfed130e27b7475cd78b39b4567c66e95d14ff0a045cafb0f31f23f",
+  "container_invocations": 54,
+  "exit_counts": {
+    "0": 39,
+    "2": 9,
+    "75": 6
+  },
+  "worker_report_counts": {
+    "passed": 39,
+    "blocked": 9
+  },
+  "cases": [
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "valid",
+      "status": "passed",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "report": "smoke/python-8-valid/result.json",
+      "report_sha256": "9ac3b7f870ad0dbbd1efe9015fcd90d072b028bb5b29a6608f1eac6f03ced6f6"
+    },
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "missing-block",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-8-missing-block/result.json",
+      "report_sha256": "ae8cce9f9e05591843e87a4ddbc4512a4fa2972ef7d8b48f73ec2fb045ef7460"
+    },
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "number",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-8-number/result.json",
+      "report_sha256": "d2f44a4a21f8af860206c87c0309ce5032fef2eabe3dc4177511516087c4522c"
+    },
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "table-cell",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-8-table-cell/result.json",
+      "report_sha256": "c6853c079464d5dbddb2909287e146818d036247afaaf65fe8ef16be146643c0"
+    },
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "formula",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-8-formula/result.json",
+      "report_sha256": "34be5209fd4105f34811a04a2f3a8a9ccd673970188c0c7cfce14b5f2271ef3d"
+    },
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "protected-token",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-8-protected-token/result.json",
+      "report_sha256": "d043b349d1c65ec22246b87c8a4c0e3a4b72a646c7ffd9b95f8961a793397a6a"
+    },
+    {
+      "candidate": "python",
+      "blocks": 80,
+      "case": "valid",
+      "status": "passed",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "report": "smoke/python-80-valid/result.json",
+      "report_sha256": "50fb9be91fead4cfb8342e106f08a606b8598a5669eb8f077c30bf88d5787b6c"
+    },
+    {
+      "candidate": "python",
+      "blocks": 80,
+      "case": "missing-block",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-80-missing-block/result.json",
+      "report_sha256": "8c66fdf6300db59cdabab9ecec574c39badebf2d4832c3abb6e1d7d4327a317b"
+    },
+    {
+      "candidate": "python",
+      "blocks": 80,
+      "case": "number",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-80-number/result.json",
+      "report_sha256": "2d699c9d0241b2048fbf90dc56b34b116fb3da0fd2341f5dc3c93a1b7e05cf98"
+    },
+    {
+      "candidate": "python",
+      "blocks": 80,
+      "case": "table-cell",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-80-table-cell/result.json",
+      "report_sha256": "144bad177049871282b28c8af08d2886c4151563d5746531e7b219094c492239"
+    },
+    {
+      "candidate": "python",
+      "blocks": 80,
+      "case": "formula",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-80-formula/result.json",
+      "report_sha256": "39d208337ebe97458570fc8fa6996f47eb2721a8c54beb1550fbf738ce956b15"
+    },
+    {
+      "candidate": "python",
+      "blocks": 80,
+      "case": "protected-token",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/python-80-protected-token/result.json",
+      "report_sha256": "c482a1b01b95a0f08044df0a1649b468a041c2c1e13408100af3d0eca3453551"
+    },
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "terminal-good",
+      "status": "passed",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "error": null,
+      "report": "smoke/python-8-valid-terminal-good/resume-result.json",
+      "report_sha256": "a40b916e67ac9522b48f274705d0577b80990e609605b6a6b6b2f65b99f84ea3"
+    },
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "terminal-stale",
+      "status": "blocked",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "error": "ValueError: Changed artifacts: last receipt no longer matches",
+      "report": "smoke/python-8-valid-terminal-stale/resume-result.json",
+      "report_sha256": "812a510cc60c5d5fd96539eff4ac8bc7781e5ef7ec3ba84afe1b496bdbde79f2"
+    },
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "fault-before",
+      "status": "blocked",
+      "observed_state": "CREATED",
+      "effect_count": 2,
+      "error": "ValueError: Uncertain effect: pending receipt blocks resume",
+      "report": "smoke/python-8-valid-fault-before/resume-result.json",
+      "report_sha256": "55b9be80e08461146c402c72750ced462bde83c7d65d5691a2ef329a2afc74db"
+    },
+    {
+      "candidate": "python",
+      "blocks": 8,
+      "case": "fault-after",
+      "status": "blocked",
+      "observed_state": "PLANNED",
+      "effect_count": 2,
+      "error": "ValueError: Uncertain effect: pending receipt blocks resume",
+      "report": "smoke/python-8-valid-fault-after/resume-result.json",
+      "report_sha256": "bfc4daac41a54506a4cc57666af86536b92e06f859b2dac772ce87a232b94e8f"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "valid",
+      "status": "passed",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "report": "smoke/langgraph-8-valid/result.json",
+      "report_sha256": "4475236534ddcd2fe02adb86ba65830c9fff53a8045b5f5e892973f48d809935"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "missing-block",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-8-missing-block/result.json",
+      "report_sha256": "02e7812e370ecf0dddc2078ebb1f90b82544310a789b6d39f17341e6a01762de"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "number",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-8-number/result.json",
+      "report_sha256": "ba37a7210793503303f73cd7436ad4e18b1679efc80f350e2b90761c7bd6b5e2"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "table-cell",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-8-table-cell/result.json",
+      "report_sha256": "d8833c9c19292a2b483e60649a12145dd4f7c62f49f4651ef8556b026ae6fc42"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "formula",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-8-formula/result.json",
+      "report_sha256": "8bf49ccdd6ca6294141485a82d2e90b7bb20468a20a5c2ce0bc8dab35b38ab19"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "protected-token",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-8-protected-token/result.json",
+      "report_sha256": "7926cd5c92bde22b024c8093b5f65eb33d036f56b316941853fe0cec3569cdca"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 80,
+      "case": "valid",
+      "status": "passed",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "report": "smoke/langgraph-80-valid/result.json",
+      "report_sha256": "e5b8ba6512ecbc1e6354315179013e4055f98fb4ce9c75f02879dcf8a30fb286"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 80,
+      "case": "missing-block",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-80-missing-block/result.json",
+      "report_sha256": "073569049231883ea83bca6864f7038c68b1596b867a4c62711c8f4f0b3c0c44"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 80,
+      "case": "number",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-80-number/result.json",
+      "report_sha256": "330b9566ca99ddd74f14a4f06b45f0b1cb252adebdcbe991a1c7f64deeec8fdd"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 80,
+      "case": "table-cell",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-80-table-cell/result.json",
+      "report_sha256": "75a6b4e77513b61a28e910fd77deb9a330dc00f0917e0efa63ed60e3545968ad"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 80,
+      "case": "formula",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-80-formula/result.json",
+      "report_sha256": "52ee99182d15ab950ef8e27b5560753ac7bdb5837e93448d5cb8825631cc54e9"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 80,
+      "case": "protected-token",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langgraph-80-protected-token/result.json",
+      "report_sha256": "e54d3ae6f160c6e62812fe8c64fa15628e7b8879625e4d178debed3c8af29a69"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "terminal-good",
+      "status": "passed",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "error": null,
+      "report": "smoke/langgraph-8-valid-terminal-good/resume-result.json",
+      "report_sha256": "ed0682b4b8e39506bde29751c7aa46227515c98d5690c6064415faee4352532d"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "terminal-stale",
+      "status": "blocked",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "error": "ValueError: Changed artifacts: last receipt no longer matches",
+      "report": "smoke/langgraph-8-valid-terminal-stale/resume-result.json",
+      "report_sha256": "17a91a4235c35a0c77bf50039b08bb06965e51259862aa48994a65a252c8cae3"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "fault-before",
+      "status": "blocked",
+      "observed_state": "CREATED",
+      "effect_count": 2,
+      "error": "ValueError: Uncertain effect: pending receipt blocks resume",
+      "report": "smoke/langgraph-8-valid-fault-before/resume-result.json",
+      "report_sha256": "366a27576d6e3736ba011e767c3ed723b4b04d5c24df172bb2ce7a7bc9827c7d"
+    },
+    {
+      "candidate": "langgraph",
+      "blocks": 8,
+      "case": "fault-after",
+      "status": "blocked",
+      "observed_state": "PLANNED",
+      "effect_count": 2,
+      "error": "ValueError: Uncertain effect: pending receipt blocks resume",
+      "report": "smoke/langgraph-8-valid-fault-after/resume-result.json",
+      "report_sha256": "4f989bc80f7095a0c1253b5f231f2cb55b0032bcb07f01695c9f869f5b340d7c"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "valid",
+      "status": "passed",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "report": "smoke/langchain-8-valid/result.json",
+      "report_sha256": "b77ebf84f375cc50f0cac1149dacc20fd0cde3c6177e671ef0a2473218b60d43"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "missing-block",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-8-missing-block/result.json",
+      "report_sha256": "97a7024f2b8c133adcb05e2482d2954beee63b8a4258b510273481930a7c355f"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "number",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-8-number/result.json",
+      "report_sha256": "264b31a3312c34f33a623ced4f660b24345368d4b08424d42ba3e61bddea153b"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "table-cell",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-8-table-cell/result.json",
+      "report_sha256": "4f28230f735852d029ec2f8a35ec76067acc039771fda9c77c64df717f8f24a5"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "formula",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-8-formula/result.json",
+      "report_sha256": "7f76a143fbf790b11883c6fd178e759a8dbe822302c80065c893f5f0f9492ce3"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "protected-token",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-8-protected-token/result.json",
+      "report_sha256": "7cf3aa692c6d2ba5e17c04532c4dc3b2db64d66731c4be498a80a485bc2407ba"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 80,
+      "case": "valid",
+      "status": "passed",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "report": "smoke/langchain-80-valid/result.json",
+      "report_sha256": "3c9253dee1df7b1e3fcdebfa7f4779cc23c6069c1ed2158a54edc1b3d60c7e0b"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 80,
+      "case": "missing-block",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-80-missing-block/result.json",
+      "report_sha256": "21ea01ce5b4db255b2cc43894434cf515dcd822e0f62eeaba0e91b8e23518668"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 80,
+      "case": "number",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-80-number/result.json",
+      "report_sha256": "96fd481e3f630b1570a45bcff11aed39cf240d38b1dda5673b6c4845efbea073"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 80,
+      "case": "table-cell",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-80-table-cell/result.json",
+      "report_sha256": "de3b80a714db0adb733638817f545ad5d859f256fce7e506be1ac51ff65e5817"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 80,
+      "case": "formula",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-80-formula/result.json",
+      "report_sha256": "cae61bbc356cb52f2fcb494f691cc44cd67a28426bf22cd087b12a3d81d89dc5"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 80,
+      "case": "protected-token",
+      "status": "passed",
+      "observed_state": "PILOT_FAILED",
+      "effect_count": 4,
+      "report": "smoke/langchain-80-protected-token/result.json",
+      "report_sha256": "e0e3d655ef4da5dc523fcaf078e177069ed506c1a6053a452817d9ab2a915e31"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "terminal-good",
+      "status": "passed",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "error": null,
+      "report": "smoke/langchain-8-valid-terminal-good/resume-result.json",
+      "report_sha256": "2f23e0f56e790c5821fbe1ce4bbcd4cc60d504703317da7aafcc6af8f5d02b36"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "terminal-stale",
+      "status": "blocked",
+      "observed_state": "DELIVERED",
+      "effect_count": 7,
+      "error": "ValueError: Changed artifacts: last receipt no longer matches",
+      "report": "smoke/langchain-8-valid-terminal-stale/resume-result.json",
+      "report_sha256": "a8a689063c57e55ebf41fc20b7ab97a43d37b8083e0dc9b8956d5eeff50c43c3"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "fault-before",
+      "status": "blocked",
+      "observed_state": "CREATED",
+      "effect_count": 2,
+      "error": "ValueError: Uncertain effect: pending receipt blocks resume",
+      "report": "smoke/langchain-8-valid-fault-before/resume-result.json",
+      "report_sha256": "56771f66de176688da50594463b4129bbbe91c6c16888469c6d63c17cbe41f14"
+    },
+    {
+      "candidate": "langchain",
+      "blocks": 8,
+      "case": "fault-after",
+      "status": "blocked",
+      "observed_state": "PLANNED",
+      "effect_count": 2,
+      "error": "ValueError: Uncertain effect: pending receipt blocks resume",
+      "report": "smoke/langchain-8-valid-fault-after/resume-result.json",
+      "report_sha256": "0453dfbb778ec3c3077c871a076d073f8b6fc3c18c9372033503c5e2db1c09f7"
+    }
+  ],
+  "limits": [
+    "No winner selected",
+    "No probabilistic pilot or real PDF",
+    "No role-job isolation claim for synthetic trusted controller",
+    "Uncertain effects blocked; automatic recovery not implemented",
+    "Full cases D01-D14, repetitions and performance measurements pending"
+  ]
+}
