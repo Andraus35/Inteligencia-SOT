@@ -1,0 +1,131 @@
+{
+  "branch": "dados/retomada-t3-20261016-v1",
+  "distribution_branch_only": true,
+  "files": [
+    {
+      "bytes": 4040,
+      "file": "RESTAURAR.md",
+      "parts": [
+        {
+          "bytes": 4040,
+          "file": "RESTAURAR.md",
+          "sha256": "a312c43877892dc5e0829100bbda8fbfb2804b803d1f33be0d7f238e882c786d"
+        }
+      ],
+      "sha256": "a312c43877892dc5e0829100bbda8fbfb2804b803d1f33be0d7f238e882c786d"
+    },
+    {
+      "bytes": 561,
+      "file": "SHA256SUMS",
+      "parts": [
+        {
+          "bytes": 561,
+          "file": "SHA256SUMS",
+          "sha256": "71cf1914f7f2cc05e990f90ce30bb578df832c4496c68712625b45a807898349"
+        }
+      ],
+      "sha256": "71cf1914f7f2cc05e990f90ce30bb578df832c4496c68712625b45a807898349"
+    },
+    {
+      "bytes": 38422,
+      "file": "contexto-documental-origem-20261016.tar.gz",
+      "parts": [
+        {
+          "bytes": 38422,
+          "file": "contexto-documental-origem-20261016.tar.gz",
+          "sha256": "8dadc12f2574e31d0ef0b16d45ebeb865b248e6ee41c442fe367cc6068dce369"
+        }
+      ],
+      "sha256": "8dadc12f2574e31d0ef0b16d45ebeb865b248e6ee41c442fe367cc6068dce369"
+    },
+    {
+      "bytes": 100410058,
+      "file": "fontes-pdf-20261016.tar.gz",
+      "parts": [
+        {
+          "bytes": 25165824,
+          "file": "fontes-pdf-20261016.tar.gz.part000",
+          "sha256": "1a6e3c9f7122e8943aa70835146490e458aac5e09a0a78b98647a682eba310ab"
+        },
+        {
+          "bytes": 25165824,
+          "file": "fontes-pdf-20261016.tar.gz.part001",
+          "sha256": "72c37c9cc091efb02b29f8d331ac2a8b38a45e432ec1f2d9aea8190ea36dd6bf"
+        },
+        {
+          "bytes": 25165824,
+          "file": "fontes-pdf-20261016.tar.gz.part002",
+          "sha256": "ba74a88ceb3f5cb55126c90239e9ad15f55ec2d9b491bf9249713d83a6e2ce14"
+        },
+        {
+          "bytes": 24912586,
+          "file": "fontes-pdf-20261016.tar.gz.part003",
+          "sha256": "46bababd585938aee623f2b24bffe78a1a3d96893f40155accbdaa64274f6028"
+        }
+      ],
+      "sha256": "1973f2f82d400d8f7158bc81bedcbbb4c71fb465254fabc32f52f63d3bfac300"
+    },
+    {
+      "bytes": 375737,
+      "file": "inventario.json",
+      "parts": [
+        {
+          "bytes": 375737,
+          "file": "inventario.json",
+          "sha256": "d21027dbb6122e34046a316ade5b488bbf2eeff4d9aadc7353e0c36ee2e4b4b4"
+        }
+      ],
+      "sha256": "d21027dbb6122e34046a316ade5b488bbf2eeff4d9aadc7353e0c36ee2e4b4b4"
+    },
+    {
+      "bytes": 107902498,
+      "file": "ocr-referencia-t3-20261016.tar.gz",
+      "parts": [
+        {
+          "bytes": 25165824,
+          "file": "ocr-referencia-t3-20261016.tar.gz.part000",
+          "sha256": "7b9bdc3b00f127384dd8da45264cfb383c7dc9524be8799a0dceb33f95573fe9"
+        },
+        {
+          "bytes": 25165824,
+          "file": "ocr-referencia-t3-20261016.tar.gz.part001",
+          "sha256": "764bd19c3f3f1a60d123bf91b90812966b53550c04c4cd93191142d26ab07072"
+        },
+        {
+          "bytes": 25165824,
+          "file": "ocr-referencia-t3-20261016.tar.gz.part002",
+          "sha256": "b2b1e31fcf4a78c2a42570a8290ae7b01fdcfaa691033c4a4b1c643b7df34aa3"
+        },
+        {
+          "bytes": 25165824,
+          "file": "ocr-referencia-t3-20261016.tar.gz.part003",
+          "sha256": "7581f6ad8664c3bd14b68db174d070fc641cf2d8ffa2fc2e96fdb09580fa1967"
+        },
+        {
+          "bytes": 7239202,
+          "file": "ocr-referencia-t3-20261016.tar.gz.part004",
+          "sha256": "9c997b3b00a183f34c7e778611e7130fb25a5657667607c4a98ad2b2fec0903c"
+        }
+      ],
+      "sha256": "ec69cda4a17d00b49723ae34f8cdb4d523ce99a2687263c880249fbb87ccddfc"
+    },
+    {
+      "bytes": 8464854,
+      "file": "t3-review-ready-20261016-v2.zip",
+      "parts": [
+        {
+          "bytes": 8464854,
+          "file": "t3-review-ready-20261016-v2.zip",
+          "sha256": "5d272f77cf230c10be12d9b1cb9626b81e5e276f32844deb8b64a23a8c0db20d"
+        }
+      ],
+      "sha256": "5d272f77cf230c10be12d9b1cb9626b81e5e276f32844deb8b64a23a8c0db20d"
+    }
+  ],
+  "path": "docs/retomada/dados",
+  "release_upload_status": "BLOCKED_HTTP_401_uploads.github.com; native Git push is supported",
+  "repository": "Andraus35/Inteligencia-SOT",
+  "schema": "private-git-data-parts-v1",
+  "source_local_head": "673e33475049bf1dfc53c135e1ed3d395c6e01d5",
+  "visibility_confirmed": "private"
+}
