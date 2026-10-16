@@ -40,8 +40,9 @@ e [contrato/protocolo proposto](rag/traducao/specs/BENCHMARK-OCR-PROVENIENCIA.md
 [Contrato OCR integrado](docs/CONTRATO-OCR-IMPLEMENTADO.md): fonte scan é
 vinculada ao original, raster, regiões e observação bruta antes do candidato;
 o host revalida esses vínculos em aprovação, avanço e entrega. Próxima etapa:
-obter inventário/gold OCR e referência bilíngue competentes, resolver a
-ambiguidade do piloto02 e preparar nova execução. Testes sintéticos de
+obter inventário/gold OCR e referência/glossário competentes; a redação da
+ambiguidade já foi escolhida para a nova referência. Preparar nova execução,
+preservando o bloqueio histórico do piloto02. Testes sintéticos de
 integridade não homologam a transcrição nem a tradução do livro.
 Preparação T3 avançou com [pacotes OCR dos pilotos reais](docs/PREPARACAO-OCR-PILOTOS-2026-10-13.md):
 8 páginas, TXT/TSV/crops e versões HTML/Markdown rastreáveis, ainda em revisão
@@ -115,3 +116,8 @@ checker existente; precisa ser vinculada à nova produção. Obter contrato OCR
 revisado, glossário/ref. bilíngue competentes aprovados, congelar plano atual
 e executar nova run/piloto pelo launcher. Não avançar livro completo por PASS
 numérico ou PDF de conferência; versão LLM interna indisponível segue null.
+
+Auditoria de leitura/continuidade: [mecanismos e gaps observados](docs/AUDITORIA-LEITURA-CONTINUIDADE-2026-10-15.md).
+A leitura é orientada por tarefa; hashes de parte dos contratos são conferidos,
+mas não existe gate universal de consumo/atualização desses documentos. A análise
+não modifica política nem transforma handoff atualizado em aprovação documental.

@@ -1,6 +1,6 @@
 # Catálogo e timeline — Inteligência SOT
 
-Atualização: 2026-10-16, UTC. Este é o handoff de sessão; ler junto ao
+Atualização: 2026-10-15, America/Cuiaba (execução UTC16/10). Este é o handoff de sessão; ler junto ao
 [ROADMAP.md](ROADMAP.md), à política vigente e à matriz. Não concede aprovação,
 não substitui evidência nem traz cópias de PDFs/dados privados.
 
@@ -55,6 +55,14 @@ a cadeia LLM completa, MQM humano, holdout e resolução do piloto02 seguem pend
 
 ## Timeline e entregas
 
+Auditoria de15/10, America/Cuiaba: [leitura e continuidade](docs/AUDITORIA-LEITURA-CONTINUIDADE-2026-10-15.md).
+Trinta testes existentes e21 sondagens controladas: hashes gerais/specs bloqueiam
+alterações, mas roadmap/handoff/atomic-spec não estão vinculados à run e quatro
+instruções locais podem mudar na mesma execução. Sem gate transversal de leitura
+ou atualização por diff. Corrigidos os próximos passos antigos abaixo; launcher,
+política, AGENTS e handoff histórico preservados. Fechar os gaps exige mecanismo
+no executor; o relatório não declara essa implementação concluída.
+
 Atualização de16/10UTC: projeção fonte137 IDs→79 regiões/58 incorporados,
 11 painéis com raster idêntico aos originais e medições revisadas por auditor
 interno independente.51 caixas ajustadas; quatro cabeçalhos antes vazios.
@@ -97,8 +105,9 @@ O histórico Git conserva versões; marcos anteriores não certificam fontes nov
 
 Gate de artefato integrado ao fluxo real, com bloqueio de execuções históricas
 sem evidência atual. Próximo: contrato de OCR revisado contra as páginas
-escaneadas, referência bilíngue competente e resolução da ambiguidade material
-do piloto02 antes de revalidar/ampliar tradução. Comparação completa de
+escaneadas e referência/glossário competentes; a redação da ambiguidade já foi
+escolhida para a nova preparação. Preservar o bloqueio histórico do piloto02 e
+validar a nova referência/plano antes de revalidar/ampliar tradução. Comparação completa de
 motores/frameworks e seleção T6 pendentes.
 Manter evidências em [TASKS.md](rag/traducao/specs/TASKS.md).
 

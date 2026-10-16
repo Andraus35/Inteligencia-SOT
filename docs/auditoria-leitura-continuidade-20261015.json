@@ -1,0 +1,311 @@
+{
+  "schema": "project-reading-continuity-audit-v1",
+  "recorded_at_local": "2026-10-15T22:39:14.578524-04:00",
+  "examined_commit": "8edbc469f55064f9480459b13491e8878337bcb6",
+  "mode": "AUDIT_ONLY_NO_ENFORCEMENT_CHANGE",
+  "probes": [
+    {
+      "id": "volatile-change:ROADMAP.md",
+      "operation": "load_run after metadata edit",
+      "observed": "ACCEPTED",
+      "run_governance_binding_unchanged": true,
+      "expectation": "gap demonstrated; document not bound"
+    },
+    {
+      "id": "volatile-change:CATÁLOGO.md",
+      "operation": "load_run after metadata edit",
+      "observed": "ACCEPTED",
+      "run_governance_binding_unchanged": true,
+      "expectation": "gap demonstrated; document not bound"
+    },
+    {
+      "id": "volatile-change:atomic-spec.md",
+      "operation": "load_run after metadata edit",
+      "observed": "ACCEPTED",
+      "run_governance_binding_unchanged": true,
+      "expectation": "gap demonstrated; document not bound"
+    },
+    {
+      "id": "volatile-change:docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md",
+      "operation": "load_run after metadata edit",
+      "observed": "ACCEPTED",
+      "run_governance_binding_unchanged": true,
+      "expectation": "gap demonstrated; document not bound"
+    },
+    {
+      "id": "root-context-membership",
+      "observed": {
+        "transported": [
+          "AGENTS.md",
+          "docs/governanca/DECISOES.md",
+          "docs/governanca/LEITURA-AGENTES.md",
+          "docs/governanca/POLITICA.md"
+        ],
+        "requested_documents_missing": [
+          "ROADMAP.md",
+          "CATÁLOGO.md",
+          "atomic-spec.md",
+          "docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md"
+        ]
+      },
+      "expectation": "root AGENTS transported; volatile documents absent"
+    },
+    {
+      "id": "local-instruction-change:AGENTS.md",
+      "observed": "ACCEPTED_SAME_RUN",
+      "changed_content_in_new_context": true,
+      "expectation": "gap demonstrated; local instructions change without init binding invalidation"
+    },
+    {
+      "id": "local-instruction-change:MASTER-AGENTES.md",
+      "observed": "ACCEPTED_SAME_RUN",
+      "changed_content_in_new_context": true,
+      "expectation": "gap demonstrated; local instructions change without init binding invalidation"
+    },
+    {
+      "id": "local-instruction-change:MASTER-PROJETO-TRADUCAO.md",
+      "observed": "ACCEPTED_SAME_RUN",
+      "changed_content_in_new_context": true,
+      "expectation": "gap demonstrated; local instructions change without init binding invalidation"
+    },
+    {
+      "id": "local-instruction-change:README-HARNESS.md",
+      "observed": "ACCEPTED_SAME_RUN",
+      "changed_content_in_new_context": true,
+      "expectation": "gap demonstrated; local instructions change without init binding invalidation"
+    },
+    {
+      "id": "registered-change:AGENTS.md",
+      "observed": "BLOCKED",
+      "reason": "Governança geral alterada: AGENTS.md",
+      "expectation": "positive control hash gate works"
+    },
+    {
+      "id": "registered-change:docs/governanca/POLITICA.md",
+      "observed": "BLOCKED",
+      "reason": "Governança geral alterada: docs/governanca/POLITICA.md",
+      "expectation": "positive control hash gate works"
+    },
+    {
+      "id": "registered-change:docs/governanca/LEITURA-AGENTES.md",
+      "observed": "BLOCKED",
+      "reason": "Governança geral alterada: docs/governanca/LEITURA-AGENTES.md",
+      "expectation": "positive control hash gate works"
+    },
+    {
+      "id": "registered-change:docs/governanca/CONTRATOS.md",
+      "observed": "BLOCKED",
+      "reason": "Governança geral alterada: docs/governanca/CONTRATOS.md",
+      "expectation": "positive control hash gate works"
+    },
+    {
+      "id": "registered-change:docs/governanca/DECISOES.md",
+      "observed": "BLOCKED",
+      "reason": "Governança geral alterada: docs/governanca/DECISOES.md",
+      "expectation": "positive control hash gate works"
+    },
+    {
+      "id": "role-contract-change",
+      "observed": "BLOCKED",
+      "reason": "Contrato de agente mudou ou não foi vinculado; requer nova execução",
+      "expectation": "positive control role binding works"
+    },
+    {
+      "id": "hook-no-read-receipt:0:Edit",
+      "observed": "ALLOWED",
+      "reason": "Caminho permitido; aprovação de política e governança continuam obrigatórias.",
+      "input": {
+        "file_path": "scripts/probe-owned.py"
+      },
+      "expectation": "no read/continuity attestation supplied"
+    },
+    {
+      "id": "hook-no-read-receipt:1:Write",
+      "observed": "ALLOWED",
+      "reason": "Caminho permitido; aprovação de política e governança continuam obrigatórias.",
+      "input": {
+        "file_path": "docs/probe-owned.md"
+      },
+      "expectation": "no read/continuity attestation supplied"
+    },
+    {
+      "id": "hook-no-read-receipt:2:Bash",
+      "observed": "ALLOWED",
+      "reason": "Nenhum padrão destrutivo explícito reconhecido; permissões do executor continuam válidas.",
+      "input": {
+        "command": "git commit -m synthetic-audit"
+      },
+      "expectation": "no read/continuity attestation supplied"
+    },
+    {
+      "id": "hook-no-read-receipt:3:Bash",
+      "observed": "ALLOWED",
+      "reason": "Nenhum padrão destrutivo explícito reconhecido; permissões do executor continuam válidas.",
+      "input": {
+        "command": "python3 -c \"print(1)\""
+      },
+      "expectation": "no read/continuity attestation supplied"
+    },
+    {
+      "id": "hook-registration",
+      "observed": {
+        "events": [
+          "PreToolUse",
+          "PostToolUse"
+        ],
+        "pre_matcher": "Bash|Edit|Write",
+        "post_matcher": "Edit|Write"
+      },
+      "expectation": "no Read/SessionStart/Stop match and no Codex hook registration"
+    },
+    {
+      "id": "real-docker-child-without-context-read",
+      "observed": "EXIT_0",
+      "command": "python -S -c print(marker)",
+      "context_or_receipt_opened_by_child": false,
+      "expectation": "delivered context is not an enforced consumer-read acknowledgment"
+    }
+  ],
+  "probe_count": 21,
+  "files": {
+    "AGENTS.md": "b67d6015b61a64abcbb1c09bf49bf82135963c6c9a44340608c8247aeb8e5819",
+    "ROADMAP.md": "80aa1e0f80f7cc6e8190524ac1da121f4d32768674c1a993ce34cd9b2321ae42",
+    "CATÁLOGO.md": "56df630d8d461795e20249cb0bb1da7711cf9da33498632a4b6aed20c85edddc",
+    "atomic-spec.md": "1f6130c045e05618aab5e4665604290edef71df4314beb4b9cc092d32b99353e",
+    "docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md": "228540343c285512fcc643cd98c0637103b49146ec771290237bd0841f44abfd",
+    "rag/traducao/AGENTS.md": "4c667b4246ecfe98f44c57b9c1d6905f8d3ba896cf0de941234729686c960f22",
+    "rag/traducao/MASTER-AGENTES.md": "4bdfab34920643e65844bc7d9026a8a96c06fb80dff88b118d4184df5e95a5f9",
+    "rag/traducao/MASTER-PROJETO-TRADUCAO.md": "bacd5e75e6b91b033e1d365ed07df02eaff5a4316bd719cc484d8bbe67c26fd9",
+    "rag/traducao/README-HARNESS.md": "34dce342006a3a381652c72f455da4ee16cac996d1bc603d87d7982fb33d96f7",
+    "rag/traducao/harness/harness.py": "4e499bfb034dfa43b17e6384a11f857835b46ba4fe61180f476320642b6a1ce3",
+    "docs/governanca/registro.json": "cd8f334c602f1a1cd03759413fd6b783c773f0139ef14785e58d44eb7ee60fa4",
+    ".claude/settings.json": "73bee7ce3dda88af9afb14ee0e91d1e7ffa16ab4d4b5e866b7c95cd53c481b86",
+    ".claude/hooks/guard_tools.py": "9a05380354e08975de727739a8de429f5b66bc446a482e87a8537c08f6af6086",
+    ".claude/hooks/feedback.py": "007d916e0468efe60d9286f2a5df9e2e99412bbd0728d5407c73aa495aaedfb9",
+    ".pre-commit-config.yaml": "1a99bdb96914e081365d311d7518a7e1a32f5ce4beedc6fb6a0b67332369d340",
+    ".github/workflows/harness-quality.yml": "3e3a1678730151fd7dbbdb6aaf43b5df248cac70a86648fe5b89be015deb6bfd",
+    "Makefile": "5a0c64a7cce231228af475e044d90f27f16b8e2f4cb03c5b59c6fce5705e2303"
+  },
+  "production_book_run_touched": false,
+  "cognitive_reading_proven": false,
+  "deterministic_per_operation_read_gate_present": false,
+  "deterministic_continuity_update_gate_present": false,
+  "limits": [
+    "Mutation acceptance is a demonstrated gap in document coverage, not a newly implemented safeguard",
+    "Checks hash/transport and callable behavior; cannot prove model comprehension",
+    "Claude hooks were invoked as functions; not claimed automatically active in this Codex client",
+    "GitHub remote CI/branch protection not verified"
+  ],
+  "scope": "Verification only; gaps remain open. No production behavior changed.",
+  "existing_tests": {
+    "hooks_and_eval": {
+      "passed": 23,
+      "failed": 0,
+      "subtests_passed": 25
+    },
+    "selected_governance_contract_tests": {
+      "passed": 7,
+      "failed": 0,
+      "deselected": 39,
+      "subtests_passed": 5
+    },
+    "distinct_test_functions_passed": 30,
+    "subtests_not_additional_functions": true
+  },
+  "controlled_probes": 21,
+  "final_private_evidence": [
+    {
+      "path": "rag/traducao/work/governance-read-audit-20261015/probe.py",
+      "sha256": "4a32ae69782fc520d2733d161c6e5a13541fae31c16da4127e7572bbafcf5d19",
+      "bytes": 7025
+    },
+    {
+      "path": "rag/traducao/work/governance-read-audit-20261015/probes-v2.json",
+      "sha256": "480cb3c9841c55e06df835bb8adc7a8699ffd6416a9ffd33da72a45c8be37b60",
+      "bytes": 8395
+    },
+    {
+      "path": "rag/traducao/work/governance-read-audit-20261015/probes-v2.log",
+      "sha256": "760b58f4bbd7c0f6f56d86f8506f927f08c476c5c1559957fdeba60220277a22",
+      "bytes": 190
+    },
+    {
+      "path": "rag/traducao/work/governance-read-audit-20261015/governance-regressions.log",
+      "sha256": "6fe25ad5d9f45ca49ebb26b48e5b6b836d374cd1ed440e72da9ae886c7ecece7",
+      "bytes": 127
+    },
+    {
+      "path": "rag/traducao/work/governance-read-audit-20261015/feedback.log",
+      "sha256": "b2df5a185934ecfd2dca436454556a8937b070a12c95adb9ff457d5faf63983e",
+      "bytes": 477
+    },
+    {
+      "path": "rag/traducao/work/governance-read-audit-20261015/final-checks.log",
+      "sha256": "0a02911df5075a22816e6d5bde71e4187c315cef83103ee82d7552fcc984c54a",
+      "bytes": 883
+    },
+    {
+      "path": "rag/traducao/work/governance-read-audit-20261015/eval-a.log",
+      "sha256": "2cf3283692780df1ece3af69ecff23b916c66db61b10439c2c7532c437b4d086",
+      "bytes": 977
+    }
+  ],
+  "additional_test_log": {
+    "path": "rag/traducao/work/governance-read-audit-tests-initial.log",
+    "sha256": "23d5d088c766284a3c39957e99347b5cca27352dfe16d48c5dbba02ab678478e",
+    "bytes": 94
+  },
+  "report": {
+    "path": "docs/AUDITORIA-LEITURA-CONTINUIDADE-2026-10-15.md",
+    "sha256": "f2c365dc140261e7aaa31fdae7eb9d66124a8765a14d3b6237f263b5fbed2083",
+    "bytes": 7821
+  },
+  "current_navigation": [
+    {
+      "path": "CATÁLOGO.md",
+      "sha256": "461bbad9eb6dc81b80a19024841b965afdd6f2762004dd023adcc70070b599f9",
+      "bytes": 47453
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "016cb1f34a3fd7942e07a474760ac0e650d700d2a2c60585c62a8a2747c522b0",
+      "bytes": 10321
+    }
+  ],
+  "documentary_corrections": [
+    "CATÁLOGO current next action no longer asks user to choose already chosen ambiguity wording",
+    "ROADMAP current next action preserves scoped decision and historical pilot02 block"
+  ],
+  "unchanged_normative_historical_and_control_files": [
+    "AGENTS.md",
+    "atomic-spec.md",
+    "docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md",
+    "rag/traducao/AGENTS.md",
+    "rag/traducao/harness/harness.py",
+    "docs/governanca/registro.json",
+    ".claude/hooks/guard_tools.py",
+    ".claude/hooks/feedback.py"
+  ],
+  "open_findings": [
+    "READ-001",
+    "READ-002",
+    "READ-003",
+    "READ-004"
+  ],
+  "full_suite_repeated": false,
+  "reason_full_suite_not_repeated": "Audit/documents only; production code and controls unchanged; prior888 test result belongs to OCR delivery, not this audit",
+  "new_enforcement_implemented": false,
+  "full_project_read_update_guaranteed": false,
+  "eval_A": {
+    "run_id": "reading-continuity-20261015-a1",
+    "findings": 0,
+    "broken": 0,
+    "scope": "Existing full instruction scope; references and commands, not semantic freshness or read proof"
+  },
+  "official_score": {
+    "earned": 98,
+    "maximum": 105,
+    "level": 4,
+    "not_proof_of_agent_reading": true
+  }
+}
