@@ -8,7 +8,8 @@ tem20 defeitos observados; duas falhas numéricas críticas foram recusadas por 
 Revisão interna não é gold competente. A frase sobre volatilidade já foi decidida.
 Manter fontes/rasters/relatórios em área privada; Git público recebe só técnica.
 
-Próximos passos: revisão competente OCR/ordem editorial, referência/glossário;
+Para avançar o documento: restaurar pacotes privados já prontos no outro ambiente,
+conforme `progresso/transferencia.json`, e designar revisão competente OCR/ordem editorial, referência/glossário;
 novo plano/configuração e piloto sem críticos/maiores abertos. Históricos intactos.
 Partes2/4 ausentes não bloqueiam esse piloto e continuam pendentes para livro inteiro.
 
@@ -27,10 +28,26 @@ Referências: [catálogo](../CATÁLOGO.md), [roadmap](../ROADMAP.md),
 ## Sessão de correção/progressão — 16/10
 
 Base principal reconciliada com673e334; overlay T4 antigo preservado por hash.
-Primeira correção: provisionamento Poppler/Tesseract/Pandoc/fontes no CI, com
-preflight que recusa ausência. Próxima ação técnica: fila de achados/componentes,
-projeção no roadmap e memória/retomada por sessão, conforme o plano em
-[correcao/PLANO.md](correcao/PLANO.md). Livro/gold/corpus continuam sem aprovação.
+CI de provisionamento verde no commit5e69c53, run38961957195 (evidência em
+`correcao/ci-provisionamento.json`). PROG-01 implementa fila canônica, memória
+tipada e checkpoint, inventário e guarda de publicação técnica, validado no escopo técnico.
+Retomada obrigatória: `make resume SESSION=ID_NOVO`; seguir o primeiro item
+elegível do bloco gerado no ROADMAP e ler `MEMORIA-PROJETO.md`/`PROGRESSAO-SPEC.md`.
+
+Pacotes OCR/referência/glossário e ZIP existem em outra sessão, conforme relato
+do usuário; não estão restaurados aqui. Não regenerar. Repositório privado apenas
+proposto, sem upload confirmado. Nenhum revisor humano designado; especialização
+do auditor bilíngue técnico pendente/pausada. Partes2/4 seguem ausentes. Bloqueios
+externos estão em `correcao/BLOQUEIOS-EXTERNOS.md` e na fila, sem aceite implícito.
+Livro/gold/corpus continuam sem aprovação.
+
+Sete achados técnicos fechados: AG-01/02/04/05/06/09/10. AG-03/07/08
+continuam bloqueados por evidência externa ausente. Próxima ação externa:
+transferir o ZIP privado já existente (AG-07), conferir hashes e só então
+retomar revisão/fonte. Nenhuma tarefa técnica independente está elegível.
+Validação local:1036 testes integrais com Docker, mais regressões finais, L4
+98/105; resultados/escopo em `correcao/validacao-progresso.json`. Consultar o
+CI do SHA publicado no GitHub; a evidência AG-02 refere a correção anterior.
 
 
 As três actions foram atualizadas para releases estáveis verificadas com Node24,

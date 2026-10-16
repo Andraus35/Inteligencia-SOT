@@ -21,3 +21,36 @@ closed ou nota alta. Bloqueios externos ficam explícitos com ação necessária
 a fila seleciona trabalho independente autorizado, sem dispensar a dependência.
 Não há garantia universal de semântica/cognição, ativação automática no Codex ou
 transporte de dados privados por Git. Memória pública só contém metadados técnicos.
+
+## Implantação e prevenção
+
+- Spec comportamental: `../PROGRESSAO-SPEC.md`; fila/Tasks:
+  `../progresso/estado.json`; fatos canônicos: `../progresso/memoria.json`;
+  inventário vivo: `../progresso/componentes.json`. Projeções ficam no ROADMAP e
+  `../MEMORIA-PROJETO.md`, revalidadas em make, pre-commit, CI e snapshot CTX.
+- Alteração de registro exige revisão maior; IDs conhecidos não desaparecem.
+  Checkpoints são exclusivos por ID e serializados com lock não bloqueante;
+  concorrência é recusada e requer nova tentativa após revalidar. Cadeia completa
+  é conferida por hash, com limite explícito de256 checkpoints por cadeia. Antes
+  desse limite, especificar arquivamento/continuidade com referência verificável;
+  não truncar ou apagar silenciosamente a memória.
+- Revisão contextual: confrontar a finalidade de cada mecanismo com consumidores
+  reais e o critério do achado; registrar achados e contraprovas antes de corrigir.
+  Esta implantação recebeu revisão independente somente de metadados/código, sem
+  livros, edição pelo revisor, push ou aprovação humana.
+- Publicação verifica índice e todos os commits novos. O workflow usa a base do
+  evento para cobrir commits intermediários; o publicador fixa OIDs e destino
+  efetivo e recusa checkout alterado. CI após push é detecção, não barreira prévia
+  administrativa; segredos/texto protegido em formato permitido exigem revisão.
+- Ambientes separados e retenção: `AMBIENTES.md`. Pendências externas:
+  `BLOQUEIOS-EXTERNOS.md`. Ausência de licença geral explícita em `../../NOTICE.md`
+  não concede nova licença nem exige inventar um tipo.
+
+Critério de entrega técnica: testes de progressão/publicação, suíte Docker,
+governança/CTX, lint/tipos/formato, L4 e uma nova execução CI. Só fechar cada
+achado pelo escopo comprovado; manter AG-03/07/08 bloqueados quando faltarem
+transferência, competência humana ou ação administrativa real.
+
+O relatório de auditoria é um snapshot anterior às correções. O estado atual de
+cada achado pertence à fila canônica e à sua projeção no ROADMAP; não reescrever
+o relatório histórico para aparentar que os problemas nunca ocorreram.

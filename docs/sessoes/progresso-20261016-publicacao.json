@@ -1,0 +1,20 @@
+{
+  "blocked": [
+    "AG-07",
+    "AG-08",
+    "REV-FONTE",
+    "AUDITOR-ESP",
+    "AG-03"
+  ],
+  "fingerprint": "42285a84a58fd9eb66d748f5af1be4001105e8f77626cc2d2e04e0a8050baf13",
+  "head": "5e69c533343263da4c6e53b38ad74340bd819b6e",
+  "human_approval_authenticated": false,
+  "next_task": null,
+  "opened_head": "5e69c533343263da4c6e53b38ad74340bd819b6e",
+  "previous": {
+    "path": "docs/sessoes/progresso-20261016-entrega.json",
+    "sha256": "e4994142e900eddbc2139b5d0df89aa30a2ba4874bc2376692510532e565ccfe"
+  },
+  "schema": "project-session-checkpoint-v1",
+  "session": "progresso-20261016-publicacao"
+}

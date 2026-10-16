@@ -1,0 +1,69 @@
+{
+  "schema": "private-input-preservation-observation-v1",
+  "date": "2026-10-16",
+  "files": [
+    {
+      "path": "rag/traducao/input/95134536-Evidence-Based-Technical-Analysis-0470008741-part-1.pdf",
+      "present": true,
+      "sha256": "c6eb7ad3331672d2d1dc571bad50accde1152cf4ea873a29ef0c0382cbf6433c",
+      "expected_sha256": "c6eb7ad3331672d2d1dc571bad50accde1152cf4ea873a29ef0c0382cbf6433c",
+      "matches": true
+    },
+    {
+      "path": "rag/traducao/input/95134536-Evidence-Based-Technical-Analysis-0470008741-part-3.pdf",
+      "present": true,
+      "sha256": "5d7c7945bda9873ed79f1e57ef23373e301b230fdd58dfc4b0c70322c8599b65",
+      "expected_sha256": "5d7c7945bda9873ed79f1e57ef23373e301b230fdd58dfc4b0c70322c8599b65",
+      "matches": true
+    },
+    {
+      "path": "rag/traducao/input/95134536-Evidence-Based-Technical-Analysis-0470008741-part-5.pdf",
+      "present": true,
+      "sha256": "cfe0f339143c8184065e7931ee62d437adc0e3ae769a56235091eda328d663ea",
+      "expected_sha256": "cfe0f339143c8184065e7931ee62d437adc0e3ae769a56235091eda328d663ea",
+      "matches": true
+    },
+    {
+      "path": "rag/traducao/input/95134536-Evidence-Based-Technical-Analysis-0470008741-part-6.pdf",
+      "present": true,
+      "sha256": "1b0affba5e7d6ccb127093e92f421c685f7097e1f6778f49cfc837c18ff39e7f",
+      "expected_sha256": "1b0affba5e7d6ccb127093e92f421c685f7097e1f6778f49cfc837c18ff39e7f",
+      "matches": true
+    },
+    {
+      "path": "rag/traducao/input/part1-pilot-pages-031-035.pdf",
+      "present": false
+    },
+    {
+      "path": "rag/traducao/input/part1-pilot-pages-036-038.pdf",
+      "present": false
+    },
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/package-v1",
+      "present": false,
+      "scope": "other_environment_reported"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/bilingual-reference-revision1.json",
+      "present": false,
+      "scope": "other_environment_reported"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/glossary-candidate.json",
+      "present": false,
+      "scope": "other_environment_reported"
+    },
+    {
+      "path": "rag/traducao/work/t3-review-ready-20261016-v2/INICIAR-AQUI.md",
+      "present": false,
+      "scope": "other_environment_reported"
+    },
+    {
+      "path": "rag/traducao/work/t3-review-ready-20261016-v2.zip",
+      "present": false,
+      "scope": "other_environment_reported"
+    }
+  ],
+  "book_parts_unchanged": true,
+  "no_private_contents_emitted": true
+}

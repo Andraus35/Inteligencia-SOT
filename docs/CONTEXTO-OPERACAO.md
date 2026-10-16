@@ -12,7 +12,7 @@ em cada conferência. Não promete economia de parsing nem velocidade universal.
 Na raiz do checkout existente, sem criar worktree:
 
 ```sh
-make context-open SESSION=minha-sessao
+make resume SESSION=minha-sessao
 make context-check SESSION=minha-sessao
 ```
 
@@ -89,3 +89,9 @@ humano. Os três papéis de produção e as regras IG-01..IG-10 continuam vigent
 Pesquisa e benchmark: [fontes versionadas](PESQUISA-CONTEXTO-HASH-CACHE-2026-10-15.md).
 Contrato: [Spec](CONTEXTO-SPEC.md), [Plan](CONTEXTO-PLAN.md), [Tasks](CONTEXTO-TASKS.md).
 Estado documental real: [handoff atual](HANDOFF-ATUAL.md).
+
+Retomada PROG-01 acrescenta fila canônica, memória e fetch do remoto conhecido.
+`project_progress.py resume --offline` serve só leitura diagnosticada, sem frescor
+e sem checkpoint de progresso. Encerramento usa `make checkpoint SESSION=ID`
+antes do selo final; consultar `PROGRESSAO-SPEC.md`. Hooks automáticos do Codex
+continuam não demonstrados; o procedimento explícito é obrigatório neste cliente.

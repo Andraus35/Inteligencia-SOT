@@ -1,0 +1,14 @@
+{
+  "schema": "ci-observation-v1",
+  "observed_date": "2026-10-16",
+  "source": "GitHub Actions API via gh",
+  "result": {
+    "conclusion": "success",
+    "databaseId": 38961957195,
+    "headSha": "5e69c533343263da4c6e53b38ad74340bd819b6e",
+    "status": "completed",
+    "url": "https://github.com/Andraus35/Inteligencia-SOT/actions/runs/38961957195"
+  },
+  "scope": "provisionamento documental + suite completa do commit observado",
+  "certifies_translation": false
+}

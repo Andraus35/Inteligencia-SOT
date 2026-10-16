@@ -1,0 +1,11 @@
+{
+  "schema": "checkout-reconciliation-v1",
+  "previous_head": "ca5e4b5e0f0370fdea4969ca7ed7c242d762efac",
+  "reconciled_main": "673e33475049bf1dfc53c135e1ed3d395c6e01d5",
+  "preserved_technical_overlay": {
+    "path": "rag/traducao/benchmarks/legacy-t4-20261015/manifest.json",
+    "sha256": "4d52e3bcef6cce62c75246fe7f0d3e4a27231959855aef0611f3b3cda16d3776"
+  },
+  "private_inputs_and_runs_rewritten": false,
+  "old_runs_remain_historical": true
+}

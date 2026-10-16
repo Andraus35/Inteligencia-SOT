@@ -1,5 +1,37 @@
 # Roadmap — Inteligência SOT
 
+<!-- progression:start -->
+## Sequência operacional canônica
+
+Fontes: `docs/progresso/estado.json`, memória e inventário de componentes.
+Fingerprint técnico: `6d8ca5381b1e3dac4300b19ce510ef0769bf666de2127a81431cdf22e2244962`.
+
+Próxima ação executável: **nenhuma; atender os bloqueios externos abaixo**.
+
+| Ordem / ID | Trabalho | Responsável | Estado | Dependências / bloqueio |
+|---|---|---|---|---|
+| 1 / AG-01 | Reconciliar base e preservar experimentos/historicos | Manutencao tecnica / agente da sessao | fechado | — |
+| 2 / AG-02 | Provisionar ferramentas documentais e confirmar CI completo verde | Manutencao tecnica / agente da sessao | fechado | AG-01 |
+| 3 / AG-04 | Implantar roteiro, memoria e retomada explicita verificavel | Manutencao tecnica / agente da sessao | fechado | AG-01 |
+| 4 / AG-05 | Substituir publicador historico por guarda de objetos tecnicos | Manutencao tecnica / agente da sessao | fechado | AG-04 |
+| 5 / AG-06 | Distinguir ambientes dev, sistema, historico e modelos | Manutencao tecnica / agente da sessao | fechado | AG-04 |
+| 6 / AG-09 | Classificar finalidade, dono e ciclo de vida de cada mecanismo | Manutencao tecnica / agente da sessao | fechado | AG-04 |
+| 7 / AG-10 | Eliminar ambiguidade de destino, actions e licenca | Manutencao tecnica / agente da sessao | fechado | AG-04 |
+| 8 / AG-07 | Transferir pacotes privados existentes no outro ambiente | Proprietario do ambiente de origem + coordenacao local | bloqueado | ZIP/snapshot privado ainda nao transferido a este ambiente; repositorio privado proposto nao possui upload confirmado. |
+| 9 / AG-08 | Protecao administrativa de branch e identidade de revisao | Proprietario / administrador GitHub | bloqueado | API de protecao detalhada retornou 403; main observado protected=false. Controle local nao substitui configuracao administrativa. |
+| 10 / REV-FONTE | Designar revisao humana competente da fonte/regras criticas | Usuario + revisor humano competente | bloqueado | Nenhum revisor humano competente designado; parecer de agente nao atende essa aprovacao. |
+| 11 / AUDITOR-ESP | Especializar auditor bilingue tecnico independente | Manutencao tecnica / agente da sessao | bloqueado | Especializacao informada como pendente/pausada na outra sessao; materiais privados ausentes aqui. |
+| 12 / AG-03 | Concluir precondicoes da cadeia real de traducao | Manutencao tecnica / agente da sessao | bloqueado | Fonte/gold/referencia nao aprovados; backend/configuracao e novo piloto real pendentes. |
+| 13 / T4-ATUAL | Revalidar comparacao deterministica na base atual | Manutencao tecnica / agente da sessao | aberto | AG-03 |
+| 14 / T5-PILOTO | Executar e revisar novo piloto real | Manutencao tecnica / agente da sessao | aberto | AG-03, AUDITOR-ESP |
+| 15 / T6-SELECAO | Selecionar e congelar configuracao por evidencia | Manutencao tecnica / agente da sessao | aberto | T4-ATUAL, T5-PILOTO |
+| 16 / T7-LOTE | Traduzir lote completo sob configuracao selecionada | Manutencao tecnica / agente da sessao | aberto | T6-SELECAO |
+| 17 / T8-ENTREGA | Entregar traducao com revisao e proveniencia | Manutencao tecnica / agente da sessao | aberto | T7-LOTE |
+| 18 / RAG-ESCOPO | Especificar RAG apos entrega e revisao da traducao | Manutencao tecnica / agente da sessao | aberto | T8-ENTREGA |
+
+Fechamento exige critérios e evidências por hash. Bloqueio não é resolução.
+Revisão semântica/humana e aprovação de corpus continuam decisões próprias.
+<!-- progression:end -->
 Versão: 1.0.0. Escopo confirmado: **tradução primeiro; elaboração efetiva do RAG
 depois**. Posição atual e histórico: [CATÁLOGO.md](CATÁLOGO.md). Método:
 [atomic-spec.md](atomic-spec.md). Atualizar o catálogo após entregas/impedimentos
@@ -8,7 +40,7 @@ relevantes; este roadmap define sequência, não inventa datas ou progresso.
 Retomada operacional: [geometria e OCR atuais](docs/retomada/OCR-PROJECTION-2026-10-16.md),
 com [Markdown e controles anteriores](docs/retomada/MARKDOWN-E-JULGAMENTOS-2026-10-15.md),
 complementando o [handoff histórico](docs/HANDOFF-PROXIMA-SESSAO-2026-10-15.md).
-Prioridade imediata: contrato OCR revisado; proteção literal de sinais já corrigida
+Prioridade documental T3 (dependências externas na fila acima): contrato OCR revisado; proteção literal de sinais já corrigida
 no gate de produção, com regressões de julgamento favorável falso e PDF real.
 revisão competente/aprovação da referência e do glossário antecedem nova run.
 A decisão de redação da ambiguidade já foi recebida; históricos não são migrados.
@@ -190,3 +222,12 @@ não recebem aceite automático. T3 continua bloqueada pela referência competen
 }
 ```
 <!-- context-facts:end -->
+
+## Encerramento da correção técnica — 16/10/2026
+
+Sete dos dez achados têm correção técnica/evidência registrada. AG-03/07/08
+continuam bloqueados; a primeira ação externa é receber o ZIP privado pronto
+ou snapshot da outra sessão (AG-07), conferir hashes e prosseguir com revisão
+competente e backend/piloto. O roteiro acima calcula elegibilidade; descrições
+históricas abaixo não concedem progresso automático. Ver
+`docs/correcao/validacao-progresso.json` e `docs/correcao/BLOQUEIOS-EXTERNOS.md`.

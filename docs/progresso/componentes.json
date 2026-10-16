@@ -1,0 +1,439 @@
+{
+  "schema": "project-components-v1",
+  "revision": 1,
+  "items": [
+    {
+      "id": "context-state",
+      "purpose": "Mediar controles e feedback no cliente configurado",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-04",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        ".claude/hooks/context_state.py"
+      ]
+    },
+    {
+      "id": "feedback",
+      "purpose": "Mediar controles e feedback no cliente configurado",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-04",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        ".claude/hooks/feedback.py"
+      ]
+    },
+    {
+      "id": "guard-tools",
+      "purpose": "Mediar controles e feedback no cliente configurado",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-04",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        ".claude/hooks/guard_tools.py"
+      ]
+    },
+    {
+      "id": "ocr-review-packet",
+      "purpose": "Executar regressao/diagnostico sintetico no escopo historico",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "rag/traducao/benchmarks/ocr_review_packet.py"
+      ]
+    },
+    {
+      "id": "ocr-smoke",
+      "purpose": "Executar regressao/diagnostico sintetico no escopo historico",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "rag/traducao/benchmarks/ocr_smoke.py"
+      ]
+    },
+    {
+      "id": "context-bootstrap",
+      "purpose": "Conferir bootstrap antes da execucao isolada",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-04",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "rag/traducao/harness/context_bootstrap.py"
+      ]
+    },
+    {
+      "id": "harness",
+      "purpose": "Executar launcher offline e controles do fluxo documental",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "rag/traducao/harness/harness.py"
+      ]
+    },
+    {
+      "id": "context-guard",
+      "purpose": "Conferir e transportar contexto atual, cache e escritas mediadas",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-04",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/context_guard.py",
+        ".context-policy.json",
+        ".claude/settings.json"
+      ]
+    },
+    {
+      "id": "context-impact",
+      "purpose": "Conferir simetria, impacto staged e cadeia de commits",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-04",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/context_impact.py"
+      ]
+    },
+    {
+      "id": "document-tools",
+      "purpose": "Verificar executaveis, OCR eng e fonte obrigatorios no host/CI",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-02",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/document_tools.py"
+      ]
+    },
+    {
+      "id": "harness-eval",
+      "purpose": "Executar inventario e Eval A; B/C exigem protocolo proprio",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-09",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/harness_eval.py"
+      ]
+    },
+    {
+      "id": "harness-score",
+      "purpose": "Medir gate estrutural L4 upstream pinado",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-09",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/harness_score.py"
+      ]
+    },
+    {
+      "id": "project-progress",
+      "purpose": "Validar fila, memoria, inventario e retomada/checkpoint de sessoes",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-04",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/project_progress.py",
+        "Makefile",
+        ".pre-commit-config.yaml",
+        ".github/workflows/harness-quality.yml"
+      ]
+    },
+    {
+      "id": "publication-guard",
+      "purpose": "Recusar publicacao de objetos fora do escopo tecnico",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-05",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/publication_guard.py",
+        "rag/traducao/harness/publicar.sh"
+      ]
+    },
+    {
+      "id": "translation-artifact-gate",
+      "purpose": "Conferir PDF e identidade de texto/raster contra perfil aprovado",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_artifact_gate.py"
+      ]
+    },
+    {
+      "id": "translation-artifact-stress",
+      "purpose": "Executar regressao/diagnostico sintetico no escopo historico",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "scripts/translation_artifact_stress.py"
+      ]
+    },
+    {
+      "id": "translation-challenge",
+      "purpose": "Executar regressao/diagnostico sintetico no escopo historico",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "scripts/translation_challenge.py"
+      ]
+    },
+    {
+      "id": "translation-challenge-score",
+      "purpose": "Executar regressao/diagnostico sintetico no escopo historico",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "scripts/translation_challenge_score.py"
+      ]
+    },
+    {
+      "id": "translation-hybrid-review",
+      "purpose": "Validar parecer P contextual independente junto a D recalculado",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_hybrid_review.py"
+      ]
+    },
+    {
+      "id": "translation-markdown",
+      "purpose": "Exportar e reconstruir Markdown candidato com rastreabilidade",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_markdown.py"
+      ]
+    },
+    {
+      "id": "translation-maturity",
+      "purpose": "Avaliar qualificacao de evidencias em contrato externo confiavel",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_maturity.py"
+      ]
+    },
+    {
+      "id": "translation-ocr-projection",
+      "purpose": "Preparar geometria e linhagem OCR candidatas",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_ocr_projection.py"
+      ]
+    },
+    {
+      "id": "translation-ocr-source",
+      "purpose": "Vincular fonte OCR a original, regioes e revisao exigida",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_ocr_source.py"
+      ]
+    },
+    {
+      "id": "translation-production-gate",
+      "purpose": "Integrar contratos fonte e artefato aos efeitos de producao",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_production_gate.py"
+      ]
+    },
+    {
+      "id": "translation-review-faults",
+      "purpose": "Reproduzir corrupcoes em copias de pareceres congelados",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "scripts/translation_review_faults.py"
+      ]
+    },
+    {
+      "id": "translation-run-preflight",
+      "purpose": "Congelar e conferir entradas/contexto antes de avaliacao",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_run_preflight.py"
+      ]
+    },
+    {
+      "id": "translation-stress",
+      "purpose": "Executar regressao/diagnostico sintetico no escopo historico",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "scripts/translation_stress.py"
+      ]
+    },
+    {
+      "id": "translation-stress-document",
+      "purpose": "Executar regressao/diagnostico sintetico no escopo historico",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "scripts/translation_stress_document.py"
+      ]
+    },
+    {
+      "id": "translation-stress-independent",
+      "purpose": "Reproduzir avaliacao sintetica independente congelada com ReportLab",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "scripts/translation_stress_independent.py"
+      ]
+    },
+    {
+      "id": "translation-stress-loop",
+      "purpose": "Executar regressao/diagnostico sintetico no escopo historico",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "AG-09",
+      "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
+      "paths": [
+        "scripts/translation_stress_loop.py"
+      ]
+    },
+    {
+      "id": "translation-verify",
+      "purpose": "Conferir regras deterministicas e evidencia de revisao documental",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_verify.py"
+      ]
+    },
+    {
+      "id": "translation-wmt24pp",
+      "purpose": "Preparar e pontuar paineis publicos WMT24++",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-03",
+      "reason": "Consumido por comandos/checks ou preparacao documentada; disponibilidade nao concede aprovacao de traducao.",
+      "paths": [
+        "scripts/translation_wmt24pp.py"
+      ]
+    },
+    {
+      "id": "langgraph",
+      "purpose": "Comparar retomada/estado sob os mesmos contratos",
+      "owner": "Coordenacao / desenvolvimento",
+      "lifecycle": "candidate",
+      "task": "T4-ATUAL",
+      "reason": "Nao instalado/adotado por inferencia. Requer protocolo, ambiente e evidencia proprios.",
+      "paths": []
+    },
+    {
+      "id": "langchain",
+      "purpose": "Comparar composicao LCEL sob os mesmos contratos",
+      "owner": "Coordenacao / desenvolvimento",
+      "lifecycle": "candidate",
+      "task": "T4-ATUAL",
+      "reason": "Nao instalado/adotado por inferencia. Requer protocolo, ambiente e evidencia proprios.",
+      "paths": []
+    },
+    {
+      "id": "docling-mineru-marker-olmocr-paddleocr",
+      "purpose": "Comparar parsing/OCR/estrutura quando houver protocolo util",
+      "owner": "Coordenacao / desenvolvimento",
+      "lifecycle": "candidate",
+      "task": "T4-ATUAL",
+      "reason": "Nao instalado/adotado por inferencia. Requer protocolo, ambiente e evidencia proprios.",
+      "paths": []
+    },
+    {
+      "id": "babeldoc-pdfmathtranslate",
+      "purpose": "Avaliar traducao e reconstrucao visual de PDF",
+      "owner": "Coordenacao / desenvolvimento",
+      "lifecycle": "candidate",
+      "task": "T4-ATUAL",
+      "reason": "Nao instalado/adotado por inferencia. Requer protocolo, ambiente e evidencia proprios.",
+      "paths": []
+    },
+    {
+      "id": "marian-ctranslate2",
+      "purpose": "Baseline historico de traducao; pesos/ambiente privados nao restaurados",
+      "owner": "Coordenacao / desenvolvimento",
+      "lifecycle": "blocked",
+      "task": "AG-03",
+      "reason": "Nao instalado/adotado por inferencia. Requer protocolo, ambiente e evidencia proprios.",
+      "paths": []
+    },
+    {
+      "id": "llm-interno",
+      "purpose": "Traducao e auditoria historicas; modelo exato nao exposto",
+      "owner": "Coordenacao / desenvolvimento",
+      "lifecycle": "blocked",
+      "task": "AG-03",
+      "reason": "Nao instalado/adotado por inferencia. Requer protocolo, ambiente e evidencia proprios.",
+      "paths": []
+    },
+    {
+      "id": "rag",
+      "purpose": "Recuperacao futura apos entrega de traducao e escopo proprio",
+      "owner": "Coordenacao / desenvolvimento",
+      "lifecycle": "candidate",
+      "task": "RAG-ESCOPO",
+      "reason": "Nao instalado/adotado por inferencia. Requer protocolo, ambiente e evidencia proprios.",
+      "paths": []
+    },
+    {
+      "id": "t4-overlay-historico",
+      "purpose": "Preservar prototipos anteriores sem confundir compatibilidade com a base atual",
+      "owner": "Manutencao tecnica",
+      "lifecycle": "historical",
+      "task": "T4-ATUAL",
+      "reason": "Snapshot congelado por hash; nao executado nem integrado aos controles novos.",
+      "paths": [
+        "rag/traducao/benchmarks/legacy-t4-20261015/manifest.json",
+        "rag/traducao/benchmarks/legacy-t4-20261015/README.md"
+      ]
+    }
+  ]
+}

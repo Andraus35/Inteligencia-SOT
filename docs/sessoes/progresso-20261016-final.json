@@ -1,0 +1,17 @@
+{
+  "blocked": [
+    "AG-07",
+    "AG-08",
+    "REV-FONTE",
+    "AUDITOR-ESP",
+    "AG-03"
+  ],
+  "fingerprint": "ba076fc78da2141a8af99548085c81a3a1002c34cf3a52dcf6a1c28cef3c5784",
+  "head": "5e69c533343263da4c6e53b38ad74340bd819b6e",
+  "human_approval_authenticated": false,
+  "next_task": null,
+  "opened_head": "5e69c533343263da4c6e53b38ad74340bd819b6e",
+  "previous": null,
+  "schema": "project-session-checkpoint-v1",
+  "session": "progresso-20261016-final"
+}

@@ -1,0 +1,173 @@
+{
+  "decisions": [
+    {
+      "path": "docs/governanca/DECISOES.md",
+      "sha256": "676c5a92c633f0bb553ed1950b71578e056306a7d1b7e75e305f4da351cf4e0c"
+    }
+  ],
+  "facts": [
+    {
+      "id": "languages",
+      "keys": [
+        "languages"
+      ],
+      "source": {
+        "path": "rag/traducao/documento-ativo.json",
+        "sha256": "dfcd411547f7c5c31d319d8c1225f78dee8f3f4f60d5e1771383095350dbd840"
+      },
+      "value": {
+        "source": "en",
+        "target": "pt-BR"
+      }
+    },
+    {
+      "id": "pilot_approved",
+      "keys": [
+        "pilot_approved"
+      ],
+      "source": {
+        "path": "rag/traducao/documento-ativo.json",
+        "sha256": "dfcd411547f7c5c31d319d8c1225f78dee8f3f4f60d5e1771383095350dbd840"
+      },
+      "value": false
+    },
+    {
+      "id": "gold_reference_approved",
+      "keys": [
+        "gold_reference_approved"
+      ],
+      "source": {
+        "path": "rag/traducao/documento-ativo.json",
+        "sha256": "dfcd411547f7c5c31d319d8c1225f78dee8f3f4f60d5e1771383095350dbd840"
+      },
+      "value": false
+    },
+    {
+      "id": "corpus_approved",
+      "keys": [
+        "corpus_approved"
+      ],
+      "source": {
+        "path": "rag/traducao/documento-ativo.json",
+        "sha256": "dfcd411547f7c5c31d319d8c1225f78dee8f3f4f60d5e1771383095350dbd840"
+      },
+      "value": false
+    },
+    {
+      "id": "code_repository_visibility_user_choice",
+      "keys": [
+        "code_repository_visibility_user_choice"
+      ],
+      "source": {
+        "path": "rag/traducao/documento-ativo.json",
+        "sha256": "dfcd411547f7c5c31d319d8c1225f78dee8f3f4f60d5e1771383095350dbd840"
+      },
+      "value": "public"
+    },
+    {
+      "id": "document_data_publication_allowed",
+      "keys": [
+        "document_data_publication_allowed"
+      ],
+      "source": {
+        "path": "rag/traducao/documento-ativo.json",
+        "sha256": "dfcd411547f7c5c31d319d8c1225f78dee8f3f4f60d5e1771383095350dbd840"
+      },
+      "value": false
+    },
+    {
+      "id": "existence_confirmed_in_other_environment",
+      "keys": [
+        "existence_confirmed_in_other_environment"
+      ],
+      "source": {
+        "path": "docs/progresso/transferencia.json",
+        "sha256": "bf19e087903c7a88ac4cc7da3279504e9abc0bc563c9d4c40539389cb84cfd2c"
+      },
+      "value": true
+    },
+    {
+      "id": "restored_in_current_environment",
+      "keys": [
+        "restored_in_current_environment"
+      ],
+      "source": {
+        "path": "docs/progresso/transferencia.json",
+        "sha256": "bf19e087903c7a88ac4cc7da3279504e9abc0bc563c9d4c40539389cb84cfd2c"
+      },
+      "value": false
+    },
+    {
+      "id": "regenerate_existing_packages",
+      "keys": [
+        "regenerate_existing_packages"
+      ],
+      "source": {
+        "path": "docs/progresso/transferencia.json",
+        "sha256": "bf19e087903c7a88ac4cc7da3279504e9abc0bc563c9d4c40539389cb84cfd2c"
+      },
+      "value": false
+    },
+    {
+      "id": "private_repository_upload_confirmed",
+      "keys": [
+        "private_repository_upload_confirmed"
+      ],
+      "source": {
+        "path": "docs/progresso/transferencia.json",
+        "sha256": "bf19e087903c7a88ac4cc7da3279504e9abc0bc563c9d4c40539389cb84cfd2c"
+      },
+      "value": false
+    },
+    {
+      "id": "human_reviewer_assigned",
+      "keys": [
+        "human_reviewer_assigned"
+      ],
+      "source": {
+        "path": "docs/progresso/transferencia.json",
+        "sha256": "bf19e087903c7a88ac4cc7da3279504e9abc0bc563c9d4c40539389cb84cfd2c"
+      },
+      "value": false
+    },
+    {
+      "id": "independent_bilingual_agent_specialization",
+      "keys": [
+        "independent_bilingual_agent_specialization"
+      ],
+      "source": {
+        "path": "docs/progresso/transferencia.json",
+        "sha256": "bf19e087903c7a88ac4cc7da3279504e9abc0bc563c9d4c40539389cb84cfd2c"
+      },
+      "value": "pending_paused_not_human_approval"
+    },
+    {
+      "id": "max_agents",
+      "keys": [
+        "max_agents"
+      ],
+      "source": {
+        "path": "rag/traducao/harness/policy.json",
+        "sha256": "d93481858c84346c26d8cf0ca54c6a93e68148e784783dea62968734b7e085f6"
+      },
+      "value": 3
+    },
+    {
+      "id": "max_correction_rounds",
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "source": {
+        "path": "rag/traducao/harness/policy.json",
+        "sha256": "d93481858c84346c26d8cf0ca54c6a93e68148e784783dea62968734b7e085f6"
+      },
+      "value": 2
+    }
+  ],
+  "last_checkpoint": {
+    "path": "docs/sessoes/progresso-20261016-publicacao.json",
+    "sha256": "96976343accf7fd1bd339be5be8f0ce099853c386a6f7f4fd41a2239b56c53ce"
+  },
+  "revision": 4,
+  "schema": "project-memory-v1"
+}

@@ -31,3 +31,15 @@ repos:
         language: system
         pass_filenames: false
         always_run: true
+      - id: progression
+        name: Canonical progression, technical memory and registry (staged)
+        entry: python3 -B scripts/project_progress.py check --staged
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: publication-scope
+        name: Technical objects only (staged)
+        entry: python3 -B scripts/publication_guard.py check
+        language: system
+        pass_filenames: false
+        always_run: true

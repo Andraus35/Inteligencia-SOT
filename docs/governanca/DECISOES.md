@@ -111,3 +111,25 @@ não cria uma decisão humana nem comprova capacidade RAG ainda não implementad
   exigem nova execução; não recalcular selos de runs para esconder drift.
 - Branch protection, bypass administrativo e ativação dos hooks no cliente
   dependem de mecanismo externo e evidência própria; não declarar universalidade.
+
+## DEC-PROGRESS-006 — correção de achados, roteiro e memória
+
+- Data:16/10/2026. Autoridade:usuário; estado:AUTORIZADA no escopo operacional.
+- Evidência: “adicionar essas pendencias a um tipo de roteiro proprio de correção
+  de achados para guiar agentes e ssessões. vamos resolver todas agora”;
+  “O roadmap deve ser esse guia”; “cada nova sessão precisa ter contexto
+  persistido, memoria persistida e saber exatamente por onde dar sequencia”.
+- Escopo: reconciliar base preservando fontes/runs, corrigir CI, fila canônica de
+  achados/dependências/evidências, memória/retomada/checkpoint, inventário de
+  mecanismos, guarda de publicação técnica, testes e documentação D/P.
+- Esclarecimento aditivo a DEC-ENVIO-003: README e documento-ativo.json já
+  registram escolha pública do usuário em15/10 para código/documentação técnica.
+  O destino desta manutenção é esse repositório técnico existente; não muda
+  visibilidade, não publica dados e não altera a decisão histórica privada.
+- Atualização do usuário: pacotes OCR/referência/glossário e ZIP de revisão
+  existem em outra sessão; pendência é transferência privada e revisão, não
+  recriação. Destino privado somente proposto, sem upload confirmado. Nenhum
+  revisor humano designado; auditor bilíngue técnico pendente/pausado.
+- IG-01..10 permanece1.0.0. Preservar históricos e dados; não conceder licença,
+  competência humana, aprovação de fonte/tradução/corpus ou ativação de cliente
+  por mecanismo local. Bloqueios externos ficam explícitos no roadmap.

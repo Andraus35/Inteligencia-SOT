@@ -102,3 +102,13 @@ de hooks não são interceptados por código dentro do próprio repositório.
 }
 ```
 <!-- context-facts:end -->
+
+## PROG-01 — progressão vinculada ao snapshot
+
+Quando a política declara o engine de progressão, CTX valida fila, fatos tipados,
+inventário de helpers, evidências e projeções ROADMAP/memória antes de emitir
+contexto. Executa os bytes capturados do helper confiável e inclui suas fontes no
+conjunto de dependências revalidado ao fim. Drift ou ausência bloqueia a emissão;
+nenhuma aprovação semântica/humana é inferida. Ver PROGRESSAO-SPEC.md e os testes
+de snapshot/projeção de `test_project_progress.py`. Fixtures sem essa capacidade
+declarada permanecem testes do contrato CTX básico.

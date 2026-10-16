@@ -230,3 +230,7 @@ def test_protected_consumer_cannot_turn_sync_into_arbitrary_write(repo):
     with pytest.raises(ValueError):
         c.sync(repo)
     assert (repo / ".git/config").read_bytes() == before
+
+
+def test_context_basic_fixture_does_not_claim_progression(repo):
+    assert c.snapshot(repo)["progression"] is None

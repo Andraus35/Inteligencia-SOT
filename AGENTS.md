@@ -37,11 +37,18 @@ A política geral é IG-01..IG-10, versão 1.0.0; a tradução tem governança e
 ## Contexto e continuidade mediados
 
 Usar o [protocolo de contexto](docs/CONTEXTO-OPERACAO.md): abrir contexto com
-`make context-open SESSION=ID`, revalidar antes de efeitos e usar o gateway para
+`make resume SESSION=ID_NOVO` (fila/memória/remoto/contexto), revalidar antes de efeitos e usar o gateway para
 escritas mediadas. O cache não dispensa rehash. Ao concluir alterações, atualizar
 handoff/documentos afetados, sincronizar fatos e selar o índice antes do commit.
 Os hooks dependem do cliente; no Codex, estas instruções não substituem integração
 real do executor. Escopos locais transportados como dados não governam a raiz.
+
+A fila canônica é `docs/progresso/estado.json`; seu bloco gerado no ROADMAP
+prevalece como sequência. Ler `docs/MEMORIA-PROJETO.md` e o procedimento
+`docs/PROGRESSAO-SPEC.md`. Registrar bloqueios e evidências reais; executar
+`make progress-sync context-sync progress-check` após atualizar fontes e
+`make checkpoint SESSION=ID_DA_SESSAO` ao encerrar. Não apagar achados para
+limpar a fila, refazer pacotes privados existentes ou inventar aprovação.
 
 ## Verificação existente
 

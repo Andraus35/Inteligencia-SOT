@@ -4,10 +4,10 @@
   "status": "APROVADA",
   "approval_id": "DEC-GOV-001",
   "documents": {
-    "AGENTS.md": "b3bc8da946254fa197fdf50c363efb1bf205abc82d3a17e339c3a47e10df525a",
+    "AGENTS.md": "3b11e699041bdf2af61a63a651ebfb13323c3829f6718571c0c1a50a5d6aaa65",
     "docs/governanca/POLITICA.md": "5c54188035e1dfcbf7b634ab74982fc9bf358de5aa6c7d61650e714d6b33df74",
     "docs/governanca/LEITURA-AGENTES.md": "cb0698133ab9de913fc45e325cb954703c174eb1605bc569373366c19e49a3f2",
     "docs/governanca/CONTRATOS.md": "aeefc396f003bd79ea230f7434dc88002582d90232e84db077376ae7fa30c413",
-    "docs/governanca/DECISOES.md": "98838eed08cd1eb0e448e8366d4b751101c8c4e2e9c6223af54d90557f02b746"
+    "docs/governanca/DECISOES.md": "676c5a92c633f0bb553ed1950b71578e056306a7d1b7e75e305f4da351cf4e0c"
   }
 }

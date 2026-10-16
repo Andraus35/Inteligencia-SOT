@@ -16,6 +16,12 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Verify committed continuity and document symmetry
         run: python3 -B scripts/context_impact.py ci
+      - name: Check every new technical commit object
+        env:
+          PUBLICATION_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 -B scripts/publication_guard.py range --base "$PUBLICATION_BASE"
+          python3 -B scripts/project_progress.py check --base "$PUBLICATION_BASE"
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
         with:
           python-version: '3.12'
@@ -34,7 +40,7 @@ jobs:
       - name: Prepare pinned translation runtime
         run: docker pull python@sha256:05cda9777409a9c3ffddd94a4c476b79f0769a0b4857f0c7ed9226b6800b0d6f
       - name: Governance, lint, typecheck and format
-        run: make governance lint typecheck format-check
+        run: make governance context-symmetry progress-check publication-check lint typecheck format-check
       - name: Tests including Docker sandbox
         run: make test-docker
       - name: Paladini maturity regression gate L4

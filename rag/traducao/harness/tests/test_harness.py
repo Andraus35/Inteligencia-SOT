@@ -62,6 +62,14 @@ class HarnessTests(unittest.TestCase):
         context_names.update(
             name for edge in cfg["relations"] for name in (edge["source"], edge["target"])
         )
+        progress_spec = importlib.util.spec_from_file_location(
+            "fixture_progress", REAL_STAGE.parent.parent / "scripts/project_progress.py"
+        )
+        progress = importlib.util.module_from_spec(progress_spec)
+        progress_spec.loader.exec_module(progress)
+        context_names.update(progress.source_paths(REAL_STAGE.parent.parent))
+        baseline = json.loads((REAL_STAGE.parent.parent / progress.BASELINE).read_text())
+        context_names.add(baseline["audit"]["path"])
         for name in context_names:
             target = project / name
             target.parent.mkdir(parents=True, exist_ok=True)

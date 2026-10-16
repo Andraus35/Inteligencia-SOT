@@ -1,0 +1,352 @@
+{
+  "schema": "project-progression-v1",
+  "revision": 3,
+  "tasks": [
+    {
+      "id": "AG-01",
+      "title": "Reconciliar base e preservar experimentos/historicos",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "closed",
+      "depends_on": [],
+      "acceptance": [
+        "Base remota integrada linearmente; overlay preservado por hash; runs/fontes nao reescritos."
+      ],
+      "resume": "Executar os criterios deste item; atualizar evidencias, estado, memoria e projecoes antes de avancar.",
+      "blocker": null,
+      "evidence": [
+        {
+          "path": "docs/correcao/reconciliacao.json",
+          "sha256": "a421819ae2c3ea6d9ee39996235ee5c0a23b03d7dfa7bed4cb2f4dc72b591002"
+        }
+      ]
+    },
+    {
+      "id": "AG-02",
+      "title": "Provisionar ferramentas documentais e confirmar CI completo verde",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "closed",
+      "depends_on": [
+        "AG-01"
+      ],
+      "acceptance": [
+        "Ferramentas obrigatorias verificadas; run remota completa bem-sucedida no commit registrado."
+      ],
+      "resume": "Executar os criterios deste item; atualizar evidencias, estado, memoria e projecoes antes de avancar.",
+      "blocker": null,
+      "evidence": [
+        {
+          "path": "docs/correcao/ci-provisionamento.json",
+          "sha256": "166c67fb09cd738a556a18c8e26adfc0b0f7db8acfb4a7c4aaff1d4d41cf96ac"
+        }
+      ]
+    },
+    {
+      "id": "AG-04",
+      "title": "Implantar roteiro, memoria e retomada explicita verificavel",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "closed",
+      "depends_on": [
+        "AG-01"
+      ],
+      "acceptance": [
+        "Fila unica aciclica; projecoes recusam drift; sessao emite memoria e contexto atuais; testes positivos/negativos e suite Docker passam."
+      ],
+      "resume": "Correcao tecnica concluida no escopo registrado; monitorar regressao pelos checks e preservar os limites documentados.",
+      "blocker": null,
+      "evidence": [
+        {
+          "path": "docs/correcao/validacao-progresso.json",
+          "sha256": "660ae95d2ddca45d28f1fe0b647f5c88a827789b1b63cbdabde5e74eb2a8ea2a"
+        },
+        {
+          "path": "docs/correcao/revisao-independente.json",
+          "sha256": "a80d02ad71ec95b396539f5d6e6c2b7631ca39ff2ab79ad7a3af70732c1e23dd"
+        }
+      ]
+    },
+    {
+      "id": "AG-05",
+      "title": "Substituir publicador historico por guarda de objetos tecnicos",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "closed",
+      "depends_on": [
+        "AG-04"
+      ],
+      "acceptance": [
+        "Inspecionar indice e cada commit novo; recusar dados privados, PDFs, chaves e links; destino/visibilidade explicitos; push linear sem force."
+      ],
+      "resume": "Correcao tecnica concluida no escopo registrado; monitorar regressao pelos checks e preservar os limites documentados.",
+      "blocker": null,
+      "evidence": [
+        {
+          "path": "docs/correcao/validacao-progresso.json",
+          "sha256": "660ae95d2ddca45d28f1fe0b647f5c88a827789b1b63cbdabde5e74eb2a8ea2a"
+        },
+        {
+          "path": "docs/PROGRESSAO-SPEC.md",
+          "sha256": "f8f78571dab75069818e9a78264afdf5c35fa59a1d9a67567ab39b1675549e47"
+        }
+      ]
+    },
+    {
+      "id": "AG-06",
+      "title": "Distinguir ambientes dev, sistema, historico e modelos",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "closed",
+      "depends_on": [
+        "AG-04"
+      ],
+      "acceptance": [
+        "Setup dev explicito; ferramentas de sistema verificadas; extras historicos separados e lock de provisionamento quando suportados; modelos privados sem disponibilidade presumida."
+      ],
+      "resume": "Correcao tecnica concluida no escopo registrado; monitorar regressao pelos checks e preservar os limites documentados.",
+      "blocker": null,
+      "evidence": [
+        {
+          "path": "docs/correcao/AMBIENTES.md",
+          "sha256": "b145716a11fc1672dfec3644d5ba7e6457cea75ec92fd5c2d6a3442e05276401"
+        }
+      ]
+    },
+    {
+      "id": "AG-09",
+      "title": "Classificar finalidade, dono e ciclo de vida de cada mecanismo",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "closed",
+      "depends_on": [
+        "AG-04"
+      ],
+      "acceptance": [
+        "Todos os helpers atuais registrados; historicos e candidatos explicitos, com uso/dependencia e retencao; nenhum prune ou ativacao por inferencia."
+      ],
+      "resume": "Correcao tecnica concluida no escopo registrado; monitorar regressao pelos checks e preservar os limites documentados.",
+      "blocker": null,
+      "evidence": [
+        {
+          "path": "docs/progresso/componentes.json",
+          "sha256": "c2e22f82d0bed3dc4c73b56c804ff19b65111bd6aa1cfe5298827ac4e05a4a19"
+        },
+        {
+          "path": "docs/correcao/AMBIENTES.md",
+          "sha256": "b145716a11fc1672dfec3644d5ba7e6457cea75ec92fd5c2d6a3442e05276401"
+        }
+      ]
+    },
+    {
+      "id": "AG-10",
+      "title": "Eliminar ambiguidade de destino, actions e licenca",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "closed",
+      "depends_on": [
+        "AG-04"
+      ],
+      "acceptance": [
+        "README e decisao aditiva coerentes com escolha publica ja registrada; actions Node24 e runner fixados; ausencia de licenca geral explicita sem concessao inventada."
+      ],
+      "resume": "Correcao tecnica concluida no escopo registrado; monitorar regressao pelos checks e preservar os limites documentados.",
+      "blocker": null,
+      "evidence": [
+        {
+          "path": "NOTICE.md",
+          "sha256": "fae62de7c1fb6ea18343cd3b0705e2fcf528a17031f77a466642071f8005d878"
+        },
+        {
+          "path": "docs/governanca/DECISOES.md",
+          "sha256": "676c5a92c633f0bb553ed1950b71578e056306a7d1b7e75e305f4da351cf4e0c"
+        },
+        {
+          "path": "docs/correcao/actions-node24.json",
+          "sha256": "64049be6a1825038aa7838e4656b54c318f5d0396c3ca256297fa13824501c4f"
+        },
+        {
+          "path": "docs/correcao/ci-provisionamento.json",
+          "sha256": "166c67fb09cd738a556a18c8e26adfc0b0f7db8acfb4a7c4aaff1d4d41cf96ac"
+        }
+      ]
+    },
+    {
+      "id": "AG-07",
+      "title": "Transferir pacotes privados existentes no outro ambiente",
+      "owner": "Proprietario do ambiente de origem + coordenacao local",
+      "mode": "hybrid",
+      "status": "blocked",
+      "depends_on": [
+        "AG-01"
+      ],
+      "acceptance": [
+        "Pacotes existentes restaurados em area ignorada, hashes conferidos e inventario de presenca atualizado."
+      ],
+      "resume": "Receber t3-review-ready-20261016-v2.zip ou snapshot privado; conferir manifestos/hashes de transferencia.json e o verificador proprio do pacote OCR; registrar restauracao. Nao regenerar o material.",
+      "blocker": "ZIP/snapshot privado ainda nao transferido a este ambiente; repositorio privado proposto nao possui upload confirmado.",
+      "evidence": []
+    },
+    {
+      "id": "AG-08",
+      "title": "Protecao administrativa de branch e identidade de revisao",
+      "owner": "Proprietario / administrador GitHub",
+      "mode": "hybrid",
+      "status": "blocked",
+      "depends_on": [],
+      "acceptance": [
+        "Configuracao administrativa observada e testada ou decisao explicita de aceitar o limite; nao fechar somente por hook local."
+      ],
+      "resume": "Proprietario conferir regras de main no GitHub e configurar checks/revisao obrigatorios conforme escopo escolhido; capturar evidencia real sem inferir identidade de strings.",
+      "blocker": "API de protecao detalhada retornou 403; main observado protected=false. Controle local nao substitui configuracao administrativa.",
+      "evidence": []
+    },
+    {
+      "id": "REV-FONTE",
+      "title": "Designar revisao humana competente da fonte/regras criticas",
+      "owner": "Usuario + revisor humano competente",
+      "mode": "human",
+      "status": "blocked",
+      "depends_on": [
+        "AG-07"
+      ],
+      "acceptance": [
+        "Parecer humano competente no escopo e hashes exatos; pendencias criticas resolvidas."
+      ],
+      "resume": "Designar revisor competente e revisar fonte OCR, ordem editorial, referencia e glossario vinculados por hash; manter candidato ate aceite real.",
+      "blocker": "Nenhum revisor humano competente designado; parecer de agente nao atende essa aprovacao.",
+      "evidence": []
+    },
+    {
+      "id": "AUDITOR-ESP",
+      "title": "Especializar auditor bilingue tecnico independente",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "probabilistic",
+      "status": "blocked",
+      "depends_on": [
+        "AG-07"
+      ],
+      "acceptance": [
+        "Spec/skills e configuracao documentadas; revisao independente com evidencias e limites, sem substituir REV-FONTE."
+      ],
+      "resume": "Retomar especificacao do auditor apos restauracao; produzir parecer independente por evidencias com limites e duvidas, sem atribuir aprovacao humana.",
+      "blocker": "Especializacao informada como pendente/pausada na outra sessao; materiais privados ausentes aqui.",
+      "evidence": []
+    },
+    {
+      "id": "AG-03",
+      "title": "Concluir precondicoes da cadeia real de traducao",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "blocked",
+      "depends_on": [
+        "AG-07",
+        "REV-FONTE"
+      ],
+      "acceptance": [
+        "Backend e versoes verificaveis; fonte e referencia competentes; nova run apta a piloto, sem autoaprovar corpus."
+      ],
+      "resume": "Depois de AG-07/REV-FONTE, fixar backend/configuracao real, integrar entrega Markdown ao contrato e preparar nova run com hashes atuais. Nao migrar runs antigas.",
+      "blocker": "Fonte/gold/referencia nao aprovados; backend/configuracao e novo piloto real pendentes.",
+      "evidence": []
+    },
+    {
+      "id": "T4-ATUAL",
+      "title": "Revalidar comparacao deterministica na base atual",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "open",
+      "depends_on": [
+        "AG-03"
+      ],
+      "acceptance": [
+        "Implementacao e verificacoes no escopo do achado, sem aprovacoes inferidas."
+      ],
+      "resume": "Adaptar campanha historica preservada aos controles atuais e executar protocolo comparavel antes de escolher framework; manter resultados antigos como historicos.",
+      "blocker": null,
+      "evidence": []
+    },
+    {
+      "id": "T5-PILOTO",
+      "title": "Executar e revisar novo piloto real",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "open",
+      "depends_on": [
+        "AG-03",
+        "AUDITOR-ESP"
+      ],
+      "acceptance": [
+        "Zero criticos/maiores abertos, cobertura e evidencias competentes; ate duas correcoes; configuracao real declarada."
+      ],
+      "resume": "Executar os criterios deste item; atualizar evidencias, estado, memoria e projecoes antes de avancar.",
+      "blocker": null,
+      "evidence": []
+    },
+    {
+      "id": "T6-SELECAO",
+      "title": "Selecionar e congelar configuracao por evidencia",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "open",
+      "depends_on": [
+        "T4-ATUAL",
+        "T5-PILOTO"
+      ],
+      "acceptance": [
+        "Implementacao e verificacoes no escopo do achado, sem aprovacoes inferidas."
+      ],
+      "resume": "Executar os criterios deste item; atualizar evidencias, estado, memoria e projecoes antes de avancar.",
+      "blocker": null,
+      "evidence": []
+    },
+    {
+      "id": "T7-LOTE",
+      "title": "Traduzir lote completo sob configuracao selecionada",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "open",
+      "depends_on": [
+        "T6-SELECAO"
+      ],
+      "acceptance": [
+        "Implementacao e verificacoes no escopo do achado, sem aprovacoes inferidas."
+      ],
+      "resume": "Executar os criterios deste item; atualizar evidencias, estado, memoria e projecoes antes de avancar.",
+      "blocker": null,
+      "evidence": []
+    },
+    {
+      "id": "T8-ENTREGA",
+      "title": "Entregar traducao com revisao e proveniencia",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "open",
+      "depends_on": [
+        "T7-LOTE"
+      ],
+      "acceptance": [
+        "Implementacao e verificacoes no escopo do achado, sem aprovacoes inferidas."
+      ],
+      "resume": "Executar os criterios deste item; atualizar evidencias, estado, memoria e projecoes antes de avancar.",
+      "blocker": null,
+      "evidence": []
+    },
+    {
+      "id": "RAG-ESCOPO",
+      "title": "Especificar RAG apos entrega e revisao da traducao",
+      "owner": "Manutencao tecnica / agente da sessao",
+      "mode": "hybrid",
+      "status": "open",
+      "depends_on": [
+        "T8-ENTREGA"
+      ],
+      "acceptance": [
+        "Escopo RAG proprio autorizado; inclusao no corpus aprovada separadamente para artefatos exatos."
+      ],
+      "resume": "Executar os criterios deste item; atualizar evidencias, estado, memoria e projecoes antes de avancar.",
+      "blocker": null,
+      "evidence": []
+    }
+  ]
+}

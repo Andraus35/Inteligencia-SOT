@@ -725,6 +725,32 @@ executa preflight explícito. [Plano de correção/progressão](docs/correcao/PL
 em implantação; próximos passos são fila canônica, memória técnica e retomada.
 Nenhum dado privado ou manifestos históricos foram migrados.
 
+## Roteiro e memória verificáveis — 16/10/2026
+
+PROG-01 acrescenta fila canônica dos dez achados, dependências, dono, critérios,
+bloqueio/retomada e fechamento com evidências por hash; ROADMAP e memória são
+projeções conferidas. Contexto recusa drift da fila/inventário antes da emissão.
+`make resume SESSION=ID` confere remoto e emite memória/contexto; checkpoint
+preserva cadeia de sessões. Codex usa comandos explícitos, sem hook automático
+demonstrado. Inventário distingue helpers ativos, históricos, candidatos e bloqueados.
+
+Publicador técnico substitui script privado histórico: confere objetos por commit,
+destino efetivo e tip fixo, sem force-push ou dados privados. Revisão independente
+apontou quatro falhas corrigidas (pushurl, tip concorrente, checkpoint concorrente
+e limite de ID de sessão),
+com regressões sintéticas. CI do provisionamento passou em5e69c53, run38961957195.
+Validação integrada:1036 testes com Docker passaram, mais regressões de
+endurecimento final; lint/tipos/formato, governança, CTX e L4 98/105. Evidências
+e limites em `docs/correcao/validacao-progresso.json`; CI do SHA publicado deve
+ser consultado no GitHub. Sete achados técnicos fechados; AG-03/07/08 bloqueados
+por transferência/revisão/administração reais, sem fechamento fictício.
+
+Usuário confirmou pacotes prontos em outra sessão. A ação externa é transferência
+privada e conferência, não recriação; destino privado sem upload confirmado, sem
+humano designado, auditor bilíngue técnico pendente/pausado. Fonte/gold/piloto/corpus
+não aprovados. Guia: `docs/PROGRESSAO-SPEC.md`, plano: `docs/correcao/PLANO.md`,
+mapa técnico: `docs/progresso/transferencia.json`.
+
 <!-- context-facts:start -->
 ```json
 {

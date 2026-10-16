@@ -18,6 +18,7 @@ import stat
 import subprocess
 import sys
 import tempfile
+import types
 
 ROOT = Path(__file__).resolve().parent.parent
 POLICY = ".context-policy.json"
@@ -351,6 +352,21 @@ def snapshot(root, scope=".", role="host"):
     total = 0
     # Facts/graph must be checked as a separate gate; missing dependency is never ignored.
     graph = symmetry(root, reader)
+    progression = None
+    progression_paths = set()
+    if "progression" in cfg:
+        require(
+            cfg["progression"] == {"engine": "scripts/project_progress.py"},
+            "Invalid progression engine",
+        )
+        engine = cfg["progression"]["engine"]
+        module = types.ModuleType("captured_project_progress")
+        module.__file__ = str(safe(root, engine))
+        exec(compile(reader(engine), module.__file__, "exec"), module.__dict__)
+        progression = module.check(root, reader=reader)
+        progression_paths.update(module.source_paths(root, reader))
+        baseline = parse(reader(module.BASELINE))
+        progression_paths.add(baseline["audit"]["path"])
     for name in names:
         raw = reader(name)
         total += len(raw)
@@ -362,6 +378,7 @@ def snapshot(root, scope=".", role="host"):
         name for edge in cfg["relations"] for name in (edge["source"], edge["target"])
     )
     dependencies.update(cfg["consumers"][i]["path"] for i in range(len(cfg["consumers"])))
+    dependencies.update(progression_paths)
     pins = {name: digest(reader(name)) for name in sorted(dependencies)}
     require(
         digest(reader("scripts/context_guard.py")) == digest(read(Path(__file__))),
@@ -388,6 +405,7 @@ def snapshot(root, scope=".", role="host"):
         },
         "dependency_sha256": pins,
         "symmetry": graph,
+        "progression": progression,
         "cognitive_reading_proven": False,
         "production_approval": False,
     }

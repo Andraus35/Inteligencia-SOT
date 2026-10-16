@@ -34,9 +34,14 @@ evidências com snapshot/hashes confiáveis. Esses comandos não aprovam o livro
 
 O `AGENTS.md` da raiz define governança geral; o da tradução especializa somente sua etapa. Não há `AGENTS.md` intermediário em `rag/`. O harness verifica a versão e integridade da governança geral e transporta um snapshot no contexto, sem montar a raiz nos jobs. [Contratos de preparação e RAG](docs/governanca/CONTRATOS.md) permanecem em desenho; LangChain, LangGraph, indexação e integração ao SOT não estão implementados. Revisão da tradução e liberação ao corpus têm aprovações separadas.
 
-Os dados de PDFs, execuções, caches e relatórios locais não são publicados automaticamente, mesmo neste repositório privado. A pasta de tradução é um workspace de etapa; não contém a governança do repositório SOT.
+Os dados de PDFs, execuções, caches e relatórios locais não são publicados automaticamente, neste repositório técnico público. A pasta de tradução é um workspace de etapa; não contém a governança do repositório SOT.
 
-Para futuras publicações por Git, o coordenador pode usar `bash rag/traducao/harness/publicar.sh` com uma credencial válida e checkout sincronizado com o remoto. O conector cria commits próprios: o commit local de preparação não é o histórico remoto. Esse script histórico exige destino privado e não se aplica ao destino público confirmado em15/10/2026; o envio técnico atual usa Git nativo com revisão do conteúdo e sem force-push. Ele é uma operação de implantação no host, fora dos processos de tradução, e não recebe dados de PDF.
+Publicação técnica autorizada: `bash rag/traducao/harness/publicar.sh` confere
+objetos do Git, commits intermediários, destino público conhecido e controles antes
+do push linear. `make publication-check` inspeciona o índice sem publicar. O host
+confiável continua responsável pela revisão do diff; o guard não detecta todo
+segredo nem substitui proteção administrativa. Ver `docs/PROGRESSAO-SPEC.md`.
+O licenciamento geral ainda não foi escolhido; ver `NOTICE.md`.
 
 Diagnóstico público posterior: [WMT24++ en→pt-BR](docs/WMT24PP-DIAGNOSTICO-2026-10-14.md),
 960 segmentos/170documentos do Marian bruto. Métricas e teste de contenção

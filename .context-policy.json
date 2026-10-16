@@ -12,7 +12,9 @@
     "docs/governanca/DECISOES.md",
     "docs/governanca/CONTRATOS.md",
     "docs/CONTEXTO-OPERACAO.md",
-    "docs/CONTEXTO-SPEC.md"
+    "docs/CONTEXTO-SPEC.md",
+    "docs/MEMORIA-PROJETO.md",
+    "docs/PROGRESSAO-SPEC.md"
   ],
   "local_documents": [
     {
@@ -150,6 +152,10 @@
         "max_agents",
         "max_correction_rounds"
       ]
+    },
+    {
+      "path": "docs/PROGRESSAO-SPEC.md",
+      "facts": []
     }
   ],
   "relations": [
@@ -227,6 +233,26 @@
       "source": ".claude/hooks/context_state.py",
       "kind": "verifiedBy",
       "target": "tests/test_context_hooks.py"
+    },
+    {
+      "source": "scripts/project_progress.py",
+      "kind": "specifiedBy",
+      "target": "docs/PROGRESSAO-SPEC.md"
+    },
+    {
+      "source": "scripts/project_progress.py",
+      "kind": "verifiedBy",
+      "target": "tests/test_project_progress.py"
+    },
+    {
+      "source": "scripts/publication_guard.py",
+      "kind": "specifiedBy",
+      "target": "docs/PROGRESSAO-SPEC.md"
+    },
+    {
+      "source": "scripts/publication_guard.py",
+      "kind": "verifiedBy",
+      "target": "tests/test_publication_guard.py"
     }
   ],
   "impact_rules": [
@@ -259,5 +285,8 @@
         "docs/HANDOFF-ATUAL.md"
       ]
     }
-  ]
+  ],
+  "progression": {
+    "engine": "scripts/project_progress.py"
+  }
 }

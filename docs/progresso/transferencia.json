@@ -1,0 +1,36 @@
+{
+  "schema": "private-data-continuity-v1",
+  "reported_by": "usuario — apontamento de outra sessao, recebido em 16/10/2026",
+  "existence_confirmed_in_other_environment": true,
+  "restored_in_current_environment": false,
+  "regenerate_existing_packages": false,
+  "private_repository_upload_confirmed": false,
+  "private_repository_proposed_only": "Andraus35/Inteligencia-SOT-dados",
+  "human_reviewer_assigned": false,
+  "independent_bilingual_agent_specialization": "pending_paused_not_human_approval",
+  "next_action": "Transferir ZIP privado ou snapshot privado do ambiente de origem; conferir hashes antes de retomar T3. Nao refazer os pacotes nem publica-los no Git tecnico.",
+  "packages": [
+    {
+      "path": "rag/traducao/work/ocr-region-projection-20261015/package-v1",
+      "manifest_sha256": "32ce4bcc63793831fdf18669ad89a18785935e602942e32135394fd70328ebcf"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/bilingual-reference-revision1.json",
+      "sha256": "7b143369fc6e27e7fa5f837dc490e77bec470d6675384d4b9a82a6f7d3bb4e74"
+    },
+    {
+      "path": "rag/traducao/work/book-block-validation-20261014/tradutor/glossary-candidate.json",
+      "sha256": null
+    },
+    {
+      "path": "rag/traducao/work/t3-review-ready-20261016-v2/INICIAR-AQUI.md",
+      "sha256": null
+    },
+    {
+      "path": "rag/traducao/work/t3-review-ready-20261016-v2.zip",
+      "approx_bytes": 8500000,
+      "sha256": null
+    }
+  ],
+  "hashes_not_reported_are_unknown": true
+}

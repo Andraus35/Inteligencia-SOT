@@ -1,0 +1,58 @@
+{
+  "schema": "independent-code-review-v1",
+  "date": "2026-10-16",
+  "reviewer": "/root/revisao_t2 — agente independente existente",
+  "scope": [
+    "scripts/project_progress.py",
+    "scripts/publication_guard.py",
+    "scripts/context_guard.py",
+    "integracao CI/documentos/testes"
+  ],
+  "findings": [
+    {
+      "id": "REV-01",
+      "severity": "high",
+      "issue": "URL de fetch nao restringia pushurl efetivo",
+      "resolution": "Validar todos destinos efetivos e publicar no destino literal autorizado",
+      "regression": "test_fetch_url_cannot_hide_different_push_destination"
+    },
+    {
+      "id": "REV-02",
+      "severity": "high",
+      "issue": "HEAD poderia mudar entre inspecao e escolha do objeto publicado",
+      "resolution": "Fixar base/tip antes da inspecao; recusar checkout alterado; publicar apenas tip inspecionado",
+      "regression": "test_publication_inspects_and_pushes_same_immutable_oid"
+    },
+    {
+      "id": "REV-03",
+      "severity": "medium",
+      "issue": "Checkpoints concorrentes poderiam perder encadeamento de memoria",
+      "resolution": "Lock comum nao bloqueante no checkpoint completo; concorrente recusado; cadeia anterior conferida por hash",
+      "regression": "test_concurrent_checkpoints_preserve_one_linear_chain"
+    },
+    {
+      "id": "REV-04",
+      "severity": "medium",
+      "issue": "Sessao CTX aceita ate128 caracteres, mas validacao de checkpoint aceitava somente96; falha posterior poderia deixar memoria invalida",
+      "resolution": "Mesma funcao c.session_path valida abertura, checkpoint e cadeia, antes de escrita",
+      "regression": "test_every_accepted_context_session_id_can_checkpoint[97/128]"
+    }
+  ],
+  "second_review": {
+    "all_three_fixes_confirmed": true,
+    "additional_relevant_bypass_identified": false,
+    "targeted_tests_passed": 3,
+    "full_suite_rerun_by_reviewer": false,
+    "external_ci_revalidated_by_reviewer": false
+  },
+  "human_approval": false,
+  "private_book_accessed": false,
+  "push_executed_by_reviewer": false,
+  "limits": "Revisao de codigo/contratos no escopo; nao certifica semantica da traducao, identidade humana, seguranca universal ou corpus.",
+  "final_review": {
+    "closure_references_checked": true,
+    "final_checkpoint_checked": true,
+    "session_length_fix": "confirmed by independent reviewer; both97/128 regressions passed",
+    "remaining_concrete_blocker_identified": false
+  }
+}

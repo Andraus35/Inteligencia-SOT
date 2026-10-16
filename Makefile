@@ -42,7 +42,7 @@ maturity-assess:
 	@: "$${MATURITY_CONTRACT_SHA:?Trusted contract SHA required}"
 	@: "$${MATURITY_OUTPUT:?New report output path required}"
 	$(PYTHON) -I "$$MATURITY_TOOL" --tool-sha256 "$$MATURITY_TOOL_SHA" --contract "$$MATURITY_CONTRACT" --contract-sha256 "$$MATURITY_CONTRACT_SHA" --output "$$MATURITY_OUTPUT"
-check: governance context-symmetry lint typecheck format-check test-docker score-check
+check: document-tools governance context-symmetry progress-check lint typecheck format-check test-docker score-check
 
 .PHONY: context-open context-check context-sync context-symmetry context-seal context-impact
 context-open:
@@ -57,3 +57,19 @@ context-seal:
 	$(PYTHON) -B scripts/context_impact.py seal
 context-impact:
 	$(PYTHON) -B scripts/context_impact.py check
+
+.PHONY: progress-check progress-sync resume checkpoint publication-check document-tools
+progress-check:
+	$(PYTHON) -B scripts/project_progress.py check
+progress-sync:
+	$(PYTHON) -B scripts/project_progress.py sync
+resume:
+	@test -n "$(SESSION)" || (echo 'SESSION obrigatoria' >&2; exit 1)
+	$(PYTHON) -B scripts/project_progress.py resume --session "$(SESSION)"
+checkpoint:
+	@test -n "$(SESSION)" || (echo 'SESSION obrigatoria' >&2; exit 1)
+	$(PYTHON) -B scripts/project_progress.py checkpoint --session "$(SESSION)"
+publication-check:
+	$(PYTHON) -B scripts/publication_guard.py check
+document-tools:
+	$(PYTHON) -B scripts/document_tools.py

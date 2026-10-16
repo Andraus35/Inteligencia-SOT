@@ -1,0 +1,90 @@
+{
+  "schema": "project-progression-validation-v1",
+  "date": "2026-10-16",
+  "scope": "Controles operacionais PROG-01, publicacao tecnica e classificacao de ambientes/componentes. Sem nova traducao.",
+  "checks": [
+    {
+      "command": "make check",
+      "passed": true,
+      "tests_passed": 1036,
+      "elapsed_seconds": 800.93,
+      "docker_enabled": true,
+      "failed": 0,
+      "skipped": 0,
+      "scope_note": "Suite integral antes do endurecimento adicional de prefixos de credenciais e schema de checkpoint; estes casos foram verificados separadamente e o CI do commit final executa toda a suite final."
+    },
+    {
+      "command": "focused post-hardening progression/publication/context/launcher tests",
+      "passed": true,
+      "tests_passed": 116,
+      "docker_enabled": true
+    },
+    {
+      "command": "lint, mypy, format-check",
+      "passed": true
+    },
+    {
+      "command": "Harness Score upstream 1.8.1",
+      "passed": true,
+      "level": "L4",
+      "score": "98/105"
+    },
+    {
+      "command": "final progression/publication/context regressions incl session97/128",
+      "passed": true,
+      "tests_passed": 94,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "make eval-a RUN_ID=progresso-20261016-final",
+      "passed": true,
+      "findings": 0,
+      "broken": 0,
+      "semantic_quality_certified": false
+    },
+    {
+      "command": "final launcher/context bootstrap tests after evidence refresh",
+      "passed": true,
+      "tests_passed": 24,
+      "docker_enabled": true,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "independent_review": {
+    "path": "docs/correcao/revisao-independente.json",
+    "sha256": "a80d02ad71ec95b396539f5d6e6c2b7631ca39ff2ab79ad7a3af70732c1e23dd"
+  },
+  "preservation": {
+    "path": "docs/correcao/private-preservation-final.json",
+    "sha256": "b1b3796e84a63d71904ab20029f76bac73ee80150a665d69ae810d48a9ce05e4"
+  },
+  "code": [
+    {
+      "path": "scripts/project_progress.py",
+      "sha256": "91aac332c73b356bdef234a8c79b850612a11aca729e572ac4871872bd5cbc32"
+    },
+    {
+      "path": "scripts/publication_guard.py",
+      "sha256": "2621acd064f810d83e7e236575ebc52d4dfaffc6f8f38dd43159c40e59f10b96"
+    },
+    {
+      "path": "scripts/context_guard.py",
+      "sha256": "7b1ee70392c7a82005d89398dd743d469e6c58857eaa9d605540df426647e968"
+    }
+  ],
+  "remote_ci": {
+    "provisioning_fix_receipt": {
+      "path": "docs/correcao/ci-provisionamento.json",
+      "sha256": "166c67fb09cd738a556a18c8e26adfc0b0f7db8acfb4a7c4aaff1d4d41cf96ac"
+    },
+    "this_commit_status": "Consultar GitHub Actions pelo SHA publicado; o resultado posterior nao e embutido no proprio commit.",
+    "url": "https://github.com/Andraus35/Inteligencia-SOT/actions/workflows/harness-quality.yml"
+  },
+  "publication_tests_simulated": true,
+  "translation_certified": false,
+  "human_approval_authenticated": false,
+  "server_branch_protection_enforced": false,
+  "final_suite_collected_expected_ci_tests": 1052
+}
