@@ -1,0 +1,263 @@
+{
+  "schema": "project-context-policy-v1",
+  "introduced_after": "0098bf4ab14f14b837445e7888d164850d891771",
+  "documents": [
+    "AGENTS.md",
+    "ROADMAP.md",
+    "CATÁLOGO.md",
+    "atomic-spec.md",
+    "docs/HANDOFF-ATUAL.md",
+    "docs/governanca/POLITICA.md",
+    "docs/governanca/LEITURA-AGENTES.md",
+    "docs/governanca/DECISOES.md",
+    "docs/governanca/CONTRATOS.md",
+    "docs/CONTEXTO-OPERACAO.md",
+    "docs/CONTEXTO-SPEC.md"
+  ],
+  "local_documents": [
+    {
+      "prefix": "rag/traducao",
+      "documents": [
+        "rag/traducao/AGENTS.md",
+        "rag/traducao/MASTER-AGENTES.md",
+        "rag/traducao/MASTER-PROJETO-TRADUCAO.md",
+        "rag/traducao/README-HARNESS.md"
+      ]
+    }
+  ],
+  "fact_sources": {
+    "policy_version": {
+      "path": "rag/traducao/harness/policy.json",
+      "keys": [
+        "project_governance_version"
+      ]
+    },
+    "roles": {
+      "path": "rag/traducao/harness/policy.json",
+      "keys": [
+        "roles"
+      ]
+    },
+    "max_agents": {
+      "path": "rag/traducao/harness/policy.json",
+      "keys": [
+        "max_agents"
+      ]
+    },
+    "max_correction_rounds": {
+      "path": "rag/traducao/harness/policy.json",
+      "keys": [
+        "max_correction_rounds"
+      ]
+    }
+  },
+  "consumers": [
+    {
+      "path": "AGENTS.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "ROADMAP.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "CATÁLOGO.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "atomic-spec.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "docs/HANDOFF-ATUAL.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "docs/CONTEXTO-SPEC.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "rag/traducao/AGENTS.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "rag/traducao/MASTER-AGENTES.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "rag/traducao/MASTER-PROJETO-TRADUCAO.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "rag/traducao/README-HARNESS.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    },
+    {
+      "path": "docs/governanca/POLITICA.md",
+      "facts": [
+        "policy_version",
+        "roles",
+        "max_agents",
+        "max_correction_rounds"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "source": "AGENTS.md",
+      "kind": "dependsOn",
+      "target": "atomic-spec.md"
+    },
+    {
+      "source": "ROADMAP.md",
+      "kind": "dependsOn",
+      "target": "docs/HANDOFF-ATUAL.md"
+    },
+    {
+      "source": "CATÁLOGO.md",
+      "kind": "dependsOn",
+      "target": "docs/HANDOFF-ATUAL.md"
+    },
+    {
+      "source": "docs/HANDOFF-ATUAL.md",
+      "kind": "dependsOn",
+      "target": "docs/CONTEXTO-SPEC.md"
+    },
+    {
+      "source": "docs/CONTEXTO-SPEC.md",
+      "kind": "dependsOn",
+      "target": "docs/governanca/POLITICA.md"
+    },
+    {
+      "source": "scripts/context_guard.py",
+      "kind": "specifiedBy",
+      "target": "docs/CONTEXTO-SPEC.md"
+    },
+    {
+      "source": "scripts/context_guard.py",
+      "kind": "verifiedBy",
+      "target": "tests/test_context_guard.py"
+    },
+    {
+      "source": "scripts/context_impact.py",
+      "kind": "specifiedBy",
+      "target": "docs/CONTEXTO-SPEC.md"
+    },
+    {
+      "source": "scripts/context_impact.py",
+      "kind": "verifiedBy",
+      "target": "tests/test_context_impact.py"
+    },
+    {
+      "source": "rag/traducao/harness/harness.py",
+      "kind": "specifiedBy",
+      "target": "docs/CONTEXTO-SPEC.md"
+    },
+    {
+      "source": "rag/traducao/harness/harness.py",
+      "kind": "verifiedBy",
+      "target": "tests/test_context_launcher.py"
+    },
+    {
+      "source": "rag/traducao/harness/context_bootstrap.py",
+      "kind": "specifiedBy",
+      "target": "docs/CONTEXTO-SPEC.md"
+    },
+    {
+      "source": "rag/traducao/harness/context_bootstrap.py",
+      "kind": "verifiedBy",
+      "target": "tests/test_context_launcher.py"
+    },
+    {
+      "source": ".claude/hooks/context_state.py",
+      "kind": "specifiedBy",
+      "target": "docs/CONTEXTO-SPEC.md"
+    },
+    {
+      "source": ".claude/hooks/context_state.py",
+      "kind": "verifiedBy",
+      "target": "tests/test_context_hooks.py"
+    }
+  ],
+  "impact_rules": [
+    {
+      "patterns": [
+        "*"
+      ],
+      "documents": [
+        "docs/HANDOFF-ATUAL.md"
+      ]
+    },
+    {
+      "patterns": [
+        "scripts/*",
+        "tests/*",
+        ".claude/*",
+        ".github/*",
+        ".agents/*",
+        "rag/traducao/harness/*",
+        "AGENTS.md",
+        "atomic-spec.md",
+        ".context-policy.json",
+        "Makefile",
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "documents": [
+        "CATÁLOGO.md",
+        "ROADMAP.md",
+        "docs/HANDOFF-ATUAL.md"
+      ]
+    }
+  ]
+}

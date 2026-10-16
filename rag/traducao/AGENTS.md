@@ -46,3 +46,53 @@ python3 -B harness/harness.py score
 ```
 
 O manual apresenta os comandos de execução com parâmetros reais do PDF. O launcher carrega esta governança em um contexto separado e monta exclusivamente esta etapa em `/stage`, sem montar o SOT. A auditoria de infraestrutura é separada da auditoria linguística.
+
+## Continuidade operacional
+
+Novas runs exigem o snapshot CTX-01 e bootstrap obrigatório antes do processo filho.
+Consultar o [procedimento](../../docs/CONTEXTO-OPERACAO.md); divergência exige nova
+execução, preservando históricos e as aprovações documentais ainda pendentes.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {
+    "max_agents": {
+      "keys": [
+        "max_agents"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "max_correction_rounds": {
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "policy_version": {
+      "keys": [
+        "project_governance_version"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "roles": {
+      "keys": [
+        "roles"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    }
+  },
+  "facts": {
+    "max_agents": 3,
+    "max_correction_rounds": 2,
+    "policy_version": "1.0.0",
+    "roles": [
+      "coordenador",
+      "tradutor",
+      "auditor"
+    ]
+  },
+  "relations": []
+}
+```
+<!-- context-facts:end -->

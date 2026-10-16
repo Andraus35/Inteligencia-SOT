@@ -14,6 +14,7 @@ import json
 import os
 from pathlib import Path
 import re
+import secrets
 import shutil
 import signal
 import subprocess
@@ -58,6 +59,8 @@ ARTIFACT_ENGINE_FILES = (
     "scripts/translation_production_gate.py",
     "scripts/translation_ocr_source.py",
     "scripts/translation_hybrid_review.py",
+    "scripts/context_guard.py",
+    "rag/traducao/harness/context_bootstrap.py",
 )
 
 
@@ -210,6 +213,20 @@ def project_governance():
     }
 
 
+def continuity_context():
+    """Host materializes the current operational snapshot; jobs never mount root."""
+    project = STAGE.parent.parent
+    path = inside("scripts/context_guard.py", project)
+    helper = ModuleType("translation_context_guard")
+    helper.__file__ = str(path)
+    exec(compile(path.read_bytes(), str(path), "exec"), helper.__dict__)
+    try:
+        value, _ = helper.cached(project, "rag/traducao", "host")
+    except (ValueError, OSError, KeyError, TypeError, subprocess.SubprocessError) as error:
+        raise GateError("Contexto de continuidade inválido: " + str(error)) from error
+    return value
+
+
 def run_root(run_id):
     require(bool(ID.fullmatch(run_id)), "ID de execução inválido")
     return inside(Path("runs") / run_id)
@@ -278,6 +295,10 @@ def load_run(run_id):
     require(
         value.get("agent_contracts_sha256") == object_hash(agent_contracts()),
         "Contrato de agente mudou ou não foi vinculado; requer nova execução",
+    )
+    require(
+        value.get("continuity_sha256") == object_hash(continuity_context()),
+        "Continuidade/instruções locais mudaram ou não foram vinculadas; requer nova execução",
     )
     source = inside(value["source_path"])
     require(source.is_relative_to(STAGE / "input"), "Fonte fora de input")
@@ -650,6 +671,7 @@ def init_run(run_id, source_relative, source_language, target_language):
         "state": "CREATED",
         "project_governance_sha256": object_hash(governance),
         "agent_contracts_sha256": object_hash(contracts),
+        "continuity_sha256": object_hash(continuity_context()),
         "corrections": {"pilot": 0, "full": 0},
         "accepted": {},
         "artifact_engine_sha256": artifact_engine_hashes(),
@@ -1157,6 +1179,29 @@ def launch_command(run_id, role, command):
             for name in ("MASTER-AGENTES.md", "MASTER-PROJETO-TRADUCAO.md")
         },
     }
+    continuity = continuity_context()
+    require(
+        object_hash(continuity) == manifest["continuity_sha256"],
+        "Continuidade mudou durante preparação do contexto",
+    )
+    # Role files are already independently bound by agent_contracts_sha256.
+    continuity["role"] = role
+    for name, text in contracts[role]["documents"].items():
+        continuity["documents"]["rag/traducao/" + name] = {
+            "text": text,
+            "sha256": hashlib.sha256(text.encode()).hexdigest(),
+        }
+    raw_continuity = (
+        json.dumps(continuity, ensure_ascii=False, sort_keys=True, indent=2, allow_nan=False) + "\n"
+    ).encode()
+    context["continuity"] = {
+        "snapshot": continuity,
+        "fingerprint": hashlib.sha256(raw_continuity).hexdigest(),
+        "nonce": secrets.token_hex(32),
+    }
+    receipt_path = workspace / "context-delivery.json"
+    require(not receipt_path.is_symlink(), "Recibo de contexto é link simbólico")
+    receipt_path.unlink(missing_ok=True)
     if source_ocr_inputs(root, manifest) is not None:
         context["source_ocr"] = {
             "contract": str((root / "control/source-ocr.json").relative_to(STAGE)),
@@ -1212,6 +1257,11 @@ def launch_command(run_id, role, command):
         "--env",
         "TRANSLATION_CONTEXT=/scratch/context.json",
         cfg["image"],
+        "python",
+        "-I",
+        "-B",
+        "/stage/harness/context_bootstrap.py",
+        "--",
         *command,
     ]
     return argv, env
@@ -1262,7 +1312,19 @@ def launch(run_id, role, command, timeout=900):
 
         signal.signal(signal.SIGTERM, interrupted)
         try:
-            return subprocess.run(argv, env=env, check=False, timeout=timeout).returncode
+            status = subprocess.run(argv, env=env, check=False, timeout=timeout).returncode
+            if status == 0:
+                workspace = inside(Path("work") / run_id / role)
+                context = read_json(workspace / "context.json")
+                path = inside("harness/context_bootstrap.py")
+                bootstrap = ModuleType("verified_context_bootstrap")
+                bootstrap.__file__ = str(path)
+                exec(compile(path.read_bytes(), str(path), "exec"), bootstrap.__dict__)
+                require(
+                    read_json(workspace / "context-delivery.json") == bootstrap.proof(context),
+                    "Recibo de entrega do contexto ausente/divergente",
+                )
+            return status
         finally:
             # Timeout/interrupt kills the Docker client, so explicitly stop its container.
             try:

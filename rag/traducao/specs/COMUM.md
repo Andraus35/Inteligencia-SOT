@@ -93,3 +93,11 @@ Logs não guardam segredos. Hashes reconstituem versões; não provam leitura ou
 verdade. Retenção/privacidade do PDF e checkpoint exigem decisão específica.
 
 Classes, níveis, limites e detector/gate por BASpec: [PLAN.md](PLAN.md#mecanismo-e-controle-por-baspec).
+
+## Continuidade por versão — CTX-01
+
+Novas execuções vinculam a versão operacional/instruções locais. O launcher
+entrega snapshot readonly por bootstrap obrigatório, com verificação de bytes
+antes do filho e recibo conferido pelo host. Isso não demonstra compreensão do
+LLM. Mudança de contexto exige nova run; documentos da raiz são transportados
+como dados identificados por escopo, sem montagem da raiz nem novas permissões.

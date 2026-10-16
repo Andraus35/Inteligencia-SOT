@@ -99,3 +99,54 @@ Temperatura zero não garante determinismo do provedor ou fidelidade. Bloqueios 
 | [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | Fluxo explícito e ciclos avaliador–executor | Orientação arquitetural, não benchmark de tradução deste PDF |
 
 A escolha final depende do piloto no documento real. O resultado desta etapa é uma tradução auditável para revisão do usuário, não uma promessa de desempenho futuro do sistema de recuperação.
+
+## Continuidade das novas execuções
+
+CTX-01 vincula fontes de contexto e simetria de fatos/relações à nova run.
+Alterações invalidam o vínculo; abrir nova execução sem reescrever manifestos
+históricos. A [operação](../../docs/CONTEXTO-OPERACAO.md) mantém os limites de
+entrega técnica, revisão semântica e aprovação humana.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {
+    "max_agents": {
+      "keys": [
+        "max_agents"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "max_correction_rounds": {
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "policy_version": {
+      "keys": [
+        "project_governance_version"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "roles": {
+      "keys": [
+        "roles"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    }
+  },
+  "facts": {
+    "max_agents": 3,
+    "max_correction_rounds": 2,
+    "policy_version": "1.0.0",
+    "roles": [
+      "coordenador",
+      "tradutor",
+      "auditor"
+    ]
+  },
+  "relations": []
+}
+```
+<!-- context-facts:end -->

@@ -202,3 +202,56 @@ prova; não migrar execuções anteriores. Strings/hash/review não autenticam
 humano nem provam acurácia da transcrição. Nenhum modelo novo nos jobs.
 
 Reproduzir erro com fixture sem conteúdo do PDF → corrigir o mecanismo responsável → executar testes afetados → auditoria independente → suíte completa e avaliação de infraestrutura. Não alterar fontes upstream vendorizadas; adaptações são implementadas no harness local e atribuídas. Nunca apagar achados para melhorar nota. Configurações, scripts e masters são revisados como artefatos do projeto, e não por agentes de tradução com permissão de escrita na governança.
+
+## Continuidade e bootstrap CTX-01
+
+O manifesto novo inclui continuity_sha256. Init/load/launch revalidam root,
+roadmap/catálogo/handoff atual/atomic-spec e as instruções locais, além dos vínculos
+anteriores. O bootstrap obrigatório verifica o snapshot readonly e os contratos
+antes do comando filho; o host confere seu recibo. Versões antigas sem vínculo
+exigem nova run, sem migração. Não é atestado cognitivo ou aprovação documental.
+O contexto transportado não amplia a montagem /stage nem a rede dos três papéis.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {
+    "max_agents": {
+      "keys": [
+        "max_agents"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "max_correction_rounds": {
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "policy_version": {
+      "keys": [
+        "project_governance_version"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "roles": {
+      "keys": [
+        "roles"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    }
+  },
+  "facts": {
+    "max_agents": 3,
+    "max_correction_rounds": 2,
+    "policy_version": "1.0.0",
+    "roles": [
+      "coordenador",
+      "tradutor",
+      "auditor"
+    ]
+  },
+  "relations": []
+}
+```
+<!-- context-facts:end -->

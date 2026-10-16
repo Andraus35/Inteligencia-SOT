@@ -2,7 +2,7 @@ PYTHON ?= python3
 export UV_CACHE_DIR := $(CURDIR)/.cache/uv
 export PRE_COMMIT_HOME := $(CURDIR)/.cache/pre-commit
 export MATURITY_TOOL MATURITY_TOOL_SHA MATURITY_CONTRACT MATURITY_CONTRACT_SHA MATURITY_OUTPUT
-OWNED_PYTHON = scripts tests .claude/hooks rag/traducao/harness/harness.py rag/traducao/harness/tests
+OWNED_PYTHON = scripts tests .claude/hooks rag/traducao/harness/harness.py rag/traducao/harness/context_bootstrap.py rag/traducao/harness/tests
 
 .PHONY: setup lint typecheck format format-check test test-docker governance score score-check eval-a feedback check maturity-check maturity-assess translation-preflight-check
 setup:
@@ -42,4 +42,18 @@ maturity-assess:
 	@: "$${MATURITY_CONTRACT_SHA:?Trusted contract SHA required}"
 	@: "$${MATURITY_OUTPUT:?New report output path required}"
 	$(PYTHON) -I "$$MATURITY_TOOL" --tool-sha256 "$$MATURITY_TOOL_SHA" --contract "$$MATURITY_CONTRACT" --contract-sha256 "$$MATURITY_CONTRACT_SHA" --output "$$MATURITY_OUTPUT"
-check: governance lint typecheck format-check test-docker score-check
+check: governance context-symmetry lint typecheck format-check test-docker score-check
+
+.PHONY: context-open context-check context-sync context-symmetry context-seal context-impact
+context-open:
+	$(PYTHON) -B scripts/context_guard.py open --session $(SESSION)
+context-check:
+	$(PYTHON) -B scripts/context_guard.py check --session $(SESSION)
+context-sync:
+	$(PYTHON) -B scripts/context_guard.py sync
+context-symmetry:
+	$(PYTHON) -B scripts/context_guard.py symmetry
+context-seal:
+	$(PYTHON) -B scripts/context_impact.py seal
+context-impact:
+	$(PYTHON) -B scripts/context_impact.py check

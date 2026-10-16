@@ -11,6 +11,7 @@ import tempfile
 import unittest
 from unittest import mock
 import sys
+import subprocess
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts"))
 import translation_artifact_gate as artifact
@@ -52,6 +53,38 @@ class HarnessTests(unittest.TestCase):
             target = self.stage.parent.parent / name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(REAL_STAGE.parent.parent / name, target)
+        # New fixtures carry the same bounded operational context as a real checkout.
+        project = self.stage.parent.parent
+        cfg = json.loads((REAL_STAGE.parent.parent / ".context-policy.json").read_text())
+        context_names = {".context-policy.json", *cfg["documents"]}
+        context_names.update(item["path"] for item in cfg["consumers"])
+        context_names.update(item["path"] for item in cfg["fact_sources"].values())
+        context_names.update(
+            name for edge in cfg["relations"] for name in (edge["source"], edge["target"])
+        )
+        for name in context_names:
+            target = project / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(REAL_STAGE.parent.parent / name, target)
+        for command in (
+            ["init", "-q"],
+            ["add", "."],
+            [
+                "-c",
+                "user.name=Synthetic",
+                "-c",
+                "user.email=synthetic@example.invalid",
+                "commit",
+                "-qm",
+                "Owned synthetic context fixture",
+            ],
+        ):
+            subprocess.run(
+                ["git", "-C", str(project), *command],
+                check=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+            )
         h.STAGE = self.stage
         self.original = [
             {

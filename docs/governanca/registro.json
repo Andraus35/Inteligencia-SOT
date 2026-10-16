@@ -4,10 +4,10 @@
   "status": "APROVADA",
   "approval_id": "DEC-GOV-001",
   "documents": {
-    "AGENTS.md": "b67d6015b61a64abcbb1c09bf49bf82135963c6c9a44340608c8247aeb8e5819",
-    "docs/governanca/POLITICA.md": "b1633539ba59b4afe8ee6475d9f25e404fb4a45f8215c8e1c1927cb5ca3e45f9",
-    "docs/governanca/LEITURA-AGENTES.md": "29c848cde888cabfe33f68756502d7e68099bdd44e9937856e04719e955ace3f",
+    "AGENTS.md": "b3bc8da946254fa197fdf50c363efb1bf205abc82d3a17e339c3a47e10df525a",
+    "docs/governanca/POLITICA.md": "5c54188035e1dfcbf7b634ab74982fc9bf358de5aa6c7d61650e714d6b33df74",
+    "docs/governanca/LEITURA-AGENTES.md": "cb0698133ab9de913fc45e325cb954703c174eb1605bc569373366c19e49a3f2",
     "docs/governanca/CONTRATOS.md": "aeefc396f003bd79ea230f7434dc88002582d90232e84db077376ae7fa30c413",
-    "docs/governanca/DECISOES.md": "eaf33a4e12b1be725f8f9951f0fa44399887557d1fc68cf0d7ec6b7d87dfa0ff"
+    "docs/governanca/DECISOES.md": "98838eed08cd1eb0e448e8366d4b751101c8c4e2e9c6223af54d90557f02b746"
   }
 }

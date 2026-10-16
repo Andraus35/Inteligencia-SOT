@@ -24,9 +24,9 @@ O lock fixa dependências e hashes; `.venv` e caches são locais e ignorados. O 
 do Make fica no checkout para funcionar no ambiente cloud com home somente leitura.
 Sem dependências instaladas, `--offline` falha; não tratar isso como validação verde.
 
-`make check` executa selfcheck de governança, Ruff lint, mypy, Ruff format em modo
+`make check` executa selfcheck de governança, simetria documental CTX-01, Ruff lint, mypy, Ruff format em modo
 de conferência, pytest com integração Docker e `--min-level 4`. `make test` permite
-o diagnóstico sem Docker e informa os dois testes de integração pulados.
+o diagnóstico sem Docker e informa os testes de integração pulados (incluindo bootstrap CTX-01).
 O mypy verifica todos os scripts próprios e o harness: hooks/Score exigem assinaturas
 de funções e chamadas tipadas; o código existente ainda sem assinaturas usa
 `check_untyped_defs`. JSON e imports dinâmicos continuam exigindo validadores runtime.
@@ -102,3 +102,11 @@ seus pareceres como avaliação atual após uma alteração de leitura.
 Ship, Slim e Mixed são propostas: aplicar somente no escopo autorizado, manter
 checklists obrigatórios, respeitar consumidores e o plano KEEP/CUT. Aprovação de
 política continua com o usuário; Score não aprova tradução nem corpus.
+
+## Continuidade CTX-01
+
+O [protocolo operacional](CONTEXTO-OPERACAO.md) integra cache/rehash, simetria
+e gate de impacto no pre-commit e CI. A revisão independente deve tentar
+contornar esses gates com fixtures sintéticas e preservar reproducers privados.
+O Score oficial mede estrutura; testes funcionais e adversariais fornecem
+evidência própria sem converter o resultado em percentual de maturidade.

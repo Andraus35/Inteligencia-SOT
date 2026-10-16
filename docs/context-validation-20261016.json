@@ -1,0 +1,200 @@
+{
+  "schema": "context-continuity-validation-v1",
+  "recorded_at": "2026-10-16T11:12:25.614790-04:00",
+  "timezone": "America/Cuiaba",
+  "base_commit": "0098bf4ab14f14b837445e7888d164850d891771",
+  "sources": [
+    {
+      "path": "scripts/context_guard.py",
+      "sha256": "4f70bb9948bdddb7bd41407548db8ac234d6e8fa0104043eb0af1f3f779edfd6"
+    },
+    {
+      "path": "scripts/context_impact.py",
+      "sha256": "748b68565639f7f3313552d4c1eaefa377370e9ff20f0c526b8ab20aab7dff52"
+    },
+    {
+      "path": ".context-policy.json",
+      "sha256": "5de476758382718d1a7697d803c596c7787b35c0e745a8c6b891214732f4dbb7"
+    },
+    {
+      "path": ".claude/hooks/context_state.py",
+      "sha256": "dc95346dc10cf68b05001e96f0257696293c93672aba0ad4b4439c6eaf93a9a7"
+    },
+    {
+      "path": "rag/traducao/harness/context_bootstrap.py",
+      "sha256": "17fdb06da84d1126b5520ec6408f205197b8fc6a1613bd0ec483d50d30ed05b7"
+    },
+    {
+      "path": "rag/traducao/harness/harness.py",
+      "sha256": "a29e7a83051a85ca37d5a695ac638c376ab2c2795e2f91ca2dd7452d3d10a2e9"
+    },
+    {
+      "path": "tests/test_context_guard.py",
+      "sha256": "44718e5d45951ef57a4abe8cda1e4ffa3f0df48157eba807ca12f6b50dc178f3"
+    },
+    {
+      "path": "tests/test_context_hooks.py",
+      "sha256": "c80044375f8dbad667a59ee7d398ecfd1eb27c2cb8bbdee0bd8fc1ba2ceed029"
+    },
+    {
+      "path": "tests/test_context_impact.py",
+      "sha256": "a4af7579334766282ba73518bd41a124f076cc7e39226697bd630d89f9fbd248"
+    },
+    {
+      "path": "tests/test_context_launcher.py",
+      "sha256": "979eeb351a1e949e5d4476e15a69bbdb0beaebc2f6624c51946f3a526bda70ef"
+    },
+    {
+      "path": "tests/context_fixture.py",
+      "sha256": "8baf5b7e81f6baa6fda9044ce3e5e24d3ed24b9602444d2679b91863fc01ded1"
+    }
+  ],
+  "private_evidence": [
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/make-check-final-3.log",
+      "sha256": "2c535a2f705aad989b4803a8d5a9b264d43a59c82a9bf5e6d24af2233d4c1839"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/make-check-completion.json",
+      "sha256": "8c718a85c2828a7527294d07b350509e0bc6698d7b4fe910ba290ee8455e64a8"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/adversarial-final/REVIEW.md",
+      "sha256": "5c40f170d5c5bffc310a32f153ae43ca51224dd3b06770e721c3e4fa67fab0a0"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/adversarial-final/manifest.json",
+      "sha256": "135f4a60a09fe36b7492eef9599789ad533cd69858ff2ebcbc6f7d62d1e9d539"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/benchmark-final.json",
+      "sha256": "adba6d9aff779110e162bf1bcace298fa55c162c94c49e362faf7f323c5d83dc"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/benchmark-final.py",
+      "sha256": "e31aca1d8ba2977486f7d1331f9a10888b3144706aacc086f9f4eaea87974443"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/translation-maturity-execution.json",
+      "sha256": "f3474f66344d810f90a1db2d522b1f26bfdebd074bddcb9f9ed2595ce4094224"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/translation-maturity-replay.json",
+      "sha256": "2bb31427f55f36d0b9608dddb2fe2985c3be17ffc0f1ff028d7611c9b2b7612e"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/interrupted-fixtures-preservation.json",
+      "sha256": "23fd2d050dfd968a86eb04b43aca8045baa3d226e4f8ebb69ecea5363971ac5b"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/research/research-summary.json",
+      "sha256": "4adc7d2ef8fb1022a76f1fcbb3bb4af58ebfb24426881dc370819fb446ed3c59"
+    },
+    {
+      "path": "rag/traducao/work/context-continuity-20261015/research/sources.json",
+      "sha256": "c4fa48569fdf0204e71aec23fb02b06866ead14ad50b10860780c1e998ff5b40"
+    }
+  ],
+  "make_check": {
+    "command": "make check",
+    "exit_code": 0,
+    "passed": 996,
+    "failed": 0,
+    "skipped": 0,
+    "pytest_seconds": 750.69,
+    "context_regression_tests": 108,
+    "real_docker_cases": 5
+  },
+  "independent_adversarial_review": {
+    "expected": 85,
+    "confirmed": 85,
+    "defect_families_reproduced_and_fixed": 5,
+    "observed_unresolved_bypasses_within_tested_scope": 0,
+    "same_model_contexts_do_not_authenticate_human_independence": true,
+    "exact_internal_model_version": null,
+    "new_independent_docker_launch": false
+  },
+  "interrupted_attempts": [
+    {
+      "log": "make-check-final-1.log",
+      "exit_code": 143,
+      "counts_as_passed": false
+    },
+    {
+      "log": "make-check-final-2.log",
+      "exit_code": 143,
+      "counts_as_passed": false
+    }
+  ],
+  "official_harness_score": {
+    "tool": "Paladini harness-score",
+    "version": "1.8.1",
+    "scope": "project root",
+    "level": 4,
+    "score": {
+      "earned": 98,
+      "max": 105,
+      "percent": 93
+    },
+    "raw_report": {
+      "path": "docs/harness-score-current.json",
+      "sha256": "b30e484caccf622edaf19d36912717f1a6f8871ac25d1471d0c7b53c79e5ab4b"
+    },
+    "semantic_quality_certified": false
+  },
+  "translation_maturity": {
+    "status": "NOT_QUALIFIED",
+    "assessor_exit_code": 3,
+    "new_cases": 0,
+    "new_semantic_judgments": false,
+    "scope": "Replay of existing24-case synthetic calibration evidence with external pinned evaluator",
+    "global_maturity_percentage": null,
+    "book_fidelity_percentage": null
+  },
+  "eval_a": {
+    "status": "PASS",
+    "run_id": "context-continuity-final-20261016-a",
+    "docs": "full",
+    "tracks": "A",
+    "broken": 0,
+    "resolved_path_cites": 18,
+    "t0": 2,
+    "t1": 10,
+    "t2": 5,
+    "executed_commands_or_semantics_validated": false,
+    "artifacts": [
+      {
+        "path": ".harness-eval/runs/context-continuity-final-20261016-a/evaluation-scope.json",
+        "sha256": "5f32a7a3af1a840bc5104c16c31eb046ea408ecf1270af27af515e463c9dbe1f"
+      },
+      {
+        "path": ".harness-eval/runs/context-continuity-final-20261016-a/inventory.json",
+        "sha256": "10333829a1ccbbabc9b77dfc1c42d09368abe289afdde0dc37f1851210c162b8"
+      },
+      {
+        "path": ".harness-eval/runs/context-continuity-final-20261016-a/04-correctness.md",
+        "sha256": "eeeb506b8287bc4b3ab8f0142e3344d11198df79f2fb6164efb4332cee54c932"
+      }
+    ]
+  },
+  "cloud_configuration": {
+    "saved_fields": [
+      "install_script",
+      "start_skill"
+    ],
+    "draft_id": "d855263a-1a10-4c0e-8151-9cc4d2b75ba4~cecfgdraft_6ad23a7d1b1c8199a801938ccf2168dc",
+    "requires_user_publication": true,
+    "snapshot_publication_verified": false
+  },
+  "limits": {
+    "cognitive_reading_proven": false,
+    "human_approval_authenticated": false,
+    "universal_tool_interception_proven": false,
+    "semantic_document_symmetry_proven": false,
+    "actual_client_hooks_activation_verified": false,
+    "branch_protection_verified": false,
+    "remote_ci_execution_verified": false,
+    "book_pilot_approved": false,
+    "corpus_approved": false
+  }
+}

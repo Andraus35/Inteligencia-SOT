@@ -79,3 +79,53 @@ Registrar modelos, versões, prompts, parâmetros, hashes, decisões e resultado
 - [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents): etapas explícitas, critérios e ciclos avaliador–executor; adaptação local a três funções.
 - [MQM com contexto](https://aclanthology.org/2021.tacl-1.87/): base para revisão contextual e erros localizados.
 - Skills de referência do harness: `harness-eval` da Tech Leads Club, versão 1.8.3, commit `6df68d52028b9261058231e0f4998048c0352f45`; `harness-score` atribuído a paladini, commit `90f67d40d56cfe8bd11112e76f48880752f196d1`. Consultar as referências vendorizadas em `harness/vendor/`. A primeira orienta avaliação A/B/C em modo relatório; a segunda avalia infraestrutura, não fidelidade de tradução. A atribuição das duas à Tech Leads Club não deve ser presumida.
+
+## Vínculo operacional de contexto
+
+O launcher exige continuidade CTX-01 e prova de bootstrap por execução.
+Documentos transportados têm hash e escopo; a verificação não comprova compreensão
+do agente nem substitui revisão independente. Ver [operação](../../docs/CONTEXTO-OPERACAO.md).
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {
+    "max_agents": {
+      "keys": [
+        "max_agents"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "max_correction_rounds": {
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "policy_version": {
+      "keys": [
+        "project_governance_version"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "roles": {
+      "keys": [
+        "roles"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    }
+  },
+  "facts": {
+    "max_agents": 3,
+    "max_correction_rounds": 2,
+    "policy_version": "1.0.0",
+    "roles": [
+      "coordenador",
+      "tradutor",
+      "auditor"
+    ]
+  },
+  "relations": []
+}
+```
+<!-- context-facts:end -->

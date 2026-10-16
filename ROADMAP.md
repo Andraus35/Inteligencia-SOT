@@ -121,3 +121,63 @@ Auditoria de leitura/continuidade: [mecanismos e gaps observados](docs/AUDITORIA
 A leitura é orientada por tarefa; hashes de parte dos contratos são conferidos,
 mas não existe gate universal de consumo/atualização desses documentos. A análise
 não modifica política nem transforma handoff atualizado em aprovação documental.
+
+## Continuidade de desenvolvimento — CTX-01
+
+A implementação de hash/cache e simetria passou996 testes e revisão independente
+85/85, incluindo autoenfraquecimento de política, versões misturadas e cobertura
+do guia/spec. [Validação](docs/CONTEXTO-VALIDACAO-2026-10-16.md); L4 não qualifica
+percentual de maturidade da tradução.
+O [procedimento operacional](docs/CONTEXTO-OPERACAO.md) define o gate por diff
+e a [entrada atual](docs/HANDOFF-ATUAL.md) registra pendências. Esta melhoria
+não conclui T3/T5/T6 nem aprova a tradução real.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {
+    "max_agents": {
+      "keys": [
+        "max_agents"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "max_correction_rounds": {
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "policy_version": {
+      "keys": [
+        "project_governance_version"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "roles": {
+      "keys": [
+        "roles"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    }
+  },
+  "facts": {
+    "max_agents": 3,
+    "max_correction_rounds": 2,
+    "policy_version": "1.0.0",
+    "roles": [
+      "coordenador",
+      "tradutor",
+      "auditor"
+    ]
+  },
+  "relations": [
+    {
+      "kind": "dependsOn",
+      "source": "ROADMAP.md",
+      "target": "docs/HANDOFF-ATUAL.md"
+    }
+  ]
+}
+```
+<!-- context-facts:end -->

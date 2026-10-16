@@ -86,3 +86,59 @@ Mudança de política segue IG-01, com proposta concreta, impacto e testes.
 
 O [ROADMAP.md](ROADMAP.md) conduz as entregas. [Metodologia e skills](docs/ESPECIFICACAO-TRADUCAO.md)
 operacionalizam esta referência. L4 de Paladini não equivale ao L4 por-Spec do SOT.
+
+## Continuidade verificável
+
+CTX-01 aplica BASpec aos snapshots, efeitos mediados e simetria de fatos/relações.
+O [contrato de contexto](docs/CONTEXTO-SPEC.md) exige casos de adulteração,
+retomada e impacto Git; rehash e recibos não provam compreensão semântica.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {
+    "max_agents": {
+      "keys": [
+        "max_agents"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "max_correction_rounds": {
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "policy_version": {
+      "keys": [
+        "project_governance_version"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "roles": {
+      "keys": [
+        "roles"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    }
+  },
+  "facts": {
+    "max_agents": 3,
+    "max_correction_rounds": 2,
+    "policy_version": "1.0.0",
+    "roles": [
+      "coordenador",
+      "tradutor",
+      "auditor"
+    ]
+  },
+  "relations": [
+    {
+      "kind": "dependencyOf",
+      "source": "atomic-spec.md",
+      "target": "AGENTS.md"
+    }
+  ]
+}
+```
+<!-- context-facts:end -->

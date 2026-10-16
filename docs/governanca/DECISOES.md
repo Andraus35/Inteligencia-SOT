@@ -78,7 +78,8 @@ escrita dos jobs nesse registro; ferramentas usadas diretamente no host continua
 sujeitas à autorização e às permissões de seu executor.
 
 Documentos transportados: entrada da raiz, política, matriz de leitura e decisões.
-Contratos são conferidos por hash no host, sem transporte; nenhum arquivo da raiz é montado nos jobs.
+Desde CTX-01, contratos são conferidos por hash no host e transportados no snapshot
+de continuidade readonly; nenhum arquivo da raiz é montado diretamente nos jobs.
 O contexto registra hashes de todos os documentos conferidos. O manifesto conserva
 o hash do snapshot geral, e sua alteração exige nova execução, sem migração automática.
 Execuções anteriores sem esse vínculo também exigem nova execução; seus arquivos
@@ -93,3 +94,20 @@ passar. Manter decisão anterior identificável pelo histórico e por registros 
 
 Resultado técnico da implantação: ver [VALIDACAO.md](VALIDACAO.md). Validação técnica
 não cria uma decisão humana nem comprova capacidade RAG ainda não implementada.
+
+## DEC-CONTEXT-005 — hash, cache, continuidade e simetria
+
+- Data:15/10/2026, America/Cuiaba. Autoridade:usuário; estado:AUTORIZADA.
+- Evidência explícita: “implementar essa garantia por hash e cache”, pesquisa em
+  repositórios/benchmark de harness cognitivo e operacional; complemento:
+  “adicionar tambem garantia de simetria documental”.
+- Escopo operacional: contexto/snapshots/cache por conteúdo, revalidação e gateway,
+  vínculo de instruções locais e bootstrap, fatos/dependências/inversas, gate do
+  índice Git e CI, testes adversariais, benchmark e startup reutilizável.
+- IG-01..10 permanece1.0.0; três papéis de tradução e duas correções mantidos.
+  Não autentica cognição, identidade/revisão humana, semântica universal, aprovação
+  de tradução/corpus ou publicação de dados. Host/gateway não é quarto papel de job.
+- Preservar recibos/snapshots/históricos antigos. Novos vínculos incompatíveis
+  exigem nova execução; não recalcular selos de runs para esconder drift.
+- Branch protection, bypass administrativo e ativação dos hooks no cliente
+  dependem de mecanismo externo e evidência própria; não declarar universalidade.

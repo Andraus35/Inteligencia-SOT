@@ -35,3 +35,60 @@ Escopo: desenvolvimento documental, tradução e futura base RAG. Inspiração: 
 ## Alteração e conflito
 
 Uma etapa especializa o contrato geral e referencia sua versão; conflitos são registrados antes da operação afetada. Ajustar uma exceção exige autoridade, justificativa, escopo, prazo/condição e encerramento. As instruções atuais do usuário e os contratos da plataforma têm precedência sobre referências anexadas; decisões anteriores do SOT não aprovam regras deste projeto.
+
+## Implementação operacional de continuidade
+
+A decisão DEC-CONTEXT-005 autoriza CTX-01 para integridade, entrega de contexto
+e simetria de fatos/relações. O [procedimento](../CONTEXTO-OPERACAO.md) descreve
+os executores e limites; os blocos gerados refletem fontes canônicas e não
+alteram IG-01..IG-10, papéis, aprovações ou a versão normativa 1.0.0.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {
+    "max_agents": {
+      "keys": [
+        "max_agents"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "max_correction_rounds": {
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "policy_version": {
+      "keys": [
+        "project_governance_version"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "roles": {
+      "keys": [
+        "roles"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    }
+  },
+  "facts": {
+    "max_agents": 3,
+    "max_correction_rounds": 2,
+    "policy_version": "1.0.0",
+    "roles": [
+      "coordenador",
+      "tradutor",
+      "auditor"
+    ]
+  },
+  "relations": [
+    {
+      "kind": "dependencyOf",
+      "source": "docs/governanca/POLITICA.md",
+      "target": "docs/CONTEXTO-SPEC.md"
+    }
+  ]
+}
+```
+<!-- context-facts:end -->

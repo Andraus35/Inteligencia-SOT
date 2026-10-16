@@ -34,6 +34,15 @@ A política geral é IG-01..IG-10, versão 1.0.0; a tradução tem governança e
 - Revisão de tradução e inclusão no corpus têm decisões separadas. `DELIVERED`
   comprova o fluxo técnico implementado, sem conceder liberação ao RAG.
 
+## Contexto e continuidade mediados
+
+Usar o [protocolo de contexto](docs/CONTEXTO-OPERACAO.md): abrir contexto com
+`make context-open SESSION=ID`, revalidar antes de efeitos e usar o gateway para
+escritas mediadas. O cache não dispensa rehash. Ao concluir alterações, atualizar
+handoff/documentos afetados, sincronizar fatos e selar o índice antes do commit.
+Os hooks dependem do cliente; no Codex, estas instruções não substituem integração
+real do executor. Escopos locais transportados como dados não governam a raiz.
+
 ## Verificação existente
 
 Após ler a governança local, a partir de `rag/traducao/`:
@@ -63,3 +72,53 @@ Preservar originais, históricos de execução e credenciais. Comandos globais
 rodam no host de desenvolvimento; não ampliam permissões dos jobs de tradução.
 Ao concluir entrega relevante, atualizar o catálogo com evidências, limites e
 próxima ação; mudança de catálogo não cria aprovação nem substitui decisões.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {
+    "max_agents": {
+      "keys": [
+        "max_agents"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "max_correction_rounds": {
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "policy_version": {
+      "keys": [
+        "project_governance_version"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "roles": {
+      "keys": [
+        "roles"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    }
+  },
+  "facts": {
+    "max_agents": 3,
+    "max_correction_rounds": 2,
+    "policy_version": "1.0.0",
+    "roles": [
+      "coordenador",
+      "tradutor",
+      "auditor"
+    ]
+  },
+  "relations": [
+    {
+      "kind": "dependsOn",
+      "source": "AGENTS.md",
+      "target": "atomic-spec.md"
+    }
+  ]
+}
+```
+<!-- context-facts:end -->

@@ -1,6 +1,6 @@
 # Catálogo e timeline — Inteligência SOT
 
-Atualização: 2026-10-15, America/Cuiaba (execução UTC16/10). Este é o handoff de sessão; ler junto ao
+Atualização: 2026-10-16, America/Cuiaba. Este é o handoff de sessão; ler junto ao
 [ROADMAP.md](ROADMAP.md), à política vigente e à matriz. Não concede aprovação,
 não substitui evidência nem traz cópias de PDFs/dados privados.
 
@@ -702,3 +702,64 @@ local+JSON revisável+tradutor/auditor existentes+export determinístico; compar
 PP-DocTranslation/PP-StructureV3 e demais candidatos por evidência. Saída Markdown
 pt-BR registrada no manifesto, integração pendente. P1 sinais, contrato OCR,
 referência/glossário competentes e novo piloto continuam requisitos de produção.
+
+## Atualização CTX-01 — contexto e simetria
+
+Implementação operacional: snapshots e cache por conteúdo, recibos de entrega,
+rehash integral, gateway com precondição, projeção de fatos/relações e impacto
+ligado ao índice/commits. Bootstrap obrigatório vincula as novas execuções.
+Validação concluída:996 testes e revisão independente85/85, com cinco famílias
+corrigidas; L4,98/105. Ver [relatório](docs/CONTEXTO-VALIDACAO-2026-10-16.md).
+Tradução permanece NOT_QUALIFIED; consultar o [handoff ativo](docs/HANDOFF-ATUAL.md) e o
+[procedimento](docs/CONTEXTO-OPERACAO.md). A auditoria anterior permanece histórica;
+estes controles não provam leitura cognitiva nem validação linguística.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {
+    "max_agents": {
+      "keys": [
+        "max_agents"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "max_correction_rounds": {
+      "keys": [
+        "max_correction_rounds"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "policy_version": {
+      "keys": [
+        "project_governance_version"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    },
+    "roles": {
+      "keys": [
+        "roles"
+      ],
+      "path": "rag/traducao/harness/policy.json"
+    }
+  },
+  "facts": {
+    "max_agents": 3,
+    "max_correction_rounds": 2,
+    "policy_version": "1.0.0",
+    "roles": [
+      "coordenador",
+      "tradutor",
+      "auditor"
+    ]
+  },
+  "relations": [
+    {
+      "kind": "dependsOn",
+      "source": "CATÁLOGO.md",
+      "target": "docs/HANDOFF-ATUAL.md"
+    }
+  ]
+}
+```
+<!-- context-facts:end -->

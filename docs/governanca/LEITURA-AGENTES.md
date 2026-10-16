@@ -34,3 +34,12 @@ Não duplicar no perfil listas do “próximo trabalho” que podem envelhecer; 
 Nos três papéis de tradução, acrescentar `specs/COMUM.md`, spec e skill do papel,
 conforme `rag/traducao/specs/README.md`; disponíveis em `agent_contract` do contexto.
 Hashes vinculam versão, não comprovam leitura ou revisão humana.
+
+## Implementação operacional CTX-01
+
+Para desenvolvimento no host, a abertura/revalidação de contexto e o gate do diff
+estão no [protocolo](../CONTEXTO-OPERACAO.md). O snapshot por hash inclui entrada,
+roadmap, catálogo, atomic-spec e handoff atual, com normas locais identificadas
+por escopo. Recibo comprova emissão pelo gateway, não leitura cognitiva.
+Runs novas vinculam continuidade/instruções locais e usam bootstrap readonly;
+fontes ou documentos alterados invalidam o vínculo, sem migrar históricos.
