@@ -1,46 +1,44 @@
-# ROADMAP — Corpus AGENTE_TRADING_FRACTAL_BTC
+# ROADMAP MESTRE — AGENTE_TRADING_FRACTAL_BTC
 
-**Estado:** estrutura inicial criada; migração documental ainda não iniciada.  
-**Destino:** `Andraus35/Inteligencia-SOT`, branch `main`, prefixo exclusivo `corpus/AGENTE_TRADING_FRACTAL_BTC/`.  
-**Natureza:** corpus documental independente, segregado do projeto Inteligência SOT já existente neste repositório.
+**Versão:** 4.0 — baseline de migração e continuidade  
+**Data:** 2026-12-25  
+**Estado:** PH-01 APPROVED_BY_USER; PH-02/Wyckoff APPROVED_BY_USER; PH-03 SMC IN_PROGRESS; DOC-SMC-00 v1.0 READY_FOR_REVIEW; PH-03.2 LOCKED até aprovação expressa de DOC-SMC-00.  
+**Destino documental:** `corpus/AGENTE_TRADING_FRACTAL_BTC/` em `Andraus35/Inteligencia-SOT`.  
+**Natureza:** roadmap do projeto de pesquisa; não modifica nem substitui o roadmap do SOT.
 
-## 1. Fronteira de separação
+## 1. Autoridade e precedência
 
-Este diretório é o espaço exclusivo do trabalho de pesquisa metodológica AGENTE_TRADING_FRACTAL_BTC.
+1. As decisões e instruções expressas mais recentes do usuário definem escopo, prioridades, homologações e limites.
+2. **AGENTE_TRADING_FRACTAL_BTC é o projeto principal** desta pesquisa. Suas exigências, sequência metodológica, critérios de qualidade e entregáveis prevalecem sobre a conveniência ou o desenho atual do Harness Inteligencia-SOT.
+3. O Harness do repositório Inteligencia-SOT é infraestrutura subordinada: reaproveitar e adaptar seus controles quando aumentarem qualidade, integridade, governança e continuidade; não deixar que imponha prioridades ou distorça o método de pesquisa.
+4. Este Roadmap governa fases, dependências, entregáveis e gates. O catálogo e o manifesto deste corpus registram caminhos, proveniência e estados. O status da fonte preserva a distinção entre produção, revisão, aprovação e validação empírica.
+5. A Biblioteca CloudGPT é a origem documental desta migração. A branch de migração é uma área pública de staging; só será promovida após reconciliação integral e revisão.
 
-- Não mover, renomear, sobrescrever ou reorganizar arquivos já existentes na raiz, em `docs/`, `rag/`, `.agents/`, `.claude/`, `.github/`, `scripts/` ou `tests/`.
-- Não incorporar documentos do projeto de tradução/RAG por conveniência.
-- Não alterar a governança, os agentes, os workflows, o código ou os contratos do Inteligência SOT.
-- Não escrever nos repositórios Sistema-Operacional-de-Trading (SOT) ou bot-finance-trade; permanecem referências exclusivamente de leitura.
-- Todo artefato deste corpus deve permanecer sob este prefixo. Não criar cópias paralelas fora dele.
+## 2. Fronteiras de repositórios e publicação
 
-A raiz deste corpus contém somente este `ROADMAP.md`. Os demais documentos devem ficar em subpastas funcionais.
+- Este corpus pode ser escrito em `Andraus35/Inteligencia-SOT`, exclusivamente sob `corpus/AGENTE_TRADING_FRACTAL_BTC/`, conforme o escopo autorizado pelo usuário.
+- `Andraus35/Sistema-Operacional-de-Trading--SOT` e `Andraus35/bot-finance-trade` permanecem referências de **somente leitura**. Não criar ou alterar branches, arquivos, commits, PRs, issues, workflows ou qualquer estado nesses dois repositórios.
+- Não alterar nesta migração arquivos globais, scripts, workflows, contratos, agentes ou documentos de outros projetos em Inteligencia-SOT. Qualquer adaptação posterior do Harness exige escopo delimitado e evidência de que não cria autoridade ou motor paralelo.
+- O repositório de destino é público. Só entram materiais técnicos revisados e apropriados à publicação. Registros pessoais, histórico privado de sessão, alinhamentos internos, credenciais, snapshots sem inspeção e documentos que revelem detalhes privados ficam fora.
+- A Biblioteca original não será apagada ou alterada como consequência da cópia. O manifesto registra origem, caminho, versão disponível, hash de origem, destino e verificação.
 
-## 2. Estrutura documental
+## 3. Escopo metodológico
 
-```text
-corpus/AGENTE_TRADING_FRACTAL_BTC/
-├── ROADMAP.md
-├── 00_GOVERNANCA_E_HARNESS/
-├── 01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/
-│   ├── 01_WYCKOFF/
-│   ├── 02_SMC/
-│   ├── 03_ICT/
-│   └── 04_ELLIOTT/
-├── 02_FONTES_E_EVIDENCIAS/
-├── 03_DOSSIES_DE_PESQUISA/
-├── 04_TESTES_BACKTEST_E_VALIDACAO/
-├── 05_DECISOES_E_HISTORICO/
-└── 06_CONTINUIDADE/
-```
+As quatro escolas centrais são **Wyckoff, SMC, ICT e Power of Three (PO3/AMD)**. Elliott é referência complementar de estrutura/fractal, não uma quinta trilha equivalente. Order Flow, Volume Profile, microestrutura e dados de derivativos são camadas de evidência/validação, não novas escolas ou autoridades.
 
-Cada pasta funcional receberá seus próprios documentos de índice/controle quando o primeiro artefato real for migrado. Não criar arquivos vazios nem marcadores sem finalidade.
+A pesquisa deve preservar diferenças conceituais e classificar as relações entre conceitos como:
+- equivalência conceitual estrita;
+- semelhança parcial;
+- complementaridade;
+- confluência contextual;
+- divergência/contradição;
+- hipótese não validada ou indeterminação.
 
-## 3. Escopo metodológico e operacional
+Não inferir intenção institucional a partir de candles; não equiparar automaticamente Spring, UTAD, sweep, inducement, MSS, CHoCH, BOS ou PO3; não contar a mesma observação várias vezes como confirmação independente; não afirmar edge sem validação empírica adequada.
 
-O corpus pesquisa Wyckoff, SMC, ICT e Elliott de forma distinguível, incluindo induções, capturas de liquidez, estrutura, deslocamento, zonas e confluências. Não presumir equivalência terminológica entre escolas.
+## 4. Universo de instrumentos
 
-O escopo de instrumentos operacionais continua restrito a futuros:
+O universo operacional é restrito a futuros identificados:
 - CME BTC/MBT;
 - CME NQ/MNQ;
 - COMEX GC/MGC;
@@ -48,42 +46,70 @@ O escopo de instrumentos operacionais continua restrito a futuros:
 - ICE Brent B;
 - COMEX SI/SIL.
 
-Spot, ações/ETFs à vista, CFDs e OTC não são instrumentos operacionais deste corpus. Perpétuos de cripto, caso futuramente pesquisados, são subclasse separada, com venue e regras próprias, sem equivalência automática com futuros datados.
+Spot, ações/ETFs à vista, índices à vista, CFDs e OTC não são instrumentos operacionais. Perpétuos/swap de cripto, quando pesquisados, constituem subclasse separada, identificada por venue e regras próprias; nunca devem ser agregados automaticamente a futuros datados.
 
-## 4. Estado de pesquisa herdado — não é homologação
+## 5. Jornada metodológica
 
-- PH-01: homologada.
-- PH-02 / Wyckoff: homologada.
-- PH-03 / SMC: em andamento.
-- DOC-SMC-00 v1.0: conteúdo auditado favoravelmente e aguardando revisão/homologação do usuário; não considerar aprovado.
-- PH-03.2: permanece LOCKED até homologação expressa do DOC-SMC-00.
-- DOC-SMC-01: material não canônico, fora de sequência e não homologado; não usar como dependência nem promover por inferência.
+`PH-00` Governança e gramática de pesquisa  
+→ `PH-01` Protocolo e templates comuns  
+→ `PH-02` Wyckoff  
+→ `PH-03` SMC  
+→ `PH-04` ICT  
+→ `PH-05` Power of Three  
+→ `PH-06` Confluência interescolas MACRO  
+→ `PH-07` Confluência interescolas MICRO e taxonomia de eventos  
+→ `PH-08` Confluência Fractal entre escalas, escolas e eventos  
+→ `PH-09` Hipóteses/modelos de continuação  
+→ `PH-10` Hipóteses/modelos de reversão  
+→ `PH-11` Validação empírica, limitações e auditoria de completude  
+→ `G1` conclusão e homologação explícita do estudo independente.
 
-Este estado é um retrato de continuidade e deve ser atualizado somente com evidência e decisão correspondentes. Não converte parecer técnico em aprovação humana.
+Somente após G1 e autorização explícita do usuário: comparação com o SOT, análise das fronteiras do Bot Finance Trade e recomendações delimitadas para Claude Code. Pesquisa independente não depende de adaptar antecipadamente qualquer escola à arquitetura do SOT.
 
-## 5. Regra determinística de gravação GitHub
+## 6. Estado atual e próxima ação
 
-Este repositório substitui a Biblioteca GPT como destino de persistência deste corpus. A gravação deve usar exclusivamente o conector GitHub neste repositório e neste prefixo.
+- **PH-01:** APPROVED_BY_USER. Os quatro documentos comuns v3.0 foram homologados.
+- **PH-02/Wyckoff:** APPROVED_BY_USER como pacote. A homologação é documental/metodológica; não constitui backtest, edge ou autorização de execução.
+- **PH-03/SMC:** IN_PROGRESS.
+- **DOC-SMC-00 v1.0:** READY_FOR_REVIEW; aguarda revisão e aprovação expressa.
+- **PH-03.2:** LOCKED até DOC-SMC-00 ser aprovado.
+- **DOC-SMC-01 v1.0:** material não canônico, fora de sequência e não homologado; preservado somente em quarentena, sem uso como dependência.
 
-Para cada arquivo, individualmente:
+**Próxima ação autorizada:** retomar a revisão de DOC-SMC-00 v1.0. Não avançar PH-03.2 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
 
-1. Confirmar branch, caminho, existência e estado atual do arquivo por leitura.
-2. Se o caminho não existir, criar; se existir, reler e obter o blob SHA atual antes de atualizar.
-3. Efetuar uma única gravação por chamada. Nunca executar gravações paralelas no mesmo caminho.
-4. Registrar o commit SHA retornado.
-5. Fazer readback do caminho no branch de destino e comparar o conteúdo completo, além do blob SHA.
-6. Só marcar como persistido após o readback confirmar o conteúdo esperado e o commit correspondente.
-7. Se o resultado da gravação for ambíguo, não repetir. Primeiro consultar caminho, blob e histórico de commits; reconciliar o estado observado.
-8. Em conflito de SHA, reler o arquivo e reconciliar; nunca sobrescrever uma versão concorrente por tentativa cega.
-9. Alterações ficam limitadas ao prefixo deste corpus. Uma alteração fora dele é bloqueada.
+## 7. Organização do corpus
 
-O fluxo de gravação não publica PDFs, arquivos de execução, caches, decks, credenciais, dados pessoais ou materiais privados. Como o repositório é público, qualquer documento gravado neste prefixo ficará publicamente acessível; somente material adequado à publicação pode ser migrado.
+```text
+corpus/AGENTE_TRADING_FRACTAL_BTC/
+├── README.md
+├── ROADMAP.md
+├── 00_GOVERNANCA_E_HARNESS/
+├── 01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/
+│   ├── 00_GRAMATICA_COMUM/
+│   ├── 01_WYCKOFF/
+│   ├── 02_SMC/
+│   ├── 03_ICT/
+│   ├── 04_POWER_OF_THREE/
+│   ├── 05_INTERESCOLAS/
+│   └── 06_CONFLUENCIA_FRACTAL/
+├── 02_FONTES_E_EVIDENCIAS/
+├── 03_DOSSIES_DE_PESQUISA/
+├── 04_TESTES_BACKTEST_E_VALIDACAO/
+├── 05_DECISOES_E_HISTORICO/
+└── 06_CONTINUIDADE/
+```
 
-## 6. Próxima sequência
+O catálogo e o manifesto de migração identificam os arquivos efetivamente transferidos e distinguem documentos canônicos, revisões pendentes e material em quarentena. Não criar mecanismos paralelos de memória, checkpoint, fila, risco ou execução; aproveitar os controles do Harness existente quando forem adequados e estiverem adaptados ao domínio deste projeto.
 
-1. Criar os controles mínimos de governança e índice dentro do prefixo.
-2. Migrar documentos já existentes preservando versão, proveniência, estado de aprovação e hashes quando disponíveis.
-3. Verificar cada arquivo após a gravação e reconciliar o manifesto somente depois do readback.
-4. Retomar a PH-03 sem avançar gates por presunção.
+## 8. Critério de conclusão da migração
 
-Nenhum documento de pesquisa foi migrado por este commit. Este arquivo estabelece apenas a fronteira e o protocolo do corpus.
+A migração só será considerada concluída quando:
+1. cada arquivo aprovado para publicação estiver no caminho funcional correto;
+2. a origem e o SHA-256 estiverem registrados;
+3. cada gravação tiver commit SHA, blob SHA e leitura de retorno integral;
+4. o conteúdo de retorno corresponder exatamente ao conteúdo da origem (ou a transformação estiver documentada);
+5. catálogo e manifesto estiverem reconciliados com o estado remoto;
+6. itens excluídos/quarentenados estiverem listados por categoria, sem publicar conteúdo privado;
+7. a branch passar por revisão; não fazer merge para `main` sem homologação específica.
+
+A migração documental, a homologação metodológica, a validação empírica e qualquer implementação são efeitos separados.
