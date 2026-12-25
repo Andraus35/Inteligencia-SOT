@@ -122,7 +122,8 @@
       "source_sha256": "38f960a4bd94f09eb8005de8db03fd166216b46524a6deb5019b4980ea08b12c",
       "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_04_CONTRIBUICAO_CONTINUACAO.md",
       "destination_blob_sha": "9af794697f9f3afe3c33dab61b44bcc142ce97b5",
-      "destination_commit_sha": "08682c02d529479402c7ab2c2b9796"
+      "destination_commit_sha": "08682c02d529479402c7ab5ea296e17682b4ffe6",
+      "destination_commit_url": "https://github.com/Andraus35/Inteligencia-SOT/commit/08682c02d529479402c7ab5ea296e17682b4ffe6"
     },
     {
       "document_id": "DOC-WYCKOFF-05",
