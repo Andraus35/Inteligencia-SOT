@@ -5,27 +5,28 @@ phase_id: PH-03.1
 version: 1.1
 created_at: 2026-12-25T02:31:32-04:00
 revised_at: 2026-12-25
-status: READY_FOR_REVIEW
+status: APPROVED_BY_USER
+approved_at: 2026-12-25
 epistemic_status: SOURCE_DEFINITIONS + SOURCE_VARIANTS + RESEARCH_OPERATIONALIZATION + HYPOTHESES (NOT_TESTED)
 owner: ChatGPT research
 purpose: Establish the operational vocabulary and falsifiable research model for Smart Money Concepts (SMC), distinguishing observable price facts, source-attributed labels, divergent variants, and provisional operational rules.
 dependencies: [DOC-GOV-001, DOC-GOV-002, DOC-GOV-003, DOC-GOV-004, DOC-GOV-005, DOC-GOV-006, DOC-GOV-007, DOC-GOV-008, DOC-COMMON-01, DOC-COMMON-02, DOC-COMMON-03, DOC-COMMON-04, DOC-WYCKOFF-00, DOC-WYCKOFF-01, DOC-WYCKOFF-02, DOC-WYCKOFF-03, DOC-WYCKOFF-04, DOC-WYCKOFF-05, DOC-WYCKOFF-06, DOC-WYCKOFF-07]
 required_inputs: [APPROVED_PH-02_GATE, DOC-COMMON-01_v3.0, DOC-COMMON-02_v3.0, DOC-COMMON-03_v3.0, DOC-COMMON-04_v3.0, cited_external_sources]
 not_consulted_by_design: [SOT/Bot repositories and internal files, GPT_CLOUD_CODE_RECOMMENDATION_HANDOFF_PROTOCOL_RHP.md, REGISTRO_OFICIAL_REPOSITORIOS_REFERENCIA.md, DOSSIE_INICIAL_CONCILIACAO_WYCKOFF_PO3_ICT_COM_SOT.md, PH-04_ict_artifacts, future_SMC_artifacts]
-next_step: User review and explicit approval of DOC-SMC-00 v1.1; only then proceed to PH-03.2 (SMC macro).
+next_step: PH-03.2 (DOC-SMC-01 v2.0, READY_FOR_REVIEW).
 ---
 
 # DOC-SMC-00 — MODELO OPERACIONAL E TERMINOLOGIA SMC
 
 **Fase:** PH-03.1 — Modelo operacional e definições  
-**Estado:** `READY_FOR_REVIEW`  
+**Estado:** `APPROVED_BY_USER` em 2026-12-25 ([DEC-AT-004](../../05_DECISOES_E_HISTORICO/DEC_AT_004_HOMOLOGACAO_SMC_00.md))  
 **Estado epistemológico:** definições atribuídas a fontes; variantes entre fontes/implementações; operacionalização de pesquisa proposta; hipóteses não testadas.  
 **Gate predecessor:** PH-02/Wyckoff `APPROVED_BY_USER` em 2026-12-25, incluindo `DOC-WYCKOFF-07` v1.1.  
 **Universo instrumental do projeto:** exclusivamente futuros listados — CME BTC/MBT, CME NQ/MNQ, COMEX GC/MGC, CME ES/MES, ICE Brent B e COMEX SI/SIL. XAU/XAG, NDX/SPX e BRR são referências; spot, cash equities/ETFs, CFDs e OTC não são instrumentos operacionais. Perpétuos cripto, quando forem objeto de pesquisa, serão subclasse separada por venue e regras próprias, nunca agregada automaticamente a futuros datados.
 
 > Este artefato descreve e organiza uma linguagem de leitura de preço. Não é setup executável, sinal ao vivo, recomendação de operação, regra de risco nem evidência de vantagem estatística. Termos como “smart money”, “institucional”, “caça a stops” e “ordens remanescentes” não serão tratados como fatos observados apenas porque um padrão de candles recebeu um rótulo SMC.
 
-> **Revisão v1.1 (2026-12-25):** acrescenta a fronteira com PO3/AMD (§4.14), localiza os trechos das fontes, confere a documentação da CME e marca o que não foi verificado (§10), retira a fonte não citada, corrige a atribuição da divisão premium/discount e adota os estados do template comum. Continua `READY_FOR_REVIEW`.
+> **Revisão v1.1 (2026-12-25):** acrescenta a fronteira com PO3/AMD (§4.14), localiza os trechos das fontes, confere a documentação da CME e marca o que não foi verificado (§10), retira a fonte não citada, corrige a atribuição da divisão premium/discount e adota os estados do template comum. Homologada depois pelo usuário.
 
 ---
 
@@ -385,7 +386,7 @@ Manter `INDETERMINADO` quando:
 | T-SCH-010 — lateralizações, espera e bloqueio no dossiê completo | `NOT RUN / PARCIAL` | PH-03.1 identifica o requisito; avaliação específica SMC macro/micro será feita em PH-03.2/03.2A/03.3 e revisão PH-03.9. Não é PASS do dossiê. |
 | Replay/backtest/OOS/custos/edge | `NOT RUN` | Nenhum dado de mercado ou amostra histórica real foi analisado/testado nesta etapa. |
 
-**Limite de saída:** PH-03.1 está documentalmente concluída para revisão; PH-03 como um todo permanece `IN_PROGRESS`. Este documento não libera PH-03.2 sem revisão/homologação do DOC-SMC-00 v1.1.
+**Limite de saída:** PH-03.1 homologada; PH-03 como um todo permanece `IN_PROGRESS`. A homologação não é validação de edge.
 
 ## 14. Checklist de revisão
 
@@ -401,7 +402,7 @@ Manter `INDETERMINADO` quando:
 - [x] Futuros do universo permitido delimitados; perpétuos separados.
 - [x] Fontes e limites de transferência rastreáveis.
 - [x] Testes dependentes de etapas futuras mantidos `NOT RUN`.
-- [ ] Homologação explícita do usuário deste documento v1.1.
+- [x] Homologação explícita do usuário deste documento v1.1 (2026-12-25).
 
 ## 15. Referências cruzadas e próximo passo
 
@@ -412,7 +413,7 @@ Manter `INDETERMINADO` quando:
 - `DOC-WYCKOFF-00` a `DOC-WYCKOFF-07` — dossiê individual Wyckoff aprovado como pacote PH-02; referência de processo, não autoridade para redefinir conceitos SMC.
 - `DOC-SMC-01` a `DOC-SMC-07` — etapas futuras ainda não produzidas.
 
-**Próximo passo único:** revisão e homologação explícita do usuário sobre `DOC-SMC-00 v1.1`. Após aprovação, iniciar `PH-03.2 — Macro SMC`, preservando variantes e critérios pré-registráveis.
+**Próximo passo:** revisão da `PH-03.2 — Macro SMC` ([DOC-SMC-01 v2.0](SMC_01_MACRO_v2.md)).
 
 ---
 

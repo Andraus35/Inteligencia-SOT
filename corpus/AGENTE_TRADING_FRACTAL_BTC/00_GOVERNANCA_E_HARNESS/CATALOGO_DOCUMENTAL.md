@@ -9,7 +9,8 @@
 - PH-01: `APPROVED_BY_USER`.
 - PH-02/Wyckoff: `APPROVED_BY_USER` como pacote completo, conforme a decisão registrada no Roadmap atual.
 - PH-03/SMC: `IN_PROGRESS`.
-- DOC-SMC-00 v1.1: `READY_FOR_REVIEW`, aguardando aprovação expressa.
+- DOC-SMC-00 v1.1: `APPROVED_BY_USER` em 2026-12-25.
+- DOC-SMC-01 v2.0 (PH-03.2): `READY_FOR_REVIEW`.
 - DOC-SMC-01 v1.0: material fora de sequência, não canônico e não homologado; isolado em `05_DECISOES_E_HISTORICO/QUARENTENA/`.
 - Evidência de validação PH-01: 182 PASS, 0 FAIL, 182 verificações estruturais/documentais. Não é backtest, teste de mercado nem prova de edge.
 
@@ -36,6 +37,7 @@
 | DEC-AT-001 — homologação Wyckoff (PH-02) | `05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md` |
 | DEC-AT-002 — matriz temporal e direção do modelo | `05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md` |
 | DEC-AT-003 — homologação do protocolo v3.1 e da validação comum | `05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md` |
+| DEC-AT-004 — homologação do DOC-SMC-00 v1.1 | `05_DECISOES_E_HISTORICO/DEC_AT_004_HOMOLOGACAO_SMC_00.md` |
 
 ## 01 — Wyckoff
 
@@ -56,7 +58,8 @@ Todos os oito artefatos abaixo pertencem ao pacote PH-02/Wyckoff homologado pelo
 
 | Documento | Destino | Estado |
 |---|---|---|
-| DOC-SMC-00 v1.1 — Modelo operacional e terminologia | `01_METODOLOGIA.../02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md` | READY_FOR_REVIEW; próxima ação de pesquisa |
+| DOC-SMC-00 v1.1 — Modelo operacional e terminologia | `01_METODOLOGIA.../02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md` | APPROVED_BY_USER em 2026-12-25 |
+| DOC-SMC-01 v2.0 — Contexto macro | `01_METODOLOGIA.../02_SMC/SMC_01_MACRO_v2.md` | READY_FOR_REVIEW; próxima ação de pesquisa |
 | DOC-SMC-01 v1.0 — Macro | `05_DECISOES_E_HISTORICO/QUARENTENA/SMC_01_MACRO_NAO_CANONICO.md` | QUARANTINED; fora de sequência, não canônico e não homologado |
 
 ## 04 — Validação documental
