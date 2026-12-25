@@ -313,5 +313,54 @@
     "binary_snapshots_published": 0,
     "original_library_modified": false,
     "merge_to_main": false
+  },
+  "post_migration_changes": {
+    "date": "2026-12-25",
+    "branch": "claude/corpus-smc00-v1-1",
+    "note": "Alteracoes autorizadas pelo usuario apos a migracao. Os registros em migrated_files descrevem a transferencia original e nao foram alterados; para os arquivos MODIFIED, o conteudo atual difere da origem.",
+    "files": [
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
+        "change": "MODIFIED",
+        "blob_sha": "67ea4f133067041fe8155834e5dd6dab6c41d293",
+        "commit_sha": "08e933b796be7a2a7f7b2c5973dd128ad2fcd69e"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md",
+        "change": "ADDED",
+        "blob_sha": "42b1c6a1da29fd1f584692bbeec2159e05bc6adc",
+        "commit_sha": "08e933b796be7a2a7f7b2c5973dd128ad2fcd69e"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md",
+        "change": "ADDED",
+        "blob_sha": "62e13948c88b4b897678ccf779068ad61e715426",
+        "commit_sha": "08e933b796be7a2a7f7b2c5973dd128ad2fcd69e"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md",
+        "change": "MODIFIED",
+        "blob_sha": "262eb337b5b384d1823f708b9f817bcdee39c7f2",
+        "commit_sha": "08e933b796be7a2a7f7b2c5973dd128ad2fcd69e"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md",
+        "change": "ADDED",
+        "blob_sha": "805ad78cb07e437185b18dc8af765f37c06b19aa",
+        "commit_sha": "08e933b796be7a2a7f7b2c5973dd128ad2fcd69e"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md",
+        "change": "ADDED",
+        "blob_sha": "493f4f9e084c41ef5068889f94d8584b8d1ff7a6",
+        "commit_sha": "08e933b796be7a2a7f7b2c5973dd128ad2fcd69e"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
+        "change": "MODIFIED",
+        "blob_sha": "6b98808e9cca277cd3dd3b09340bed73e99e26b8",
+        "commit_sha": "08e933b796be7a2a7f7b2c5973dd128ad2fcd69e"
+      }
+    ]
   }
 }
