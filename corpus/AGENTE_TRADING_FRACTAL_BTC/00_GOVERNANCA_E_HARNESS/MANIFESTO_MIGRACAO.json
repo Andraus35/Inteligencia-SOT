@@ -314,6 +314,19 @@
     "original_library_modified": false,
     "merge_to_main": false
   },
+  "source_sha256_note": {
+    "verified_at": "2026-12-25",
+    "scope": "15 registros de migrated_files",
+    "finding": "source_sha256 e source_size_bytes correspondem ao conteudo do destination_blob_sha acrescido de uma quebra de linha final (LF). O blob gravado no destino nao tem essa quebra.",
+    "result": {
+      "records": 15,
+      "sha256_match_without_lf": 0,
+      "sha256_match_with_lf": 15,
+      "size_match_with_lf": 15
+    },
+    "how_to_verify": "{ git cat-file blob <destination_blob_sha>; printf '\\n'; } | sha256sum",
+    "limits": "Conferencia feita sobre os blobs do repositorio; os arquivos da Biblioteca de origem nao foram relidos. Os registros originais nao foram alterados."
+  },
   "post_migration_changes": {
     "date": "2026-12-25",
     "branch": "claude/corpus-smc00-v1-1",
