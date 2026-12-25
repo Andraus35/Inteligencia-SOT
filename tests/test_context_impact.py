@@ -142,3 +142,80 @@ def test_history_cannot_hide_an_unsealed_predecessor(repo):
     assert i.verify(repo, head)
     with pytest.raises(ValueError):
         i.verify_history(repo, head)
+
+
+PREFIX = "corpus/SYNTHETIC/"
+
+
+def isolate(repo):
+    """Commit a sealed policy declaring an isolated prefix on top of a pre-feature anchor."""
+    run(repo, "rm", "-q", "--cached", c.POLICY)
+    run(repo, "commit", "-qm", "Owned pre-feature anchor")
+    cfg = c.parse((repo / c.POLICY).read_bytes())
+    cfg["introduced_after"] = run(repo, "rev-parse", "HEAD").decode().strip()
+    cfg["isolated_prefixes"] = [PREFIX]
+    (repo / c.POLICY).write_bytes(c.encode(cfg))
+    update(repo, "docs/HANDOFF-ATUAL.md")
+    update(repo, "ROADMAP.md")
+    run(repo, "add", c.POLICY)
+    i.seal(repo)
+    run(repo, "commit", "-qm", "Sealed isolation policy")
+
+
+def add(repo, *names):
+    for name in names:
+        path = repo / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("Synthetic research note\n")
+        run(repo, "add", "--", name)
+
+
+def committed(repo):
+    run(repo, "commit", "-qm", "Candidate")
+    return run(repo, "rev-parse", "HEAD").decode().strip()
+
+
+def test_isolated_corpus_diff_needs_no_receipt(repo):
+    isolate(repo)
+    add(repo, PREFIX + "nota.md")
+    assert i.verify(repo)["isolated"]
+    head = committed(repo)
+    assert i.verify(repo, head)["required_updates"] == []
+    assert i.verify_history(repo)["commits"][-1] == head
+
+
+@pytest.mark.parametrize("kind", ["mixed", "other-corpus", "lookalike", "rename-from-host"])
+def test_isolation_never_covers_outside_paths(repo, kind):
+    isolate(repo)
+    if kind == "mixed":
+        add(repo, PREFIX + "nota.md", "ordinary.py")
+    elif kind == "other-corpus":
+        add(repo, "corpus/OTHER/nota.md")
+    elif kind == "lookalike":
+        add(repo, "corpus/SYNTHETIC_COPY/nota.md")
+    else:
+        (repo / PREFIX).mkdir(parents=True)
+        run(repo, "mv", "code.py", PREFIX + "code.py")
+    with pytest.raises(ValueError):
+        i.verify(repo)
+    committed(repo)
+    with pytest.raises(ValueError):
+        i.verify_history(repo)
+
+
+@pytest.mark.parametrize(
+    "prefixes",
+    [
+        "corpus/SYNTHETIC/",
+        [""],
+        ["corpus/"],
+        ["scripts/"],
+        ["corpus/SYNTHETIC"],
+        ["corpus/../scripts/"],
+        [1],
+        [f"corpus/P{n}/" for n in range(9)],
+    ],
+)
+def test_unsafe_isolated_prefixes_refused(prefixes):
+    with pytest.raises(ValueError):
+        i.isolated_prefixes({"isolated_prefixes": prefixes})

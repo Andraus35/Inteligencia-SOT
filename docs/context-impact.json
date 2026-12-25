@@ -1,309 +1,103 @@
 {
-  "base_commit": "5e69c533343263da4c6e53b38ad74340bd819b6e",
+  "base_commit": "d907b2572df33ec5ec6090a47b1a842f481f1f9f",
   "changes": [
     {
       "after_mode": "100644",
-      "after_sha256": "ba07f0f5610bf731c60a0a189b1c35b5224f8d30c51401dfeef1338265b9bf15",
+      "after_sha256": "4af41df2149f8f4a875a51517370fc36c70883e1ffbb53c2cc1416fad4566c63",
       "before_mode": "100644",
-      "before_sha256": "5de476758382718d1a7697d803c596c7787b35c0e745a8c6b891214732f4dbb7",
+      "before_sha256": "ba07f0f5610bf731c60a0a189b1c35b5224f8d30c51401dfeef1338265b9bf15",
       "path": ".context-policy.json"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "36c0fd6f3cc9f1aacff98a0af0255c5cb6b54bc7e7560ffde5064fc3e7e017de",
+      "after_sha256": "bbd4e248b2043d2df3bca3b1587d7ea750bcce4070a6ad968601ea2c996a0f2e",
       "before_mode": "100644",
-      "before_sha256": "f8e7c5bd304ccac59602ebd3f55d39b50aec8769fc880e6141ac2c4b328ae9e3",
-      "path": ".github/workflows/harness-quality.yml"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "f5d270afe0d5bca940726e97cfd6f1bf3a95a9930b2df43a4a9289dc72bb3d10",
-      "before_mode": "100644",
-      "before_sha256": "6580a7701d3cb12852fe87dd182ad92f15f7196a5733674234419db85b641332",
-      "path": ".pre-commit-config.yaml"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "3b11e699041bdf2af61a63a651ebfb13323c3829f6718571c0c1a50a5d6aaa65",
-      "before_mode": "100644",
-      "before_sha256": "b3bc8da946254fa197fdf50c363efb1bf205abc82d3a17e339c3a47e10df525a",
-      "path": "AGENTS.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "dcec19915a8ce280c397e7cd85055a68228948a6c637ae5266045a8b679a02fd",
-      "before_mode": "100644",
-      "before_sha256": "36446db4afbe693eadf6d41c5aa15ec4965fc3eafce51da52f571f817f7765ae",
+      "before_sha256": "dcec19915a8ce280c397e7cd85055a68228948a6c637ae5266045a8b679a02fd",
       "path": "CATÁLOGO.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "80ac33297fe7d2b8edf5d0c5dc5bca2b7c5d6f900e4723de505b3cef62c6cd68",
+      "after_sha256": "e67493d57610eb07f964ca31649ecd31ce356cf1cd9f9284b9685b649718ad0f",
       "before_mode": "100644",
-      "before_sha256": "2f01284a2502b6093c22c828f743b85c4589447ea75b89ce85be278a763f1a77",
-      "path": "Makefile"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "fae62de7c1fb6ea18343cd3b0705e2fcf528a17031f77a466642071f8005d878",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "NOTICE.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "c616f768359a45041a3e8f9ea0b9ed81bd9117045535a15ffa1e13656845140d",
-      "before_mode": "100644",
-      "before_sha256": "b5d6dcf2e9fe2cef45414544bc5eeec831f0d4ab8eff3dfa8d163b6407911187",
-      "path": "README.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "3273b5fb48d5ae3c9e783eb960deb9039bdbfddd5740efd8ce84d8208a7e0d92",
-      "before_mode": "100644",
-      "before_sha256": "2a2c196b7c1ea9e4ea33a4e97f37bd64a27532cdcbdc382e75a396e2682e5808",
+      "before_sha256": "3273b5fb48d5ae3c9e783eb960deb9039bdbfddd5740efd8ce84d8208a7e0d92",
       "path": "ROADMAP.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "3fc24e3a40539ce91f98922f7ba0bc407911eaa5e7294bcbcdd89f91e5f92dff",
+      "after_sha256": "35fe1e42214596587db9bc8221f6222bbabc087862974117f1ade33d2972fe08",
       "before_mode": "100644",
-      "before_sha256": "9e0a7b2b5eb5053a7ba20bc876e9160df04b0c4e697eea78498c5fc58057f6d9",
-      "path": "docs/CONTEXTO-OPERACAO.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "d15756ddda10fb984e84963524251957c751fd107953200b780cab3667fc997f",
-      "before_mode": "100644",
-      "before_sha256": "19855353ca102f5c6131728add28d0a52cff8b5a234e547745ed54f5d2729ec2",
+      "before_sha256": "d15756ddda10fb984e84963524251957c751fd107953200b780cab3667fc997f",
       "path": "docs/CONTEXTO-SPEC.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "6c09c4cafcb03cc5c99a651f072964a05fab14968c8b331cf4d75cd844955ee7",
+      "after_sha256": "2e84a78e9e5ac53f03bbfe81808e9f020150ced135a0d14fdec0699100d9bb70",
       "before_mode": "100644",
-      "before_sha256": "10778a7249c021bb29f90b9403bc5d039530c3546d6ba0d4fa4bb6f72e1119fb",
+      "before_sha256": "6c09c4cafcb03cc5c99a651f072964a05fab14968c8b331cf4d75cd844955ee7",
       "path": "docs/HANDOFF-ATUAL.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "82ad3182c54da8ce0fee0ad4d5533a58b08312a3049a3b070d8ede627a3eac2f",
-      "before_mode": null,
-      "before_sha256": null,
+      "after_sha256": "be527740bfbc7bd6e6f383e122e8380c3651050c3cc425e7203cdd3f9db4cd57",
+      "before_mode": "100644",
+      "before_sha256": "82ad3182c54da8ce0fee0ad4d5533a58b08312a3049a3b070d8ede627a3eac2f",
       "path": "docs/MEMORIA-PROJETO.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "f8f78571dab75069818e9a78264afdf5c35fa59a1d9a67567ab39b1675549e47",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/PROGRESSAO-SPEC.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "b145716a11fc1672dfec3644d5ba7e6457cea75ec92fd5c2d6a3442e05276401",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/correcao/AMBIENTES.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "125abfb9faf75a7f51c998baa70c8e697c8454933a52ea593084abdbc2ab2f0a",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/correcao/BLOQUEIOS-EXTERNOS.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "fd3a64acb43441761c4fd1fa689b03fb4bb3684b9fd03888ad7ff4fd8277ea64",
+      "after_sha256": "29d9c5a9fc531ad66d3b317f7927341bc7bc444a69b1ed79660d22f583a2e675",
       "before_mode": "100644",
-      "before_sha256": "90b0556eba53b64ee47d67f10361f1c1035a9b86eca89bc87dc9f711db68ac9e",
-      "path": "docs/correcao/PLANO.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "166c67fb09cd738a556a18c8e26adfc0b0f7db8acfb4a7c4aaff1d4d41cf96ac",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/correcao/ci-provisionamento.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "b1b3796e84a63d71904ab20029f76bac73ee80150a665d69ae810d48a9ce05e4",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/correcao/private-preservation-final.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "a421819ae2c3ea6d9ee39996235ee5c0a23b03d7dfa7bed4cb2f4dc72b591002",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/correcao/reconciliacao.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "a80d02ad71ec95b396539f5d6e6c2b7631ca39ff2ab79ad7a3af70732c1e23dd",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/correcao/revisao-independente.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "660ae95d2ddca45d28f1fe0b647f5c88a827789b1b63cbdabde5e74eb2a8ea2a",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/correcao/validacao-progresso.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "676c5a92c633f0bb553ed1950b71578e056306a7d1b7e75e305f4da351cf4e0c",
-      "before_mode": "100644",
-      "before_sha256": "98838eed08cd1eb0e448e8366d4b751101c8c4e2e9c6223af54d90557f02b746",
+      "before_sha256": "676c5a92c633f0bb553ed1950b71578e056306a7d1b7e75e305f4da351cf4e0c",
       "path": "docs/governanca/DECISOES.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "be4259c64739553df9a9bb98d20cd1adb9a2594d6413b545f8a12c9d5a3dce0f",
+      "after_sha256": "12733f30ed5c0d7bc5fe3c98d7ec8c303ced8add03179800ccbd93156b9d505f",
       "before_mode": "100644",
-      "before_sha256": "663341e49135797d67e77b810b7d9fa1e32f2e4610f332c1c6d8decb38cec51d",
+      "before_sha256": "be4259c64739553df9a9bb98d20cd1adb9a2594d6413b545f8a12c9d5a3dce0f",
       "path": "docs/governanca/registro.json"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "8600d8426146a512bac295c0cc4adbd12bb2dbd5b52159e02a8d74f73b8cc9ef",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/progresso/achados-base.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "c2e22f82d0bed3dc4c73b56c804ff19b65111bd6aa1cfe5298827ac4e05a4a19",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/progresso/componentes.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "5fd0318a9100969dc18487d89edd95ecf06652b74e2007a54c5d6b0b2f000ee1",
-      "before_mode": null,
-      "before_sha256": null,
+      "after_sha256": "5c80eadbf5c11c4b4daafa223a8257bdcbf8a0fb319be836e0f4cbb7732485ca",
+      "before_mode": "100644",
+      "before_sha256": "5fd0318a9100969dc18487d89edd95ecf06652b74e2007a54c5d6b0b2f000ee1",
       "path": "docs/progresso/estado.json"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "6bcb5b72168209316e387540ffc3316d1c4a3cfdf9c9291f7ccfd6ad59d91954",
-      "before_mode": null,
-      "before_sha256": null,
+      "after_sha256": "791cebafb6084f54f6c9489e8fd0743e1da4e535983b1af104ac0992048e60ab",
+      "before_mode": "100644",
+      "before_sha256": "6bcb5b72168209316e387540ffc3316d1c4a3cfdf9c9291f7ccfd6ad59d91954",
       "path": "docs/progresso/memoria.json"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "bf19e087903c7a88ac4cc7da3279504e9abc0bc563c9d4c40539389cb84cfd2c",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/progresso/transferencia.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "e4994142e900eddbc2139b5d0df89aa30a2ba4874bc2376692510532e565ccfe",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/sessoes/progresso-20261016-entrega.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "630b1ec4e86f7a7ebf0a1ff08d1c071f6699e047369fcb3c0ed54e1a68c5a31a",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/sessoes/progresso-20261016-final.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "96976343accf7fd1bd339be5be8f0ce099853c386a6f7f4fd41a2239b56c53ce",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "docs/sessoes/progresso-20261016-publicacao.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "21c1f711409b9d8ad8ffacbdf106c3d1d862fc900c7d46689f533e2f537b028c",
+      "after_sha256": "2dca7edf20ca07dcb25f0eeb751d602da35dd033b1ecb9067035b2b658ff59ea",
       "before_mode": "100644",
-      "before_sha256": "fb8c3bdd2e05dd894a58e91f8ac5df926137189afb28f3d7bc15a05284691b79",
-      "path": "rag/traducao/harness/publicar.sh"
+      "before_sha256": "748b68565639f7f3313552d4c1eaefa377370e9ff20f0c526b8ab20aab7dff52",
+      "path": "scripts/context_impact.py"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "d3c077e5c4bc84593aa17890627a77e10c5affffe93b24ffed103c63e4b4d7cf",
+      "after_sha256": "2d92e09893a9bace734c12d39c5a22b550b76b2a8daebdbd38006fb80106242a",
       "before_mode": "100644",
-      "before_sha256": "3ae8fd342978cab0616af1bcfb332145bdd5dd6cc0c132f71fe11a5504fad520",
-      "path": "rag/traducao/harness/tests/test_harness.py"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "7b1ee70392c7a82005d89398dd743d469e6c58857eaa9d605540df426647e968",
-      "before_mode": "100644",
-      "before_sha256": "4f70bb9948bdddb7bd41407548db8ac234d6e8fa0104043eb0af1f3f779edfd6",
-      "path": "scripts/context_guard.py"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "91aac332c73b356bdef234a8c79b850612a11aca729e572ac4871872bd5cbc32",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "scripts/project_progress.py"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "2621acd064f810d83e7e236575ebc52d4dfaffc6f8f38dd43159c40e59f10b96",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "scripts/publication_guard.py"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "79186c1f9d3bb720cfe51e050ee6121e1898107536725749fd50ab99a545198b",
-      "before_mode": "100644",
-      "before_sha256": "44718e5d45951ef57a4abe8cda1e4ffa3f0df48157eba807ca12f6b50dc178f3",
-      "path": "tests/test_context_guard.py"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "1aa52d74698abf079396e59de2fb095810d8980b9a41354e751bc7e5edb44e99",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "tests/test_project_progress.py"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "beea9003be65e8cc1eb98407c8453c6e9b5cc154b6b41ab0dacecc8aeca1e8f9",
-      "before_mode": null,
-      "before_sha256": null,
-      "path": "tests/test_publication_guard.py"
+      "before_sha256": "a4af7579334766282ba73518bd41a124f076cc7e39226697bd630d89f9fbd248",
+      "path": "tests/test_context_impact.py"
     }
   ],
   "context_engine_sha256": "7b1ee70392c7a82005d89398dd743d469e6c58857eaa9d605540df426647e968",
   "human_approval_authenticated": false,
-  "impact_engine_sha256": "748b68565639f7f3313552d4c1eaefa377370e9ff20f0c526b8ab20aab7dff52",
-  "policy_sha256": "ba07f0f5610bf731c60a0a189b1c35b5224f8d30c51401dfeef1338265b9bf15",
+  "impact_engine_sha256": "2dca7edf20ca07dcb25f0eeb751d602da35dd033b1ecb9067035b2b658ff59ea",
+  "policy_sha256": "4af41df2149f8f4a875a51517370fc36c70883e1ffbb53c2cc1416fad4566c63",
   "required_updates": [
-    "AGENTS.md",
     "CATÁLOGO.md",
-    "NOTICE.md",
-    "README.md",
     "ROADMAP.md",
-    "docs/CONTEXTO-OPERACAO.md",
     "docs/CONTEXTO-SPEC.md",
     "docs/HANDOFF-ATUAL.md",
     "docs/MEMORIA-PROJETO.md",
-    "docs/PROGRESSAO-SPEC.md",
-    "docs/correcao/AMBIENTES.md",
-    "docs/correcao/BLOQUEIOS-EXTERNOS.md",
-    "docs/correcao/PLANO.md",
     "docs/governanca/DECISOES.md",
-    "tests/test_context_guard.py",
-    "tests/test_project_progress.py",
-    "tests/test_publication_guard.py"
+    "tests/test_context_impact.py"
   ],
   "schema": "context-impact-receipt-v1",
   "semantic_coherence_proven": false,

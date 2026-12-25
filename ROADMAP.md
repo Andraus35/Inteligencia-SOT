@@ -4,7 +4,7 @@
 ## Sequência operacional canônica
 
 Fontes: `docs/progresso/estado.json`, memória e inventário de componentes.
-Fingerprint técnico: `6d8ca5381b1e3dac4300b19ce510ef0769bf666de2127a81431cdf22e2244962`.
+Fingerprint técnico: `d87f5e619319ab63009d768f7747f3fb86b31c90f0fc5bf650df1265b6e27b13`.
 
 Próxima ação executável: **nenhuma; atender os bloqueios externos abaixo**.
 
@@ -44,6 +44,11 @@ Prioridade documental T3 (dependências externas na fila acima): contrato OCR re
 no gate de produção, com regressões de julgamento favorável falso e PDF real.
 revisão competente/aprovação da referência e do glossário antecedem nova run.
 A decisão de redação da ambiguidade já foi recebida; históricos não são migrados.
+
+## Manutenção do gate de impacto — 25/12/2026
+
+CTX-08 (corpus isolado, DEC-CONTEXT-007) aguarda revisão do PR em rascunho e CI.
+Não altera a fila canônica acima nem os bloqueios externos.
 
 ## Etapa 1 — tradução
 
