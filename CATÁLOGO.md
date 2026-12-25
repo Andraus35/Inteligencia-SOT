@@ -725,6 +725,15 @@ executa preflight explícito. [Plano de correção/progressão](docs/correcao/PL
 em implantação; próximos passos são fila canônica, memória técnica e retomada.
 Nenhum dado privado ou manifestos históricos foram migrados.
 
+## Corpus isolado no gate de impacto — 25/12/2026
+
+CTX-08 permite que commits exclusivamente sob `corpus/AGENTE_TRADING_FRACTAL_BTC/`
+passem sem recibo de impacto, corrigindo o CI vermelho de `main` (d907b25).
+Commits mistos, outro corpus, prefixo parecido, rename vindo do host e prefixos
+inseguros continuam recusados. Entrega em PR de rascunho, sem merge; nenhuma
+evidência linguística, de tradução ou de corpus é alterada. Próxima ação: revisão
+do usuário e CI do SHA publicado.
+
 ## Roteiro e memória verificáveis — 16/10/2026
 
 PROG-01 acrescenta fila canônica dos dez achados, dependências, dono, critérios,

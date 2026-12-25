@@ -133,3 +133,14 @@ não cria uma decisão humana nem comprova capacidade RAG ainda não implementad
 - IG-01..10 permanece1.0.0. Preservar históricos e dados; não conceder licença,
   competência humana, aprovação de fonte/tradução/corpus ou ativação de cliente
   por mecanismo local. Bloqueios externos ficam explícitos no roadmap.
+
+## DEC-CONTEXT-007 — corpus isolado no gate de impacto
+
+- Data:25/12/2026. Autoridade:usuário; estado:AUTORIZADA para correção em PR de
+  rascunho, sem merge.
+- Evidência: instrução desta sessão que autoriza a chave `isolated_prefixes` com
+  `corpus/AGENTE_TRADING_FRACTAL_BTC/`, validação dos prefixos, dispensa do recibo
+  apenas para diff integralmente isolado e testes de recusa.
+- Impacto: reduz a obrigação de continuidade do host somente nesse prefixo; o
+  histórico aplica os prefixos da política do topo (CTX-08 em CONTEXTO-SPEC).
+- Não altera IG-01..10, hooks, papéis, governança do corpus nem aprovações.
