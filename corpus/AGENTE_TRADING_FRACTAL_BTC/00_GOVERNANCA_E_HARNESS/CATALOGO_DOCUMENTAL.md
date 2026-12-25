@@ -1,7 +1,7 @@
 # Catálogo documental — AGENTE_TRADING_FRACTAL_BTC
 
-**Revisão:** 1.0 — migração inicial  
-**Branch:** `migration/cloudgpt-library-20261225`  
+**Revisão:** 1.1 — revisão pós-migração de 2026-12-25  
+**Branch:** `migration/cloudgpt-library-20261225` (migração); revisão em `claude/corpus-smc00-v1-1`  
 **Escopo:** documentos técnicos transferidos da pasta CloudGPT Library `/AGENTE_TRADING_FRACTAL_BTC/`.
 
 ## Estado do conjunto
@@ -9,7 +9,7 @@
 - PH-01: `APPROVED_BY_USER`.
 - PH-02/Wyckoff: `APPROVED_BY_USER` como pacote completo, conforme a decisão registrada no Roadmap atual.
 - PH-03/SMC: `IN_PROGRESS`.
-- DOC-SMC-00 v1.0: `READY_FOR_REVIEW`, aguardando aprovação expressa.
+- DOC-SMC-00 v1.1: `READY_FOR_REVIEW`, aguardando aprovação expressa.
 - DOC-SMC-01 v1.0: material fora de sequência, não canônico e não homologado; isolado em `05_DECISOES_E_HISTORICO/QUARENTENA/`.
 - Evidência de validação PH-01: 182 PASS, 0 FAIL, 182 verificações estruturais/documentais. Não é backtest, teste de mercado nem prova de edge.
 
@@ -21,6 +21,20 @@
 | DOC-COMMON-02 — Template de Dossiê por Escola | `01_METODOLOGIA.../00_GRAMATICA_COMUM/TEMPLATE_DOSSIE_ESCOLA.md` | APPROVED_BY_USER |
 | DOC-COMMON-03 — Template de Evento e Taxonomia | `01_METODOLOGIA.../00_GRAMATICA_COMUM/TEMPLATE_EVENTO_E_TAXONOMIA.md` | APPROVED_BY_USER |
 | DOC-COMMON-04 — Template de Setup e Invalidação | `01_METODOLOGIA.../00_GRAMATICA_COMUM/TEMPLATE_SETUP_E_INVALIDACAO.md` | APPROVED_BY_USER |
+
+### Revisões pós-migração, sem vigência
+
+| Documento | Destino | Estado |
+|---|---|---|
+| DOC-COMMON-01 v3.1 — Protocolo de Pesquisa Macro/Micro | `01_METODOLOGIA.../00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md` | READY_FOR_REVIEW; v3.0 vigente |
+| DOC-COMMON-05 v1.0 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md` | READY_FOR_REVIEW |
+
+## Decisões
+
+| Registro | Destino |
+|---|---|
+| DEC-AT-001 — homologação Wyckoff (PH-02) | `05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md` |
+| DEC-AT-002 — matriz temporal e direção do modelo | `05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md` |
 
 ## 01 — Wyckoff
 
@@ -41,7 +55,7 @@ Todos os oito artefatos abaixo pertencem ao pacote PH-02/Wyckoff homologado pelo
 
 | Documento | Destino | Estado |
 |---|---|---|
-| DOC-SMC-00 v1.0 — Modelo operacional e terminologia | `01_METODOLOGIA.../02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md` | READY_FOR_REVIEW; próxima ação de pesquisa |
+| DOC-SMC-00 v1.1 — Modelo operacional e terminologia | `01_METODOLOGIA.../02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md` | READY_FOR_REVIEW; próxima ação de pesquisa |
 | DOC-SMC-01 v1.0 — Macro | `05_DECISOES_E_HISTORICO/QUARENTENA/SMC_01_MACRO_NAO_CANONICO.md` | QUARANTINED; fora de sequência, não canônico e não homologado |
 
 ## 04 — Validação documental
@@ -50,4 +64,4 @@ Todos os oito artefatos abaixo pertencem ao pacote PH-02/Wyckoff homologado pelo
 
 ## Regra de leitura
 
-Antes de usar qualquer documento, confirme a fase, o estado e as dependências no [Roadmap](../ROADMAP.md). A migração preservou os conteúdos de origem; os status não foram reescritos dentro dos documentos. O [Manifesto de Migração](MANIFESTO_MIGRACAO.json) registra proveniência e verificação por arquivo.
+Antes de usar qualquer documento, confirme a fase, o estado e as dependências no [Roadmap](../ROADMAP.md). A migração preservou os conteúdos de origem; os status não foram reescritos dentro dos documentos. Alterações posteriores à migração estão listadas em `post_migration_changes` no manifesto. O [Manifesto de Migração](MANIFESTO_MIGRACAO.json) registra proveniência e verificação por arquivo.

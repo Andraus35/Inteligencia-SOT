@@ -2,8 +2,9 @@
 document_id: DOC-SMC-00
 project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.1
-version: 1.0
+version: 1.1
 created_at: 2026-12-25T02:31:32-04:00
+revised_at: 2026-12-25
 status: READY_FOR_REVIEW
 epistemic_status: SOURCE_DEFINITIONS + SOURCE_VARIANTS + RESEARCH_OPERATIONALIZATION + HYPOTHESES (NOT_TESTED)
 owner: ChatGPT research
@@ -11,7 +12,7 @@ purpose: Establish the operational vocabulary and falsifiable research model for
 dependencies: [DOC-GOV-001, DOC-GOV-002, DOC-GOV-003, DOC-GOV-004, DOC-GOV-005, DOC-GOV-006, DOC-GOV-007, DOC-GOV-008, DOC-COMMON-01, DOC-COMMON-02, DOC-COMMON-03, DOC-COMMON-04, DOC-WYCKOFF-00, DOC-WYCKOFF-01, DOC-WYCKOFF-02, DOC-WYCKOFF-03, DOC-WYCKOFF-04, DOC-WYCKOFF-05, DOC-WYCKOFF-06, DOC-WYCKOFF-07]
 required_inputs: [APPROVED_PH-02_GATE, DOC-COMMON-01_v3.0, DOC-COMMON-02_v3.0, DOC-COMMON-03_v3.0, DOC-COMMON-04_v3.0, cited_external_sources]
 not_consulted_by_design: [SOT/Bot repositories and internal files, GPT_CLOUD_CODE_RECOMMENDATION_HANDOFF_PROTOCOL_RHP.md, REGISTRO_OFICIAL_REPOSITORIOS_REFERENCIA.md, DOSSIE_INICIAL_CONCILIACAO_WYCKOFF_PO3_ICT_COM_SOT.md, PH-04_ict_artifacts, future_SMC_artifacts]
-next_step: User review and explicit approval of DOC-SMC-00 v1.0; only then proceed to PH-03.2 (SMC macro).
+next_step: User review and explicit approval of DOC-SMC-00 v1.1; only then proceed to PH-03.2 (SMC macro).
 ---
 
 # DOC-SMC-00 — MODELO OPERACIONAL E TERMINOLOGIA SMC
@@ -23,6 +24,8 @@ next_step: User review and explicit approval of DOC-SMC-00 v1.0; only then proce
 **Universo instrumental do projeto:** exclusivamente futuros listados — CME BTC/MBT, CME NQ/MNQ, COMEX GC/MGC, CME ES/MES, ICE Brent B e COMEX SI/SIL. XAU/XAG, NDX/SPX e BRR são referências; spot, cash equities/ETFs, CFDs e OTC não são instrumentos operacionais. Perpétuos cripto, quando forem objeto de pesquisa, serão subclasse separada por venue e regras próprias, nunca agregada automaticamente a futuros datados.
 
 > Este artefato descreve e organiza uma linguagem de leitura de preço. Não é setup executável, sinal ao vivo, recomendação de operação, regra de risco nem evidência de vantagem estatística. Termos como “smart money”, “institucional”, “caça a stops” e “ordens remanescentes” não serão tratados como fatos observados apenas porque um padrão de candles recebeu um rótulo SMC.
+
+> **Revisão v1.1 (2026-12-25):** acrescenta a fronteira com PO3/AMD (§4.14), localiza os trechos das fontes e marca o que não foi verificado (§10), retira a fonte não citada, corrige a atribuição da divisão premium/discount e adota os estados do template comum. Continua `READY_FOR_REVIEW`.
 
 ---
 
@@ -153,7 +156,7 @@ As fontes consultadas usam MSS de modo menos estável que BOS/CHoCH. Em algumas 
 
 **Status conceitual:** definição variável, sem limiar uniforme identificado. Não assumir que todo topo/fundo interno é inducement; não pressupor um agente “induzindo” participantes de forma deliberada.
 
-**Tratamento nesta pesquisa:** `inducement_candidate` é hipótese opcional. Requer critério pré-registrado de swing, posição relativa à zona-alvo e consequência observável. Não será pré-condição universal para BOS, CHoCH, OB, FVG ou sweep.
+**Tratamento nesta pesquisa:** um inducement em estado `CANDIDATO` é hipótese opcional. Requer critério pré-registrado de swing, posição relativa à zona-alvo e consequência observável. Não será pré-condição universal para BOS, CHoCH, OB, FVG ou sweep.
 
 ### 4.9 Displacement
 
@@ -165,7 +168,7 @@ As fontes consultadas usam MSS de modo menos estável que BOS/CHoCH. Em algumas 
 
 ### 4.10 Order Block (OB)
 
-**Definição atribuída:** zona da última vela de direção oposta (ou grupo de velas) antes de um movimento direcional considerado forte. Uma abordagem exige que o movimento subsequente rompa um swing (BOS); há versões que usam a vela inteira (high-low) e versões que usam apenas o corpo (open-close). [S1]
+**Definição atribuída:** zona da última vela de direção oposta antes de um movimento direcional considerado forte (a variante de grupo de velas está `[NÃO VERIFICADO]` nas fontes consultadas). Uma abordagem exige que o movimento subsequente rompa um swing (BOS); há versões que usam a vela inteira (high-low) e versões que usam apenas o corpo (open-close). [S1]
 
 **Variantes a preservar:**
 - última vela contrária individual versus cluster;
@@ -178,7 +181,7 @@ As fontes consultadas usam MSS de modo menos estável que BOS/CHoCH. Em algumas 
 
 A Titan FX observa explicitamente que a terminologia `mitigation` é usada de maneiras diferentes por traders e indicadores; portanto, não interpretar a palavra sem a definição da fonte. [S1]
 
-**Regra temporal:** a vela só pode ser marcada como OB qualificado depois de o deslocamento/BOS necessário ocorrer. Antes disso, é apenas `OB_candidate`. Quando a zona é desenhada retroativamente a partir da vela anterior, o documento deve registrar o timestamp real em que a condição confirmadora se tornou conhecida.
+**Regra temporal:** a vela só pode ser marcada como OB qualificado depois de o deslocamento/BOS necessário ocorrer. Antes disso, o OB fica no estado `CANDIDATO`. Quando a zona é desenhada retroativamente a partir da vela anterior, o documento deve registrar o timestamp real em que a condição confirmadora se tornou conhecida.
 
 **Limite de inferência:** o gráfico mostra a vela e a zona construída pelo analista; não demonstra que instituições abriram posições nela, que ordens remanescentes estejam à espera, nem que a região vá gerar suporte/resistência.
 
@@ -206,11 +209,25 @@ O nome “fair value gap” não significa necessariamente que nenhum negócio t
 
 ### 4.13 Premium, Discount e Equilibrium
 
-**Definição atribuída:** algumas apresentações de SMC dividem um dealing range selecionado pela metade; acima do ponto médio fica a região premium, abaixo discount e no meio equilibrium. A leitura de “caro/barato” depende de qual swing high/low delimita o range. [S3]
+**Definição atribuída:** algumas apresentações de SMC dividem um dealing range selecionado pela metade; acima do ponto médio fica a região premium, abaixo discount e no meio equilibrium [S2]. Uma implementação descreve essas zonas como indicação de preço caro ou barato [S3]. A leitura depende de qual swing high/low delimita o range.
 
 **Variantes que alteram a leitura:** âncoras do dealing range (swing externo, interno, último impulso, range de sessão, range semanal); uso do high-low total ou de limites ajustados; referência estática ou móvel; ponto médio simples ou outras formas de equilíbrio.
 
-**Proposta:** exigir identificadores explícitos para as âncoras do range e timestamp de seleção. Sem âncoras reproduzíveis, registrar `PREMIUM_DISCOUNT_UNDEFINED`. Não concluir que discount significa compra vantajosa ou premium significa venda vantajosa sem contexto, risco e validação.
+**Proposta:** exigir identificadores explícitos para as âncoras do range e timestamp de seleção. Sem âncoras reproduzíveis, registrar premium/discount como `INDETERMINADO`. Não concluir que discount significa compra vantajosa ou premium significa venda vantajosa sem contexto, risco e validação.
+
+### 4.14 Fronteira com Power of Three (PO3/AMD)
+
+**Descrição atribuída (fonte educacional):** S2 apresenta o `power of three` como três fases de uma sessão — accumulation (faixa estreita), manipulation (movimento falso que varre stops de um lado) e distribution (movimento principal no sentido oposto) — no contexto ICT, e afirma que a fase de manipulação é o liquidity sweep. A definição original da escola ICT é `[NÃO VERIFICADO]`; PO3/AMD pertence à PH-05.
+
+**Tratamento:** esta pesquisa não adota a equivalência afirmada pela S2.
+- Um sweep é um evento; PO3 é uma sequência de fases com referência temporal. Sweep observado não implica ciclo PO3, e lateralização não é automaticamente `accumulation`.
+- `manipulation` é rótulo da fonte; não registra intenção observada.
+- `Distribution` de PO3 não é `Distribution` de Wyckoff.
+- Sweep, fase PO3 e Spring/UTAD atribuídos ao mesmo movimento compartilham um `underlying_observation_id` e não contam como confirmações independentes.
+
+Relação provisória entre `sweep` (SMC) e `manipulation` (PO3): `SEMELHANÇA PARCIAL`, a revisar em PH-05 e PH-07.
+
+---
 
 ## 5. Matriz de variantes que devem permanecer visíveis
 
@@ -242,9 +259,9 @@ O nome “fair value gap” não significa necessariamente que nenhum negócio t
 | `[RESULTADO_TESTADO]` | Frequência/retorno observados sob regra pré-registrada em amostra especificada. | Só preencher após execução real com dados, custos e validação apropriada. |
 | `[NÃO_VERIFICADO]` | Intenção, identidade, ordens ocultas, stops não exibidos, edge, transferibilidade. | Manter explicitamente desconhecido até evidência apropriada. |
 
-A existência de stop-loss clustering foi documentada em pesquisa de alta frequência de câmbio OTC por Osler (Federal Reserve Bank of New York Staff Report 150, julho de 2002), que encontrou movimentos mais rápidos em níveis nos quais stops haviam sido documentados. Isso oferece evidência contextual de que ordens stop podem contribuir para cascatas em **aquele conjunto de dados de FX**; não demonstra que cada máxima/mínima de CME BTC, NQ, ES, GC, SI ou ICE Brent contenha stops, não prova intenção deliberada e não valida as regras SMC. [S4]
+A existência de stop-loss clustering foi documentada em pesquisa de alta frequência de câmbio OTC por Osler (Federal Reserve Bank of New York Staff Report 150, julho de 2002), que encontrou movimentos mais rápidos em níveis nos quais stops haviam sido documentados. Esses agrupamentos estão junto a **números redondos** (terminações 00/50), não a máximas/mínimas de swing; os dados são cotações minuto a minuto de três pares de moedas, de janeiro de 1996 a abril de 1998; e o próprio estudo ressalva que a análise estatística não prova causalidade (p. 3 e 5). Isso oferece evidência contextual de que ordens stop podem contribuir para cascatas em **aquele conjunto de dados de FX**; não demonstra que cada máxima/mínima de CME BTC, NQ, ES, GC, SI ou ICE Brent contenha stops, não prova intenção deliberada e não valida as regras SMC. [S4]
 
-Há uma ressalva microestrutural importante para os futuros CME: a CME explica que uma stop order aceita não entra imediatamente no book; ela é ativada por uma negociação ao preço de disparo, e só então se torna stop-limit no livro ou stop com proteção em formato de ordem de mercado. Portanto, um book público antes do gatilho não precisa mostrar todos os stops que os praticantes imaginam agrupados num nível. Esta descrição é específica aos tipos de ordem CME documentados, não uma regra para todas as venues. [S5]
+Há uma ressalva microestrutural importante para os futuros CME (`[NÃO VERIFICADO]` nesta revisão; ver S5): a CME explica que uma stop order aceita não entra imediatamente no book; ela é ativada por uma negociação ao preço de disparo, e só então se torna stop-limit no livro ou stop com proteção em formato de ordem de mercado. Portanto, um book público antes do gatilho não precisa mostrar todos os stops que os praticantes imaginam agrupados num nível. Esta descrição é específica aos tipos de ordem CME documentados, não uma regra para todas as venues. [S5]
 
 ## 7. Proposta de operacionalização-base para pesquisas posteriores
 
@@ -252,7 +269,7 @@ A proposta abaixo é uma **baseline de mensuração**, não uma recomendação d
 
 1. **Congelar a referência:** cada swing/nível recebe `reference_id`, tipo, timeframe, regra de detecção, confirmação disponível e timestamp em que se tornou conhecido.
 2. **Guardar múltiplas definições:** wick-cross e close-beyond, pivô curto e longo, body-OB e full-range OB devem poder coexistir como colunas/famílias diferentes, sem fundir resultados.
-3. **Estados de evento:** `CANDIDATE → FORMING → CONFIRMED / NOT_CONFIRMED → INVALIDATED`; permitir `INDETERMINATE` quando o feed, OHLC ou sequência intrabar não permitem classificar.
+3. **Estados de evento (DOC-COMMON-03):** `CANDIDATO → EM_FORMACAO → CONFIRMADO / NAO_CONFIRMADO`; `CONFIRMADO` pode passar a `INVALIDADO`; permitir `INDETERMINADO` quando o feed, OHLC ou sequência intrabar não permitem classificar.
 4. **Registrar cronologia:** `event_start_ts`, `confirmation_ts`, `zone_created_ts`, `first_return_ts`, `invalidation_ts` e o último dado conhecido na decisão. Nunca datar um OB/FVG antes de sua formação/qualificação estar concluída.
 5. **Separar evento de interpretação:** um retorno à região de um OB é `zone_return`; chamar de mitigação só se a fonte e o estudo definirem isso.
 6. **Não exigir toda a cadeia:** inducement, sweep, OB e FVG não são requisitos universais uns dos outros. Ausência deve ser registrada, não preenchida por narrativa posterior.
@@ -304,15 +321,20 @@ Os detalhes específicos por família instrumental e a transferibilidade serão 
 
 ## 10. Fontes: proveniência, qualidade e limitações
 
-| ID | Fonte | Tipo | O que sustenta | Limitações |
-|---|---|---|---|---|
-| S1 | Titan FX Research, “Smart Money Concepts (SMC): Order Blocks, FVG & Liquidity”. https://research.titanfx.com/technical-analysis/candlestick-chart/what-is-smart-money-concepts | Material educacional de research de broker; copyright institucional exibido 2023; acesso 2026-12-25. | Explicações de estrutura, BOS/CHoCH, OB, body/full candle, FVG 3 candles, BSL/SSL, sweep, mitigation ambígua e limitações. | Não é norma de mercado, estudo revisado por pares nem validação de edge; parte do texto descreve indicador próprio e defaults de FX. |
-| S2 | KCM Trade Academy, “Smart Money Concepts (SMC): A Beginner’s Guide to ICT Trading Terms”. https://academy.kcmtrade.com/guides/smart-money-concepts | Fonte educacional de broker; última atualização exibida 2026-10-27; acesso 2026-12-25. | Linguagem informal, variações entre educadores, sequência ilustrativa e inducement. | Material educativo promocional; aproxima SMC e ICT no próprio título/texto, por isso não é usado para fundir as escolas. |
-| S3 | LuxAlgo, “Smart Money Concepts (SMC)”, ficha de indicador. https://www.luxalgo.com/library/indicator/smart-money-concepts-smc/ | Documentação comercial/técnica de implementação de indicador; página indica 2022-10-11; acesso 2026-12-25. | Internal/swing structure, BOS/CHoCH, OB, EQH/EQL, FVG, premium/discount e parâmetros configuráveis/confirmation bars. | Especificação de produto/indicador, não definição universal de SMC nem prova de eficácia. |
-| S4 | Carol L. Osler, “Stop-Loss Orders and Price Cascades in Currency Markets”, Federal Reserve Bank of New York Staff Report No. 150, 2002-07. https://www.newyorkfed.org/research/staff_reports/sr150 | Pesquisa institucional empírica em FX de alta frequência. | Evidência de que stops documentados em FX podem contribuir para movimentos rápidos/cascatas nos dados estudados. | Não é SMC; amostra/mercado OTC FX; não transfere automaticamente para futuros CME/ICE nem prova que níveis SMC contenham stops. |
-| S5 | CME Group, “Futures Order Types”. https://www.cmegroup.com/education/courses/things-to-know-before-trading-cme-futures/futures-order-types | Documentação oficial da bolsa sobre tipos de ordem. | Na CME, stop order aceita não entra no book até ser ativada por negócio; distinção stop-limit/stop with protection. | Regra específica aos produtos/ambientes CME descritos; verificar rulebook e broker para o contrato efetivamente usado. |
-| S6 | Traders MBA, “Smart Money Concepts (SMC) Explained: Market Structure, Liquidity and Chart Zones”. https://traders.mba/education/smart-money-concepts-smc-trading-explained/ | Material educacional secundário. | Vocabulário observável, recomendação de regras exatas e exemplo sintético de double-counting. | Não é fonte acadêmica nem validação de performance; exemplo de preços é fictício. |
-| S7 | Inter Invest, “SMC: Smart Money Concept”. https://interinvest.inter.co/educacional/smc-smart-money-concept | Material educativo brasileiro. | Apresentação do SMC como leitura de estrutura, liquidez e desequilíbrio; ressalva de que leitura do gráfico não comprova ação institucional específica. | A data/versão exibida na consulta não permitiu fixar ano; fonte secundária e não normativa. |
+Nível segundo a classificação proposta no protocolo comum v3.1 (ainda em revisão). “Trecho” indica a seção ou página conferida em 2026-12-25; fontes educacionais e de implementação não sustentam eficácia.
+
+| ID | Fonte | Nível | Trecho localizado | O que sustenta | Limitações |
+|---|---|---|---|---|---|
+| S1 | Titan FX Research, “Smart Money Concepts (SMC) Explained: Order Blocks, Fair Value Gaps and Liquidity Sweeps”. https://research.titanfx.com/technical-analysis/candlestick-chart/what-is-smart-money-concepts | Educacional (broker) | §1 (ausência de definição formal; inferência a partir do preço); §2 (BOS/CHoCH; wick × close); §3 (OB; vela inteira × corpo; BOS; invalidação; mitigation ambígua); §4 (FVG); §5 (BSL/SSL; sweep); §7 (defaults do indicador: 3 velas; 20 barras; 1,0 pip); §8 (limitações) | Vocabulário, variantes e um exemplo de parametrização. | Não é norma nem estudo; parte descreve indicador próprio com defaults de FX. |
+| S2 | KCM Trade Academy, “Smart Money Concepts (SMC): A Beginner’s Guide to ICT Trading Terms” (atualização exibida: 2026-10-27). https://academy.kcmtrade.com/guides/smart-money-concepts | Educacional (broker) | “What are smart money concepts?” (rótulos informais); “What is the difference between SMC and ICT trading?” e “What is an ICT trading strategy?” (PO3); “What are the core smart money concepts?” (BOS/CHoCH, liquidez, inducement); “What are premium and discount zones?” (50%) | Uso do vocabulário e variação entre educadores. | Promocional; aproxima SMC de ICT e equipara manipulation a sweep, o que este documento não adota. |
+| S3 | LuxAlgo, “Smart Money Concepts (SMC)” (publicação exibida: 2022-10-11). https://www.luxalgo.com/library/indicator/smart-money-concepts-smc/ | Implementação | Descrição; “How to Trade…” (BOS/CHoCH, internal × swing, OB, EQH/EQL, caro/barato); “Settings” (barras de confirmação de EQH/EQL; threshold e timeframe de FVG) | Que uma implementação parametriza esses rótulos. | Página de produto; não informa valores de tolerância/threshold nem a divisão em 50%. |
+| S4 | C. L. Osler, *Stop-Loss Orders and Price Cascades in Currency Markets*, FRBNY Staff Report 150 (série: julho/2002; capa do PDF: junho/2002). https://www.newyorkfed.org/research/staff_reports/sr150 | Estudo empírico | Resumo (p. 1); p. 3 (números redondos; pares DEM, JPY, GBP; 1996-01 a 1998-04); p. 5 (causalidade não provada) | Movimentos mais rápidos perto de agrupamentos de stops documentados na amostra. | FX OTC; agrupamento em números redondos, não em swings; não testa SMC; não transfere para CME/ICE. |
+| S5 | CME Group, “Futures Order Types”. https://www.cmegroup.com/education/courses/things-to-know-before-trading-cme-futures/futures-order-types | Bolsa | `[NÃO VERIFICADO]`: página não carregou nesta revisão (HTTP 503) | Atribuição herdada da v1.0: ativação de stop orders na CME. | Conferir a página ou o rulebook antes de usar como premissa. |
+| S6 | S. Kotecha, Traders MBA, “Smart Money Concepts (SMC) Explained: Market Structure, Liquidity and Chart Zones”. https://traders.mba/education/smart-money-concepts-smc-trading-explained/ | Educacional | “The main SMC concepts”; “Worked sequence from a chart” (dependência entre eventos); “Displacement…”; “A reproducible SMC research process” | Regras explícitas e exemplo de double-counting. | Exemplo fictício; sem validação de desempenho. |
+
+A fonte S7 da v1.0 (Inter Invest) foi retirada: não era citada no corpo e a URL retornou HTTP 404 em 2026-12-25.
+
+Não verificados: variante de OB por grupo de velas; definição original ICT de PO3; conteúdo da S5.
 
 ### 10.1 Síntese sobre força das evidências
 
@@ -357,13 +379,13 @@ Manter `INDETERMINADO` quando:
 | Teste | Resultado desta entrega | Evidência/limite |
 |---|---|---|
 | T-SCH-001 — modelo operacional e terminologia | `PASS DOCUMENTAL` | Este documento tem modelo operacional, definições atribuídas, fontes, variantes, observáveis e limites. Não inclui história/biografia. Pass documental, não validação de mercado. |
-| T-MET-001 — conceitos não equivalentes automaticamente | `PASS DOCUMENTAL` | Sweep, inducement, Spring, UTAD e PO3 são distinguidos; sem fusão semântica. |
-| T-EPI-001/002/003/004 — epistemologia e fontes | `PASS DOCUMENTAL` no escopo deste artefato | Fontes secundárias/implementação/estudo empírico estão tipadas; limites de transferência expressos; nenhuma hipótese foi chamada de resultado. |
+| T-MET-001 — conceitos não equivalentes automaticamente | `PASS DOCUMENTAL` | Sweep, inducement, Spring e UTAD (§4.7) e PO3 (§4.14) são distinguidos; a equivalência afirmada pela S2 não é adotada. |
+| T-EPI-001/002/003/004 — epistemologia e fontes | `PASS DOCUMENTAL` no escopo deste artefato | Fontes secundárias/implementação/estudo empírico estão tipadas; limites de transferência expressos; nenhuma hipótese foi chamada de resultado. Itens `[NÃO VERIFICADO]` listados em §10. |
 | T-SCH-004 — ponte macro→micro | `NOT RUN` | Depende de `DOC-SMC-03` / PH-03.4. |
 | T-SCH-010 — lateralizações, espera e bloqueio no dossiê completo | `NOT RUN / PARCIAL` | PH-03.1 identifica o requisito; avaliação específica SMC macro/micro será feita em PH-03.2/03.2A/03.3 e revisão PH-03.9. Não é PASS do dossiê. |
 | Replay/backtest/OOS/custos/edge | `NOT RUN` | Nenhum dado de mercado ou amostra histórica real foi analisado/testado nesta etapa. |
 
-**Limite de saída:** PH-03.1 está documentalmente concluída para revisão; PH-03 como um todo permanece `IN_PROGRESS`. Este documento não libera PH-03.2 sem revisão/homologação do DOC-SMC-00 v1.0.
+**Limite de saída:** PH-03.1 está documentalmente concluída para revisão; PH-03 como um todo permanece `IN_PROGRESS`. Este documento não libera PH-03.2 sem revisão/homologação do DOC-SMC-00 v1.1.
 
 ## 14. Checklist de revisão
 
@@ -379,7 +401,7 @@ Manter `INDETERMINADO` quando:
 - [x] Futuros do universo permitido delimitados; perpétuos separados.
 - [x] Fontes e limites de transferência rastreáveis.
 - [x] Testes dependentes de etapas futuras mantidos `NOT RUN`.
-- [ ] Homologação explícita do usuário deste documento v1.0.
+- [ ] Homologação explícita do usuário deste documento v1.1.
 
 ## 15. Referências cruzadas e próximo passo
 
@@ -390,7 +412,7 @@ Manter `INDETERMINADO` quando:
 - `DOC-WYCKOFF-00` a `DOC-WYCKOFF-07` — dossiê individual Wyckoff aprovado como pacote PH-02; referência de processo, não autoridade para redefinir conceitos SMC.
 - `DOC-SMC-01` a `DOC-SMC-07` — etapas futuras ainda não produzidas.
 
-**Próximo passo único:** revisão e homologação explícita do usuário sobre `DOC-SMC-00 v1.0`. Após aprovação, iniciar `PH-03.2 — Macro SMC`, preservando variantes e critérios pré-registráveis.
+**Próximo passo único:** revisão e homologação explícita do usuário sobre `DOC-SMC-00 v1.1`. Após aprovação, iniciar `PH-03.2 — Macro SMC`, preservando variantes e critérios pré-registráveis.
 
 ---
 
@@ -407,5 +429,3 @@ Manter `INDETERMINADO` quando:
 [S5] CME Group, *Futures Order Types*, https://www.cmegroup.com/education/courses/things-to-know-before-trading-cme-futures/futures-order-types — regra de ativação de stop orders CME; acesso em 2026-12-25.
 
 [S6] Traders MBA, *Smart Money Concepts (SMC) Explained: Market Structure, Liquidity and Chart Zones*, https://traders.mba/education/smart-money-concepts-smc-trading-explained/ — vocabulário observável e exemplo lógico sintético de dependência entre eventos; acesso em 2026-12-25.
-
-[S7] Inter Invest, *SMC: Smart Money Concept*, https://interinvest.inter.co/educacional/smc-smart-money-concept — referência educacional brasileira de estrutura, liquidez e desequilíbrio; acesso em 2026-12-25; data de publicação não identificada na página consultada.

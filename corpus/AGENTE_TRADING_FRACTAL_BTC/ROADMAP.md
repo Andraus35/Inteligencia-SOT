@@ -1,8 +1,8 @@
 # ROADMAP MESTRE — AGENTE_TRADING_FRACTAL_BTC
 
-**Versão:** 4.0 — baseline de migração e continuidade  
+**Versão:** 4.1 — baseline de migração e continuidade  
 **Data:** 2026-12-25  
-**Estado:** PH-01 APPROVED_BY_USER; PH-02/Wyckoff APPROVED_BY_USER; PH-03 SMC IN_PROGRESS; DOC-SMC-00 v1.0 READY_FOR_REVIEW; PH-03.2 LOCKED até aprovação expressa de DOC-SMC-00.  
+**Estado:** PH-01 APPROVED_BY_USER; PH-02/Wyckoff APPROVED_BY_USER; PH-03 SMC IN_PROGRESS; DOC-SMC-00 v1.1 READY_FOR_REVIEW; PH-03.2 LOCKED até aprovação expressa de DOC-SMC-00.  
 **Destino documental:** `corpus/AGENTE_TRADING_FRACTAL_BTC/` em `Andraus35/Inteligencia-SOT`.  
 **Natureza:** roadmap do projeto de pesquisa; não modifica nem substitui o roadmap do SOT.
 
@@ -71,11 +71,13 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **PH-01:** APPROVED_BY_USER. Os quatro documentos comuns v3.0 foram homologados.
 - **PH-02/Wyckoff:** APPROVED_BY_USER como pacote. A homologação é documental/metodológica; não constitui backtest, edge ou autorização de execução.
 - **PH-03/SMC:** IN_PROGRESS.
-- **DOC-SMC-00 v1.0:** READY_FOR_REVIEW; aguarda revisão e aprovação expressa.
+- **DOC-SMC-00 v1.1:** READY_FOR_REVIEW; aguarda revisão e aprovação expressa.
+- **Em revisão, sem vigência:** protocolo comum v3.1 (a v3.0 continua valendo) e DOC-COMMON-05 (validação comum).
+- **Decisões registradas:** [DEC-AT-001](05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md) (Wyckoff) e [DEC-AT-002](05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md) (matriz temporal e direção do modelo).
 - **PH-03.2:** LOCKED até DOC-SMC-00 ser aprovado.
 - **DOC-SMC-01 v1.0:** material não canônico, fora de sequência e não homologado; preservado somente em quarentena, sem uso como dependência.
 
-**Próxima ação autorizada:** retomar a revisão de DOC-SMC-00 v1.0. Não avançar PH-03.2 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
+**Próxima ação autorizada:** retomar a revisão de DOC-SMC-00 v1.1. Não avançar PH-03.2 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
 
 ## 7. Organização do corpus
 
