@@ -25,7 +25,7 @@ next_step: User review and explicit approval of DOC-SMC-00 v1.1; only then proce
 
 > Este artefato descreve e organiza uma linguagem de leitura de preço. Não é setup executável, sinal ao vivo, recomendação de operação, regra de risco nem evidência de vantagem estatística. Termos como “smart money”, “institucional”, “caça a stops” e “ordens remanescentes” não serão tratados como fatos observados apenas porque um padrão de candles recebeu um rótulo SMC.
 
-> **Revisão v1.1 (2026-12-25):** acrescenta a fronteira com PO3/AMD (§4.14), localiza os trechos das fontes e marca o que não foi verificado (§10), retira a fonte não citada, corrige a atribuição da divisão premium/discount e adota os estados do template comum. Continua `READY_FOR_REVIEW`.
+> **Revisão v1.1 (2026-12-25):** acrescenta a fronteira com PO3/AMD (§4.14), localiza os trechos das fontes, confere a documentação da CME e marca o que não foi verificado (§10), retira a fonte não citada, corrige a atribuição da divisão premium/discount e adota os estados do template comum. Continua `READY_FOR_REVIEW`.
 
 ---
 
@@ -82,7 +82,7 @@ Essa sequência não é obrigatória nem universal. Algumas leituras começam po
 
 ## 4. Vocabulário e definições atribuídas às fontes
 
-As definições abaixo sintetizam fontes identificadas; não são proclamadas como consenso universal.
+As definições abaixo sintetizam fontes identificadas; não são proclamadas como consenso universal. Todas se apoiam apenas em fontes de nível `EDUCACIONAL`; não há fonte `ORIGINAL_DA_ESCOLA` (protocolo comum v3.1, §5.3), portanto são variantes atribuídas.
 
 ### 4.1 Market Structure — swing highs/lows, HH/HL/LH/LL
 
@@ -261,7 +261,7 @@ Relação provisória entre `sweep` (SMC) e `manipulation` (PO3): `SEMELHANÇA P
 
 A existência de stop-loss clustering foi documentada em pesquisa de alta frequência de câmbio OTC por Osler (Federal Reserve Bank of New York Staff Report 150, julho de 2002), que encontrou movimentos mais rápidos em níveis nos quais stops haviam sido documentados. Esses agrupamentos estão junto a **números redondos** (terminações 00/50), não a máximas/mínimas de swing; os dados são cotações minuto a minuto de três pares de moedas, de janeiro de 1996 a abril de 1998; e o próprio estudo ressalva que a análise estatística não prova causalidade (p. 3 e 5). Isso oferece evidência contextual de que ordens stop podem contribuir para cascatas em **aquele conjunto de dados de FX**; não demonstra que cada máxima/mínima de CME BTC, NQ, ES, GC, SI ou ICE Brent contenha stops, não prova intenção deliberada e não valida as regras SMC. [S4]
 
-Há uma ressalva microestrutural importante para os futuros CME (`[NÃO VERIFICADO]` nesta revisão; ver S5): a CME explica que uma stop order aceita não entra imediatamente no book; ela é ativada por uma negociação ao preço de disparo, e só então se torna stop-limit no livro ou stop com proteção em formato de ordem de mercado. Portanto, um book público antes do gatilho não precisa mostrar todos os stops que os praticantes imaginam agrupados num nível. Esta descrição é específica aos tipos de ordem CME documentados, não uma regra para todas as venues. [S5]
+Há uma ressalva microestrutural importante para os futuros CME: a CME explica que uma stop order aceita não entra imediatamente no book; ela é ativada por uma negociação ao preço de disparo, e só então se torna stop-limit no livro ou stop com proteção em formato de ordem de mercado. Portanto, um book público antes do gatilho não precisa mostrar todos os stops que os praticantes imaginam agrupados num nível. Esta descrição é específica aos tipos de ordem CME documentados, não uma regra para todas as venues. [S5]
 
 ## 7. Proposta de operacionalização-base para pesquisas posteriores
 
@@ -321,20 +321,20 @@ Os detalhes específicos por família instrumental e a transferibilidade serão 
 
 ## 10. Fontes: proveniência, qualidade e limitações
 
-Nível segundo a classificação proposta no protocolo comum v3.1 (ainda em revisão). “Trecho” indica a seção ou página conferida em 2026-12-25; fontes educacionais e de implementação não sustentam eficácia.
+Nível segundo o protocolo comum v3.1, §5.3. “Trecho” indica a seção ou página conferida em 2026-12-25; fontes educacionais e de implementação não sustentam eficácia.
 
 | ID | Fonte | Nível | Trecho localizado | O que sustenta | Limitações |
 |---|---|---|---|---|---|
-| S1 | Titan FX Research, “Smart Money Concepts (SMC) Explained: Order Blocks, Fair Value Gaps and Liquidity Sweeps”. https://research.titanfx.com/technical-analysis/candlestick-chart/what-is-smart-money-concepts | Educacional (broker) | §1 (ausência de definição formal; inferência a partir do preço); §2 (BOS/CHoCH; wick × close); §3 (OB; vela inteira × corpo; BOS; invalidação; mitigation ambígua); §4 (FVG); §5 (BSL/SSL; sweep); §7 (defaults do indicador: 3 velas; 20 barras; 1,0 pip); §8 (limitações) | Vocabulário, variantes e um exemplo de parametrização. | Não é norma nem estudo; parte descreve indicador próprio com defaults de FX. |
-| S2 | KCM Trade Academy, “Smart Money Concepts (SMC): A Beginner’s Guide to ICT Trading Terms” (atualização exibida: 2026-10-27). https://academy.kcmtrade.com/guides/smart-money-concepts | Educacional (broker) | “What are smart money concepts?” (rótulos informais); “What is the difference between SMC and ICT trading?” e “What is an ICT trading strategy?” (PO3); “What are the core smart money concepts?” (BOS/CHoCH, liquidez, inducement); “What are premium and discount zones?” (50%) | Uso do vocabulário e variação entre educadores. | Promocional; aproxima SMC de ICT e equipara manipulation a sweep, o que este documento não adota. |
-| S3 | LuxAlgo, “Smart Money Concepts (SMC)” (publicação exibida: 2022-10-11). https://www.luxalgo.com/library/indicator/smart-money-concepts-smc/ | Implementação | Descrição; “How to Trade…” (BOS/CHoCH, internal × swing, OB, EQH/EQL, caro/barato); “Settings” (barras de confirmação de EQH/EQL; threshold e timeframe de FVG) | Que uma implementação parametriza esses rótulos. | Página de produto; não informa valores de tolerância/threshold nem a divisão em 50%. |
-| S4 | C. L. Osler, *Stop-Loss Orders and Price Cascades in Currency Markets*, FRBNY Staff Report 150 (série: julho/2002; capa do PDF: junho/2002). https://www.newyorkfed.org/research/staff_reports/sr150 | Estudo empírico | Resumo (p. 1); p. 3 (números redondos; pares DEM, JPY, GBP; 1996-01 a 1998-04); p. 5 (causalidade não provada) | Movimentos mais rápidos perto de agrupamentos de stops documentados na amostra. | FX OTC; agrupamento em números redondos, não em swings; não testa SMC; não transfere para CME/ICE. |
-| S5 | CME Group, “Futures Order Types”. https://www.cmegroup.com/education/courses/things-to-know-before-trading-cme-futures/futures-order-types | Bolsa | `[NÃO VERIFICADO]`: página não carregou nesta revisão (HTTP 503) | Atribuição herdada da v1.0: ativação de stop orders na CME. | Conferir a página ou o rulebook antes de usar como premissa. |
-| S6 | S. Kotecha, Traders MBA, “Smart Money Concepts (SMC) Explained: Market Structure, Liquidity and Chart Zones”. https://traders.mba/education/smart-money-concepts-smc-trading-explained/ | Educacional | “The main SMC concepts”; “Worked sequence from a chart” (dependência entre eventos); “Displacement…”; “A reproducible SMC research process” | Regras explícitas e exemplo de double-counting. | Exemplo fictício; sem validação de desempenho. |
+| S1 | Titan FX Research, “Smart Money Concepts (SMC) Explained: Order Blocks, Fair Value Gaps and Liquidity Sweeps”. https://research.titanfx.com/technical-analysis/candlestick-chart/what-is-smart-money-concepts | `EDUCACIONAL` (broker) | §1 (ausência de definição formal; inferência a partir do preço); §2 (BOS/CHoCH; wick × close); §3 (OB; vela inteira × corpo; BOS; invalidação; mitigation ambígua); §4 (FVG); §5 (BSL/SSL; sweep); §7 (defaults do indicador: 3 velas; 20 barras; 1,0 pip); §8 (limitações) | Vocabulário, variantes e um exemplo de parametrização. | Não é norma nem estudo; parte descreve indicador próprio com defaults de FX. |
+| S2 | KCM Trade Academy, “Smart Money Concepts (SMC): A Beginner’s Guide to ICT Trading Terms” (atualização exibida: 2026-10-27). https://academy.kcmtrade.com/guides/smart-money-concepts | `EDUCACIONAL` (broker) | “What are smart money concepts?” (rótulos informais); “What is the difference between SMC and ICT trading?” e “What is an ICT trading strategy?” (PO3); “What are the core smart money concepts?” (BOS/CHoCH, liquidez, inducement); “What are premium and discount zones?” (50%) | Uso do vocabulário e variação entre educadores. | Promocional; aproxima SMC de ICT e equipara manipulation a sweep, o que este documento não adota. |
+| S3 | LuxAlgo, “Smart Money Concepts (SMC)” (publicação exibida: 2022-10-11). https://www.luxalgo.com/library/indicator/smart-money-concepts-smc/ | `EDUCACIONAL` (implementação) | Descrição; “How to Trade…” (BOS/CHoCH, internal × swing, OB, EQH/EQL, caro/barato); “Settings” (barras de confirmação de EQH/EQL; threshold e timeframe de FVG) | Que uma implementação parametriza esses rótulos. | Página de produto; não informa valores de tolerância/threshold nem a divisão em 50%. |
+| S4 | C. L. Osler, *Stop-Loss Orders and Price Cascades in Currency Markets*, FRBNY Staff Report 150 (série: julho/2002; capa do PDF: junho/2002). https://www.newyorkfed.org/research/staff_reports/sr150 | `ESTUDO_EMPIRICO` | Resumo (p. 1); p. 3 (números redondos; pares DEM, JPY, GBP; 1996-01 a 1998-04); p. 5 (causalidade não provada) | Movimentos mais rápidos perto de agrupamentos de stops documentados na amostra. | FX OTC; agrupamento em números redondos, não em swings; não testa SMC; não transfere para CME/ICE. |
+| S5 | CME Group, “Futures Order Types” (publicação exibida: 2018-10-24). https://www.cmegroup.com/education/courses/futures-trading-mechanics-and-regulation/futures-order-types | `BOLSA_REGULADOR` (curso da bolsa, não é o rulebook) | Seção “Stop Order” (stop aceita não entra no book; ativação por negócio; stop-limit × stop com proteção) | Ativação de stop orders no CME Globex. | Material didático; para um contrato específico, conferir rulebook e broker. Não trata de outras venues. |
+| S6 | S. Kotecha, Traders MBA, “Smart Money Concepts (SMC) Explained: Market Structure, Liquidity and Chart Zones”. https://traders.mba/education/smart-money-concepts-smc-trading-explained/ | `EDUCACIONAL` | “The main SMC concepts”; “Worked sequence from a chart” (dependência entre eventos); “Displacement…”; “A reproducible SMC research process” | Regras explícitas e exemplo de double-counting. | Exemplo fictício; sem validação de desempenho. |
 
 A fonte S7 da v1.0 (Inter Invest) foi retirada: não era citada no corpo e a URL retornou HTTP 404 em 2026-12-25.
 
-Não verificados: variante de OB por grupo de velas; definição original ICT de PO3; conteúdo da S5.
+Não verificados: variante de OB por grupo de velas; definição original ICT de PO3.
 
 ### 10.1 Síntese sobre força das evidências
 
@@ -426,6 +426,6 @@ Manter `INDETERMINADO` quando:
 
 [S4] Carol L. Osler, *Stop-Loss Orders and Price Cascades in Currency Markets*, Federal Reserve Bank of New York Staff Report No. 150, July 2002, https://www.newyorkfed.org/research/staff_reports/sr150 — dados de FX; escopo não transferível automaticamente para os futuros desta pesquisa.
 
-[S5] CME Group, *Futures Order Types*, https://www.cmegroup.com/education/courses/things-to-know-before-trading-cme-futures/futures-order-types — regra de ativação de stop orders CME; acesso em 2026-12-25.
+[S5] CME Group, *Futures Order Types*, https://www.cmegroup.com/education/courses/futures-trading-mechanics-and-regulation/futures-order-types — regra de ativação de stop orders CME; acesso em 2026-12-25.
 
 [S6] Traders MBA, *Smart Money Concepts (SMC) Explained: Market Structure, Liquidity and Chart Zones*, https://traders.mba/education/smart-money-concepts-smc-trading-explained/ — vocabulário observável e exemplo lógico sintético de dependência entre eventos; acesso em 2026-12-25.

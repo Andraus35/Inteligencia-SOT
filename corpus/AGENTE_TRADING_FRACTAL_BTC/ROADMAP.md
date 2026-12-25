@@ -72,8 +72,8 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **PH-02/Wyckoff:** APPROVED_BY_USER como pacote. A homologação é documental/metodológica; não constitui backtest, edge ou autorização de execução.
 - **PH-03/SMC:** IN_PROGRESS.
 - **DOC-SMC-00 v1.1:** READY_FOR_REVIEW; aguarda revisão e aprovação expressa.
-- **Em revisão, sem vigência:** protocolo comum v3.1 (a v3.0 continua valendo) e DOC-COMMON-05 (validação comum).
-- **Decisões registradas:** [DEC-AT-001](05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md) (Wyckoff) e [DEC-AT-002](05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md) (matriz temporal e direção do modelo).
+- **Regras comuns vigentes desde 2026-12-25:** protocolo comum v3.1 (substitui a v3.0) e DOC-COMMON-05 (validação comum).
+- **Decisões registradas:** [DEC-AT-001](05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md) (Wyckoff) e [DEC-AT-002](05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md) (matriz temporal e direção do modelo) e [DEC-AT-003](05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md) (regras comuns).
 - **PH-03.2:** LOCKED até DOC-SMC-00 ser aprovado.
 - **DOC-SMC-01 v1.0:** material não canônico, fora de sequência e não homologado; preservado somente em quarentena, sem uso como dependência.
 

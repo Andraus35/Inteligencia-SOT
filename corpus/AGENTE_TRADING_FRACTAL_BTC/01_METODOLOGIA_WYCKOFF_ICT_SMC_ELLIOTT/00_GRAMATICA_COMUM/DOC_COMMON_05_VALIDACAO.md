@@ -4,7 +4,8 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-01
 version: 1.0
 created_at: 2026-12-25
-status: READY_FOR_REVIEW
+status: APPROVED_BY_USER
+approved_at: 2026-12-25
 epistemic_status: RESEARCH_VALIDATION_RULES
 dependencies: [DOC-COMMON-01, DOC-COMMON-03, DOC-COMMON-04]
 ---

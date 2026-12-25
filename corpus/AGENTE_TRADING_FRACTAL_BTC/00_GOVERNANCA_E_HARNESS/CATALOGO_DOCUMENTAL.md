@@ -17,17 +17,17 @@
 
 | Documento | Destino | Estado de origem |
 |---|---|---|
-| DOC-COMMON-01 — Protocolo de Pesquisa Macro/Micro | `01_METODOLOGIA.../00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md` | APPROVED_BY_USER |
+| DOC-COMMON-01 — Protocolo de Pesquisa Macro/Micro | `01_METODOLOGIA.../00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md` | APPROVED_BY_USER; substituído pela v3.1 |
 | DOC-COMMON-02 — Template de Dossiê por Escola | `01_METODOLOGIA.../00_GRAMATICA_COMUM/TEMPLATE_DOSSIE_ESCOLA.md` | APPROVED_BY_USER |
 | DOC-COMMON-03 — Template de Evento e Taxonomia | `01_METODOLOGIA.../00_GRAMATICA_COMUM/TEMPLATE_EVENTO_E_TAXONOMIA.md` | APPROVED_BY_USER |
 | DOC-COMMON-04 — Template de Setup e Invalidação | `01_METODOLOGIA.../00_GRAMATICA_COMUM/TEMPLATE_SETUP_E_INVALIDACAO.md` | APPROVED_BY_USER |
 
-### Revisões pós-migração, sem vigência
+### Revisões pós-migração
 
 | Documento | Destino | Estado |
 |---|---|---|
-| DOC-COMMON-01 v3.1 — Protocolo de Pesquisa Macro/Micro | `01_METODOLOGIA.../00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md` | READY_FOR_REVIEW; v3.0 vigente |
-| DOC-COMMON-05 v1.0 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md` | READY_FOR_REVIEW |
+| DOC-COMMON-01 v3.1 — Protocolo de Pesquisa Macro/Micro | `01_METODOLOGIA.../00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md` | APPROVED_BY_USER em 2026-12-25; vigente |
+| DOC-COMMON-05 v1.0 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md` | APPROVED_BY_USER em 2026-12-25; vigente |
 
 ## Decisões
 
@@ -35,6 +35,7 @@
 |---|---|
 | DEC-AT-001 — homologação Wyckoff (PH-02) | `05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md` |
 | DEC-AT-002 — matriz temporal e direção do modelo | `05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md` |
+| DEC-AT-003 — homologação do protocolo v3.1 e da validação comum | `05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md` |
 
 ## 01 — Wyckoff
 

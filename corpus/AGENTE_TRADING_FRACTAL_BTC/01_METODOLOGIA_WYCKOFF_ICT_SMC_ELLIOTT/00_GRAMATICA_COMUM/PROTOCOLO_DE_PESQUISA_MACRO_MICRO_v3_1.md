@@ -5,8 +5,9 @@ phase_id: PH-01
 version: 3.1
 created_at: 2026-12-24T18:50:00-04:00
 revised_at: 2026-12-25
-status: READY_FOR_REVIEW
-supersedes_on_approval: PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md (v3.0)
+status: APPROVED_BY_USER
+approved_at: 2026-12-25
+supersedes: PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md (v3.0)
 epistemic_status: OPERATIONAL_RESEARCH_PROTOCOL
 owner: ChatGPT research
 purpose: Standardize operational research of Wyckoff, SMC, ICT and Power of Three, including lateralization regimes, macro waiting states and micro no-entry conditions for BTC.
@@ -18,7 +19,7 @@ next_step: PH-02 — map the operational contribution of each school, beginning 
 
 # PROTOCOLO DE PESQUISA OPERACIONAL E CONFLUÊNCIA MACRO–MICRO
 
-> **v3.1 — `READY_FOR_REVIEW`.** A [v3.0](PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md) continua vigente até homologação expressa desta revisão. Mudanças: categoria `CONFLUÊNCIA CONTEXTUAL` (§8 e §8.1); níveis obrigatórios de fonte (§5); renumeração do segundo “§13” para “§14”; remissão à validação comum (§7).
+> **v3.1 — `APPROVED_BY_USER` em 2026-12-25; versão vigente.** Substitui a [v3.0](PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md), preservada como histórico. Mudanças: categoria `CONFLUÊNCIA CONTEXTUAL` (§8 e §8.1); níveis obrigatórios de fonte (§5); renumeração do segundo “§13” para “§14”; remissão à validação comum (§7).
 
 ## 1. Finalidade e limite
 
@@ -221,7 +222,7 @@ Para cada conceito relevante à confluência, registrar:
 
 Se depender excessivamente de julgamento visual, classificar como discricionário; não criar precisão artificial.
 
-Qualquer teste segue a [validação comum](DOC_COMMON_05_VALIDACAO.md), quando homologada.
+Qualquer teste segue a [validação comum](DOC_COMMON_05_VALIDACAO.md).
 
 ## 8. Matriz de relação entre conceitos
 

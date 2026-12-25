@@ -8,7 +8,7 @@ Corpus técnico de pesquisa metodológica sobre Wyckoff, SMC, ICT e Power of Thr
 1. [Governança e precedência](00_GOVERNANCA_E_HARNESS/GOVERNANCA_E_PRECEDENCIA.md)
 2. [Catálogo documental](00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md)
 3. [Manifesto de migração](00_GOVERNANCA_E_HARNESS/MANIFESTO_MIGRACAO.json)
-4. [Protocolo comum de pesquisa](01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md)
+4. [Protocolo comum de pesquisa v3.1](01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md)
 
 ## Princípios de leitura
 - Preserve a diferença entre observação bruta, conceito atribuído à escola, operacionalização de pesquisa, hipótese e resultado testado.
