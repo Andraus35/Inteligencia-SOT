@@ -1,0 +1,53 @@
+# Catálogo documental — AGENTE_TRADING_FRACTAL_BTC
+
+**Revisão:** 1.0 — migração inicial  
+**Branch:** `migration/cloudgpt-library-20261225`  
+**Escopo:** documentos técnicos transferidos da pasta CloudGPT Library `/AGENTE_TRADING_FRACTAL_BTC/`.
+
+## Estado do conjunto
+
+- PH-01: `APPROVED_BY_USER`.
+- PH-02/Wyckoff: `APPROVED_BY_USER` como pacote completo, conforme a decisão registrada no Roadmap atual.
+- PH-03/SMC: `IN_PROGRESS`.
+- DOC-SMC-00 v1.0: `READY_FOR_REVIEW`, aguardando aprovação expressa.
+- DOC-SMC-01 v1.0: material fora de sequência, não canônico e não homologado; isolado em `05_DECISOES_E_HISTORICO/QUARENTENA/`.
+- Evidência de validação PH-01: 182 PASS, 0 FAIL, 182 verificações estruturais/documentais. Não é backtest, teste de mercado nem prova de edge.
+
+## 00 — Gramática comum
+
+| Documento | Destino | Estado de origem |
+|---|---|---|
+| DOC-COMMON-01 — Protocolo de Pesquisa Macro/Micro | `01_METODOLOGIA.../00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md` | APPROVED_BY_USER |
+| DOC-COMMON-02 — Template de Dossiê por Escola | `01_METODOLOGIA.../00_GRAMATICA_COMUM/TEMPLATE_DOSSIE_ESCOLA.md` | APPROVED_BY_USER |
+| DOC-COMMON-03 — Template de Evento e Taxonomia | `01_METODOLOGIA.../00_GRAMATICA_COMUM/TEMPLATE_EVENTO_E_TAXONOMIA.md` | APPROVED_BY_USER |
+| DOC-COMMON-04 — Template de Setup e Invalidação | `01_METODOLOGIA.../00_GRAMATICA_COMUM/TEMPLATE_SETUP_E_INVALIDACAO.md` | APPROVED_BY_USER |
+
+## 01 — Wyckoff
+
+Todos os oito artefatos abaixo pertencem ao pacote PH-02/Wyckoff homologado pelo usuário. Os cabeçalhos e estados documentais originais foram preservados; a homologação do gate PH-02 não deve ser confundida com validação empírica.
+
+| Documento | Destino | Estado no cabeçalho de origem |
+|---|---|---|
+| DOC-WYCKOFF-00 — Modelo operacional e terminologia | `01_METODOLOGIA.../01_WYCKOFF/WYCKOFF_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md` | READY_FOR_REVIEW |
+| DOC-WYCKOFF-01 — Macro e espera | `01_METODOLOGIA.../01_WYCKOFF/WYCKOFF_01_MACRO.md` | READY_FOR_REVIEW |
+| DOC-WYCKOFF-02 — Eventos micro | `01_METODOLOGIA.../01_WYCKOFF/WYCKOFF_02_MICRO.md` | READY_FOR_REVIEW |
+| DOC-WYCKOFF-03 — Ponte macro–micro | `01_METODOLOGIA.../01_WYCKOFF/WYCKOFF_03_PONTE_MACRO_MICRO.md` | READY_FOR_REVIEW |
+| DOC-WYCKOFF-04 — Contribuição para continuação | `01_METODOLOGIA.../01_WYCKOFF/WYCKOFF_04_CONTRIBUICAO_CONTINUACAO.md` | APPROVED_BY_USER |
+| DOC-WYCKOFF-05 — Contribuição para reversão | `01_METODOLOGIA.../01_WYCKOFF/WYCKOFF_05_CONTRIBUICAO_REVERSAO.md` | READY_FOR_REVIEW |
+| DOC-WYCKOFF-06 — Limitações e evidências | `01_METODOLOGIA.../01_WYCKOFF/WYCKOFF_06_LIMITACOES_E_EVIDENCIAS.md` | READY_FOR_REVIEW |
+| DOC-WYCKOFF-07 — Revisão e checklist v1.1 | `01_METODOLOGIA.../01_WYCKOFF/WYCKOFF_07_REVISAO_E_CHECKLIST.md` | READY_FOR_REVIEW no cabeçalho da origem; a decisão posterior do usuário homologou o pacote PH-02 incluindo a revisão v1.1 |
+
+## 02 — SMC
+
+| Documento | Destino | Estado |
+|---|---|---|
+| DOC-SMC-00 v1.0 — Modelo operacional e terminologia | `01_METODOLOGIA.../02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md` | READY_FOR_REVIEW; próxima ação de pesquisa |
+| DOC-SMC-01 v1.0 — Macro | `05_DECISOES_E_HISTORICO/QUARENTENA/SMC_01_MACRO_NAO_CANONICO.md` | QUARANTINED; fora de sequência, não canônico e não homologado |
+
+## 04 — Validação documental
+
+`04_TESTES_BACKTEST_E_VALIDACAO/01_GOVERNANCA_DOCUMENTAL/RESULTADO_VALIDACAO_PH01.md` preserva o relatório documental PH-01 v1.4: 182 PASS e 0 FAIL. O resultado é estritamente estrutural/textual; não valida estratégia, execução, dados de mercado ou edge.
+
+## Regra de leitura
+
+Antes de usar qualquer documento, confirme a fase, o estado e as dependências no [Roadmap](../ROADMAP.md). A migração preservou os conteúdos de origem; os status não foram reescritos dentro dos documentos. O [Manifesto de Migração](MANIFESTO_MIGRACAO.json) registra proveniência e verificação por arquivo.
