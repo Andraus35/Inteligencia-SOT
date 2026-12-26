@@ -4,11 +4,12 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.6
 version: 1.0
 created_at: 2026-12-26
-status: READY_FOR_REVIEW
+status: APPROVED_BY_USER
+decision: DEC-AT-011
 epistemic_status: RESEARCH_HYPOTHESES (NOT_TESTED)
 purpose: SMC reversal models as falsifiable research hypotheses, bullish and bearish.
 dependencies: [DOC-SMC-01 v2.0, DOC-SMC-02 v1.0, DOC-SMC-03 v1.0, DOC-SMC-04 v1.0, DOC-COMMON-04 v3.0, DOC-COMMON-05 v1.0]
-next_step: Revisão e homologação do usuário; só então PH-03.7.
+next_step: PH-03.7 (pesquisa prévia e documento).
 ---
 
 # SMC 05 — MODELOS DE REVERSÃO
