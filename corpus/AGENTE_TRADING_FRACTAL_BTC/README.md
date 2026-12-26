@@ -2,7 +2,7 @@
 
 Corpus técnico de pesquisa metodológica sobre Wyckoff, SMC, ICT e Power of Three, com confluência macro/micro/fractal e avaliação empírica independente.
 
-**Estado atual:** PH-01 e PH-02 homologadas; PH-03/SMC em andamento (PH-03.1 a PH-03.3 homologadas, PH-03.4 em revisão). Consulte [ROADMAP.md](ROADMAP.md) antes de usar o material.
+**Estado atual:** PH-01 e PH-02 homologadas; PH-03/SMC em andamento (PH-03.1 a PH-03.4 homologadas, PH-03.5 em revisão). Consulte [ROADMAP.md](ROADMAP.md) antes de usar o material.
 
 ## Comece por aqui
 1. [Governança e precedência](00_GOVERNANCA_E_HARNESS/GOVERNANCA_E_PRECEDENCIA.md)
@@ -11,6 +11,7 @@ Corpus técnico de pesquisa metodológica sobre Wyckoff, SMC, ICT e Power of Thr
 4. [Protocolo comum de pesquisa v3.1](01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md)
 
 ## Princípios de leitura
+- Nenhuma entrega sem pesquisa prévia: [regra do agente pesquisador](00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md).
 - Preserve a diferença entre observação bruta, conceito atribuído à escola, operacionalização de pesquisa, hipótese e resultado testado.
 - Não trate semelhança visual como equivalência conceitual.
 - O estado READY_FOR_REVIEW não é aprovação.

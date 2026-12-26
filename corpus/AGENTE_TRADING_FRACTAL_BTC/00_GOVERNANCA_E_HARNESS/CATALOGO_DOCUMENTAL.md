@@ -12,7 +12,8 @@
 - DOC-SMC-00 v1.1: `APPROVED_BY_USER` em 2026-12-25.
 - DOC-SMC-01 v2.0 (PH-03.2): `APPROVED_BY_USER` em 2026-12-25.
 - DOC-SMC-02 v1.0 (PH-03.3): `APPROVED_BY_USER` em 2026-12-26.
-- DOC-SMC-03 v1.0 (PH-03.4): `READY_FOR_REVIEW`.
+- DOC-SMC-03 v1.0 (PH-03.4): `APPROVED_BY_USER` em 2026-12-26.
+- DOC-SMC-04 v1.0 (PH-03.5): `DRAFT`, pesquisa prévia pendente (DEC-AT-009).
 - DOC-SMC-01 v1.0: material fora de sequência, não canônico e não homologado; isolado em `05_DECISOES_E_HISTORICO/QUARENTENA/`.
 - Evidência de validação PH-01: 182 PASS, 0 FAIL, 182 verificações estruturais/documentais. Não é backtest, teste de mercado nem prova de edge.
 
@@ -38,6 +39,13 @@
 |---|---|---|
 | Diretriz de confluência com o Inteligência-SOT v1.1 | `00_GOVERNANCA_E_HARNESS/DIRETRIZ_DE_CONFLUENCIA_COM_INTELIGENCIA_SOT.md` | READY_FOR_REVIEW |
 
+## Instruções e regras de agentes
+
+| Documento | Destino | Estado |
+|---|---|---|
+| DOC-GOV-PESQ-01 — Regra do agente pesquisador | `00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md` | APPROVED_BY_USER |
+| Instruções do projeto | `AGENTS.md` (`CLAUDE.md` a importa) | vigente |
+
 ## 02 — Fontes e evidências
 
 | Documento | Destino | Estado |
@@ -55,6 +63,8 @@
 | DEC-AT-005 — promoção do corpus à `main` | `05_DECISOES_E_HISTORICO/DEC_AT_005_PROMOCAO_PARA_MAIN.md` |
 | DEC-AT-006 — homologação da PH-03.2 | `05_DECISOES_E_HISTORICO/DEC_AT_006_HOMOLOGACAO_PH032.md` |
 | DEC-AT-007 — homologação da PH-03.3 | `05_DECISOES_E_HISTORICO/DEC_AT_007_HOMOLOGACAO_PH033.md` |
+| DEC-AT-008 — PH-03.4 e sequência da PH-03 | `05_DECISOES_E_HISTORICO/DEC_AT_008_PH034_E_SEQUENCIA.md` |
+| DEC-AT-009 — pesquisa antes de toda entrega | `05_DECISOES_E_HISTORICO/DEC_AT_009_PESQUISA_ANTES_DA_ENTREGA.md` |
 
 ## 01 — Wyckoff
 
@@ -78,7 +88,8 @@ Todos os oito artefatos abaixo pertencem ao pacote PH-02/Wyckoff homologado pelo
 | DOC-SMC-00 v1.1 — Modelo operacional e terminologia | `01_METODOLOGIA.../02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md` | APPROVED_BY_USER em 2026-12-25 |
 | DOC-SMC-01 v2.0 — Contexto macro | `01_METODOLOGIA.../02_SMC/SMC_01_MACRO_v2.md` | APPROVED_BY_USER em 2026-12-25 |
 | DOC-SMC-02 v1.0 — Eventos micro | `01_METODOLOGIA.../02_SMC/SMC_02_MICRO.md` | APPROVED_BY_USER em 2026-12-26 |
-| DOC-SMC-03 v1.0 — Ponte macro–micro | `01_METODOLOGIA.../02_SMC/SMC_03_PONTE_MACRO_MICRO.md` | READY_FOR_REVIEW; próxima ação de pesquisa |
+| DOC-SMC-03 v1.0 — Ponte macro–micro | `01_METODOLOGIA.../02_SMC/SMC_03_PONTE_MACRO_MICRO.md` | APPROVED_BY_USER em 2026-12-26 |
+| DOC-SMC-04 v1.0 — Modelos de continuação | `01_METODOLOGIA.../02_SMC/SMC_04_CONTINUACAO.md` | DRAFT; pesquisa prévia pendente |
 | DOC-SMC-01 v1.0 — Macro | `05_DECISOES_E_HISTORICO/QUARENTENA/SMC_01_MACRO_NAO_CANONICO.md` | QUARANTINED; fora de sequência, não canônico e não homologado |
 
 ## 04 — Validação documental
