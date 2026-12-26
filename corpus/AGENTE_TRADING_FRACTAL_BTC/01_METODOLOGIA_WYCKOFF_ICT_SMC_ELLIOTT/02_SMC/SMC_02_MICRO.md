@@ -7,6 +7,7 @@ created_at: 2026-12-25
 status: READY_FOR_REVIEW
 epistemic_status: SOURCE_VARIANTS + RESEARCH_OPERATIONALIZATION + HYPOTHESES (NOT_TESTED)
 purpose: SMC micro events with observable rules, confirmation time and invalidation.
+external_evidence: [DOC-EVID-SMC-01]
 dependencies: [DOC-SMC-00 v1.1, DOC-SMC-01 v2.0, DOC-COMMON-01 v3.1, DOC-COMMON-03 v3.0, DOC-COMMON-05 v1.0]
 not_consulted_by_design: [SOT/Bot repositories, material em quarentena, PH-04 ICT]
 next_step: Revisão e homologação do usuário; só então PH-03.4.
@@ -96,6 +97,7 @@ Todas `NÃO TESTADAS`; seguir DOC-COMMON-05. Mantidas do DOC-SMC-00: H-SMC-003 (
 |---|---|---|
 | H-SMC-m01 | E07a tem consequência diferente de E07b. | Distribuições indistinguíveis. |
 | H-SMC-m02 | Eventos registrados sob bloqueio macro diferem dos liberados. | Sem diferença estável: o bloqueio não acrescenta nada. |
+| H-SMC-m03 | Excursões em torno de **números redondos** têm consequência diferente das em torno de pivôs (E01), para a mesma regra E07. Passo do número redondo e distância pré-registrados por contrato; níveis coincidentes formam grupo à parte. | Sem diferença fora da amostra, ou efeito explicado por um dos grupos apenas por coincidência de nível. |
 
 ## 9. Fontes
 
