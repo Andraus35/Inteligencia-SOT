@@ -17,6 +17,16 @@ Efeito: cache/recibos locais; escrita mediada; gate de commit/CI; contexto dos j
 Executores: helpers stdlib, hooks suportados e launcher existente. Sem ampliar
 montagem da raiz, rede ou os três papéis da tradução. Históricos não são migrados.
 
+CTX-08: a chave `isolated_prefixes` de `.context-policy.json` declara subárvores de
+corpus independentes da continuidade do host (no máximo8, iniciadas em `corpus/`,
+diferentes de `corpus/`, terminadas em `/`). Somente um diff não vazio com todos os
+caminhos dentro delas, sem detecção de rename, dispensa o recibo de impacto, no
+índice ou no commit; qualquer caminho externo mantém o contrato CTX-05 integral.
+O histórico usa os prefixos da política do topo para todos os commits, portanto a
+exceção alcança commits anteriores à sua declaração. O gate não afirma nada sobre o
+conteúdo do corpus, que segue a governança própria. Verificado por
+`test_context_impact.py`.
+
 Garantia D: identidade, escopo, revalidação, fechamento estrutural do diff,
 fatos selecionados e simetria do grafo. Garantia P: coerência/coesão semântica da
 prosa continuam revisão LLM/contextual. Nenhum recibo prova cognição, competência

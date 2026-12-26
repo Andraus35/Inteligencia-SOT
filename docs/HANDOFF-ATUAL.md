@@ -50,6 +50,16 @@ Validação local:1036 testes integrais com Docker, mais regressões finais, L4
 CI do SHA publicado no GitHub; a evidência AG-02 refere a correção anterior.
 
 
+## CI de `main` e corpus isolado — 25/12
+
+O CI de `main` falhava em d907b25: a regra `*` exigia recibo e handoff para um
+commit restrito a `corpus/AGENTE_TRADING_FRACTAL_BTC/`. A correção CTX-08 isenta
+somente diffs inteiramente dentro desse prefixo (DEC-CONTEXT-007). Estado: branch
+`claude/blissful-hopper-ev0kzb`, PR em rascunho, sem merge; conferir o CI do SHA.
+Defeito registrado e não corrigido (sem autorização): editar `scripts/` ou `tests/`
+desatualiza a projeção de progresso e o hook PreToolUse passa a recusar também o
+comando de reparo. Fazer edição e `make progress-sync context-sync` num só comando.
+
 As três actions foram atualizadas para releases estáveis verificadas com Node24,
 fixadas pelos SHAs em `docs/correcao/actions-node24.json`; runner ubuntu-24.04.
 

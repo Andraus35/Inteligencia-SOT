@@ -1,6 +1,7 @@
 {
   "schema": "project-context-policy-v1",
   "introduced_after": "0098bf4ab14f14b837445e7888d164850d891771",
+  "isolated_prefixes": ["corpus/AGENTE_TRADING_FRACTAL_BTC/"],
   "documents": [
     "AGENTS.md",
     "ROADMAP.md",

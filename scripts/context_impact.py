@@ -71,10 +71,36 @@ def file_mode(root, name, revision=None):
     return raw.split(b" ", 1)[0].decode() if raw else None
 
 
-def subject_changes(root, base, revision=None):
+def isolated_prefixes(cfg):
+    """Corpus subtrees whose exclusive changes carry no host continuity obligation."""
+    value = cfg.get("isolated_prefixes", [])
+    c.require(isinstance(value, list) and len(value) <= 8, "Invalid isolated prefixes")
+    for prefix in value:
+        c.require(
+            isinstance(prefix, str)
+            and prefix.startswith("corpus/")
+            and prefix != "corpus/"
+            and prefix.endswith("/"),
+            "Unsafe isolated prefix",
+        )
+        c.relative(prefix[:-1])
+    return tuple(value)
+
+
+def changed_names(root, base, revision=None):
     args = ["diff", "--name-only", "-z", "--no-renames"]
     args += ["--cached", base] if revision is None else [base, revision]
-    names = [n.decode("utf-8") for n in c.git(root, *args, "--").split(b"\0") if n]
+    return [n.decode("utf-8") for n in c.git(root, *args, "--").split(b"\0") if n]
+
+
+def isolated(root, base, revision, prefixes):
+    """Only a nonempty diff wholly inside the prefixes is isolated."""
+    names = changed_names(root, base, revision)
+    return bool(names) and all(name.startswith(prefixes) for name in names)
+
+
+def subject_changes(root, base, revision=None):
+    names = changed_names(root, base, revision)
     before, after = tree_reader(root, base), tree_reader(root, revision)
     result = []
     for name in sorted(names):
@@ -191,7 +217,8 @@ def seal(root):
     return result
 
 
-def verify(root, revision=None):
+def verify(root, revision=None, prefixes=None):
+    """Require the exact receipt, except for diffs confined to isolated corpus prefixes."""
     if revision is None:
         base = c.git(root, "rev-parse", "HEAD").decode().strip()
     else:
@@ -202,6 +229,16 @@ def verify(root, revision=None):
             "Impact validation requires one parent; merge needs explicit integration commit",
         )
         base = parents[1]
+    if prefixes is None:
+        reader = tree_reader(root, revision)
+        prefixes = isolated_prefixes(c.policy(root, lambda name: required_read(reader, name)))
+    if prefixes and isolated(root, base, revision, prefixes):
+        return {
+            "base_commit": base,
+            "changes": changed_names(root, base, revision),
+            "required_updates": [],
+            "isolated": True,
+        }
     actual = c.parse(required_read(tree_reader(root, revision), RECEIPT))
     expected = calculate(root, base, revision)
     c.require(actual == expected, "Impact receipt stale/forged; regenerate from exact staged diff")
@@ -220,7 +257,9 @@ def verify_history(root, revision=None):
         "Anchor must precede revision on first-parent chain",
     )
     commits = list(reversed(ancestry[: ancestry.index(anchor)]))
-    results = [verify(root, commit) for commit in commits]
+    # The tip policy decides isolation for the whole chain, including older parents.
+    prefixes = isolated_prefixes(cfg)
+    results = [verify(root, commit, prefixes) for commit in commits]
     return {"commits": commits, "results": results}
 
 
