@@ -4,13 +4,14 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.3
 version: 1.0
 created_at: 2026-12-25
-status: READY_FOR_REVIEW
+status: APPROVED_BY_USER
+approved_at: 2026-12-26
 epistemic_status: SOURCE_VARIANTS + RESEARCH_OPERATIONALIZATION + HYPOTHESES (NOT_TESTED)
 purpose: SMC micro events with observable rules, confirmation time and invalidation.
 external_evidence: [DOC-EVID-SMC-01]
 dependencies: [DOC-SMC-00 v1.1, DOC-SMC-01 v2.0, DOC-COMMON-01 v3.1, DOC-COMMON-03 v3.0, DOC-COMMON-05 v1.0]
 not_consulted_by_design: [SOT/Bot repositories, material em quarentena, PH-04 ICT]
-next_step: Revisão e homologação do usuário; só então PH-03.4.
+next_step: PH-03.4 (DOC-SMC-03, READY_FOR_REVIEW).
 ---
 
 # SMC 02 — EVENTOS MICRO
@@ -121,4 +122,4 @@ Sem fonte original da escola nem estudo empírico. A regra de inducement do E08 
 - [x] Cada evento tem horário de confirmação e invalidação.
 - [x] Dependências e observação subjacente explícitas.
 - [x] Sem sinal de ordem.
-- [ ] Homologação do usuário.
+- [x] Homologação do usuário (2026-12-26, DEC-AT-007), como base de pesquisa não testada.

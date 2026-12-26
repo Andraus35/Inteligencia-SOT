@@ -335,8 +335,8 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "4d293a6467384ad42c9a716f4a9ce5009059d702",
-        "commit_sha": "c45b36f9c952700d2d282d6b17fb66a0df5b8988"
+        "blob_sha": "18a3a011d948082a09c4484310388de07afc4425",
+        "commit_sha": "c55207105d20b0a1fc4c6c8e3ce68bad9188d8fc"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md",
@@ -371,8 +371,8 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "5ac3aa0f0cb1cfa1bbf2e3ff50c8d496a7b4682c",
-        "commit_sha": "70350d0d97800a19be71396d213d36b2b11e87ee"
+        "blob_sha": "fb59ea60782a8ba63fd6669f8012a94854980e51",
+        "commit_sha": "c55207105d20b0a1fc4c6c8e3ce68bad9188d8fc"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md",
@@ -383,8 +383,8 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md",
         "change": "MODIFIED",
-        "blob_sha": "2d6111b4c1874fcdde04e74cb273c1ba5830555f",
-        "commit_sha": "70350d0d97800a19be71396d213d36b2b11e87ee"
+        "blob_sha": "fa7217caf0264a0f30a2045111282fc7bdef8d6c",
+        "commit_sha": "c55207105d20b0a1fc4c6c8e3ce68bad9188d8fc"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_01_MACRO_v2.md",
@@ -413,8 +413,8 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_02_MICRO.md",
         "change": "ADDED",
-        "blob_sha": "30dee2d819f56316e309d1a8bc0feb0ab1cabbb2",
-        "commit_sha": "e80b9f30d248dada62733abfcd56c0d4090af2f6"
+        "blob_sha": "cee25f1cdca9909bf7154aeaa477aa9fd602c8bd",
+        "commit_sha": "c55207105d20b0a1fc4c6c8e3ce68bad9188d8fc"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_006_HOMOLOGACAO_PH032.md",
@@ -433,6 +433,18 @@
         "change": "ADDED",
         "blob_sha": "aa3ad6ac62df035269116995a3c12fd87dba899c",
         "commit_sha": "e80b9f30d248dada62733abfcd56c0d4090af2f6"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_03_PONTE_MACRO_MICRO.md",
+        "change": "ADDED",
+        "blob_sha": "ca798d69ad02071dba9a19e9dc3d301cf3c8ff4a",
+        "commit_sha": "c55207105d20b0a1fc4c6c8e3ce68bad9188d8fc"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_007_HOMOLOGACAO_PH033.md",
+        "change": "ADDED",
+        "blob_sha": "f9a2c79ca2e9c85e9d70a5d25dc41e8df27b5c3f",
+        "commit_sha": "c55207105d20b0a1fc4c6c8e3ce68bad9188d8fc"
       }
     ]
   }
