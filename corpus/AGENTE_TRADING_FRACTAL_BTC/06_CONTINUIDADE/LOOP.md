@@ -1,10 +1,10 @@
 ---
 document_id: DOC-GOV-LOOP-01
 project: AGENTE_TRADING_FRACTAL_BTC
-version: 1.2
+version: 1.3
 created_at: 2026-12-26
 status: APPROVED_BY_USER
-decision: DEC-AT-012, DEC-AT-014, DEC-AT-016
+decision: DEC-AT-012, DEC-AT-014, DEC-AT-016, DEC-AT-017
 ---
 
 # LOOP DO PROJETO (RALPH LOOP)
@@ -55,6 +55,17 @@ Mesclar por squash e conferir o CI da `main`. **Merge não é homologação.**
 - A qualquer momento, a pedido do usuário.
 - CI da `main` vermelho ou ferramenta recusada: parar e avisar, sem contornar.
 - Não criar tarefas agendadas para o loop.
+
+## 5.1 Passagem de sessão (DEC-AT-017)
+
+Quando o hook avisar que o contexto chegou a 55%, ou o usuário pedir a passagem:
+
+1. concluir a rodada em curso, sem começar outra;
+2. persistir no HANDOFF o estado, o que falta, o que falhou e a próxima tarefa, e publicar (commit, push e, se a seção 4 permitir, merge);
+3. abrir a sessão nova com `create_session`, mandando ler o HANDOFF e este roteiro na `main` e continuar o loop;
+4. parar o loop nesta sessão: nunca duas sessões rodando o loop.
+
+A cadeia de sessões tem profundidade máxima 8. No limite, ou se a criação for recusada, parar e entregar ao usuário o pedido de abertura pronto. A sessão nova herda só o que está escrito na `main`; autorização dada na conversa não passa adiante.
 
 ## 6. Fim da rodada
 

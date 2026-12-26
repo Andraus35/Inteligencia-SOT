@@ -13,7 +13,7 @@
 | Evidências e pesquisas SMC 001/002/003 | `READY_FOR_REVIEW` |
 | PH-03.9 | Bloqueada |
 
-O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012, 014 e 016): ao vivo, sem agendamento; encadeia rodadas, mescla PRs só de corpus e homologa o que produz.
+O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012, 014, 016 e 017): ao vivo, sem agendamento; encadeia rodadas, mescla PRs só de corpus e homologa o que produz.
 
 ## Próximas ações, na ordem
 
@@ -29,6 +29,11 @@ O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012, 014 e 016): ao vivo, s
 - Lacunas: intraconfluência, interconfluência e fontes originais do SMC.
 - Decidido (DEC-AT-013): rodada de pesquisa de Wyckoff, ICT e PO3 antes das PH-04 e PH-05.
 
+## Estado dos PRs (26/12)
+
+PR #21 e PR #23 estão mesclados. Onde a seção de 26/12 de `docs/HANDOFF-ATUAL.md` ainda os trata como abertos, vale este arquivo; o loop não edita `docs/`.
+Passagem de sessão aos 55%: `LOOP.md` 5.1.
+
 ## Como o usuário trabalha
 
 - Responder em português.
@@ -42,7 +47,7 @@ O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012, 014 e 016): ao vivo, s
 - PR que toca o Harness: **um único commit**, com recibo selado sobre a `main` atual; se a `main` andar, refazer.
 - PR só do corpus dispensa recibo, desde que **todo** o diff fique no corpus.
 - Não empilhar PRs: o squash gera conflito. Refazer sobre a `main` com `git checkout <branch> -- corpus`.
-- Depois de editar `scripts/` ou `tests/`: `project_progress.py sync`, `context_guard.py sync`, `context_guard.py open --session ID`.
+- Fora do corpus, toda mudança passa por `python3 -B scripts/safe_change.py` (ver `AGENTS.md` da raiz). Force-push é bloqueado pelo hook: refazer em branch nova.
 - Testes completos exigem `dockerd` ativo e `tesseract-ocr` com idioma inglês.
 - `make resume` e `make checkpoint` falham neste ambiente (“unexpected upstream destination”, remoto via proxy): não houve checkpoint formal; não contornar.
 - Branches já mescladas são mantidas: o manifesto cita commits delas.
