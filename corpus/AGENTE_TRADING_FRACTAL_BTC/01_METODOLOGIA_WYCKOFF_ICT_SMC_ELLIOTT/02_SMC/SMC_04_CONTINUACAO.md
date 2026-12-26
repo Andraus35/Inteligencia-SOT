@@ -4,7 +4,7 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.5
 version: 1.0
 created_at: 2026-12-26
-status: READY_FOR_REVIEW
+status: DRAFT
 epistemic_status: RESEARCH_HYPOTHESES (NOT_TESTED)
 purpose: SMC continuation models as falsifiable research hypotheses, bullish and bearish.
 dependencies: [DOC-SMC-01 v2.0, DOC-SMC-02 v1.0, DOC-SMC-03 v1.0, DOC-COMMON-04 v3.0, DOC-COMMON-05 v1.0]
@@ -14,6 +14,10 @@ next_step: Revisão e homologação do usuário; só então PH-03.6.
 # SMC 04 — MODELOS DE CONTINUAÇÃO
 
 > Hipóteses de pesquisa com uma única escola (SMC). Não são instrução de execução, não definem alvo, stop, risco ou tamanho de posição e não têm evidência de vantagem. Regras e estados vêm dos DOC-SMC-01 a 03.
+
+## Pesquisa prévia
+
+Pendente (DEC-AT-009). Este documento permanece `DRAFT` até haver registro de pesquisa e a revisão que ele indicar.
 
 ## 1. Identificação
 

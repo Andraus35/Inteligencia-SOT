@@ -11,6 +11,7 @@ Corpus técnico de pesquisa metodológica sobre Wyckoff, SMC, ICT e Power of Thr
 4. [Protocolo comum de pesquisa v3.1](01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md)
 
 ## Princípios de leitura
+- Nenhuma entrega sem pesquisa prévia: [regra do agente pesquisador](00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md).
 - Preserve a diferença entre observação bruta, conceito atribuído à escola, operacionalização de pesquisa, hipótese e resultado testado.
 - Não trate semelhança visual como equivalência conceitual.
 - O estado READY_FOR_REVIEW não é aprovação.
