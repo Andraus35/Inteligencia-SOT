@@ -43,7 +43,12 @@ def repair_command(payload, session):
     candidate = Path(argv[1])
     if not candidate.is_absolute():
         candidate = Path(payload.get("cwd", "")) / candidate
-    if candidate.absolute() != PATH or candidate.is_symlink():
+    if candidate.is_symlink():
+        return False
+    # A stale progress projection blocks `open`; only its exact regeneration is exempt.
+    if candidate.absolute() == PATH.with_name("project_progress.py"):
+        return argv[2:] == ["sync"]
+    if candidate.absolute() != PATH:
         return False
     if argv[2] == "sync":
         return len(argv) == 3
@@ -104,6 +109,8 @@ def run_hook():
             "Context required: "
             + str(error)
             + ". Reopen through scripts/context_guard.py open --session SESSION."
+            + " If the progress projection is stale, first run"
+            + " python3 scripts/project_progress.py sync."
         )
         if event == "PreToolUse":
             print(

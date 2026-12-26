@@ -57,9 +57,9 @@ commit restrito a `corpus/AGENTE_TRADING_FRACTAL_BTC/`. A correção CTX-08 isen
 somente diffs inteiramente dentro desse prefixo (DEC-CONTEXT-007). Estado: mesclada
 em `main` pelo PR #2 (ea6f967). O corpus entrou em `main` pelo PR #5 (c8e0b10), com
 autorização do usuário; o estado metodológico está no Roadmap do próprio corpus.
-Defeito registrado e não corrigido (sem autorização): editar `scripts/` ou `tests/`
-desatualiza a projeção de progresso e o hook PreToolUse passa a recusar também o
-comando de reparo. Fazer edição e `make progress-sync context-sync` num só comando.
+Editar `scripts/` ou `tests/` desatualiza a projeção de progresso e o hook PreToolUse
+bloqueia as ferramentas. CTX-10 permite o reparo exato: `project_progress.py sync`,
+depois `context_guard.py sync` e `context_guard.py open --session ID`.
 
 ## Recibo do squash do PR #6 — 26/12
 

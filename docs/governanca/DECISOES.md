@@ -153,3 +153,13 @@ não cria uma decisão humana nem comprova capacidade RAG ainda não implementad
 - Escopo: somente `87112d46bc74dfead829d0497bfca5bb5b9c7a67`; tolera diferença apenas nas entradas do recibo sob o corpus
   isolado (CTX-09). Sem reescrita de histórico nem regra geral.
 - Não altera IG-01..10, papéis, hooks ou aprovações.
+
+## DEC-HOOK-009 — reparo do contexto desatualizado
+
+- Data:26/12/2026. Autoridade:usuário; estado:AUTORIZADA para PR em rascunho, com
+  revisão do usuário antes de qualquer merge.
+- Evidência: o usuário aprovou “sim, PR separado” para que o reparo continue permitido
+  sem afrouxar o restante, e escolheu revisar antes de mesclar.
+- Escopo: isenção do comando exato `project_progress.py sync` (CTX-10).
+- Limite: o comando isento executa o arquivo do repositório como ele está, inclusive
+  editado; o mesmo já vale para `context_guard.py sync`. O hook não é sandbox.

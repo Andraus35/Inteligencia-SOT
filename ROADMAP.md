@@ -4,7 +4,7 @@
 ## Sequência operacional canônica
 
 Fontes: `docs/progresso/estado.json`, memória e inventário de componentes.
-Fingerprint técnico: `66bb5ebc58379dae6a8d59e374e84e6212210cfbd1a693f339e1c128a3dd05f6`.
+Fingerprint técnico: `8fa7ed3136bbc4ee05b80ec9d8e0ee646b04bf0a381b69eee7d0eb19e4c6e4b4`.
 
 Próxima ação executável: **nenhuma; atender os bloqueios externos abaixo**.
 
@@ -51,6 +51,8 @@ CTX-08 (corpus isolado, DEC-CONTEXT-007) mesclado em `main` pelo PR #2 (ea6f967)
 Não altera a fila canônica acima nem os bloqueios externos.
 
 CTX-09 (DEC-CONTEXT-008) corrige o recibo do squash do PR #6, sem reescrever histórico.
+
+CTX-10 (DEC-HOOK-009): reparo do contexto desatualizado, em PR aguardando revisão.
 
 ## Etapa 1 — tradução
 
