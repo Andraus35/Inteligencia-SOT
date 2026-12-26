@@ -335,7 +335,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "7f1bdad025c1bf62be8cb11133d4e084d732a054",
+        "blob_sha": "8318188dee4619edaedbc3aca3475c28fa373bb3",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -372,7 +372,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "bbf52d7fcb4d7635ff015e345c5e771d65903138",
+        "blob_sha": "75c16debb97a7d28e00f4eb5448390780dfc5d87",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -385,7 +385,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md",
         "change": "MODIFIED",
-        "blob_sha": "765b3c091206220806ad8ebafdffbe234e13ce8a",
+        "blob_sha": "9db41d948ee828d4b6b5166961605006464d204e",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -522,7 +522,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
         "change": "ADDED",
-        "blob_sha": "c8c90761d124ba20690e3a780884517221dfe6e6",
+        "blob_sha": "1df0d8ef1e030d4f1b95be5bc8624fc4f94e45d6",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -578,7 +578,14 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_06_TRANSFERIBILIDADE.md",
         "change": "ADDED",
-        "blob_sha": "55914f84cf1e3acc627e7b12260596751d58da96",
+        "blob_sha": "ba674e5c70455c1a376557e2a0c735458740f632",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_015_PH037.md",
+        "change": "ADDED",
+        "blob_sha": "e324888b2d90ee4e3631bb2f2d4996cd9d697f9f",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       }

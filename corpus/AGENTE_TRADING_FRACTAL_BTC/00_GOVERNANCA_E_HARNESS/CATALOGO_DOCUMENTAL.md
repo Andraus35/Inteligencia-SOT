@@ -15,7 +15,7 @@
 - DOC-SMC-03 v1.0 (PH-03.4): `APPROVED_BY_USER` em 2026-12-26.
 - DOC-SMC-04 v1.0 (PH-03.5): `APPROVED_BY_USER` em 2026-12-26.
 - DOC-SMC-05 v1.0 (PH-03.6): `APPROVED_BY_USER` em 2026-12-26.
-- PH-03.7: pesquisa prévia em `02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_003.md`; documento `DOC-SMC-06` em `READY_FOR_REVIEW`.
+- PH-03.7: pesquisa prévia em `02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_003.md`; documento `DOC-SMC-06` `APPROVED_BY_USER` em 2026-12-26.
 - DOC-GOV-LOOP-01 v1.1 (loop do projeto, supervisionado): `APPROVED_BY_USER` em 2026-12-26.
 - DOC-SMC-01 v1.0: material fora de sequência, não canônico e não homologado; isolado em `05_DECISOES_E_HISTORICO/QUARENTENA/`.
 - Evidência de validação PH-01: 182 PASS, 0 FAIL, 182 verificações estruturais/documentais. Não é backtest, teste de mercado nem prova de edge.
@@ -104,7 +104,7 @@ Todos os oito artefatos abaixo pertencem ao pacote PH-02/Wyckoff homologado pelo
 | DOC-SMC-03 v1.0 — Ponte macro–micro | `01_METODOLOGIA.../02_SMC/SMC_03_PONTE_MACRO_MICRO.md` | APPROVED_BY_USER em 2026-12-26 |
 | DOC-SMC-04 v1.0 — Modelos de continuação | `01_METODOLOGIA.../02_SMC/SMC_04_CONTINUACAO.md` | APPROVED_BY_USER em 2026-12-26 |
 | DOC-SMC-05 v1.0 — Modelos de reversão | `01_METODOLOGIA.../02_SMC/SMC_05_REVERSAO.md` | APPROVED_BY_USER em 2026-12-26 |
-| DOC-SMC-06 v1.0 — Transferibilidade entre os seis futuros | `01_METODOLOGIA.../02_SMC/SMC_06_TRANSFERIBILIDADE.md` | READY_FOR_REVIEW |
+| DOC-SMC-06 v1.0 — Transferibilidade entre os seis futuros | `01_METODOLOGIA.../02_SMC/SMC_06_TRANSFERIBILIDADE.md` | APPROVED_BY_USER em 2026-12-26 |
 | DOC-SMC-01 v1.0 — Macro | `05_DECISOES_E_HISTORICO/QUARENTENA/SMC_01_MACRO_NAO_CANONICO.md` | QUARANTINED; fora de sequência, não canônico e não homologado |
 
 ## 04 — Validação documental
