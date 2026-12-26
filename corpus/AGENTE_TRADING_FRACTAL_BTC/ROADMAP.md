@@ -88,7 +88,7 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **Depois da 03.9:** pré-registro do primeiro teste; fontes de dados a levantar nesse momento.
 - **DOC-SMC-01 v1.0:** material não canônico, fora de sequência e não homologado; preservado somente em quarentena, sem uso como dependência.
 
-**Próxima ação autorizada:** nenhuma até o usuário aprovar as subfases da PH-04 (ICT); proposta no [HANDOFF](06_CONTINUIDADE/HANDOFF.md). Não declarar os documentos Wyckoff como validação empírica.
+**Próxima ação autorizada:** PH-04.1 (ICT: modelo e terminologia), com pesquisa prévia ([DEC-AT-021](05_DECISOES_E_HISTORICO/DEC_AT_021_SUBFASES_PH04.md): subfases 04.1 a 04.9). Não declarar os documentos Wyckoff como validação empírica.
 
 ## 7. Organização do corpus
 
