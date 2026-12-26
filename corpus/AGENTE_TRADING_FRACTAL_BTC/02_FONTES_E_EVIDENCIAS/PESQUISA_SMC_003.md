@@ -103,3 +103,12 @@ Propostas de pesquisa, não regras vigentes.
 ## 8. Limites
 
 Rodada curta; os quatro estudos foram conhecidos apenas por resumo ou trecho; sem base acadêmica paga. Especificações mudam: conferir de novo antes de qualquer teste. Não encontrar não prova que não exista. Esta pesquisa não valida edge nem autoriza execução.
+
+## 9. Complemento de 2026-12-26 (na escrita do DOC-SMC-06)
+
+Páginas lidas depois do registro acima (nível `BOLSA_REGULADOR`):
+
+- [SIL](https://www.cmegroup.com/markets/metals/precious/1000-oz-silver/specs): 1.000 oz; passo 0,005 = US$ 5; dom. 17h – sex. 16h CT com pausa diária às 16h; contratos de três meses seguidos e de janeiro, março, maio, julho, setembro e dezembro em 12 meses; encerra no terceiro dia útil antes do fim do mês; entrega física.
+- [ES](https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500/specs): passo 0,25 = US$ 12,50; manutenção diária 16h–17h CT; encerra 9h30 ET da terceira sexta. A página atual **não lista** a parada 16h15–16h30 ET do FAQ citado no §3.
+
+Continuam não lidos: a página própria do NQ (não carregou), o primeiro aviso de entrega dos metais e os limites do Brent.
