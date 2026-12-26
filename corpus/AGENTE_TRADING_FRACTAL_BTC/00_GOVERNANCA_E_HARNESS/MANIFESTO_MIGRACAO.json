@@ -335,7 +335,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "80425efccbc705e9afb62c9b3b27128b940209ab",
+        "blob_sha": "49687bd932f0b50fe910a6d745152f66191794f7",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -372,7 +372,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "a645ac6fb4516edae46ae53a968404d26b213656",
+        "blob_sha": "9e7f0e1217597b381afca30e8cb0a74fff6c90af",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -522,7 +522,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
         "change": "ADDED",
-        "blob_sha": "0855777e64843e3f711c96f082ab7f0f2a262a01",
+        "blob_sha": "2633e1bcf0f481f6f1abb945339633fab1a1a06e",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -613,14 +613,14 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_07_LIMITACOES_E_EVIDENCIAS.md",
         "change": "MODIFIED",
-        "blob_sha": "b3386f613e8e195e68facbea7cbd1fd63259853b",
+        "blob_sha": "3ea3bec4b2bd91d9ee1e21446f51454612fe7480",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_004.md",
         "change": "MODIFIED",
-        "blob_sha": "841f379a51defd45ca932bfff4b5f2fac4506a3a",
+        "blob_sha": "e09eb42f7ffe78b6243077aced3c783b74fdcc40",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       }

@@ -2,7 +2,7 @@
 document_id: DOC-SMC-07
 project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.8
-version: 1.0
+version: 1.1
 created_at: 2026-12-26
 status: READY_FOR_REVIEW
 epistemic_status: EVIDENCE_SUMMARY + LIMITATIONS
@@ -21,23 +21,27 @@ next_step: Homologação (rodada própria, DEC-AT-016); só então PH-03.9.
 
 ## 1. Conclusão
 
-**Nenhuma regra SMC do projeto tem vantagem demonstrada.** Os modelos das PH-03.5 e 03.6 são hipóteses `NOT_TESTED`. Os testes abertos encontrados não os testam como definidos aqui e não apoiam a leitura ensinada.
+**Nenhuma regra SMC do projeto tem vantagem demonstrada.** Os modelos das PH-03.5 e 03.6 são hipóteses `NOT_TESTED`. Os testes abertos encontrados não os testam como definidos aqui e não demonstram vantagem. O único resultado favorável a um evento isolado (rompimentos de estrutura, P1) é de autor comercial, em câmbio semanal, e concentra-se antes de 1999.
 
 ## 2. Matriz de evidência
 
 | Elemento | O que há | Estado |
 |---|---|---|
 | Regime macro por swings | nada encontrado | `SEM_TESTE` |
-| BOS e CHoCH | isolados, nada lido; CHoCH+FVG em câmbio passa só invertido (F2) | `PRELIMINAR_CONTRARIA` |
-| Sweep | continuação em vez de reversão, em câmbio (F2) | `PRELIMINAR_CONTRARIA` |
-| Order block | entra em regras de F2, sem resultado isolado lido | `SEM_TESTE` |
-| FVG | reação pouco acima do acaso, sem vantagem após custos (F3, vendedor) | `SEM_APOIO_A_VANTAGEM` |
+| BOS | rompimentos de estrutura acima do acaso, sobretudo antes de 1999, em câmbio semanal (P1) | `PRELIMINAR_MISTA` |
+| CHoCH | isolado, nada lido; CHoCH+FVG em câmbio passa só invertido (F2) | `PRELIMINAR_CONTRARIA` |
+| Sweep | em câmbio intradiário, continuação em vez de reversão (F2); em câmbio semanal, dentro do acaso (P1) | `PRELIMINAR_CONTRARIA` |
+| Order block | dentro do acaso em câmbio semanal (P1); entra em regras de F2, sem resultado isolado lido | `SEM_APOIO_A_VANTAGEM` |
+| FVG | reação pouco acima do acaso, sem vantagem após custos (F3, vendedor); dentro do acaso em câmbio semanal (P1) | `SEM_APOIO_A_VANTAGEM` |
 | Inducement | nada encontrado | `SEM_TESTE` |
 | Conjunto de detectores | nada significativo no S&P 500 diário (F1) | `SEM_APOIO_A_VANTAGEM` |
+| Sweep seguido de CHoCH | 20 de 48 contra 33,3% de equilíbrio em SOL/USDT 1h (D6, vendedor, sem custos; o próprio texto diz que não prova vantagem) | `INCONCLUSIVA` |
 | Agrupamento de stops e números redondos | mecanismo medido em câmbio (Osler) | `INDIRETA` |
 | Fluxo de ordens e preço | relação medida em ações (Cont e outros) | `INDIRETA`; exige dados de book |
 
-`PRELIMINAR_CONTRARIA` significa pré-estudo sem revisão, em outro mercado. **Não** é motivo para inverter regra.
+`PRELIMINAR_CONTRARIA` significa pré-estudo sem revisão, em outro mercado; **não** é motivo para inverter regra. `PRELIMINAR_MISTA`: resultado favorável só em parte da amostra. `SEM_APOIO_A_VANTAGEM` não prova ausência de efeito. `INCONCLUSIVA`: há um número, mas a amostra não permite concluir. P1 e D6 são `EDUCACIONAL`: não sustentam eficácia.
+
+P1 vem da [rodada 001](../../02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_001.md) (README lido em parte) e D6 da [rodada 002](../../02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_002.md); não foram conferidas de novo.
 
 ## 3. Limitações
 
