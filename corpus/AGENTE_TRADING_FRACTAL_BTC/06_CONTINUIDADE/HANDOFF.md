@@ -17,7 +17,7 @@ O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012, 014, 016 e 017): ao vi
 
 ## Próximas ações, na ordem
 
-1. PH-04 (ICT): pesquisa específica e dossiê; a pesquisa geral está em DOC-PESQ-ESC-001.
+1. **Do usuário:** aprovar as subfases da PH-04 (ICT). Proposta do loop, espelhando a PH-03: 04.1 modelo e terminologia; 04.2 macro; 04.3 micro; 04.4 ponte; 04.5 continuação; 04.6 reversão; 04.7 transferibilidade; 04.8 limitações e evidências; 04.9 revisão final. Cada uma com pesquisa prévia; a geral está em DOC-PESQ-ESC-001.
    Do usuário: decidir os achados A1 a A3 do DOC-SMC-08 antes de qualquer pré-registro do SMC.
 2. PH-05 (Power of Three), depois da PH-04.
 3. Depois disso, o que o Roadmap liberar.

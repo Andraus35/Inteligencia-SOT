@@ -372,7 +372,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "1ce4a0f530cdaffb31b8a6ef516ea48fbe852c3b",
+        "blob_sha": "71f8267d1664b8f2c0a9371eb7b5499eb76831e9",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -522,7 +522,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
         "change": "ADDED",
-        "blob_sha": "90e06961b56523603a8f81d4e6d6ad5c0751342a",
+        "blob_sha": "d7c27c00620acb98684d2b4f068e9311b7cd784f",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
