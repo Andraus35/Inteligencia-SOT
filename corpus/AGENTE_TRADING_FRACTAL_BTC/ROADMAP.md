@@ -88,7 +88,7 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **Depois da 03.9:** pré-registro do primeiro teste; fontes de dados a levantar nesse momento.
 - **DOC-SMC-01 v1.0:** material não canônico, fora de sequência e não homologado; preservado somente em quarentena, sem uso como dependência.
 
-**Próxima ação autorizada:** homologar DOC-SMC-07 (PH-03.8, DEC-AT-016). Não avançar PH-03.9 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
+**Próxima ação autorizada:** corrigir o DOC-SMC-07 conforme a [DEC-AT-018](05_DECISOES_E_HISTORICO/DEC_AT_018_REVISAO_PH038.md), com aval do usuário, e homologar em rodada própria. Não avançar PH-03.9 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
 
 ## 7. Organização do corpus
 
