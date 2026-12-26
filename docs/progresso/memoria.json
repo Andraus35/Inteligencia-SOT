@@ -2,7 +2,7 @@
   "decisions": [
     {
       "path": "docs/governanca/DECISOES.md",
-      "sha256": "b270179a3e3efd74f9e231e96fe334a0fdc18b1a117f5074c59aaaf1dccbb744"
+      "sha256": "dbbc1df1c5ef7e852076309045c8694e4117d8a2dd20671de067551679928738"
     }
   ],
   "facts": [
@@ -168,6 +168,6 @@
     "path": "docs/sessoes/progresso-20261016-publicacao.json",
     "sha256": "96976343accf7fd1bd339be5be8f0ce099853c386a6f7f4fd41a2239b56c53ce"
   },
-  "revision": 6,
+  "revision": 7,
   "schema": "project-memory-v1"
 }

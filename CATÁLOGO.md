@@ -740,6 +740,11 @@ CTX-09 restaura o gate em `main` após o squash do PR #6 juntar um commit não s
 A divergência é tolerada só nesse commit e só em caminhos do corpus; testes cobrem
 divergência externa, commit não listado e lista insegura.
 
+## Reparo do contexto desatualizado — 26/12/2026
+
+CTX-10 isenta do bloqueio o comando exato `project_progress.py sync`, sem afrouxar
+os demais. Testes cobrem argumentos extras, encadeamento, `make` e link simbólico.
+
 ## Roteiro e memória verificáveis — 16/10/2026
 
 PROG-01 acrescenta fila canônica dos dez achados, dependências, dono, critérios,

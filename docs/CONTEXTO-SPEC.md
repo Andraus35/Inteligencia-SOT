@@ -34,6 +34,13 @@ recusado. Vale na verificação do histórico pela política do topo. Exceção 
 `87112d4` (squash do PR #6, DEC-CONTEXT-008). Antes de mesclar por squash, o PR
 precisa ter o recibo válido sobre o conjunto final, verificável no commit simulado.
 
+CTX-10: com contexto desatualizado, o adaptador isenta somente os reparos exatos
+`context_guard.py sync`, `context_guard.py open --session ID` e
+`project_progress.py sync` (este regenera a projeção cuja defasagem impedia o
+`open`). Outros argumentos, outro diretório, encadeamento, `make` e link simbólico
+continuam recusados. Ordem de recuperação: progresso, contexto, reabertura.
+Verificado por `test_context_hooks.py` (DEC-HOOK-009).
+
 Garantia D: identidade, escopo, revalidação, fechamento estrutural do diff,
 fatos selecionados e simetria do grafo. Garantia P: coerência/coesão semântica da
 prosa continuam revisão LLM/contextual. Nenhum recibo prova cognição, competência

@@ -59,6 +59,13 @@ def test_pre_read_denied_until_transport_then_denied_after_drift(repo, capsys):
         ("python3 scripts/context_guard.py open --session another", ".", False),
         ("python3 scripts/context_guard.py sync; echo bypass", ".", False),
         ("python3 scripts/context_guard.py write", ".", False),
+        ("python3 scripts/project_progress.py sync", ".", True),
+        ("python3 scripts/project_progress.py sync", "docs", False),
+        ("python3 scripts/project_progress.py check", ".", False),
+        ("python3 scripts/project_progress.py checkpoint --session test-session", ".", False),
+        ("python3 scripts/project_progress.py sync --staged", ".", False),
+        ("python3 scripts/project_progress.py sync; echo bypass", ".", False),
+        ("make progress-sync", ".", False),
     ],
 )
 def test_only_exact_repair_commands_exempt_stale_context(repo, command, cwd, expected):
@@ -170,3 +177,12 @@ def test_client_timeout_exceeds_adapter_deadline():
             for item in handler["hooks"]:
                 if "context_state.py" in item["command"]:
                     assert item["timeout"] > hook.DEADLINE_SECONDS
+
+
+def test_symlinked_progress_helper_is_not_exempt(repo, tmp_path):
+    other = tmp_path / "other.py"
+    other.write_text("")
+    link = repo / "scripts/project_progress.py"
+    link.symlink_to(other)
+    command = "python3 scripts/project_progress.py sync"
+    assert hook.repair_command(payload(repo, command=command), "test-session") is False
