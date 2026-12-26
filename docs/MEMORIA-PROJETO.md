@@ -1,7 +1,7 @@
 # Memória técnica persistida
 
 Projeção conferida de fontes canônicas; não contém texto do livro nem dados privados.
-Fingerprint: `6d8ca5381b1e3dac4300b19ce510ef0769bf666de2127a81431cdf22e2244962`.
+Fingerprint: `d87f5e619319ab63009d768f7747f3fb86b31c90f0fc5bf650df1265b6e27b13`.
 
 ## Fatos conferidos
 
