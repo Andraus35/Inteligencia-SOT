@@ -29,6 +29,46 @@ invalida contextos afetados. A CLI `write` recebe `--session`, `--target`, `--in
 e `--before`; consultar `--help`. Não usar o gateway para originais, vendor,
 credenciais ou metadados Git. O lock serializa somente escritores cooperantes.
 
+## Passagem de sessão aos 55% de contexto
+
+`.claude/hooks/context_budget.py` soma os tokens de entrada (diretos, criação e
+leitura de cache) do último turno principal do transcript. A janela é 1.000.000,
+ajustável por `CONTEXT_WINDOW_TOKENS`. A partir de 55%, PostToolUse avisa uma vez
+por sessão e Stop bloqueia o encerramento uma única vez. O pedido é concluir o
+bloco em curso, persistir, abrir sessão nova com `create_session` e parar o loop
+na atual. O hook não abre sessão sozinho, não substitui outros hooks e não concede
+autorização. Falha aberto: o formato do transcript não é documentado, portanto
+silêncio não prova que o contexto está abaixo do limite. Marcadores ficam em
+`.cache/context-budget/`.
+
+## Alterar arquivos com hash fixado
+
+Estado inválido faz `context_state.py` recusar Bash, Edit, Write, Read, Grep e
+Glob, e os reparos liberados não consertam evidência desatualizada
+(`stale evidence`) nem executável sem classificação (`unclassified executable`).
+Os dois casos travaram sessões em dezembro de 2026.
+
+1. Saber quem fixa o hash: procurar o caminho e o sha256 atual do arquivo em
+   `docs/progresso/*.json`, `docs/governanca/registro.json` e
+   `.context-policy.json`.
+2. Escrever a mudança inteira num script fora do repositório (executável novo
+   junto com sua entrada em `componentes.json`) e rodar:
+
+   ```sh
+   python3 -B scripts/safe_change.py --repin docs/progresso/componentes.json -- python3 /caminho/mudanca.py
+   ```
+
+`--repin` nomeia cada arquivo cujo hash fixado deve acompanhar o conteúdo novo;
+sem ele a evidência fica desatualizada e tudo é desfeito. Repinar é decisão do
+autor, não revisão da evidência. A ferramenta atualiza `revision`, roda os
+`sync`, `progress-check`, simetria, `selfcheck` e o mesmo snapshot do hook, e
+restaura os bytes originais se qualquer passo falhar. Não desfaz índice Git,
+commits nem arquivos ignorados, e não age após `SIGKILL`. Se o guard travar mesmo
+assim, avisar o usuário; não usar outra ferramenta para contorná-lo.
+
+A ferramenta é uma prevenção de uso obrigatório por instrução, não uma trava: o
+hook não impede uma escrita feita sem ela.
+
 ## Encerrar alterações
 
 1. Atualizar o handoff atual, catálogo/roadmap e documentos/testes apontados pelas
@@ -95,3 +135,24 @@ Retomada PROG-01 acrescenta fila canônica, memória e fetch do remoto conhecido
 e sem checkpoint de progresso. Encerramento usa `make checkpoint SESSION=ID`
 antes do selo final; consultar `PROGRESSAO-SPEC.md`. Hooks automáticos do Codex
 continuam não demonstrados; o procedimento explícito é obrigatório neste cliente.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {},
+  "facts": {},
+  "relations": [
+    {
+      "kind": "specifies",
+      "source": "docs/CONTEXTO-OPERACAO.md",
+      "target": ".claude/hooks/context_budget.py"
+    },
+    {
+      "kind": "specifies",
+      "source": "docs/CONTEXTO-OPERACAO.md",
+      "target": "scripts/safe_change.py"
+    }
+  ]
+}
+```
+<!-- context-facts:end -->
