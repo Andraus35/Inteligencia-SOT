@@ -17,9 +17,9 @@ O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012, 014, 016 e 017): ao vi
 
 ## Próximas ações, na ordem
 
-1. Rodada de pesquisa de Wyckoff, ICT e PO3 (DEC-AT-013), antes das PH-04 e PH-05.
+1. PH-04 (ICT): pesquisa específica e dossiê; a pesquisa geral está em DOC-PESQ-ESC-001.
    Do usuário: decidir os achados A1 a A3 do DOC-SMC-08 antes de qualquer pré-registro do SMC.
-2. PH-04 e PH-05, depois da pesquisa.
+2. PH-05 (Power of Three), depois da PH-04.
 3. Depois disso, o que o Roadmap liberar.
 4. Só então o pré-registro do primeiro teste e o levantamento de fontes de dados; nada é contratado sem autorização.
 

@@ -372,7 +372,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "bcac8741c37d1cc74dec7d959e434ac1aa77d6d2",
+        "blob_sha": "1ce4a0f530cdaffb31b8a6ef516ea48fbe852c3b",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -522,7 +522,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
         "change": "ADDED",
-        "blob_sha": "0853ea2839c649e6413b947b5aa6fdb36707a9a1",
+        "blob_sha": "90e06961b56523603a8f81d4e6d6ad5c0751342a",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -621,6 +621,13 @@
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_020_HOMOLOGACAO_PH039.md",
         "change": "ADDED",
         "blob_sha": "ff2525a3e7c61f1e761129fa5b50b98a4977fcf9",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/02_FONTES_E_EVIDENCIAS/PESQUISA_ESCOLAS_001.md",
+        "change": "ADDED",
+        "blob_sha": "370159976cf86c5b469ca8f577fa4ca4eb447b53",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
