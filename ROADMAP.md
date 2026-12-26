@@ -54,6 +54,8 @@ CTX-09 (DEC-CONTEXT-008) corrige o recibo do squash do PR #6, sem reescrever his
 
 CTX-10 (DEC-HOOK-009): reparo do contexto desatualizado, em PR aguardando revisão.
 
+Entrada raiz aponta para as instruções do corpus de pesquisa (pesquisa prévia obrigatória).
+
 ## Etapa 1 — tradução
 
 | Sequência | Trabalho e responsável | Entrega | Critério de avanço / situação |

@@ -1,0 +1,47 @@
+# Continuidade — ponto de partida da próxima sessão
+
+**Atualizado em 2026-12-26.** O estado de cada documento é o do [Roadmap](../ROADMAP.md) e do [catálogo](../00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md); em caso de divergência, eles prevalecem.
+
+## Onde estamos
+
+| Item | Estado |
+|---|---|
+| PH-01 (protocolo) e PH-02 (Wyckoff) | Homologadas |
+| Protocolo comum v3.1 e validação comum v1.0 | Vigentes |
+| PH-03.1 a 03.5 (SMC) | Homologadas como base de pesquisa não testada |
+| **PH-03.6 (reversão, DOC-SMC-05)** | **`READY_FOR_REVIEW`** |
+| **Validação comum v1.1** | **`READY_FOR_REVIEW`** |
+| Diretriz de confluência v1.1; evidências e pesquisas SMC 001/002 | `READY_FOR_REVIEW` |
+| PH-03.7 a 03.9 | Bloqueadas |
+
+## Próximas ações, na ordem
+
+1. Usuário decide sobre a PH-03.6 e a validação v1.1.
+2. Pesquisa prévia da PH-03.7 (transferibilidade entre os seis futuros), depois o documento.
+3. PH-03.8 (limitações) e 03.9 (revisão final).
+4. Só então o pré-registro do primeiro teste e o levantamento de fontes de dados; nada é contratado sem autorização.
+
+## Pendências abertas
+
+- A regra de pesquisa (DEC-AT-009) veio depois de PH-03.1 a 03.4 e do pacote Wyckoff: a pesquisa dessas entregas é devida e pode propor revisão.
+- Não lidos: Grant, Wolf e Yu (2005), o estudo mais próximo de reversão em futuros; outros em DOC-PESQ-SMC-002 §4.
+- Lacunas: intraconfluência, interconfluência e fontes originais do SMC.
+- Proposta não decidida: registrar as quatro escolas sob a regra de pesquisa antes das PH-04 e PH-05.
+
+## Como o usuário trabalha
+
+- Responder em português.
+- Pede “perguntas automatizadas” para decidir: pergunta autossuficiente, com recomendação primeiro.
+- Merge só com autorização expressa; homologação é ato próprio, o merge não homologa.
+- Nenhuma entrega sem [pesquisa prévia](../00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md).
+
+## Cuidados operacionais aprendidos
+
+- Mesclar **sempre por squash**, simulando antes: `git commit-tree 'HEAD^{tree}' -p origin/main -m sim` e `python3 -B scripts/context_impact.py ci --commit <sha>`.
+- PR que toca o Harness: **um único commit**, com recibo selado sobre a `main` atual; se a `main` andar, refazer.
+- PR só do corpus dispensa recibo, desde que **todo** o diff fique no corpus.
+- Não empilhar PRs: o squash gera conflito. Refazer sobre a `main` com `git checkout <branch> -- corpus`.
+- Depois de editar `scripts/` ou `tests/`: `project_progress.py sync`, `context_guard.py sync`, `context_guard.py open --session ID`.
+- Testes completos exigem `dockerd` ativo e `tesseract-ocr` com idioma inglês.
+- `make resume` e `make checkpoint` falham neste ambiente (“unexpected upstream destination”, remoto via proxy): não houve checkpoint formal; não contornar.
+- Branches já mescladas são mantidas: o manifesto cita commits delas.

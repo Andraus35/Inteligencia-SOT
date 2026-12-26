@@ -335,8 +335,9 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "f0b9a38331d23288bb79fef52418fdb3a77ffe96",
-        "commit_sha": "0efb8670f5821a80d9f3725aa666ccb4f9e1c6d8"
+        "blob_sha": "01b983dc2172ac378b6506763a3cfabc4dbe9f43",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md",
@@ -383,8 +384,9 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md",
         "change": "MODIFIED",
-        "blob_sha": "7a6863ac7c32ecc128821959f6fca2cbf8948545",
-        "commit_sha": "0efb8670f5821a80d9f3725aa666ccb4f9e1c6d8"
+        "blob_sha": "322807f62802e884d03e720ea404cf8ae95785ef",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_01_MACRO_v2.md",
@@ -473,8 +475,9 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/AGENTS.md",
         "change": "ADDED",
-        "blob_sha": "c0ffa314c36f69027395c8859bb0e47a783747cd",
-        "commit_sha": "50e245dd3f9dab72d8c99b9c9cd178678eee1c50"
+        "blob_sha": "1338376407e0fbe388a7160dad4c857a0f8d0768",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/CLAUDE.md",
@@ -511,6 +514,13 @@
         "change": "ADDED",
         "blob_sha": "d8ebe555635b9c8e0c415aa2cfef7de7363de975",
         "commit_sha": "0efb8670f5821a80d9f3725aa666ccb4f9e1c6d8"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
+        "change": "ADDED",
+        "blob_sha": "76246640a297017e6bc2f0aea52a58dfd2b452e3",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
       }
     ]
   }

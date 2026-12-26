@@ -1,5 +1,11 @@
 # Handoff atual — entrada operacional
 
+## Próxima sessão — projeto de pesquisa de trading (26/12)
+
+Trabalho ativo do usuário: `corpus/AGENTE_TRADING_FRACTAL_BTC/`. Comece pela
+[continuidade do corpus](../corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md).
+A seção abaixo trata da etapa de tradução, que segue parada por dependências externas.
+
 Documento ativo: Evidence-Based Technical Analysis, inglês→pt-BR.
 Etapa:T3. Novo piloto não aprovado; corpus não aprovado; maturidade98% não qualificada.
 
@@ -68,6 +74,12 @@ manifesto do corpus; o recibo ficou desatualizado e o gate passou a falhar em `m
 CTX-09 aceita essa divergência apenas nesse commit e apenas no corpus
 (DEC-CONTEXT-008), sem reescrever histórico. Antes de todo squash, simular o commit
 resultante e rodar `context_impact.py ci --commit` sobre ele.
+
+## Aviso do corpus de pesquisa na entrada dos agentes — 26/12
+
+O `AGENTS.md` da raiz passa a apontar para as instruções de
+`corpus/AGENTE_TRADING_FRACTAL_BTC/`, que exigem pesquisa antes de toda entrega
+(DEC-AT-009 do corpus). É orientação de leitura; o gate não verifica a pesquisa.
 
 As três actions foram atualizadas para releases estáveis verificadas com Node24,
 fixadas pelos SHAs em `docs/correcao/actions-node24.json`; runner ubuntu-24.04.

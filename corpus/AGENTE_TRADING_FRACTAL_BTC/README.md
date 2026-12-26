@@ -5,6 +5,9 @@ Corpus técnico de pesquisa metodológica sobre Wyckoff, SMC, ICT e Power of Thr
 **Estado atual:** PH-01 e PH-02 homologadas; PH-03/SMC em andamento (PH-03.1 a PH-03.5 homologadas, PH-03.6 em revisão). Consulte [ROADMAP.md](ROADMAP.md) antes de usar o material.
 
 ## Comece por aqui
+
+Nova sessão: [continuidade](06_CONTINUIDADE/HANDOFF.md).
+
 1. [Governança e precedência](00_GOVERNANCA_E_HARNESS/GOVERNANCA_E_PRECEDENCIA.md)
 2. [Catálogo documental](00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md)
 3. [Manifesto de migração](00_GOVERNANCA_E_HARNESS/MANIFESTO_MIGRACAO.json)

@@ -745,6 +745,11 @@ divergência externa, commit não listado e lista insegura.
 CTX-10 isenta do bloqueio o comando exato `project_progress.py sync`, sem afrouxar
 os demais. Testes cobrem argumentos extras, encadeamento, `make` e link simbólico.
 
+## Aviso do corpus na entrada dos agentes — 26/12/2026
+
+A entrada raiz aponta para as instruções do corpus de pesquisa e para a regra de
+pesquisa prévia, sem alterar IG-01..10 nem a etapa de tradução.
+
 ## Roteiro e memória verificáveis — 16/10/2026
 
 PROG-01 acrescenta fila canônica dos dez achados, dependências, dono, critérios,
