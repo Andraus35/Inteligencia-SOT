@@ -4,11 +4,11 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.8
 version: 1.1
 created_at: 2026-12-26
-status: READY_FOR_REVIEW
+status: APPROVED_BY_LOOP
 epistemic_status: EVIDENCE_SUMMARY + LIMITATIONS
 purpose: State what the evidence does and does not support for the SMC work of PH-03.
 dependencies: [DOC-SMC-00 v1.1, DOC-SMC-01 v2.0, DOC-SMC-02 v1.0, DOC-SMC-03 v1.0, DOC-SMC-04 v1.0, DOC-SMC-05 v1.0, DOC-SMC-06 v1.0, DOC-COMMON-05 v1.1]
-next_step: Homologação (rodada própria, DEC-AT-016); só então PH-03.9.
+next_step: PH-03.9 (DEC-AT-019).
 ---
 
 # SMC 07 — LIMITAÇÕES E EVIDÊNCIAS
@@ -86,4 +86,4 @@ Propostas, não regras; o pré-registro é do usuário.
 - [x] Fontes contrárias e lacunas declaradas.
 - [x] Sem alvo, stop, risco ou execução.
 - [x] Pesquisa prévia registrada.
-- [ ] Homologação.
+- [x] Homologação pelo loop (DEC-AT-019).

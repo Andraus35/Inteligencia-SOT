@@ -335,7 +335,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "49687bd932f0b50fe910a6d745152f66191794f7",
+        "blob_sha": "c890b36193807c6cb5bea85755f71a9454b2500b",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -372,7 +372,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "9e7f0e1217597b381afca30e8cb0a74fff6c90af",
+        "blob_sha": "edda22ed01ea7b800a67cfff516338baee8d2643",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -385,7 +385,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md",
         "change": "MODIFIED",
-        "blob_sha": "5e4663a9849aab59f7484eef14620d3fe0af2266",
+        "blob_sha": "279bab75047b07ddf9f52e5459f56a08a1ad6767",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -522,7 +522,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
         "change": "ADDED",
-        "blob_sha": "2633e1bcf0f481f6f1abb945339633fab1a1a06e",
+        "blob_sha": "b31e701b72c12d3134420fa6728f4851360fae77",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -611,9 +611,16 @@
         "commit_note": "gravado no mesmo commit que este registro"
       },
       {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_019_HOMOLOGACAO_PH038.md",
+        "change": "ADDED",
+        "blob_sha": "c21f575f8fd016852135c7089e41f17375623fd1",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_07_LIMITACOES_E_EVIDENCIAS.md",
         "change": "MODIFIED",
-        "blob_sha": "3ea3bec4b2bd91d9ee1e21446f51454612fe7480",
+        "blob_sha": "977d5b3b1f1f55f30aaa65393906c5bb09359bb2",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
