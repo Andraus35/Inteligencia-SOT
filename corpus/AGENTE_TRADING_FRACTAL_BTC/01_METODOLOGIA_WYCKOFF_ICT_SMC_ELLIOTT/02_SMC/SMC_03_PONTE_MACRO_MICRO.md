@@ -4,11 +4,12 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.4
 version: 1.0
 created_at: 2026-12-26
-status: READY_FOR_REVIEW
+status: APPROVED_BY_USER
+approved_at: 2026-12-26
 epistemic_status: RESEARCH_OPERATIONALIZATION + HYPOTHESES (NOT_TESTED)
 purpose: Connect SMC macro context to micro events without creating a trade signal.
 dependencies: [DOC-SMC-01 v2.0, DOC-SMC-02 v1.0, DOC-COMMON-01 v3.1, DOC-COMMON-02 v3.0, DOC-COMMON-05 v1.0]
-next_step: Revisão e homologação do usuário; só então PH-03.5.
+next_step: PH-03.5 (DOC-SMC-04, READY_FOR_REVIEW).
 ---
 
 # SMC 03 — PONTE MACRO → MICRO
@@ -99,4 +100,4 @@ Não testadas; seguir DOC-COMMON-05.
 - [x] Regra de não uso de candle aberto.
 - [x] Bloqueios e indeterminação explícitos.
 - [x] Sem sinal de ordem.
-- [ ] Homologação do usuário.
+- [x] Homologação do usuário (2026-12-26, DEC-AT-008), como base de pesquisa não testada.
