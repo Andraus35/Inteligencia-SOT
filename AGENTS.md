@@ -52,6 +52,23 @@ prevalece como sequência. Ler `docs/MEMORIA-PROJETO.md` e o procedimento
 `make checkpoint SESSION=ID_DA_SESSAO` ao encerrar. Não apagar achados para
 limpar a fila, refazer pacotes privados existentes ou inventar aprovação.
 
+## Antes de alterar arquivos: a armadilha do guard
+
+Um estado inválido faz o hook de contexto recusar Bash, Edit, Write, Read, Grep e
+Glob, e os reparos liberados não o consertam. Duas causas já travaram sessões:
+
+- `unclassified executable`: script novo em `scripts/` ou `.claude/hooks/` sem
+  entrada em `docs/progresso/componentes.json` na mesma operação.
+- `stale evidence`: alterar um arquivo cujo sha256 está fixado em outro
+  (`componentes.json`, `estado.json`, `memoria.json`, `registro.json`).
+
+Toda mudança fora de `corpus/` passa por uma única transação:
+`python3 -B scripts/safe_change.py --repin CAMINHO -- COMANDO`. Procedimento:
+[Operação de contexto](docs/CONTEXTO-OPERACAO.md#alterar-arquivos-com-hash-fixado).
+Se travar mesmo assim, avisar o usuário; não contornar o guard.
+As pendências e regras do usuário ficam em [HANDOFF-ATUAL](docs/HANDOFF-ATUAL.md):
+persistir no repositório, sem depender de memória de sessão.
+
 ## Verificação existente
 
 Após ler a governança local, a partir de `rag/traducao/`:

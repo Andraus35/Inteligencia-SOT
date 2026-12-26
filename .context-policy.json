@@ -156,6 +156,10 @@
       ]
     },
     {
+      "path": "docs/CONTEXTO-OPERACAO.md",
+      "facts": []
+    },
+    {
       "path": "docs/PROGRESSAO-SPEC.md",
       "facts": []
     }
@@ -235,6 +239,26 @@
       "source": ".claude/hooks/context_state.py",
       "kind": "verifiedBy",
       "target": "tests/test_context_hooks.py"
+    },
+    {
+      "source": ".claude/hooks/context_budget.py",
+      "kind": "specifiedBy",
+      "target": "docs/CONTEXTO-OPERACAO.md"
+    },
+    {
+      "source": ".claude/hooks/context_budget.py",
+      "kind": "verifiedBy",
+      "target": "tests/test_context_budget.py"
+    },
+    {
+      "source": "scripts/safe_change.py",
+      "kind": "specifiedBy",
+      "target": "docs/CONTEXTO-OPERACAO.md"
+    },
+    {
+      "source": "scripts/safe_change.py",
+      "kind": "verifiedBy",
+      "target": "tests/test_safe_change.py"
     },
     {
       "source": "scripts/project_progress.py",

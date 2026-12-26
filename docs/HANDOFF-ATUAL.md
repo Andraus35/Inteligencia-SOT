@@ -1,5 +1,49 @@
 # Handoff atual — entrada operacional
 
+## Continuidade de 26/12 — ler antes de agir
+
+Pedido do usuário (repassado pela sessão anterior): “Não devemos depender de
+memória de sessão. Tudo deve ser persistido no repositório para que a próxima
+sessão tenha os mecanismos exatos para continuar.” e “Se certifique de que o
+mesmo erro não vá para próxima sessão.” Antes de alterar arquivos:
+[transação obrigatória](CONTEXTO-OPERACAO.md#alterar-arquivos-com-hash-fixado).
+Só vale como persistido o que está na `main`.
+
+### Pendências, na ordem (estado em 26/12, conferir no GitHub)
+
+1. Hook de 55% e transação segura: se este texto está na `main`, já entraram. Antes
+   disso estão no PR da branch `claude/context-budget-hook-v3`, que substitui o
+   PR #22 e só se mescla com autorização do usuário.
+2. PR #21 (branch `claude/corpus-dec015-016`, head `a79352a`): homologação da
+   PH-03.7 (DEC-AT-015) e autonomia do loop (DEC-AT-016). CI verde e squash
+   simulado aprovados segundo a sessão anterior; o merge foi negado pelo
+   classificador de permissões. Não mesclar sem o usuário mesclar ou pedir de novo.
+3. Depois do PR #21: PH-03.8, commit `293fc22` de `claude/corpus-ph038-rascunho`
+   (DOC-SMC-07 e PESQUISA_SMC_004). Reaplicar em branch nova sobre a `main`, abrir
+   PR e mesclar se o CI passar (DEC-AT-016, que só vale após o PR #21, autoriza PR
+   só de corpus). A homologação é rodada própria (`LOOP.md` 3.1).
+4. Depois do PR #21: regra da passagem aos 55% em `LOOP.md` e DEC-AT-017, só no
+   corpus, informando que a cadeia de sessões tem profundidade máxima 8.
+
+### Passagem aos 55% de contexto
+
+Palavras do usuário: “Criar o Hook no settings agora. A interrupção aos 55 não
+deve ser arbitrária, mas segura permitindo a entrega completa do bloco de
+trabalho antes de passar”; “Assim que chegar a 55% inicia a atualização e
+persistência dos trabalhos para próxima sessão de forma automática já abre outra
+sessão e inicia o loop lá de novo”; “O loop não deve se sobrepor só Hook de fim
+de sessão”. Desenho e limites:
+[Passagem de sessão](CONTEXTO-OPERACAO.md#passagem-de-sessão-aos-55-de-contexto).
+O hook pede a passagem; quem abre a sessão é o agente, com `create_session`.
+O disparo real aos 55% ainda não foi observado.
+
+### Regras do usuário
+
+Responder em português. Loop ao vivo, sem agendamento; uma tarefa por rodada; no
+máximo 2 subagentes; encadear rodadas até precisar do usuário. Nenhuma entrega sem
+pesquisa prévia. Homologação pelo loop usa `APPROVED_BY_LOOP`, nunca
+`APPROVED_BY_USER`. Se push ou merge forem recusados, informar e não contornar.
+
 ## Próxima sessão — projeto de pesquisa de trading (26/12)
 
 Trabalho ativo do usuário: `corpus/AGENTE_TRADING_FRACTAL_BTC/`. Comece pela
