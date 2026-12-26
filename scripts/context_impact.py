@@ -87,6 +87,24 @@ def isolated_prefixes(cfg):
     return tuple(value)
 
 
+def isolated_drift_commits(cfg):
+    """Exact commits whose receipt may differ only in entries under isolated prefixes."""
+    value = cfg.get("isolated_drift_commits", [])
+    c.require(isinstance(value, list) and len(value) <= 4, "Invalid drift commit list")
+    for item in value:
+        c.require(
+            isinstance(item, str) and re.fullmatch(r"[0-9a-f]{40}", item),
+            "Drift exception requires a full commit",
+        )
+    return frozenset(value)
+
+
+def outside(receipt, prefixes):
+    """The receipt without the change entries that live under isolated prefixes."""
+    changes = [x for x in receipt["changes"] if not x["path"].startswith(prefixes)]
+    return {**receipt, "changes": changes}
+
+
 def changed_names(root, base, revision=None):
     args = ["diff", "--name-only", "-z", "--no-renames"]
     args += ["--cached", base] if revision is None else [base, revision]
@@ -217,7 +235,7 @@ def seal(root):
     return result
 
 
-def verify(root, revision=None, prefixes=None):
+def verify(root, revision=None, prefixes=None, drift=frozenset()):
     """Require the exact receipt, except for diffs confined to isolated corpus prefixes."""
     if revision is None:
         base = c.git(root, "rev-parse", "HEAD").decode().strip()
@@ -241,7 +259,15 @@ def verify(root, revision=None, prefixes=None):
         }
     actual = c.parse(required_read(tree_reader(root, revision), RECEIPT))
     expected = calculate(root, base, revision)
-    c.require(actual == expected, "Impact receipt stale/forged; regenerate from exact staged diff")
+    tolerated = (
+        revision in drift
+        and bool(prefixes)
+        and outside(actual, prefixes) == outside(expected, prefixes)
+    )
+    c.require(
+        actual == expected or tolerated,
+        "Impact receipt stale/forged; regenerate from exact staged diff",
+    )
     return actual
 
 
@@ -259,7 +285,8 @@ def verify_history(root, revision=None):
     commits = list(reversed(ancestry[: ancestry.index(anchor)]))
     # The tip policy decides isolation for the whole chain, including older parents.
     prefixes = isolated_prefixes(cfg)
-    results = [verify(root, commit, prefixes) for commit in commits]
+    drift = isolated_drift_commits(cfg)
+    results = [verify(root, commit, prefixes, drift) for commit in commits]
     return {"commits": commits, "results": results}
 
 

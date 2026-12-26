@@ -219,3 +219,55 @@ def test_isolation_never_covers_outside_paths(repo, kind):
 def test_unsafe_isolated_prefixes_refused(prefixes):
     with pytest.raises(ValueError):
         i.isolated_prefixes({"isolated_prefixes": prefixes})
+
+
+def drifted(repo, *extra):
+    """A sealed mixed commit whose files were edited after sealing, as a squash can do."""
+    isolate(repo)
+    add(repo, PREFIX + "nota.md")
+    update(repo, "code.py")
+    for name in ["ROADMAP.md", "docs/spec.md", "docs/HANDOFF-ATUAL.md"]:
+        update(repo, name)
+    i.seal(repo)
+    for name in (PREFIX + "nota.md", *extra):
+        update(repo, name)
+    return committed(repo)
+
+
+def allow(repo, *commits):
+    cfg = c.parse((repo / c.POLICY).read_bytes())
+    cfg["isolated_drift_commits"] = list(commits)
+    (repo / c.POLICY).write_bytes(c.encode(cfg))
+    run(repo, "add", c.POLICY)
+    update(repo, "docs/HANDOFF-ATUAL.md")
+    update(repo, "ROADMAP.md")
+    i.seal(repo)
+    run(repo, "commit", "-qm", "Sealed exception")
+
+
+def test_listed_commit_tolerates_only_isolated_drift(repo):
+    head = drifted(repo)
+    with pytest.raises(ValueError):
+        i.verify_history(repo)
+    allow(repo, head)
+    assert head in i.verify_history(repo)["commits"]
+
+
+def test_listed_commit_still_refuses_drift_outside_the_corpus(repo):
+    head = drifted(repo, "code.py")
+    allow(repo, head)
+    with pytest.raises(ValueError):
+        i.verify_history(repo)
+
+
+def test_exception_does_not_cover_an_unlisted_commit(repo):
+    drifted(repo)
+    allow(repo, "0" * 40)
+    with pytest.raises(ValueError):
+        i.verify_history(repo)
+
+
+@pytest.mark.parametrize("value", ["a" * 40, ["abc"], [1], ["0" * 40] * 5])
+def test_unsafe_drift_lists_refused(value):
+    with pytest.raises(ValueError):
+        i.isolated_drift_commits({"isolated_drift_commits": value})

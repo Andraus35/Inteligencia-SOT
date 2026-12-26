@@ -144,3 +144,12 @@ não cria uma decisão humana nem comprova capacidade RAG ainda não implementad
 - Impacto: reduz a obrigação de continuidade do host somente nesse prefixo; o
   histórico aplica os prefixos da política do topo (CTX-08 em CONTEXTO-SPEC).
 - Não altera IG-01..10, hooks, papéis, governança do corpus nem aprovações.
+
+## DEC-CONTEXT-008 — exceção de recibo para o squash do PR #6
+
+- Data:26/12/2026. Autoridade:usuário; estado:AUTORIZADA em PR de rascunho.
+- Evidência: o usuário escolheu “exceção só deste commit” após ser informado de que
+  `main` falhava no gate e de que o #7 não fora mesclado.
+- Escopo: somente `87112d46bc74dfead829d0497bfca5bb5b9c7a67`; tolera diferença apenas nas entradas do recibo sob o corpus
+  isolado (CTX-09). Sem reescrita de histórico nem regra geral.
+- Não altera IG-01..10, papéis, hooks ou aprovações.

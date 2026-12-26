@@ -61,6 +61,14 @@ Defeito registrado e não corrigido (sem autorização): editar `scripts/` ou `t
 desatualiza a projeção de progresso e o hook PreToolUse passa a recusar também o
 comando de reparo. Fazer edição e `make progress-sync context-sync` num só comando.
 
+## Recibo do squash do PR #6 — 26/12
+
+O squash do PR #6 (87112d4) juntou um commit selado e um commit posterior só do
+manifesto do corpus; o recibo ficou desatualizado e o gate passou a falhar em `main`.
+CTX-09 aceita essa divergência apenas nesse commit e apenas no corpus
+(DEC-CONTEXT-008), sem reescrever histórico. Antes de todo squash, simular o commit
+resultante e rodar `context_impact.py ci --commit` sobre ele.
+
 As três actions foram atualizadas para releases estáveis verificadas com Node24,
 fixadas pelos SHAs em `docs/correcao/actions-node24.json`; runner ubuntu-24.04.
 

@@ -734,6 +734,12 @@ inseguros continuam recusados. Mesclado em `main` pelo PR #2 (ea6f967); o corpus
 entrou em `main` pelo PR #5 (c8e0b10), com autorização do usuário. Nenhuma evidência
 linguística ou de tradução é alterada.
 
+## Exceção de recibo do commit 87112d4 — 26/12/2026
+
+CTX-09 restaura o gate em `main` após o squash do PR #6 juntar um commit não selado.
+A divergência é tolerada só nesse commit e só em caminhos do corpus; testes cobrem
+divergência externa, commit não listado e lista insegura.
+
 ## Roteiro e memória verificáveis — 16/10/2026
 
 PROG-01 acrescenta fila canônica dos dez achados, dependências, dono, critérios,

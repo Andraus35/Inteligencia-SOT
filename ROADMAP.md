@@ -4,7 +4,7 @@
 ## Sequência operacional canônica
 
 Fontes: `docs/progresso/estado.json`, memória e inventário de componentes.
-Fingerprint técnico: `d87f5e619319ab63009d768f7747f3fb86b31c90f0fc5bf650df1265b6e27b13`.
+Fingerprint técnico: `66bb5ebc58379dae6a8d59e374e84e6212210cfbd1a693f339e1c128a3dd05f6`.
 
 Próxima ação executável: **nenhuma; atender os bloqueios externos abaixo**.
 
@@ -49,6 +49,8 @@ A decisão de redação da ambiguidade já foi recebida; históricos não são m
 
 CTX-08 (corpus isolado, DEC-CONTEXT-007) mesclado em `main` pelo PR #2 (ea6f967).
 Não altera a fila canônica acima nem os bloqueios externos.
+
+CTX-09 (DEC-CONTEXT-008) corrige o recibo do squash do PR #6, sem reescrever histórico.
 
 ## Etapa 1 — tradução
 

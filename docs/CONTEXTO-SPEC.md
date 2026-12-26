@@ -27,6 +27,13 @@ exceção alcança commits anteriores à sua declaração. O gate não afirma na
 conteúdo do corpus, que segue a governança própria. Verificado por
 `test_context_impact.py`.
 
+CTX-09: `isolated_drift_commits` lista commits exatos (no máximo4, SHA completo) cujo
+recibo pode divergir **somente** nas entradas sob `isolated_prefixes`; base, hashes
+externos, obrigações e demais campos continuam exatos, e um commit não listado segue
+recusado. Vale na verificação do histórico pela política do topo. Exceção única hoje:
+`87112d4` (squash do PR #6, DEC-CONTEXT-008). Antes de mesclar por squash, o PR
+precisa ter o recibo válido sobre o conjunto final, verificável no commit simulado.
+
 Garantia D: identidade, escopo, revalidação, fechamento estrutural do diff,
 fatos selecionados e simetria do grafo. Garantia P: coerência/coesão semântica da
 prosa continuam revisão LLM/contextual. Nenhum recibo prova cognição, competência
