@@ -34,14 +34,14 @@
 | Documento | Destino | Estado |
 |---|---|---|
 | DOC-COMMON-01 v3.1 — Protocolo de Pesquisa Macro/Micro | `01_METODOLOGIA.../00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md` | APPROVED_BY_USER em 2026-12-25; vigente |
-| DOC-COMMON-05 v1.0 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md` | APPROVED_BY_USER em 2026-12-25; vigente |
-| DOC-COMMON-05 v1.1 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO_v1_1.md` | READY_FOR_REVIEW |
+| DOC-COMMON-05 v1.0 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md` | APPROVED_BY_USER em 2026-12-25; substituída pela v1.1 |
+| DOC-COMMON-05 v1.1 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO_v1_1.md` | APPROVED_BY_USER em 2026-12-26; vigente |
 
 ## Diretrizes
 
 | Documento | Destino | Estado |
 |---|---|---|
-| Diretriz de confluência com o Inteligência-SOT v1.1 | `00_GOVERNANCA_E_HARNESS/DIRETRIZ_DE_CONFLUENCIA_COM_INTELIGENCIA_SOT.md` | READY_FOR_REVIEW |
+| Diretriz de confluência com o Inteligência-SOT v1.1 | `00_GOVERNANCA_E_HARNESS/DIRETRIZ_DE_CONFLUENCIA_COM_INTELIGENCIA_SOT.md` | APPROVED_BY_USER em 2026-12-26 |
 
 ## Instruções e regras de agentes
 

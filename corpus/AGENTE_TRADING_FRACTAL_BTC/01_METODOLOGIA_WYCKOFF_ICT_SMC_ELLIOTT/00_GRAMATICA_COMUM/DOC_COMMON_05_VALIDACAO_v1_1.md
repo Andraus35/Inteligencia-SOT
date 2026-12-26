@@ -4,15 +4,16 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-01
 version: 1.1
 created_at: 2026-12-25
-status: READY_FOR_REVIEW
-supersedes_on_approval: DOC_COMMON_05_VALIDACAO.md (v1.0)
+status: APPROVED_BY_USER
+decision: DEC-AT-013
+supersedes: DOC_COMMON_05_VALIDACAO.md (v1.0)
 epistemic_status: RESEARCH_VALIDATION_RULES
 dependencies: [DOC-COMMON-01, DOC-COMMON-03, DOC-COMMON-04]
 ---
 
 # VALIDAÇÃO COMUM DE HIPÓTESES
 
-> **v1.1 — `READY_FOR_REVIEW`.** A [v1.0](DOC_COMMON_05_VALIDACAO.md) continua vigente até homologação. Acrescenta §8 a §11 e completa o §6, com base em [DOC-PESQ-SMC-002](../../02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_002.md).
+> **v1.1 — vigente (DEC-AT-013).** Substitui a [v1.0](DOC_COMMON_05_VALIDACAO.md). Acrescenta §8 a §11 e completa o §6, com base em [DOC-PESQ-SMC-002](../../02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_002.md).
 
 Regras mínimas para qualquer teste das quatro escolas e de suas relações. Este documento não executa backtest, não escolhe fornecedor de dados nem fixa limiar de aprovação.
 

@@ -2,7 +2,7 @@
 
 **Versão:** 1.1  
 **Data:** 25/12/2026  
-**Estado:** `READY_FOR_REVIEW` — sujeita à homologação explícita do responsável pelo AGENTE_TRADING_FRACTAL_BTC  
+**Estado:** `APPROVED_BY_USER` em 26/12/2026 ([DEC-AT-013](../05_DECISOES_E_HISTORICO/DEC_AT_013_VALIDACAO_DIRETRIZ_ESCOLAS.md))  
 **Autoridade de requisitos:** AGENTE_TRADING_FRACTAL_BTC  
 **Plataforma de apoio:** repositório Andraus35/Inteligencia-SOT  
 **Escopo deste documento:** definir precedência, limites, critérios metodológicos e regras de integração.
