@@ -29,6 +29,35 @@ invalida contextos afetados. A CLI `write` recebe `--session`, `--target`, `--in
 e `--before`; consultar `--help`. Não usar o gateway para originais, vendor,
 credenciais ou metadados Git. O lock serializa somente escritores cooperantes.
 
+## Passagem de sessão aos 55% de contexto
+
+`.claude/hooks/context_budget.py` soma os tokens de entrada (diretos, criação e
+leitura de cache) do último turno principal do transcript. A janela é 1.000.000,
+ajustável por `CONTEXT_WINDOW_TOKENS`. A partir de 55%, PostToolUse avisa uma vez
+por sessão e Stop bloqueia o encerramento uma única vez. O pedido é concluir o
+bloco em curso, persistir, abrir sessão nova com `create_session` e parar o loop
+na atual. O hook não abre sessão sozinho, não substitui outros hooks e não concede
+autorização. Falha aberto: o formato do transcript não é documentado, portanto
+silêncio não prova que o contexto está abaixo do limite. Marcadores ficam em
+`.cache/context-budget/`.
+
+## Alterar arquivos com hash fixado
+
+Estado inválido faz `context_state.py` recusar Bash, Edit, Write, Read, Grep e
+Glob, e os reparos liberados não consertam evidência desatualizada nem executável
+sem classificação. Isso travou duas sessões em dezembro de 2026. Antes de alterar
+um arquivo:
+
+1. Procurar o caminho em `docs/progresso/*.json` e `.context-policy.json` para
+   saber quem fixa o hash (`verify_reference` em `scripts/project_progress.py`).
+   Exemplo: `estado.json` fixa `componentes.json`.
+2. Aplicar numa única chamada de shell todas as mudanças dependentes: guardar os
+   originais (inclusive o que os `sync` reescrevem) e a lista de arquivos novos,
+   alterar, atualizar os hashes, rodar `progress-sync`, `context-sync`,
+   `progress-check` e `context-symmetry`, e restaurar tudo se algo falhar.
+3. Se o guard travar mesmo assim, avisar o usuário; não usar outra ferramenta
+   para contorná-lo.
+
 ## Encerrar alterações
 
 1. Atualizar o handoff atual, catálogo/roadmap e documentos/testes apontados pelas
@@ -95,3 +124,19 @@ Retomada PROG-01 acrescenta fila canônica, memória e fetch do remoto conhecido
 e sem checkpoint de progresso. Encerramento usa `make checkpoint SESSION=ID`
 antes do selo final; consultar `PROGRESSAO-SPEC.md`. Hooks automáticos do Codex
 continuam não demonstrados; o procedimento explícito é obrigatório neste cliente.
+
+<!-- context-facts:start -->
+```json
+{
+  "fact_sources": {},
+  "facts": {},
+  "relations": [
+    {
+      "kind": "specifies",
+      "source": "docs/CONTEXTO-OPERACAO.md",
+      "target": ".claude/hooks/context_budget.py"
+    }
+  ]
+}
+```
+<!-- context-facts:end -->

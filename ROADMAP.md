@@ -4,7 +4,7 @@
 ## Sequência operacional canônica
 
 Fontes: `docs/progresso/estado.json`, memória e inventário de componentes.
-Fingerprint técnico: `8fa7ed3136bbc4ee05b80ec9d8e0ee646b04bf0a381b69eee7d0eb19e4c6e4b4`.
+Fingerprint técnico: `078cd1d65101467e65b1dbc7e070186f49db1ee0c744f0dafde6afea6acaeb22`.
 
 Próxima ação executável: **nenhuma; atender os bloqueios externos abaixo**.
 
@@ -32,6 +32,9 @@ Próxima ação executável: **nenhuma; atender os bloqueios externos abaixo**.
 Fechamento exige critérios e evidências por hash. Bloqueio não é resolução.
 Revisão semântica/humana e aprovação de corpus continuam decisões próprias.
 <!-- progression:end -->
+Manutenção de 26/12: hook de passagem de sessão aos 55% de contexto, fora da fila
+numerada; ver [Operação de contexto](docs/CONTEXTO-OPERACAO.md).
+
 Versão: 1.0.0. Escopo confirmado: **tradução primeiro; elaboração efetiva do RAG
 depois**. Posição atual e histórico: [CATÁLOGO.md](CATÁLOGO.md). Método:
 [atomic-spec.md](atomic-spec.md). Atualizar o catálogo após entregas/impedimentos

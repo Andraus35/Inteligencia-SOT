@@ -1,5 +1,11 @@
 # Handoff atual — entrada operacional
 
+## Antes de alterar o Harness (26/12)
+
+Arquivo com hash fixado se altera numa única transação com reversão: ver
+[Operação de contexto](CONTEXTO-OPERACAO.md#alterar-arquivos-com-hash-fixado).
+Há um hook de passagem de sessão aos 55% de contexto, descrito no mesmo documento.
+
 ## Próxima sessão — projeto de pesquisa de trading (26/12)
 
 Trabalho ativo do usuário: `corpus/AGENTE_TRADING_FRACTAL_BTC/`. Comece pela

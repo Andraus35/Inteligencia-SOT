@@ -1,6 +1,6 @@
 {
   "schema": "project-progression-v1",
-  "revision": 6,
+  "revision": 7,
   "tasks": [
     {
       "id": "AG-01",
@@ -130,7 +130,7 @@
       "evidence": [
         {
           "path": "docs/progresso/componentes.json",
-          "sha256": "c2e22f82d0bed3dc4c73b56c804ff19b65111bd6aa1cfe5298827ac4e05a4a19"
+          "sha256": "d7697fbf4cad86f923ff67ed324ae9da9fb51d95a05132208169acb85cec1b22"
         },
         {
           "path": "docs/correcao/AMBIENTES.md",

@@ -6,6 +6,11 @@ não substitui evidência nem traz cópias de PDFs/dados privados.
 
 ## Onde estamos
 
+**26/12 — passagem de sessão por contexto.** Hook consultivo aos 55% em
+`.claude/settings.json`, com [limites e regra de alteração segura](docs/CONTEXTO-OPERACAO.md).
+Verificado com transcript sintético; o disparo real na janela cheia não foi
+observado. Próxima ação: decisão do usuário sobre o merge deste PR.
+
 Índice de retomada no mesmo repositório: [docs/retomada/](docs/retomada/README.md).
 Reenvio de15/10: partes1/3/5/6 verificadas, idênticas às fontes existentes;
 partes2/4 excedem32MiB e não foram transferidas. Esta pasta publica só metadados;

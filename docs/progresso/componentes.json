@@ -1,6 +1,6 @@
 {
   "schema": "project-components-v1",
-  "revision": 1,
+  "revision": 2,
   "items": [
     {
       "id": "context-state",
@@ -55,6 +55,17 @@
       "reason": "Historico reprodutivel; preservar IDs, entradas, versoes e resultados; nao executar contra fonte real nem apagar por inatividade.",
       "paths": [
         "rag/traducao/benchmarks/ocr_smoke.py"
+      ]
+    },
+    {
+      "id": "context-budget",
+      "purpose": "Pedir passagem segura de sessao quando o contexto chega ao limite",
+      "owner": "Host confiavel / manutencao tecnica",
+      "lifecycle": "active",
+      "task": "AG-04",
+      "reason": "Hook consultivo registrado em settings.json; falha aberto e nao concede autorizacao.",
+      "paths": [
+        ".claude/hooks/context_budget.py"
       ]
     },
     {
