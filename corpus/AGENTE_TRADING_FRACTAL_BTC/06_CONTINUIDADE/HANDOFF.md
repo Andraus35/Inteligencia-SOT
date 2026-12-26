@@ -11,7 +11,7 @@
 | PH-03.1 a 03.7 (SMC) | Homologadas como base de pesquisa não testada |
 | **PH-03.8 (limitações e evidências)** | **Liberada; pesquisa a fazer** |
 | Evidências e pesquisas SMC 001/002/003 | `READY_FOR_REVIEW` |
-| PH-03.9 | Bloqueadas |
+| PH-03.9 | Bloqueada |
 
 O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012 e 014): ao vivo, sob supervisão, sem agendamento.
 
