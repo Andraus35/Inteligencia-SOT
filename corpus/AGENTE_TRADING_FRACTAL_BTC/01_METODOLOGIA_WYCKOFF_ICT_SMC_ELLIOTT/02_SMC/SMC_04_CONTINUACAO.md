@@ -4,7 +4,7 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.5
 version: 1.0
 created_at: 2026-12-26
-status: DRAFT
+status: READY_FOR_REVIEW
 epistemic_status: RESEARCH_HYPOTHESES (NOT_TESTED)
 purpose: SMC continuation models as falsifiable research hypotheses, bullish and bearish.
 dependencies: [DOC-SMC-01 v2.0, DOC-SMC-02 v1.0, DOC-SMC-03 v1.0, DOC-COMMON-04 v3.0, DOC-COMMON-05 v1.0]
@@ -17,7 +17,7 @@ next_step: Revisão e homologação do usuário; só então PH-03.6.
 
 ## Pesquisa prévia
 
-Pendente (DEC-AT-009). Este documento permanece `DRAFT` até haver registro de pesquisa e a revisão que ele indicar.
+Registro: [DOC-PESQ-SMC-001](../../02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_001.md) (2026-12-26). Não há estudo que teste estes modelos. A pesquisa acrescentou a referência de acaso com a mesma geometria, o menor efeito detectável e o teste de look-ahead (§6).
 
 ## 1. Identificação
 
@@ -84,6 +84,9 @@ A baixa espelha as regras: excursão acima de pivô, rompimento para baixo, loca
 - **Resultado:** `SUCESSO` se ocorrer primeiro; `FALHA` se a invalidação vier primeiro; `INDETERMINADO` se nenhum ou se os dois na mesma barra.
 - **Também registrar:** excursão máxima a favor e contra, em ticks, e custos para leitura líquida (DOC-COMMON-05).
 - **Comparação de base:** continuação simples por rompimento de máxima de `n` barras no mesmo regime.
+- **Referência de acaso:** mesmos pontos de decisão, distâncias até a consequência e até a invalidação, em mercados embaralhados; um resultado só conta se superar essa faixa.
+- **Poder:** pré-registrar o menor efeito detectável com a amostra; amostra incapaz de detectá-lo resulta em `INDETERMINADO`.
+- **Look-ahead:** testar que nenhum evento, em nenhum timeframe, é visível antes de `confirmation_ts`.
 - **Ablações:** sem gate macro; sem passo 1 (C1); sem reteste.
 
 `h`, `H`, `k`, `n` e os parâmetros dos documentos anteriores são pré-registrados; cada combinação conta como variante.
@@ -103,7 +106,7 @@ Apenas SMC: contexto, estrutura, localização, liquidez inferida, sequência e 
 ## 9. Limites e evidência contrária
 
 - Regras e parâmetros são escolhas da pesquisa; outra escolha gera outra amostra.
-- DOC-EVID-SMC-01 não encontrou estudo que teste estes eventos.
+- Nem DOC-EVID-SMC-01 nem DOC-PESQ-SMC-001 encontraram estudo revisado que teste estes eventos; um teste aberto, comercial e em câmbio semanal, ficou dentro do acaso para OB, FVG e sweep.
 - Condicionar ao regime já embute a direção: um resultado positivo pode ser só tendência, o que a comparação de base precisa isolar.
 - Testes: `NOT RUN` (replay, backtest, fora da amostra, custos).
 
