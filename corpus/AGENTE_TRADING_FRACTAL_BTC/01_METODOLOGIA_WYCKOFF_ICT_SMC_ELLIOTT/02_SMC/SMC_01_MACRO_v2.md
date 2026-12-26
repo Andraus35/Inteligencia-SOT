@@ -4,12 +4,13 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.2
 version: 2.0
 created_at: 2026-12-25
-status: READY_FOR_REVIEW
+status: APPROVED_BY_USER
+approved_at: 2026-12-25
 epistemic_status: SOURCE_VARIANTS + RESEARCH_OPERATIONALIZATION + HYPOTHESES (NOT_TESTED)
 purpose: SMC macro context, ranges and waiting states for listed futures.
 dependencies: [DOC-SMC-00 v1.1, DOC-COMMON-01 v3.1, DOC-COMMON-02 v3.0, DOC-COMMON-03 v3.0, DOC-COMMON-05 v1.0]
 not_consulted_by_design: [SOT/Bot repositories, DOC-SMC-01 v1.0 em quarentena, PH-04 ICT]
-next_step: Revisão e homologação do usuário; só então PH-03.3.
+next_step: PH-03.3 (DOC-SMC-02, READY_FOR_REVIEW).
 ---
 
 # SMC 01 — CONTEXTO MACRO, FAIXAS E ESTADOS DE ESPERA
@@ -172,4 +173,4 @@ Trechos conferidos em 2026-12-25. Não há fonte `ORIGINAL_DA_ESCOLA` nem estudo
 - [x] Fonte separada da operacionalização de pesquisa.
 - [x] Estados de espera e bloqueios explícitos, com condição de saída.
 - [x] Sem equivalência com Wyckoff, ICT ou PO3.
-- [ ] Homologação do usuário.
+- [x] Homologação do usuário (2026-12-25), como base de pesquisa; regras `[PESQUISA]` continuam não testadas.

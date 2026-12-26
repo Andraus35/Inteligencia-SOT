@@ -2,7 +2,7 @@
 
 **Versão:** 4.1 — baseline de migração e continuidade  
 **Data:** 2026-12-25  
-**Estado:** PH-01 APPROVED_BY_USER; PH-02/Wyckoff APPROVED_BY_USER; PH-03 SMC IN_PROGRESS; DOC-SMC-00 v1.1 APPROVED_BY_USER; PH-03.2 (DOC-SMC-01 v2.0) READY_FOR_REVIEW; PH-03.3 LOCKED até aprovação da PH-03.2.  
+**Estado:** PH-01 APPROVED_BY_USER; PH-02/Wyckoff APPROVED_BY_USER; PH-03 SMC IN_PROGRESS; DOC-SMC-00 v1.1 APPROVED_BY_USER; PH-03.2 (DOC-SMC-01 v2.0) APPROVED_BY_USER; PH-03.3 (DOC-SMC-02) READY_FOR_REVIEW; PH-03.4 LOCKED até aprovação da PH-03.3.  
 **Destino documental:** `corpus/AGENTE_TRADING_FRACTAL_BTC/` em `Andraus35/Inteligencia-SOT`.  
 **Natureza:** roadmap do projeto de pesquisa; não modifica nem substitui o roadmap do SOT.
 
@@ -74,11 +74,12 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **DOC-SMC-00 v1.1:** APPROVED_BY_USER ([DEC-AT-004](05_DECISOES_E_HISTORICO/DEC_AT_004_HOMOLOGACAO_SMC_00.md)).
 - **Regras comuns vigentes desde 2026-12-25:** protocolo comum v3.1 (substitui a v3.0) e DOC-COMMON-05 (validação comum).
 - **Decisões registradas:** [DEC-AT-001](05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md) (Wyckoff) e [DEC-AT-002](05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md) (matriz temporal e direção do modelo) e [DEC-AT-003](05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md) (regras comuns).
-- **PH-03.2 / DOC-SMC-01 v2.0:** READY_FOR_REVIEW.
-- **PH-03.3:** LOCKED até aprovação da PH-03.2.
+- **PH-03.2 / DOC-SMC-01 v2.0:** APPROVED_BY_USER ([DEC-AT-006](05_DECISOES_E_HISTORICO/DEC_AT_006_HOMOLOGACAO_PH032.md)).
+- **PH-03.3 / DOC-SMC-02 v1.0:** READY_FOR_REVIEW.
+- **PH-03.4:** LOCKED até aprovação da PH-03.3.
 - **DOC-SMC-01 v1.0:** material não canônico, fora de sequência e não homologado; preservado somente em quarentena, sem uso como dependência.
 
-**Próxima ação autorizada:** revisar DOC-SMC-01 v2.0 (PH-03.2). Não avançar PH-03.3 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
+**Próxima ação autorizada:** revisar DOC-SMC-02 (PH-03.3). Não avançar PH-03.4 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
 
 ## 7. Organização do corpus
 
