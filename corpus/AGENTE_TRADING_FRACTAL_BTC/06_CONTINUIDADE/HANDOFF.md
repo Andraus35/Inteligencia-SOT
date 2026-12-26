@@ -8,18 +8,18 @@
 |---|---|
 | PH-01 (protocolo) e PH-02 (Wyckoff) | Homologadas |
 | Protocolo comum v3.1, validação comum v1.1 e diretriz de confluência v1.1 | Vigentes |
-| PH-03.1 a 03.6 (SMC) | Homologadas como base de pesquisa não testada |
-| **PH-03.7 (transferibilidade, DOC-SMC-06)** | **`READY_FOR_REVIEW`** |
+| PH-03.1 a 03.7 (SMC) | Homologadas como base de pesquisa não testada |
+| **PH-03.8 (limitações e evidências)** | **Liberada; pesquisa a fazer** |
 | Evidências e pesquisas SMC 001/002/003 | `READY_FOR_REVIEW` |
-| PH-03.8 e 03.9 | Bloqueadas |
+| PH-03.9 | Bloqueadas |
 
 O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012 e 014): ao vivo, sob supervisão, sem agendamento.
 
 ## Próximas ações, na ordem
 
-1. Usuário decide sobre a PH-03.7 (DOC-SMC-06).
+1. Pesquisa prévia e documento da PH-03.8.
 2. Depois da PH-03: pesquisa de Wyckoff, ICT e PO3 antes das PH-04 e PH-05.
-3. PH-03.8 (limitações) e 03.9 (revisão final).
+3. PH-03.9 (revisão final).
 4. Só então o pré-registro do primeiro teste e o levantamento de fontes de dados; nada é contratado sem autorização.
 
 ## Pendências abertas

@@ -2,7 +2,7 @@
 
 Corpus técnico de pesquisa metodológica sobre Wyckoff, SMC, ICT e Power of Three, com confluência macro/micro/fractal e avaliação empírica independente.
 
-**Estado atual:** PH-01 e PH-02 homologadas; PH-03/SMC em andamento (PH-03.1 a PH-03.6 homologadas, PH-03.7 em revisão). Consulte [ROADMAP.md](ROADMAP.md) antes de usar o material.
+**Estado atual:** PH-01 e PH-02 homologadas; PH-03/SMC em andamento (PH-03.1 a PH-03.7 homologadas, PH-03.8 em pesquisa). Consulte [ROADMAP.md](ROADMAP.md) antes de usar o material.
 
 ## Comece por aqui
 
