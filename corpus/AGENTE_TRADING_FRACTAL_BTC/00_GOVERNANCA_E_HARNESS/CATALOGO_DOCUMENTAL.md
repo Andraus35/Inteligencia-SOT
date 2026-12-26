@@ -16,7 +16,7 @@
 - DOC-SMC-04 v1.0 (PH-03.5): `APPROVED_BY_USER` em 2026-12-26.
 - DOC-SMC-05 v1.0 (PH-03.6): `APPROVED_BY_USER` em 2026-12-26.
 - PH-03.7: pesquisa prévia em `02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_003.md`; documento ainda não produzido.
-- DOC-GOV-LOOP-01 v1.0 (loop do projeto): `APPROVED_BY_USER` em 2026-12-26.
+- DOC-GOV-LOOP-01 v1.1 (loop do projeto, supervisionado): `APPROVED_BY_USER` em 2026-12-26.
 - DOC-SMC-01 v1.0: material fora de sequência, não canônico e não homologado; isolado em `05_DECISOES_E_HISTORICO/QUARENTENA/`.
 - Evidência de validação PH-01: 182 PASS, 0 FAIL, 182 verificações estruturais/documentais. Não é backtest, teste de mercado nem prova de edge.
 

@@ -13,7 +13,7 @@
 | Evidências e pesquisas SMC 001/002/003 | `READY_FOR_REVIEW` |
 | PH-03.8 e 03.9 | Bloqueadas |
 
-O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012).
+O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012 e 014): ao vivo, sob supervisão, sem agendamento.
 
 ## Próximas ações, na ordem
 
