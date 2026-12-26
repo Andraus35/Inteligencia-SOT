@@ -335,7 +335,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "639fd8fedee55d4e2caccb1891d3a0a6de2eefb6",
+        "blob_sha": "3695a626e27fcd25cab57848c11d119b12fe9b83",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -372,7 +372,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "11ff992df698ba734aa6dae9591f16f2185f3e40",
+        "blob_sha": "cdaa3121a0aaa314a9ad3ac675acc3cd45bba387",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -385,7 +385,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md",
         "change": "MODIFIED",
-        "blob_sha": "9db41d948ee828d4b6b5166961605006464d204e",
+        "blob_sha": "5e4663a9849aab59f7484eef14620d3fe0af2266",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -522,7 +522,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
         "change": "ADDED",
-        "blob_sha": "2531c49e914621e15bda03237fe1a8605076cb25",
+        "blob_sha": "37806b29ab26446624a550ffc5afd693add7fc4e",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -593,6 +593,20 @@
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_016_AUTONOMIA_DO_LOOP.md",
         "change": "ADDED",
         "blob_sha": "4f69e3c07639134dece4b6aa09aa9afca007e3e7",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_07_LIMITACOES_E_EVIDENCIAS.md",
+        "change": "MODIFIED",
+        "blob_sha": "b3386f613e8e195e68facbea7cbd1fd63259853b",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_004.md",
+        "change": "MODIFIED",
+        "blob_sha": "841f379a51defd45ca932bfff4b5f2fac4506a3a",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       }

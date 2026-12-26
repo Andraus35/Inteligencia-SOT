@@ -105,6 +105,7 @@ Todos os oito artefatos abaixo pertencem ao pacote PH-02/Wyckoff homologado pelo
 | DOC-SMC-04 v1.0 — Modelos de continuação | `01_METODOLOGIA.../02_SMC/SMC_04_CONTINUACAO.md` | APPROVED_BY_USER em 2026-12-26 |
 | DOC-SMC-05 v1.0 — Modelos de reversão | `01_METODOLOGIA.../02_SMC/SMC_05_REVERSAO.md` | APPROVED_BY_USER em 2026-12-26 |
 | DOC-SMC-06 v1.0 — Transferibilidade entre os seis futuros | `01_METODOLOGIA.../02_SMC/SMC_06_TRANSFERIBILIDADE.md` | APPROVED_BY_USER em 2026-12-26 |
+| DOC-SMC-07 v1.0 — Limitações e evidências | `01_METODOLOGIA.../02_SMC/SMC_07_LIMITACOES_E_EVIDENCIAS.md` | READY_FOR_REVIEW |
 | DOC-SMC-01 v1.0 — Macro | `05_DECISOES_E_HISTORICO/QUARENTENA/SMC_01_MACRO_NAO_CANONICO.md` | QUARANTINED; fora de sequência, não canônico e não homologado |
 
 ## 04 — Validação documental
