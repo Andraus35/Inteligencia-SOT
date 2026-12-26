@@ -34,7 +34,7 @@ Nenhuma regra do projeto muda por causa deste documento.
 
 ## 4. Implicações para a pesquisa (inferência minha)
 
-- **Números redondos** são um nível candidato com apoio empírico em FX, diferente de swing. Vale uma hipótese própria, comparada a pivôs (nova, não testada).
+- **Números redondos** são um nível candidato com apoio empírico em FX, diferente de swing. Registrado como hipótese `H-SMC-m03` no DOC-SMC-02 §8, comparada a pivôs; não testada.
 - O denominador e a contagem de variantes do DOC-COMMON-05 são necessários: X5 aponta data snooping como problema recorrente.
 - Perguntas sobre fluxo e profundidade exigem dados de book; OHLC não responde.
 
