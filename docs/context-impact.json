@@ -1,82 +1,75 @@
 {
-  "base_commit": "f59ed552bbeed78b034310d9466a419969cdc40e",
+  "base_commit": "4742f393b665328c2f6c8ecabec37355a8d5e74b",
   "changes": [
     {
       "after_mode": "100644",
-      "after_sha256": "01a6e9d758fa11f7058cf0fb816e12d34724c2d235bce56d5733ba6a52722936",
+      "after_sha256": "968c5e37c8b25ddc22c95e1b96661dea542ae428586f9cf40bdf1f7ff060f06f",
       "before_mode": "100644",
-      "before_sha256": "dc95346dc10cf68b05001e96f0257696293c93672aba0ad4b4439c6eaf93a9a7",
-      "path": ".claude/hooks/context_state.py"
+      "before_sha256": "3b11e699041bdf2af61a63a651ebfb13323c3829f6718571c0c1a50a5d6aaa65",
+      "path": "AGENTS.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "e3f966a2e3f7e879a5f015ac6ec901aedea21d5e4a966149f5ae948fb1b709d0",
+      "after_sha256": "669204b1ccf9e32f15f65d0d0f11e91861aba656fc37bfa7864d5c2cfe5392f2",
       "before_mode": "100644",
-      "before_sha256": "16cf6cdf80ab27a215bb451fc7f1ff3abe28353fc2feee8c49412105dfa4650d",
+      "before_sha256": "e3f966a2e3f7e879a5f015ac6ec901aedea21d5e4a966149f5ae948fb1b709d0",
       "path": "CATÁLOGO.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "254078b2aa8add19a1dba01339938f48f43292f9cbd647e14fccecc844d7747f",
+      "after_sha256": "26236c69731d065998b7bd083b449d9ea45a7023afd6973639c6c0cd08f98296",
       "before_mode": "100644",
-      "before_sha256": "492498b7500d4902acfc45e5dfc8aa981400f51c3bbdcd4ec5895ce0db5756ce",
+      "before_sha256": "254078b2aa8add19a1dba01339938f48f43292f9cbd647e14fccecc844d7747f",
       "path": "ROADMAP.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "af0297d085ff05b3f646e6cb07239cc836465649bfc657fabb9588b3f9bdd76e",
+      "after_sha256": "07d194b24c63da033d891a01fd87991dfda01b9a14d2eaffa79cf819082d1bb1",
       "before_mode": "100644",
-      "before_sha256": "6492a2922adac8d611969527cf4d89d649002c81e9cecb96d570ea9764442059",
-      "path": "docs/CONTEXTO-SPEC.md"
+      "before_sha256": "81ee8ef8b4ae56ec26231d0ea5b6ef88fde43fc2190b7a60fae28e332296bbfd",
+      "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "ce14d7ca6677dd15de76f8e1da285dcbf519e7e896cb261d5d47fa03774e528c",
+      "after_sha256": "41aa2d5dc70a902c3add4eb7fd8db23b60e1ac922dfcaab7a8b8d0e398deb775",
       "before_mode": "100644",
-      "before_sha256": "80039fcaaf7610957f386df5fdb4a98621c545dfba20a50748ace0596e7386bd",
+      "before_sha256": "a4d45f3e5040651355f6b50efe73d464ec4e2c2b8abb953aecc9ccac471651a3",
+      "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/MANIFESTO_MIGRACAO.json"
+    },
+    {
+      "after_mode": "100644",
+      "after_sha256": "0f9c4c1835c0d03899542f2126c82385b4411395b147de754696005e5e42f387",
+      "before_mode": null,
+      "before_sha256": null,
+      "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md"
+    },
+    {
+      "after_mode": "100644",
+      "after_sha256": "04f3a8f07ff576db5fbbf3cd40b969ee11bb765ff185545b19b5cddb8a84e405",
+      "before_mode": "100644",
+      "before_sha256": "9feb41f1995eb16b34049da51df928153cfc91bb2055752995cd53dc8294fd85",
+      "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/AGENTS.md"
+    },
+    {
+      "after_mode": "100644",
+      "after_sha256": "d39682b805f6fd921f344ff3e8f33f030c1cd72d8a5552e8b964808ffaab64ad",
+      "before_mode": "100644",
+      "before_sha256": "9a6dbdcfeb0e7888d207322924161b3e24ded42465694bb59036138cd730422f",
+      "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md"
+    },
+    {
+      "after_mode": "100644",
+      "after_sha256": "aa068b43ae18390fc77705fec8db838423dd768ff510f8c452e6332ad00bdea2",
+      "before_mode": "100644",
+      "before_sha256": "ce14d7ca6677dd15de76f8e1da285dcbf519e7e896cb261d5d47fa03774e528c",
       "path": "docs/HANDOFF-ATUAL.md"
     },
     {
       "after_mode": "100644",
-      "after_sha256": "d3c4c3deb9d912f35f55c24a5b3e950f4bc445eacf2e6e4c7a696d5bf03eb68e",
+      "after_sha256": "19deb67a3d14855437ad87a1edfed53a59e2a5198a76d42215f03fd457436c17",
       "before_mode": "100644",
-      "before_sha256": "c4bb4e1f99cbb1cad6dba854d13de2a0d905fc69a3adbf7c0fd1c8ef8f360599",
-      "path": "docs/MEMORIA-PROJETO.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "dbbc1df1c5ef7e852076309045c8694e4117d8a2dd20671de067551679928738",
-      "before_mode": "100644",
-      "before_sha256": "b270179a3e3efd74f9e231e96fe334a0fdc18b1a117f5074c59aaaf1dccbb744",
-      "path": "docs/governanca/DECISOES.md"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "8e63d4997e0b11178521611cf57990dd3b684bec13c412c5403e0a9c6476d54b",
-      "before_mode": "100644",
-      "before_sha256": "2205b5c5f5a909f97cf49caba5f3587b7ce42e70b203d1405ef21d2e410b426c",
+      "before_sha256": "8e63d4997e0b11178521611cf57990dd3b684bec13c412c5403e0a9c6476d54b",
       "path": "docs/governanca/registro.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "f5a702b41023ec03f1ef9e71672e5f27f7d91242a19eb3fa824d3eda61cc4945",
-      "before_mode": "100644",
-      "before_sha256": "0dd3a251a7cfb88952b91faac2edcd124a1c0da958ed4d9aadcc8c313c0778e5",
-      "path": "docs/progresso/estado.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "4448f49f02e492fb832b84c2e1b001db5abc7dd59587e81701b64c55a6d2c358",
-      "before_mode": "100644",
-      "before_sha256": "5f6983ad0a2ae4682366a9d036179a442799aa351a6ec1c074b7713310d2b41b",
-      "path": "docs/progresso/memoria.json"
-    },
-    {
-      "after_mode": "100644",
-      "after_sha256": "eeb63bcc8b683eb77bb35753db172a155c936505876c6a5148a0e7d4e0941137",
-      "before_mode": "100644",
-      "before_sha256": "c80044375f8dbad667a59ee7d398ecfd1eb27c2cb8bbdee0bd8fc1ba2ceed029",
-      "path": "tests/test_context_hooks.py"
     }
   ],
   "context_engine_sha256": "7b1ee70392c7a82005d89398dd743d469e6c58857eaa9d605540df426647e968",
@@ -84,13 +77,14 @@
   "impact_engine_sha256": "6fe40dee0f18439fd0d7cd02c769be7ceae7400ed0a4ef873dd38350e6f36581",
   "policy_sha256": "ac7eaa56304a0a844e7ec1c008c11a8bbda04491471a2d5a6141f11c9f128681",
   "required_updates": [
+    "AGENTS.md",
     "CATÁLOGO.md",
     "ROADMAP.md",
-    "docs/CONTEXTO-SPEC.md",
-    "docs/HANDOFF-ATUAL.md",
-    "docs/MEMORIA-PROJETO.md",
-    "docs/governanca/DECISOES.md",
-    "tests/test_context_hooks.py"
+    "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
+    "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
+    "corpus/AGENTE_TRADING_FRACTAL_BTC/AGENTS.md",
+    "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md",
+    "docs/HANDOFF-ATUAL.md"
   ],
   "schema": "context-impact-receipt-v1",
   "semantic_coherence_proven": false,

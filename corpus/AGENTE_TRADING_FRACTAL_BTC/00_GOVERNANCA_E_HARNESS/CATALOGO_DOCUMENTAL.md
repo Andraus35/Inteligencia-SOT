@@ -56,6 +56,12 @@
 | DOC-PESQ-SMC-001 v1.0 — Estado da arte, benchmarks e repositórios | `02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_001.md` | READY_FOR_REVIEW |
 | DOC-PESQ-SMC-002 v1.0 — Data snooping e reversão | `02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_002.md` | READY_FOR_REVIEW |
 
+## 06 — Continuidade
+
+| Documento | Destino |
+|---|---|
+| Ponto de partida da próxima sessão | `06_CONTINUIDADE/HANDOFF.md` |
+
 ## Decisões
 
 | Registro | Destino |
