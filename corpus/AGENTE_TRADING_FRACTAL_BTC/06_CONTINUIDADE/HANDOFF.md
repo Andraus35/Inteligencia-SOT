@@ -13,7 +13,7 @@
 | Evidências e pesquisas SMC 001/002/003 | `READY_FOR_REVIEW` |
 | PH-03.9 | Bloqueada |
 
-O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012 e 014): ao vivo, sob supervisão, sem agendamento.
+O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012, 014 e 016): ao vivo, sem agendamento; encadeia rodadas, mescla PRs só de corpus e homologa o que produz.
 
 ## Próximas ações, na ordem
 
@@ -33,7 +33,7 @@ O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012 e 014): ao vivo, sob su
 
 - Responder em português.
 - Pede “perguntas automatizadas” para decidir: pergunta autossuficiente, com recomendação primeiro.
-- Merge só com autorização expressa; homologação é ato próprio, o merge não homologa.
+- Fora do loop, merge só com autorização expressa; no loop, ver DEC-AT-016. Homologação é ato próprio, o merge não homologa.
 - Nenhuma entrega sem [pesquisa prévia](../00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md).
 
 ## Cuidados operacionais aprendidos

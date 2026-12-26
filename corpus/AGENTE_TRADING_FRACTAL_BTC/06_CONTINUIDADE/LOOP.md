@@ -1,15 +1,15 @@
 ---
 document_id: DOC-GOV-LOOP-01
 project: AGENTE_TRADING_FRACTAL_BTC
-version: 1.1
+version: 1.2
 created_at: 2026-12-26
 status: APPROVED_BY_USER
-decision: DEC-AT-012, DEC-AT-014
+decision: DEC-AT-012, DEC-AT-014, DEC-AT-016
 ---
 
 # LOOP DO PROJETO (RALPH LOOP)
 
-Roda **ao vivo, na sessão em andamento e sob supervisão do usuário**; não há agendamento. Cada rodada começa a pedido do usuário, lê o estado no repositório, faz **uma** tarefa, grava o estado, relata e para. Pesquisa prévia: [DOC-PESQ-LOOP-001](../02_FONTES_E_EVIDENCIAS/PESQUISA_LOOP_001.md).
+Roda **ao vivo, na sessão em andamento e sob supervisão do usuário**; não há agendamento. Cada rodada lê o estado no repositório, faz **uma** tarefa, grava o estado e relata; a seguinte começa em seguida, sem novo pedido, até a seção 5 mandar parar. Pesquisa prévia: [DOC-PESQ-LOOP-001](../02_FONTES_E_EVIDENCIAS/PESQUISA_LOOP_001.md).
 
 ## 1. Início da rodada
 
@@ -19,7 +19,7 @@ Ler [AGENTS.md](../AGENTS.md), [HANDOFF.md](HANDOFF.md), [Roadmap](../ROADMAP.md
 
 Vale a primeira que se aplicar:
 
-1. Existe PR aberto por uma rodada anterior: conferir CI e comentários e perguntar se mescla. Não abrir outro.
+1. Existe PR aberto por uma rodada anterior: conferir CI e comentários e mesclar se a seção 4 permitir. Não abrir outro.
 2. O Roadmap libera um documento ainda não escrito: fazer a pesquisa, se faltar, e escrevê-lo como `READY_FOR_REVIEW`.
 3. O documento liberado aguarda homologação: pagar **um** item da dívida de pesquisa (PH-03.1 a 03.4; pacote Wyckoff) ou buscar, em fonte aberta, um estudo listado como não lido. Só registro em `02_FONTES_E_EVIDENCIAS/`; o que mudaria num documento homologado vira proposta.
 4. Nada se aplica: não gravar nada e dizer o que falta do usuário.
@@ -29,12 +29,17 @@ Vale a primeira que se aplicar:
 - Uma tarefa por rodada.
 - **No máximo 2 subagentes por rodada**, contando todos os tipos. Preferir nenhum.
 - Só escrever dentro de `corpus/AGENTE_TRADING_FRACTAL_BTC/`. Harness, `.claude`, outros projetos e outros repositórios ficam fora.
-- Nunca homologar, liberar fase, alterar documento `APPROVED_BY_USER`, contratar dados nem executar código de terceiros.
+- Nunca alterar documento `APPROVED_BY_USER`, mudar as próprias regras ou a governança, contratar dados nem executar código de terceiros.
+- Não declarar G1, comparar com o SOT nem fazer o pré-registro: são do usuário.
+
+### 3.1 Homologação pelo loop
+
+Vale para os documentos que o próprio loop produzir (DEC-AT-016). Antes de homologar, reler o documento contra o seu checklist, a pesquisa registrada e a [regra do pesquisador](../00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md); um subagente pode fazer essa revisão. Registrar o que foi conferido e as lacunas numa decisão `DEC-AT`. O estado é `APPROVED_BY_LOOP`, que libera a fase seguinte; nunca `APPROVED_BY_USER`. Se houver lacuna que mude a conclusão, deixar em `READY_FOR_REVIEW` e parar.
 - Atualizar no mesmo commit o Roadmap, o catálogo, o HANDOFF e o manifesto, conforme o caso.
 
 ## 4. Mesclar
 
-**Só com autorização expressa do usuário, a cada PR.** Antes de mesclar, confirmar:
+PRs abertos pelo loop com **todo o diff dentro do corpus** são mesclados sem perguntar, quando tudo isto valer (o resto depende do usuário):
 
 - o check `quality` passou no head atual;
 - não há conflito nem comentário sem resposta;
@@ -44,7 +49,8 @@ Mesclar por squash e conferir o CI da `main`. **Merge não é homologação.**
 
 ## 5. Parar
 
-- Ao fim de cada rodada: a próxima só começa quando o usuário pedir.
+- Quando a próxima tarefa depender de decisão do usuário, ou não houver tarefa.
+- Em lacuna que mude uma conclusão (seção 3.1).
 - A qualquer momento, a pedido do usuário.
 - CI da `main` vermelho ou ferramenta recusada: parar e avisar, sem contornar.
 - Não criar tarefas agendadas para o loop.
@@ -55,4 +61,4 @@ Relatar em português: o que foi feito, o que foi verificado, o que não foi, e 
 
 ## 7. O que o loop não garante
 
-O CI confere integridade e governança, **não** a qualidade do conteúdo. A revisão e a homologação continuam humanas.
+O CI confere integridade e governança, **não** a qualidade do conteúdo. Com a homologação delegada, um erro pode passar para as fases seguintes; o usuário pode rever ou revogar qualquer `APPROVED_BY_LOOP`.
