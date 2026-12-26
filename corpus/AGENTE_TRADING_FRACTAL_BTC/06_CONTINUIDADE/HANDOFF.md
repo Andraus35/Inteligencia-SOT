@@ -17,7 +17,7 @@ O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012, 014, 016 e 017): ao vi
 
 ## Próximas ações, na ordem
 
-1. Homologar a PH-03.8 (DOC-SMC-07).
+1. PH-03.8 revisada e **não homologada** (DEC-AT-018): o loop parou. Corrigir o DOC-SMC-07 e a PESQUISA_SMC_004, depois homologar em rodada própria.
 2. Depois da PH-03: pesquisa de Wyckoff, ICT e PO3 antes das PH-04 e PH-05.
 3. PH-03.9 (revisão final).
 4. Só então o pré-registro do primeiro teste e o levantamento de fontes de dados; nada é contratado sem autorização.
