@@ -335,8 +335,8 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "40c95f5d13acd780ebe0c064d666ac5314e2c360",
-        "commit_sha": "70350d0d97800a19be71396d213d36b2b11e87ee"
+        "blob_sha": "ed42a35d9487cdb5e278be1a80d5521d8fd0352f",
+        "commit_sha": "fe10e64ae0ce12d88966df8b4785285c3f17cbaa"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md",
@@ -421,6 +421,12 @@
         "change": "ADDED",
         "blob_sha": "8b74afa6b00084fb7957d1f50801de9d05e6a4ba",
         "commit_sha": "70350d0d97800a19be71396d213d36b2b11e87ee"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/DIRETRIZ_DE_CONFLUENCIA_COM_INTELIGENCIA_SOT.md",
+        "change": "ADDED",
+        "blob_sha": "3ecf4693d96f90f799836116d5a2873a64b8d5ab",
+        "commit_sha": "fe10e64ae0ce12d88966df8b4785285c3f17cbaa"
       }
     ]
   }
