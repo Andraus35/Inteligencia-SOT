@@ -335,7 +335,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "01b983dc2172ac378b6506763a3cfabc4dbe9f43",
+        "blob_sha": "1f1e6b6e6675fcc21114df89306f75dc6f22430d",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -372,8 +372,9 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "a837f40f3edc08aafd3c8dfd1e8ac7b15f6a2698",
-        "commit_sha": "0efb8670f5821a80d9f3725aa666ccb4f9e1c6d8"
+        "blob_sha": "a76f8540199641d8b566da2b31dacff5570755dd",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md",
@@ -384,7 +385,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md",
         "change": "MODIFIED",
-        "blob_sha": "322807f62802e884d03e720ea404cf8ae95785ef",
+        "blob_sha": "dd0d586f54232c09c9c531668bcce9c20812ab87",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -500,8 +501,9 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_05_REVERSAO.md",
         "change": "ADDED",
-        "blob_sha": "0f1a3caed2133dbde06fd4c705c9c0fe747b8938",
-        "commit_sha": "0efb8670f5821a80d9f3725aa666ccb4f9e1c6d8"
+        "blob_sha": "2872fe181ed2130fb8ab09c9fc91067762304adf",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
       },
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_002.md",
@@ -518,7 +520,21 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
         "change": "ADDED",
-        "blob_sha": "76246640a297017e6bc2f0aea52a58dfd2b452e3",
+        "blob_sha": "537666e56dfb3dc72a59ca312813c9fc433d35c4",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_003.md",
+        "change": "ADDED",
+        "blob_sha": "bb33132cbd4cc599efdc6600ea40c17d1884b2b5",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_011_PH036.md",
+        "change": "ADDED",
+        "blob_sha": "e0f6409fe04a831a72aef4e6876baf0d15811806",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       }
