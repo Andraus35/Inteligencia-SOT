@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0",
+  "project": "AGENTE_TRADING_FRACTAL_BTC",
+  "migration_date": "2026-12-25",
+  "destination_repository": "Andraus35/Inteligencia-SOT",
+  "repository_visibility": "public",
+  "staging_branch": "migration/cloudgpt-library-20261225",
+  "migration_scope": "/AGENTE_TRADING_FRACTAL_BTC/",
+  "source_library_preserved": true,
+  "status": "FIRST_WAVE_COMPLETE_READBACK_VERIFIED",
+  "verification_method": "Files raw materialization for source SHA-256; complete Files read versus GitHub fetch_file content equality for each transferred artifact; GitHub blob SHA and per-file commit SHA captured.",
+  "canonical_controls": {
+    "roadmap_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
+    "governance_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/GOVERNANCA_E_PRECEDENCIA.md",
+    "catalog_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
+    "no_merge_to_main": true,
+    "branch_review_required": true
+  },
+  "migrated_files": [
+    {
+      "document_id": "DOC-COMMON-01",
+      "source_name": "PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md",
+      "source_version": "3",
+      "source_size_bytes": 23102,
+      "source_sha256": "7b50414e9446eee2f8334c6376a247dc21fa0682d04287ace3894c9dfece826c",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO.md",
+      "destination_blob_sha": "e4e8355e33f568a8553e80ff9fce178d205a4e2d",
+      "destination_commit_sha": "4d674576919202fbe56cf9362629fb4f27ff61c2",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-COMMON-02",
+      "source_name": "TEMPLATE_DOSSIE_ESCOLA.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/TEMPLATE_DOSSIE_ESCOLA.md",
+      "source_version": "3",
+      "source_size_bytes": 9967,
+      "source_sha256": "b4de3f46c50fde252cdea5df7724135f771e030c9a62187c2f75fd936468c6e3",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/TEMPLATE_DOSSIE_ESCOLA.md",
+      "destination_blob_sha": "b61c10c1e941aa4d990c6cb9872faac9b2f71b84",
+      "destination_commit_sha": "7dc638d10d3a68791410a480e3a115807556e221",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-COMMON-03",
+      "source_name": "TEMPLATE_EVENTO_E_TAXONOMIA.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/TEMPLATE_EVENTO_E_TAXONOMIA.md",
+      "source_version": "3",
+      "source_size_bytes": 6430,
+      "source_sha256": "08c06db2ad2b66b481fd54f817397700c06f2c859827dc4c3bad35c711323332",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/TEMPLATE_EVENTO_E_TAXONOMIA.md",
+      "destination_blob_sha": "69cdaeaa49136cec4098b38c955537344b903e94",
+      "destination_commit_sha": "5336de0567c4c39f77b2a13ee4fbec7f40a2e12d",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-COMMON-04",
+      "source_name": "TEMPLATE_SETUP_E_INVALIDACAO.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/TEMPLATE_SETUP_E_INVALIDACAO.md",
+      "source_version": "3",
+      "source_size_bytes": 10147,
+      "source_sha256": "fc4448b5bf870560990e8867662abb25000858045b3dd37a18ff5c9b4578a710",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/TEMPLATE_SETUP_E_INVALIDACAO.md",
+      "destination_blob_sha": "03ddb02a6e54966b7ca1d5f94c56672b00747aef",
+      "destination_commit_sha": "f5cd0f4854870a8d5ed5eaee6647e2769c86f8f1",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-WYCKOFF-00",
+      "source_name": "WYCKOFF_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md",
+      "source_version": "1",
+      "source_size_bytes": 37432,
+      "source_sha256": "cbee80451938328b48aac62963b6671c9705eda06e50fc9baf11067ec475e16d",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md",
+      "destination_blob_sha": "5ca1f65f3b4625435fc68f510de9a5c87a16fa73",
+      "destination_commit_sha": "6df6be36ceb9fec26e521383fe82e8ade1d6d21a",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-WYCKOFF-01",
+      "source_name": "WYCKOFF_01_MACRO.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_01_MACRO.md",
+      "source_version": "current_at_inventory",
+      "source_size_bytes": 42135,
+      "source_sha256": "28a33bdf5457cc225e9ebe2e6e73e2a8eec44dd6372813911e549fc112dd4911",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_01_MACRO.md",
+      "destination_blob_sha": "636ded9ef2275b7ad06bcc064e319d99881cd0ee",
+      "destination_commit_sha": "ab8c233917ee758ec4f8dcd4c95c325599927976",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-WYCKOFF-02",
+      "source_name": "WYCKOFF_02_MICRO.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_02_MICRO.md",
+      "source_version": "1",
+      "source_size_bytes": 61386,
+      "source_sha256": "7f0da16ee6f64c3e3a1ec731dd6168dd87364daaf209499f8c12f1053a13c60a",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_02_MICRO.md",
+      "destination_blob_sha": "3d32b293242b6d94d31bbbe645b8f5e900d93d64",
+      "destination_commit_sha": "af49677efb46fdf58576cb415d41eeb8cf513239",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-WYCKOFF-03",
+      "source_name": "WYCKOFF_03_PONTE_MACRO_MICRO.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_03_PONTE_MACRO_MICRO.md",
+      "source_version": "current_at_inventory",
+      "source_size_bytes": 37819,
+      "source_sha256": "2173164caddde31eac202c9df63b30f6e8411c2b3d5cc8768d239171c7dcbbd8",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_03_PONTE_MACRO_MICRO.md",
+      "destination_blob_sha": "1e2c4e24611f85ff49573ab5ddace87b6ef9e312",
+      "destination_commit_sha": "96e5b841a5b4386bca2ced4602a13f2b62a7fffe",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-WYCKOFF-04",
+      "source_name": "WYCKOFF_04_CONTRIBUICAO_CONTINUACAO.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_04_CONTRIBUICAO_CONTINUACAO.md",
+      "source_version": "1",
+      "source_size_bytes": 64813,
+      "source_sha256": "38f960a4bd94f09eb8005de8db03fd166216b46524a6deb5019b4980ea08b12c",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_04_CONTRIBUICAO_CONTINUACAO.md",
+      "destination_blob_sha": "9af794697f9f3afe3c33dab61b44bcc142ce97b5",
+      "destination_commit_sha": "08682c02d529479402c7ab5ea296e17682b4ffe6",
+      "destination_commit_url": "https://github.com/Andraus35/Inteligencia-SOT/commit/08682c02d529479402c7ab5ea296e17682b4ffe6",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-WYCKOFF-05",
+      "source_name": "WYCKOFF_05_CONTRIBUICAO_REVERSAO.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_05_CONTRIBUICAO_REVERSAO.md",
+      "source_version": "1",
+      "source_size_bytes": 46359,
+      "source_sha256": "75218a85517970dd99d626452d2e73601e5a21fc6423f9d761575db5981fb7d4",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_05_CONTRIBUICAO_REVERSAO.md",
+      "destination_blob_sha": "42cd69b032f19a8cb1683c10c910d7fad08fbab9",
+      "destination_commit_sha": "17e7c93661aaec4598dc9542bfd7278013304c45",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-WYCKOFF-06",
+      "source_name": "WYCKOFF_06_LIMITACOES_E_EVIDENCIAS.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_06_LIMITACOES_E_EVIDENCIAS.md",
+      "source_version": "current_at_inventory",
+      "source_size_bytes": 32710,
+      "source_sha256": "361876190bdb074d10d334a59137b0e766aaec9fd3c040ac6b5d259db422fe5d",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_06_LIMITACOES_E_EVIDENCIAS.md",
+      "destination_blob_sha": "35d590b70ec792f890d7dee74f340821b313b40d",
+      "destination_commit_sha": "49646ab6289ff05345a3fdf7e04fe15b6714775c",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-WYCKOFF-07",
+      "source_name": "WYCKOFF_07_REVISAO_E_CHECKLIST.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_07_REVISAO_E_CHECKLIST.md",
+      "source_version": "1",
+      "source_size_bytes": 57597,
+      "source_sha256": "7ddbce9bbed62ee51f31cafad43c2f8e4c5c96305fac762ab61109366d0ccbaf",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/01_WYCKOFF/WYCKOFF_07_REVISAO_E_CHECKLIST.md",
+      "destination_blob_sha": "05019a4c93639c1590d11250793514d51af58c61",
+      "destination_commit_sha": "6619d2a700e391d655308762e92e48d8770f0cc8",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-SMC-00",
+      "source_name": "SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md",
+      "source_version": "current_at_inventory",
+      "source_size_bytes": 45720,
+      "source_sha256": "5606c6d995394320e38cf31d5fd578e75549aa441607583f56db6f92e542d0c7",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md",
+      "destination_blob_sha": "5a046210bece9641558cb2bc9ac3f91c40291d70",
+      "destination_commit_sha": "2768643fd86183f32c38cac87fabd45aa5d28e76",
+      "readback": "EXACT_MATCH"
+    },
+    {
+      "document_id": "DOC-SMC-01",
+      "source_name": "SMC_01_MACRO.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_01_MACRO.md",
+      "source_version": "current_at_inventory",
+      "source_size_bytes": 46737,
+      "source_sha256": "e4cfafb834abbb0ca83efa8a8f0c285ec17f2533404ba5bbcba6db97a2d7f31e",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/QUARENTENA/SMC_01_MACRO_NAO_CANONICO.md",
+      "destination_blob_sha": "6512392fee0d7680c6dafeab08e12e260af96a9d",
+      "destination_commit_sha": "3cb8602c10bc572394418da09b4e909603092c13",
+      "readback": "EXACT_MATCH",
+      "disposition": "QUARANTINE_NON_CANONICAL_OUT_OF_SEQUENCE_NOT_APPROVED"
+    },
+    {
+      "document_id": "DOC-TEST-004",
+      "source_name": "RESULTADO_VALIDACAO_PH01.md",
+      "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/04_TESTES_BACKTEST_E_VALIDACAO/01_GOVERNANCA_DOCUMENTAL/RESULTADO_VALIDACAO_PH01.md",
+      "source_version": "5",
+      "source_size_bytes": 3191,
+      "source_sha256": "52f52471485a10f19db19cf8deb050efd069e9723a603b90417d77bcc29e5e20",
+      "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/04_TESTES_BACKTEST_E_VALIDACAO/01_GOVERNANCA_DOCUMENTAL/RESULTADO_VALIDACAO_PH01.md",
+      "destination_blob_sha": "28da86c4e913691493677f09cf9d0709bd5ad2af",
+      "destination_commit_sha": "51ef7c8aa61285fc40a967004aa03282a98a92b9",
+      "readback": "EXACT_MATCH",
+      "result_scope": "DOCUMENTAL_STRUCTURAL_ONLY"
+    }
+  ],
+  "source_roadmap": {
+    "source_name": "ROADMAP.md",
+    "source_library_path": "/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
+    "source_version": "25",
+    "disposition": "TRANSFORMED_NOT_COPIED",
+    "reason": "A fonte continha regras de Library-only/GitHub-read-only desatualizadas. Foi redigido ROADMAP v4.0 reconciliado com a autorização atual de escrita no repositório Inteligencia-SOT e com a precedência do projeto sobre o Harness.",
+    "destination_path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
+    "destination_commit_sha": "8e4040227c4b38af657f8151a3baa3efb4112d38",
+    "destination_blob_sha": "d51a78996147e10bb35af18fbb444007788c7bea"
+  },
+  "excluded_or_held": [
+    {
+      "name": "ADENDO_CONTINUIDADE_PERSISTENCIA_BIBLIOTECA_GPT_2026-12-24.md",
+      "disposition": "EXCLUDED",
+      "reason": "Regras específicas da Library e instruções de persistência substituídas pela governança do corpus GitHub."
+    },
+    {
+      "name": "ALINHAMENTOS_CANONICOS_USUARIO_SOT_BOT_FINANCE.md",
+      "disposition": "EXCLUDED",
+      "reason": "Registro de decisões pessoais e alinhamentos internos relativos a repositórios de referência; não publicar como está."
+    },
+    {
+      "name": "CONTINUIDADE_SESSAO_2026-12-25.md",
+      "disposition": "EXCLUDED",
+      "reason": "Handoff de sessão contém histórico operacional interno e checkpoints transitórios."
+    },
+    {
+      "name": "DOSSIE_INICIAL_CONCILIACAO_WYCKOFF_PO3_ICT_COM_SOT.md",
+      "disposition": "EXCLUDED",
+      "reason": "Dossiê histórico exploratório de integração; não faz parte da sequência PH-01–PH-11 e não deve ser usado como dependência."
+    },
+    {
+      "name": "GPT_CLOUD_CODE_RECOMMENDATION_HANDOFF_PROTOCOL_RHP.md",
+      "disposition": "EXCLUDED",
+      "reason": "Protocolo interno de handoff e governança condicional; requer revisão específica antes de qualquer publicação."
+    },
+    {
+      "name": "GPT_HARNESS_PESQUISA_MULTI_LENTE_E_INTEGRACAO_SOT.md",
+      "disposition": "EXCLUDED",
+      "reason": "Contém restrições antigas Library-only/GitHub-read-only incompatíveis com a autorização atual; substituído pela governança consolidada do corpus."
+    },
+    {
+      "name": "INDICE_DOCUMENTAL_E_MATRIZ_DE_CONTROLE.md",
+      "disposition": "EXCLUDED",
+      "reason": "Índice ligado aos caminhos, IDs e controles locais da Library; substituído por catálogo adaptado ao repositório."
+    },
+    {
+      "name": "MANIFESTO_DOCUMENTAL_E_LEITURA.json",
+      "disposition": "EXCLUDED",
+      "reason": "Manifesto antigo contém caminhos e metadados locais da Library e dependências do harness específico; não é manifesto do repositório."
+    },
+    {
+      "name": "MASTER_DOCUMENTO_MODELO_FRACTAL_WYCKOFF_ICT_DAYTRADE_BTC.md",
+      "disposition": "EXCLUDED",
+      "reason": "Rascunho legado anterior à gramática comum atual; não é material canônico e contém hipóteses operacionais superadas/pendentes."
+    },
+    {
+      "name": "PH01_LATERALIZACAO_2026-12-24.zip",
+      "disposition": "HELD_NOT_MIGRATED",
+      "reason": "Snapshot binário não extraído nem inspecionado; não publicar pacote não auditado."
+    },
+    {
+      "name": "PLANO_DE_TESTES_DE_GOVERNANCA_COMPLETUDE_E_GATES.md",
+      "disposition": "EXCLUDED",
+      "reason": "Plano acoplado à Library e aos seus caminhos; reutilizar os testes do Harness existente após adaptação, sem criar autoridade de testes paralela."
+    },
+    {
+      "name": "PROTOCOLO_DE_SESSAO_E_ORDEM_DE_LEITURA.md",
+      "disposition": "EXCLUDED",
+      "reason": "Protocolo de leitura e persistência específico da Library; substituído pelo Roadmap e governança do corpus."
+    },
+    {
+      "name": "REGISTRO_DE_SESSOES_E_ENTREGAS.md",
+      "disposition": "EXCLUDED",
+      "reason": "Histórico extenso de sessões, detalhes de persistência e identificadores internos."
+    },
+    {
+      "name": "REGISTRO_OFICIAL_REPOSITORIOS_REFERENCIA.md",
+      "disposition": "EXCLUDED",
+      "reason": "Snapshot de estado e commits de outros repositórios; não publicar informações operacionais internas."
+    },
+    {
+      "name": "RESULTADO_TESTE_ESTRUTURAL_PH00.txt",
+      "disposition": "EXCLUDED",
+      "reason": "Log bruto com caminhos de staging locais e verificações acopladas à antiga árvore da Library."
+    },
+    {
+      "name": "RESULTADO_VALIDACAO_ESTRUTURAL_PH00.md",
+      "disposition": "EXCLUDED",
+      "reason": "Relatório PH-00 vinculado ao harness/documentos locais da Library; não necessário para o corpus metodológico atual."
+    },
+    {
+      "name": "RESULTADO_VALIDACAO_PH01.txt",
+      "disposition": "EXCLUDED",
+      "reason": "Log bruto contém caminhos de staging locais; o relatório resumido PH-01 foi migrado."
+    },
+    {
+      "name": "VALIDAR_INTEGRIDADE_DOCUMENTAL.py",
+      "disposition": "EXCLUDED",
+      "reason": "Validador acoplado a caminhos e manifesto da Library; não é adequado ao repositório e não deve criar um motor de validação paralelo."
+    }
+  ],
+  "verification": {
+    "source_files_materialized_for_hashing": 15,
+    "source_secret_and_direct_identifier_scan": "NO_MATCHES_FOUND",
+    "target_files_read_back": 15,
+    "exact_content_matches": 15,
+    "mismatches": 0,
+    "commits_per_document": true,
+    "binary_snapshots_published": 0,
+    "original_library_modified": false,
+    "merge_to_main": false
+  },
+  "source_sha256_note": {
+    "verified_at": "2026-12-25",
+    "scope": "15 registros de migrated_files",
+    "finding": "source_sha256 e source_size_bytes correspondem ao conteudo do destination_blob_sha acrescido de uma quebra de linha final (LF). O blob gravado no destino nao tem essa quebra.",
+    "result": {
+      "records": 15,
+      "sha256_match_without_lf": 0,
+      "sha256_match_with_lf": 15,
+      "size_match_with_lf": 15
+    },
+    "how_to_verify": "{ git cat-file blob <destination_blob_sha>; printf '\\n'; } | sha256sum",
+    "limits": "Conferencia feita sobre os blobs do repositorio; os arquivos da Biblioteca de origem nao foram relidos. Os registros originais nao foram alterados."
+  },
+  "post_migration_changes": {
+    "date": "2026-12-25",
+    "branch": "claude/corpus-smc00-v1-1",
+    "note": "Alteracoes autorizadas pelo usuario apos a migracao. Os registros em migrated_files descrevem a transferencia original e nao foram alterados; para os arquivos MODIFIED, o conteudo atual difere da origem.",
+    "files": [
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
+        "change": "MODIFIED",
+        "blob_sha": "3b4d6aab521a73287b05a10277c2dadeeb985eed",
+        "commit_sha": "03c12b2d39dcd0100ef410d79a5d07539fccb474"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md",
+        "change": "ADDED",
+        "blob_sha": "aa3a538f09020fbbdff56246f0deb70c55821274",
+        "commit_sha": "e796fd21a00397c8decd7b71b70987d87c866568"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md",
+        "change": "ADDED",
+        "blob_sha": "faa007e4bd342f3d478d390138462a27a6c264c3",
+        "commit_sha": "e796fd21a00397c8decd7b71b70987d87c866568"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_00_MODELO_OPERACIONAL_E_TERMINOLOGIA.md",
+        "change": "MODIFIED",
+        "blob_sha": "dca72c5c74fdb42ca42266e1af9ef02e1436596f",
+        "commit_sha": "03c12b2d39dcd0100ef410d79a5d07539fccb474"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md",
+        "change": "ADDED",
+        "blob_sha": "805ad78cb07e437185b18dc8af765f37c06b19aa",
+        "commit_sha": "08e933b796be7a2a7f7b2c5973dd128ad2fcd69e"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md",
+        "change": "ADDED",
+        "blob_sha": "ad8de0ab58c7c214e6bcf7b0502633093b68219e",
+        "commit_sha": "e796fd21a00397c8decd7b71b70987d87c866568"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
+        "change": "MODIFIED",
+        "blob_sha": "8598553116c769a76879803720b515b493b868b3",
+        "commit_sha": "03c12b2d39dcd0100ef410d79a5d07539fccb474"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md",
+        "change": "ADDED",
+        "blob_sha": "c1f85d3792803fe8864e34d51b6d4e199d79bf7a",
+        "commit_sha": "e796fd21a00397c8decd7b71b70987d87c866568"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md",
+        "change": "MODIFIED",
+        "blob_sha": "743312bb478edb3cb0f776a437159e86eed8a9fb",
+        "commit_sha": "03c12b2d39dcd0100ef410d79a5d07539fccb474"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_01_MACRO_v2.md",
+        "change": "ADDED",
+        "blob_sha": "811545c5b21d853b1856f0e84bfa80e2fea5fe27",
+        "commit_sha": "03c12b2d39dcd0100ef410d79a5d07539fccb474"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_004_HOMOLOGACAO_SMC_00.md",
+        "change": "ADDED",
+        "blob_sha": "05b2faabb227c66440969b72cb303ab94792081d",
+        "commit_sha": "03c12b2d39dcd0100ef410d79a5d07539fccb474"
+      }
+    ]
+  }
+}
