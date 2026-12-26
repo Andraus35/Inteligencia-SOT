@@ -27,7 +27,7 @@ O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012).
 - A regra de pesquisa (DEC-AT-009) veio depois de PH-03.1 a 03.4 e do pacote Wyckoff: a pesquisa dessas entregas é devida e pode propor revisão.
 - Não lidos: Grant, Wolf e Yu (2005), o estudo mais próximo de reversão em futuros; outros em DOC-PESQ-SMC-002 §4.
 - Lacunas: intraconfluência, interconfluência e fontes originais do SMC.
-- Proposta não decidida: registrar as quatro escolas sob a regra de pesquisa antes das PH-04 e PH-05.
+- Decidido (DEC-AT-013): rodada de pesquisa de Wyckoff, ICT e PO3 antes das PH-04 e PH-05.
 
 ## Como o usuário trabalha
 
