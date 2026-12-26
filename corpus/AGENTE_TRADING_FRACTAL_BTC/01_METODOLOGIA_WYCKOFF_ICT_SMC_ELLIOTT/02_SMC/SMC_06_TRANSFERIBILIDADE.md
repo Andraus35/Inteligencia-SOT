@@ -4,11 +4,12 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.7
 version: 1.0
 created_at: 2026-12-26
-status: READY_FOR_REVIEW
+status: APPROVED_BY_USER
+decision: DEC-AT-015
 epistemic_status: RESEARCH_OPERATIONALIZATION + HYPOTHESES (NOT_TESTED)
 purpose: Rules for testing SMC hypotheses across the six project futures without assuming transfer.
 dependencies: [DOC-SMC-00 v1.1, DOC-SMC-01 v2.0, DOC-SMC-02 v1.0, DOC-SMC-03 v1.0, DOC-SMC-04 v1.0, DOC-SMC-05 v1.0, DOC-COMMON-05 v1.1]
-next_step: Revisão e homologação do usuário; só então PH-03.8.
+next_step: PH-03.8 (pesquisa prévia e documento).
 ---
 
 # SMC 06 — TRANSFERIBILIDADE ENTRE OS SEIS FUTUROS
@@ -126,4 +127,4 @@ Cada contrato × variante conta como tentativa no teste múltiplo. O período po
 - [x] Sem alvo, stop, risco ou execução.
 - [x] Hipóteses falsificáveis.
 - [x] Pesquisa prévia registrada.
-- [ ] Homologação do usuário.
+- [x] Homologação do usuário (DEC-AT-015).

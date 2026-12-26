@@ -43,3 +43,7 @@ Não adotado: laço sem fim, execução sem permissões, muitos subagentes (limi
 ## 6. Limites
 
 Rodada curta; três fontes. Não encontrar não prova que não exista.
+
+## 7. Complemento (DEC-AT-016)
+
+A homologação pelo próprio loop **não tem apoio** nas fontes lidas; L1 relata que o resultado exige ajuste humano. É decisão do usuário, com o risco declarado. Mitigações adotadas: estado distinto (`APPROVED_BY_LOOP`), releitura contra checklist e parada em lacuna que mude conclusão.

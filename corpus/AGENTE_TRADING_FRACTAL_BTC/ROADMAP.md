@@ -2,7 +2,7 @@
 
 **Versão:** 4.1 — baseline de migração e continuidade  
 **Data:** 2026-12-25  
-**Estado:** PH-01 APPROVED_BY_USER; PH-02/Wyckoff APPROVED_BY_USER; PH-03 SMC IN_PROGRESS; DOC-SMC-00 v1.1 APPROVED_BY_USER; PH-03.2 (DOC-SMC-01 v2.0) APPROVED_BY_USER; PH-03.3 (DOC-SMC-02) APPROVED_BY_USER; PH-03.4 (DOC-SMC-03) APPROVED_BY_USER; PH-03.5 (DOC-SMC-04) APPROVED_BY_USER; PH-03.6 (DOC-SMC-05) APPROVED_BY_USER; PH-03.7 (DOC-SMC-06) READY_FOR_REVIEW; PH-03.8 LOCKED até aprovação da PH-03.7.  
+**Estado:** PH-01 APPROVED_BY_USER; PH-02/Wyckoff APPROVED_BY_USER; PH-03 SMC IN_PROGRESS; DOC-SMC-00 v1.1 APPROVED_BY_USER; PH-03.2 (DOC-SMC-01 v2.0) APPROVED_BY_USER; PH-03.3 (DOC-SMC-02) APPROVED_BY_USER; PH-03.4 (DOC-SMC-03) APPROVED_BY_USER; PH-03.5 (DOC-SMC-04) APPROVED_BY_USER; PH-03.6 (DOC-SMC-05) APPROVED_BY_USER; PH-03.7 (DOC-SMC-06) APPROVED_BY_USER; PH-03.8 IN_PROGRESS (pesquisa prévia).  
 **Destino documental:** `corpus/AGENTE_TRADING_FRACTAL_BTC/` em `Andraus35/Inteligencia-SOT`.  
 **Natureza:** roadmap do projeto de pesquisa; não modifica nem substitui o roadmap do SOT.
 
@@ -80,15 +80,15 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **PH-03.4 / DOC-SMC-03 v1.0:** APPROVED_BY_USER ([DEC-AT-008](05_DECISOES_E_HISTORICO/DEC_AT_008_PH034_E_SEQUENCIA.md)).
 - **PH-03.5 / DOC-SMC-04 v1.0:** APPROVED_BY_USER ([DEC-AT-010](05_DECISOES_E_HISTORICO/DEC_AT_010_PH035_E_VALIDACAO.md)).
 - **PH-03.6 / DOC-SMC-05 v1.0:** APPROVED_BY_USER ([DEC-AT-011](05_DECISOES_E_HISTORICO/DEC_AT_011_PH036.md)).
-- **PH-03.7 / DOC-SMC-06 v1.0:** READY_FOR_REVIEW; pesquisa prévia em [DOC-PESQ-SMC-003](02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_003.md).
+- **PH-03.7 / DOC-SMC-06 v1.0:** APPROVED_BY_USER ([DEC-AT-015](05_DECISOES_E_HISTORICO/DEC_AT_015_PH037.md)); pesquisa prévia em [DOC-PESQ-SMC-003](02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_003.md).
 - **Depois da PH-03:** rodada de pesquisa de Wyckoff, ICT e PO3 antes das PH-04 e PH-05 (DEC-AT-013).
-- **Loop vigente:** [LOOP.md](06_CONTINUIDADE/LOOP.md) ([DEC-AT-012](05_DECISOES_E_HISTORICO/DEC_AT_012_LOOP.md), [DEC-AT-014](05_DECISOES_E_HISTORICO/DEC_AT_014_LOOP_SUPERVISIONADO.md)): ao vivo, sob supervisão, sem agendamento.
+- **Loop vigente:** [LOOP.md](06_CONTINUIDADE/LOOP.md) ([DEC-AT-012](05_DECISOES_E_HISTORICO/DEC_AT_012_LOOP.md), [DEC-AT-014](05_DECISOES_E_HISTORICO/DEC_AT_014_LOOP_SUPERVISIONADO.md), [DEC-AT-016](05_DECISOES_E_HISTORICO/DEC_AT_016_AUTONOMIA_DO_LOOP.md)): ao vivo, sem agendamento; encadeia rodadas, mescla PRs só de corpus e homologa o que produz (`APPROVED_BY_LOOP`).
 - **Regra vigente:** toda entrega é precedida de pesquisa ([regra do agente pesquisador](00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md)).
-- **PH-03.8 e 03.9:** LOCKED. Sequência aprovada: 03.5 continuação; 03.6 reversão; 03.7 transferibilidade entre os seis futuros; 03.8 limitações e evidências; 03.9 revisão final.
+- **PH-03.8:** IN_PROGRESS. **PH-03.9:** LOCKED. Sequência aprovada: 03.5 continuação; 03.6 reversão; 03.7 transferibilidade entre os seis futuros; 03.8 limitações e evidências; 03.9 revisão final.
 - **Depois da 03.9:** pré-registro do primeiro teste; fontes de dados a levantar nesse momento.
 - **DOC-SMC-01 v1.0:** material não canônico, fora de sequência e não homologado; preservado somente em quarentena, sem uso como dependência.
 
-**Próxima ação autorizada:** revisar DOC-SMC-06 (PH-03.7). Não avançar PH-03.8 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
+**Próxima ação autorizada:** pesquisa prévia e documento da PH-03.8. Não avançar PH-03.9 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
 
 ## 7. Organização do corpus
 
