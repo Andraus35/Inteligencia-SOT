@@ -1,6 +1,6 @@
 {
   "schema": "project-progression-v1",
-  "revision": 4,
+  "revision": 5,
   "tasks": [
     {
       "id": "AG-01",
@@ -159,7 +159,7 @@
         },
         {
           "path": "docs/governanca/DECISOES.md",
-          "sha256": "29d9c5a9fc531ad66d3b317f7927341bc7bc444a69b1ed79660d22f583a2e675"
+          "sha256": "b270179a3e3efd74f9e231e96fe334a0fdc18b1a117f5074c59aaaf1dccbb744"
         },
         {
           "path": "docs/correcao/actions-node24.json",
