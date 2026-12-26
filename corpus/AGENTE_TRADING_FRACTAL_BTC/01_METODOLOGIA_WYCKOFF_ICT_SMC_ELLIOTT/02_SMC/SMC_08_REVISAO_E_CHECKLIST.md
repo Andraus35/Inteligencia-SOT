@@ -4,11 +4,11 @@ project: AGENTE_TRADING_FRACTAL_BTC
 phase_id: PH-03.9
 version: 1.0
 created_at: 2026-12-26
-status: READY_FOR_REVIEW
+status: APPROVED_BY_LOOP
 epistemic_status: DOCUMENTARY_REVIEW
 purpose: Final documentary review of the PH-03 SMC chain before any pre-registration.
 dependencies: [DOC-SMC-00 v1.1, DOC-SMC-01 v2.0, DOC-SMC-02 v1.0, DOC-SMC-03 v1.0, DOC-SMC-04 v1.0, DOC-SMC-05 v1.0, DOC-SMC-06 v1.0, DOC-SMC-07 v1.1, DOC-COMMON-05 v1.1]
-next_step: Homologação (rodada própria, DEC-AT-016).
+next_step: Decisão do usuário sobre A1 a A3; pesquisa de Wyckoff, ICT e PO3 (DEC-AT-013).
 ---
 
 # SMC 08 — REVISÃO FINAL E CHECKLIST
@@ -90,4 +90,4 @@ Todas `NÃO TESTADAS`: 26.
 - [x] Hipóteses contadas uma a uma.
 - [x] Sem alvo, stop, risco ou execução.
 - [x] Pesquisa prévia registrada.
-- [ ] Homologação.
+- [x] Homologação pelo loop (DEC-AT-020).

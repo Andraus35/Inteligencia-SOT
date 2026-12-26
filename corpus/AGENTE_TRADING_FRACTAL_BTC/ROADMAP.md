@@ -2,7 +2,7 @@
 
 **Versão:** 4.1 — baseline de migração e continuidade  
 **Data:** 2026-12-25  
-**Estado:** PH-01 APPROVED_BY_USER; PH-02/Wyckoff APPROVED_BY_USER; PH-03 SMC IN_PROGRESS; DOC-SMC-00 v1.1 APPROVED_BY_USER; PH-03.2 (DOC-SMC-01 v2.0) APPROVED_BY_USER; PH-03.3 (DOC-SMC-02) APPROVED_BY_USER; PH-03.4 (DOC-SMC-03) APPROVED_BY_USER; PH-03.5 (DOC-SMC-04) APPROVED_BY_USER; PH-03.6 (DOC-SMC-05) APPROVED_BY_USER; PH-03.7 (DOC-SMC-06) APPROVED_BY_USER; PH-03.8 (DOC-SMC-07) APPROVED_BY_LOOP; PH-03.9 (DOC-SMC-08) READY_FOR_REVIEW.  
+**Estado:** PH-01 APPROVED_BY_USER; PH-02/Wyckoff APPROVED_BY_USER; PH-03 SMC com subfases entregues (achados abertos no DOC-SMC-08); DOC-SMC-00 v1.1 APPROVED_BY_USER; PH-03.2 (DOC-SMC-01 v2.0) APPROVED_BY_USER; PH-03.3 (DOC-SMC-02) APPROVED_BY_USER; PH-03.4 (DOC-SMC-03) APPROVED_BY_USER; PH-03.5 (DOC-SMC-04) APPROVED_BY_USER; PH-03.6 (DOC-SMC-05) APPROVED_BY_USER; PH-03.7 (DOC-SMC-06) APPROVED_BY_USER; PH-03.8 (DOC-SMC-07) APPROVED_BY_LOOP; PH-03.9 (DOC-SMC-08) APPROVED_BY_LOOP.  
 **Destino documental:** `corpus/AGENTE_TRADING_FRACTAL_BTC/` em `Andraus35/Inteligencia-SOT`.  
 **Natureza:** roadmap do projeto de pesquisa; não modifica nem substitui o roadmap do SOT.
 
@@ -71,7 +71,7 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 
 - **PH-01:** APPROVED_BY_USER. Os quatro documentos comuns v3.0 foram homologados.
 - **PH-02/Wyckoff:** APPROVED_BY_USER como pacote. A homologação é documental/metodológica; não constitui backtest, edge ou autorização de execução.
-- **PH-03/SMC:** IN_PROGRESS.
+- **PH-03/SMC:** subfases 03.1 a 03.9 entregues; A1 a A3 do DOC-SMC-08 abertos para o usuário.
 - **DOC-SMC-00 v1.1:** APPROVED_BY_USER ([DEC-AT-004](05_DECISOES_E_HISTORICO/DEC_AT_004_HOMOLOGACAO_SMC_00.md)).
 - **Regras comuns vigentes desde 2026-12-25:** protocolo comum v3.1 (substitui a v3.0) e, desde 2026-12-26, DOC-COMMON-05 v1.1 (validação comum, [DEC-AT-013](05_DECISOES_E_HISTORICO/DEC_AT_013_VALIDACAO_DIRETRIZ_ESCOLAS.md)).
 - **Decisões registradas:** [DEC-AT-001](05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md) (Wyckoff) e [DEC-AT-002](05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md) (matriz temporal e direção do modelo) e [DEC-AT-003](05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md) (regras comuns).
@@ -84,11 +84,11 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **Depois da PH-03:** rodada de pesquisa de Wyckoff, ICT e PO3 antes das PH-04 e PH-05 (DEC-AT-013).
 - **Loop vigente:** [LOOP.md](06_CONTINUIDADE/LOOP.md) ([DEC-AT-012](05_DECISOES_E_HISTORICO/DEC_AT_012_LOOP.md), [DEC-AT-014](05_DECISOES_E_HISTORICO/DEC_AT_014_LOOP_SUPERVISIONADO.md), [DEC-AT-016](05_DECISOES_E_HISTORICO/DEC_AT_016_AUTONOMIA_DO_LOOP.md), [DEC-AT-017](05_DECISOES_E_HISTORICO/DEC_AT_017_PASSAGEM_DE_SESSAO.md)): ao vivo, sem agendamento; encadeia rodadas, mescla PRs só de corpus e homologa o que produz (`APPROVED_BY_LOOP`).
 - **Regra vigente:** toda entrega é precedida de pesquisa ([regra do agente pesquisador](00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md)).
-- **PH-03.8 / DOC-SMC-07 v1.1:** APPROVED_BY_LOOP ([DEC-AT-019](05_DECISOES_E_HISTORICO/DEC_AT_019_HOMOLOGACAO_PH038.md)); pesquisa prévia em [DOC-PESQ-SMC-004](02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_004.md). **PH-03.9 / DOC-SMC-08 v1.0:** READY_FOR_REVIEW; pesquisa prévia em [DOC-PESQ-SMC-005](02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_005.md). Sequência aprovada: 03.5 continuação; 03.6 reversão; 03.7 transferibilidade entre os seis futuros; 03.8 limitações e evidências; 03.9 revisão final.
+- **PH-03.8 / DOC-SMC-07 v1.1:** APPROVED_BY_LOOP ([DEC-AT-019](05_DECISOES_E_HISTORICO/DEC_AT_019_HOMOLOGACAO_PH038.md)); pesquisa prévia em [DOC-PESQ-SMC-004](02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_004.md). **PH-03.9 / DOC-SMC-08 v1.0:** APPROVED_BY_LOOP ([DEC-AT-020](05_DECISOES_E_HISTORICO/DEC_AT_020_HOMOLOGACAO_PH039.md)); pesquisa prévia em [DOC-PESQ-SMC-005](02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_005.md). Sequência aprovada: 03.5 continuação; 03.6 reversão; 03.7 transferibilidade entre os seis futuros; 03.8 limitações e evidências; 03.9 revisão final.
 - **Depois da 03.9:** pré-registro do primeiro teste; fontes de dados a levantar nesse momento.
 - **DOC-SMC-01 v1.0:** material não canônico, fora de sequência e não homologado; preservado somente em quarentena, sem uso como dependência.
 
-**Próxima ação autorizada:** homologar o DOC-SMC-08 (PH-03.9, DEC-AT-016) em rodada própria. Não declarar os documentos Wyckoff como validação empírica.
+**Próxima ação autorizada:** rodada de pesquisa de Wyckoff, ICT e PO3 antes das PH-04 e PH-05 (DEC-AT-013). Não declarar os documentos Wyckoff como validação empírica.
 
 ## 7. Organização do corpus
 

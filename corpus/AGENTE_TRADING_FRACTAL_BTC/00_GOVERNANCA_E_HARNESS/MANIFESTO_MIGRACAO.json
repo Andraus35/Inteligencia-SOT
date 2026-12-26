@@ -335,7 +335,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "2a462c4886ce37511a2e4588a93456163c2deb5f",
+        "blob_sha": "a25fe0369fb83ecaa13107c9f53119563e60db07",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -372,7 +372,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "db245ec6834f07626b6cde781d161484d6dcc536",
+        "blob_sha": "bcac8741c37d1cc74dec7d959e434ac1aa77d6d2",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -385,7 +385,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/README.md",
         "change": "MODIFIED",
-        "blob_sha": "279bab75047b07ddf9f52e5459f56a08a1ad6767",
+        "blob_sha": "6787e9efc631f1d49f16037904a58a52e866b72e",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -522,7 +522,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
         "change": "ADDED",
-        "blob_sha": "e5aca68830d38d57098c0afd2151375836323e51",
+        "blob_sha": "0853ea2839c649e6413b947b5aa6fdb36707a9a1",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -618,9 +618,16 @@
         "commit_note": "gravado no mesmo commit que este registro"
       },
       {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_020_HOMOLOGACAO_PH039.md",
+        "change": "ADDED",
+        "blob_sha": "ff2525a3e7c61f1e761129fa5b50b98a4977fcf9",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_08_REVISAO_E_CHECKLIST.md",
         "change": "ADDED",
-        "blob_sha": "a403dd41dabb18a43762dd91aeaf11f2336a8af7",
+        "blob_sha": "4519546349707029f3dcfb29a777af72af9bfef1",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
