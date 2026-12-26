@@ -47,7 +47,7 @@ A decisão de redação da ambiguidade já foi recebida; históricos não são m
 
 ## Manutenção do gate de impacto — 25/12/2026
 
-CTX-08 (corpus isolado, DEC-CONTEXT-007) aguarda revisão do PR em rascunho e CI.
+CTX-08 (corpus isolado, DEC-CONTEXT-007) mesclado em `main` pelo PR #2 (ea6f967).
 Não altera a fila canônica acima nem os bloqueios externos.
 
 ## Etapa 1 — tradução

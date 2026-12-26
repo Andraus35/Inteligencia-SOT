@@ -26,7 +26,7 @@ Todo arquivo deve preservar seu conteúdo de origem, a menos que a transformaç�
 
 Cada gravação ocorre em branch delimitada e dentro do prefixo do corpus. Antes da escrita: confirmar caminho e ausência ou SHA atual. Depois: registrar commit SHA e blob SHA, reler o arquivo completo e comparar o texto retornado. Não repetir uma gravação de resultado ambíguo antes de reconciliar o estado remoto.
 
-A branch de migração deve permanecer separada de `main` até revisão. Merge não é automático e exige homologação específica. Um commit não prova por si só a integridade: readback e comparação são obrigatórios.
+A branch de migração deve permanecer separada de `main` até revisão. Merge não é automático e exige homologação específica. O corpus foi promovido à `main` com essa autorização em 2026-12-25 (DEC-AT-005); novas alterações seguem em branch delimitada e só entram com autorização. Um commit não prova por si só a integridade: readback e comparação são obrigatórios.
 
 ## Regras metodológicas permanentes
 

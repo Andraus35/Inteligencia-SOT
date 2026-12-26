@@ -17,4 +17,4 @@ Corpus técnico de pesquisa metodológica sobre Wyckoff, SMC, ICT e Power of Thr
 - Aprovação metodológica não é evidência de edge nem autorização de execução.
 - Leia o estado de cada documento no cabeçalho e confronte-o com o Roadmap.
 
-A estrutura atual representa uma migração em branch de staging. A Biblioteca CloudGPT original permanece intacta até a verificação e homologação da migração.
+O corpus está na `main` desde 2026-12-25 ([DEC-AT-005](05_DECISOES_E_HISTORICO/DEC_AT_005_PROMOCAO_PARA_MAIN.md)). A Biblioteca CloudGPT original permanece intacta.

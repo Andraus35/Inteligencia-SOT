@@ -54,8 +54,9 @@ CI do SHA publicado no GitHub; a evidência AG-02 refere a correção anterior.
 
 O CI de `main` falhava em d907b25: a regra `*` exigia recibo e handoff para um
 commit restrito a `corpus/AGENTE_TRADING_FRACTAL_BTC/`. A correção CTX-08 isenta
-somente diffs inteiramente dentro desse prefixo (DEC-CONTEXT-007). Estado: branch
-`claude/blissful-hopper-ev0kzb`, PR em rascunho, sem merge; conferir o CI do SHA.
+somente diffs inteiramente dentro desse prefixo (DEC-CONTEXT-007). Estado: mesclada
+em `main` pelo PR #2 (ea6f967). O corpus entrou em `main` pelo PR #5 (c8e0b10), com
+autorização do usuário; o estado metodológico está no Roadmap do próprio corpus.
 Defeito registrado e não corrigido (sem autorização): editar `scripts/` ou `tests/`
 desatualiza a projeção de progresso e o hook PreToolUse passa a recusar também o
 comando de reparo. Fazer edição e `make progress-sync context-sync` num só comando.
