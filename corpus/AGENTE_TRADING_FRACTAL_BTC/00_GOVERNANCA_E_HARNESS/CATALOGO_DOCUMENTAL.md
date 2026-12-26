@@ -16,7 +16,7 @@
 - DOC-SMC-04 v1.0 (PH-03.5): `APPROVED_BY_USER` em 2026-12-26.
 - DOC-SMC-05 v1.0 (PH-03.6): `APPROVED_BY_USER` em 2026-12-26.
 - PH-03.7: pesquisa prévia em `02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_003.md`; documento ainda não produzido.
-- DOC-GOV-LOOP-01 v1.0 (loop do projeto): `APPROVED_BY_USER` em 2026-12-26.
+- DOC-GOV-LOOP-01 v1.1 (loop do projeto, supervisionado): `APPROVED_BY_USER` em 2026-12-26.
 - DOC-SMC-01 v1.0: material fora de sequência, não canônico e não homologado; isolado em `05_DECISOES_E_HISTORICO/QUARENTENA/`.
 - Evidência de validação PH-01: 182 PASS, 0 FAIL, 182 verificações estruturais/documentais. Não é backtest, teste de mercado nem prova de edge.
 
@@ -34,14 +34,14 @@
 | Documento | Destino | Estado |
 |---|---|---|
 | DOC-COMMON-01 v3.1 — Protocolo de Pesquisa Macro/Micro | `01_METODOLOGIA.../00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md` | APPROVED_BY_USER em 2026-12-25; vigente |
-| DOC-COMMON-05 v1.0 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md` | APPROVED_BY_USER em 2026-12-25; vigente |
-| DOC-COMMON-05 v1.1 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO_v1_1.md` | READY_FOR_REVIEW |
+| DOC-COMMON-05 v1.0 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md` | APPROVED_BY_USER em 2026-12-25; substituída pela v1.1 |
+| DOC-COMMON-05 v1.1 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO_v1_1.md` | APPROVED_BY_USER em 2026-12-26; vigente |
 
 ## Diretrizes
 
 | Documento | Destino | Estado |
 |---|---|---|
-| Diretriz de confluência com o Inteligência-SOT v1.1 | `00_GOVERNANCA_E_HARNESS/DIRETRIZ_DE_CONFLUENCIA_COM_INTELIGENCIA_SOT.md` | READY_FOR_REVIEW |
+| Diretriz de confluência com o Inteligência-SOT v1.1 | `00_GOVERNANCA_E_HARNESS/DIRETRIZ_DE_CONFLUENCIA_COM_INTELIGENCIA_SOT.md` | APPROVED_BY_USER em 2026-12-26 |
 
 ## Instruções e regras de agentes
 

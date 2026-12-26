@@ -54,6 +54,7 @@ Spot, ações/ETFs à vista, índices à vista, CFDs e OTC não são instrumento
 → `PH-01` Protocolo e templates comuns  
 → `PH-02` Wyckoff  
 → `PH-03` SMC  
+→ pesquisa prévia de Wyckoff, ICT e PO3
 → `PH-04` ICT  
 → `PH-05` Power of Three  
 → `PH-06` Confluência interescolas MACRO  
@@ -72,7 +73,7 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **PH-02/Wyckoff:** APPROVED_BY_USER como pacote. A homologação é documental/metodológica; não constitui backtest, edge ou autorização de execução.
 - **PH-03/SMC:** IN_PROGRESS.
 - **DOC-SMC-00 v1.1:** APPROVED_BY_USER ([DEC-AT-004](05_DECISOES_E_HISTORICO/DEC_AT_004_HOMOLOGACAO_SMC_00.md)).
-- **Regras comuns vigentes desde 2026-12-25:** protocolo comum v3.1 (substitui a v3.0) e DOC-COMMON-05 (validação comum).
+- **Regras comuns vigentes desde 2026-12-25:** protocolo comum v3.1 (substitui a v3.0) e, desde 2026-12-26, DOC-COMMON-05 v1.1 (validação comum, [DEC-AT-013](05_DECISOES_E_HISTORICO/DEC_AT_013_VALIDACAO_DIRETRIZ_ESCOLAS.md)).
 - **Decisões registradas:** [DEC-AT-001](05_DECISOES_E_HISTORICO/DEC_AT_001_HOMOLOGACAO_WYCKOFF.md) (Wyckoff) e [DEC-AT-002](05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md) (matriz temporal e direção do modelo) e [DEC-AT-003](05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md) (regras comuns).
 - **PH-03.2 / DOC-SMC-01 v2.0:** APPROVED_BY_USER ([DEC-AT-006](05_DECISOES_E_HISTORICO/DEC_AT_006_HOMOLOGACAO_PH032.md)).
 - **PH-03.3 / DOC-SMC-02 v1.0:** APPROVED_BY_USER ([DEC-AT-007](05_DECISOES_E_HISTORICO/DEC_AT_007_HOMOLOGACAO_PH033.md)).
@@ -80,14 +81,14 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **PH-03.5 / DOC-SMC-04 v1.0:** APPROVED_BY_USER ([DEC-AT-010](05_DECISOES_E_HISTORICO/DEC_AT_010_PH035_E_VALIDACAO.md)).
 - **PH-03.6 / DOC-SMC-05 v1.0:** APPROVED_BY_USER ([DEC-AT-011](05_DECISOES_E_HISTORICO/DEC_AT_011_PH036.md)).
 - **PH-03.7:** IN_PROGRESS; pesquisa prévia em [DOC-PESQ-SMC-003](02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_003.md).
-- **Em revisão:** DOC-COMMON-05 v1.1; a v1.0 continua vigente.
-- **Loop vigente:** [LOOP.md](06_CONTINUIDADE/LOOP.md) ([DEC-AT-012](05_DECISOES_E_HISTORICO/DEC_AT_012_LOOP.md)).
+- **Depois da PH-03:** rodada de pesquisa de Wyckoff, ICT e PO3 antes das PH-04 e PH-05 (DEC-AT-013).
+- **Loop vigente:** [LOOP.md](06_CONTINUIDADE/LOOP.md) ([DEC-AT-012](05_DECISOES_E_HISTORICO/DEC_AT_012_LOOP.md), [DEC-AT-014](05_DECISOES_E_HISTORICO/DEC_AT_014_LOOP_SUPERVISIONADO.md)): ao vivo, sob supervisão, sem agendamento.
 - **Regra vigente:** toda entrega é precedida de pesquisa ([regra do agente pesquisador](00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md)).
 - **PH-03.8 e 03.9:** LOCKED. Sequência aprovada: 03.5 continuação; 03.6 reversão; 03.7 transferibilidade entre os seis futuros; 03.8 limitações e evidências; 03.9 revisão final.
 - **Depois da 03.9:** pré-registro do primeiro teste; fontes de dados a levantar nesse momento.
 - **DOC-SMC-01 v1.0:** material não canônico, fora de sequência e não homologado; preservado somente em quarentena, sem uso como dependência.
 
-**Próxima ação autorizada:** produzir o documento da PH-03.7 a partir da pesquisa prévia; revisar DOC-COMMON-05 v1.1. Não avançar PH-03.8 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
+**Próxima ação autorizada:** produzir o documento da PH-03.7 a partir da pesquisa prévia. Não avançar PH-03.8 sem aprovação expressa. Não declarar os documentos Wyckoff como validação empírica.
 
 ## 7. Organização do corpus
 

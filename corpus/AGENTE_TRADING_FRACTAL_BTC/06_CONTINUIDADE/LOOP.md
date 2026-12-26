@@ -1,15 +1,15 @@
 ---
 document_id: DOC-GOV-LOOP-01
 project: AGENTE_TRADING_FRACTAL_BTC
-version: 1.0
+version: 1.1
 created_at: 2026-12-26
 status: APPROVED_BY_USER
-decision: DEC-AT-012
+decision: DEC-AT-012, DEC-AT-014
 ---
 
 # LOOP DO PROJETO (RALPH LOOP)
 
-Cada rodada é uma sessão nova: lê o estado no repositório, faz **uma** tarefa, grava o estado e termina. Pesquisa prévia: [DOC-PESQ-LOOP-001](../02_FONTES_E_EVIDENCIAS/PESQUISA_LOOP_001.md).
+Roda **ao vivo, na sessão em andamento e sob supervisão do usuário**; não há agendamento. Cada rodada começa a pedido do usuário, lê o estado no repositório, faz **uma** tarefa, grava o estado, relata e para. Pesquisa prévia: [DOC-PESQ-LOOP-001](../02_FONTES_E_EVIDENCIAS/PESQUISA_LOOP_001.md).
 
 ## 1. Início da rodada
 
@@ -19,7 +19,7 @@ Ler [AGENTS.md](../AGENTS.md), [HANDOFF.md](HANDOFF.md), [Roadmap](../ROADMAP.md
 
 Vale a primeira que se aplicar:
 
-1. Existe PR aberto por uma rodada anterior: tratar CI e comentários; mesclar se a seção 4 permitir. Não abrir outro.
+1. Existe PR aberto por uma rodada anterior: conferir CI e comentários e perguntar se mescla. Não abrir outro.
 2. O Roadmap libera um documento ainda não escrito: fazer a pesquisa, se faltar, e escrevê-lo como `READY_FOR_REVIEW`.
 3. O documento liberado aguarda homologação: pagar **um** item da dívida de pesquisa (PH-03.1 a 03.4; pacote Wyckoff) ou buscar, em fonte aberta, um estudo listado como não lido. Só registro em `02_FONTES_E_EVIDENCIAS/`; o que mudaria num documento homologado vira proposta.
 4. Nada se aplica: não gravar nada e dizer o que falta do usuário.
@@ -34,20 +34,20 @@ Vale a primeira que se aplicar:
 
 ## 4. Mesclar
 
-O usuário autorizou o loop a mesclar os PRs que ele mesmo abrir, somente quando tudo abaixo valer:
+**Só com autorização expressa do usuário, a cada PR.** Antes de mesclar, confirmar:
 
-- todo o diff fica dentro do corpus;
 - o check `quality` passou no head atual;
 - não há conflito nem comentário sem resposta;
 - o squash simulado passa: `git commit-tree 'HEAD^{tree}' -p origin/main -m sim` e `python3 -B scripts/context_impact.py ci --commit <sha>`.
 
-Mesclar por squash e conferir o CI da `main`. **Merge não é homologação.** Se algo falhar, não mesclar: registrar o motivo no PR e avisar.
+Mesclar por squash e conferir o CI da `main`. **Merge não é homologação.**
 
 ## 5. Parar
 
+- Ao fim de cada rodada: a próxima só começa quando o usuário pedir.
+- A qualquer momento, a pedido do usuário.
 - CI da `main` vermelho ou ferramenta recusada: parar e avisar, sem contornar.
-- Três rodadas seguidas sem tarefa (sem commit na `main` do corpus nos três últimos dias e nada a fazer): desativar a tarefa agendada e avisar.
-- Pedido do usuário: desativar a tarefa agendada.
+- Não criar tarefas agendadas para o loop.
 
 ## 6. Fim da rodada
 
