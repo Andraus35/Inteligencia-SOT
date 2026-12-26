@@ -335,7 +335,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/00_GOVERNANCA_E_HARNESS/CATALOGO_DOCUMENTAL.md",
         "change": "MODIFIED",
-        "blob_sha": "c890b36193807c6cb5bea85755f71a9454b2500b",
+        "blob_sha": "2a462c4886ce37511a2e4588a93456163c2deb5f",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -372,7 +372,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/ROADMAP.md",
         "change": "MODIFIED",
-        "blob_sha": "edda22ed01ea7b800a67cfff516338baee8d2643",
+        "blob_sha": "db245ec6834f07626b6cde781d161484d6dcc536",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -522,7 +522,7 @@
       {
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/06_CONTINUIDADE/HANDOFF.md",
         "change": "ADDED",
-        "blob_sha": "b31e701b72c12d3134420fa6728f4851360fae77",
+        "blob_sha": "e5aca68830d38d57098c0afd2151375836323e51",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
@@ -614,6 +614,20 @@
         "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/05_DECISOES_E_HISTORICO/DEC_AT_019_HOMOLOGACAO_PH038.md",
         "change": "ADDED",
         "blob_sha": "c21f575f8fd016852135c7089e41f17375623fd1",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/01_METODOLOGIA_WYCKOFF_ICT_SMC_ELLIOTT/02_SMC/SMC_08_REVISAO_E_CHECKLIST.md",
+        "change": "ADDED",
+        "blob_sha": "a403dd41dabb18a43762dd91aeaf11f2336a8af7",
+        "commit_sha": null,
+        "commit_note": "gravado no mesmo commit que este registro"
+      },
+      {
+        "path": "corpus/AGENTE_TRADING_FRACTAL_BTC/02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_005.md",
+        "change": "ADDED",
+        "blob_sha": "5cb1b31ee37a43885febac0f4ede23ff2dbb3c11",
         "commit_sha": null,
         "commit_note": "gravado no mesmo commit que este registro"
       },
