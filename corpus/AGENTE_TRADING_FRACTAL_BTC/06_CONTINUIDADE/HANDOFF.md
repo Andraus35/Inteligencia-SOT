@@ -14,6 +14,8 @@
 | Diretriz de confluência v1.1; evidências e pesquisas SMC 001/002/003 | `READY_FOR_REVIEW` |
 | PH-03.8 e 03.9 | Bloqueadas |
 
+O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012).
+
 ## Próximas ações, na ordem
 
 1. Produzir o documento da PH-03.7 a partir do DOC-PESQ-SMC-003.
