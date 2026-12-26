@@ -12,7 +12,7 @@
 2. **AGENTE_TRADING_FRACTAL_BTC é o projeto principal** desta pesquisa. Suas exigências, sequência metodológica, critérios de qualidade e entregáveis prevalecem sobre a conveniência ou o desenho atual do Harness Inteligencia-SOT.
 3. O Harness do repositório Inteligencia-SOT é infraestrutura subordinada: reaproveitar e adaptar seus controles quando aumentarem qualidade, integridade, governança e continuidade; não deixar que imponha prioridades ou distorça o método de pesquisa.
 4. Este Roadmap governa fases, dependências, entregáveis e gates. O catálogo e o manifesto deste corpus registram caminhos, proveniência e estados. O status da fonte preserva a distinção entre produção, revisão, aprovação e validação empírica.
-5. A Biblioteca CloudGPT é a origem documental desta migração. A branch de migração é uma área pública de staging; só será promovida após reconciliação integral e revisão.
+5. A Biblioteca CloudGPT é a origem documental desta migração. A migração foi feita por branch pública de staging e promovida à `main` em 2026-12-25, com autorização do usuário ([DEC-AT-005](05_DECISOES_E_HISTORICO/DEC_AT_005_PROMOCAO_PARA_MAIN.md)).
 
 ## 2. Fronteiras de repositórios e publicação
 

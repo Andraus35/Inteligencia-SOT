@@ -1,7 +1,7 @@
 # Catálogo documental — AGENTE_TRADING_FRACTAL_BTC
 
 **Revisão:** 1.1 — revisão pós-migração de 2026-12-25  
-**Branch:** `migration/cloudgpt-library-20261225` (migração); revisão em `claude/corpus-smc00-v1-1`  
+**Branch:** `migration/cloudgpt-library-20261225` (migração); revisão em `claude/corpus-smc00-v1-1`; conteúdo vigente na `main`  
 **Escopo:** documentos técnicos transferidos da pasta CloudGPT Library `/AGENTE_TRADING_FRACTAL_BTC/`.
 
 ## Estado do conjunto
@@ -38,6 +38,7 @@
 | DEC-AT-002 — matriz temporal e direção do modelo | `05_DECISOES_E_HISTORICO/DEC_AT_002_MATRIZ_TEMPORAL_E_DIRECAO.md` |
 | DEC-AT-003 — homologação do protocolo v3.1 e da validação comum | `05_DECISOES_E_HISTORICO/DEC_AT_003_HOMOLOGACAO_REGRAS_COMUNS.md` |
 | DEC-AT-004 — homologação do DOC-SMC-00 v1.1 | `05_DECISOES_E_HISTORICO/DEC_AT_004_HOMOLOGACAO_SMC_00.md` |
+| DEC-AT-005 — promoção do corpus à `main` | `05_DECISOES_E_HISTORICO/DEC_AT_005_PROMOCAO_PARA_MAIN.md` |
 
 ## 01 — Wyckoff
 

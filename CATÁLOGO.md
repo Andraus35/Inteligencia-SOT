@@ -730,9 +730,9 @@ Nenhum dado privado ou manifestos históricos foram migrados.
 CTX-08 permite que commits exclusivamente sob `corpus/AGENTE_TRADING_FRACTAL_BTC/`
 passem sem recibo de impacto, corrigindo o CI vermelho de `main` (d907b25).
 Commits mistos, outro corpus, prefixo parecido, rename vindo do host e prefixos
-inseguros continuam recusados. Entrega em PR de rascunho, sem merge; nenhuma
-evidência linguística, de tradução ou de corpus é alterada. Próxima ação: revisão
-do usuário e CI do SHA publicado.
+inseguros continuam recusados. Mesclado em `main` pelo PR #2 (ea6f967); o corpus
+entrou em `main` pelo PR #5 (c8e0b10), com autorização do usuário. Nenhuma evidência
+linguística ou de tradução é alterada.
 
 ## Roteiro e memória verificáveis — 16/10/2026
 
