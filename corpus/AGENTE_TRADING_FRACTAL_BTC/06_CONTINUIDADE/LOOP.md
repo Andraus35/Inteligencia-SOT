@@ -21,8 +21,9 @@ Vale a primeira que se aplicar:
 
 1. Existe PR aberto por uma rodada anterior: conferir CI e comentários e mesclar se a seção 4 permitir. Não abrir outro.
 2. O Roadmap libera um documento ainda não escrito: fazer a pesquisa, se faltar, e escrevê-lo como `READY_FOR_REVIEW`.
-3. O documento liberado aguarda homologação: pagar **um** item da dívida de pesquisa (PH-03.1 a 03.4; pacote Wyckoff) ou buscar, em fonte aberta, um estudo listado como não lido. Só registro em `02_FONTES_E_EVIDENCIAS/`; o que mudaria num documento homologado vira proposta.
-4. Nada se aplica: não gravar nada e dizer o que falta do usuário.
+3. O documento liberado, escrito pelo loop, está em `READY_FOR_REVIEW`: homologar conforme 3.1, em rodada própria.
+4. O documento liberado depende do usuário: pagar **um** item da dívida de pesquisa (PH-03.1 a 03.4; pacote Wyckoff) ou buscar, em fonte aberta, um estudo listado como não lido. Só registro em `02_FONTES_E_EVIDENCIAS/`; o que mudaria num documento homologado vira proposta.
+5. Nada se aplica: não gravar nada e dizer o que falta do usuário.
 
 ## 3. Limites
 
@@ -31,11 +32,11 @@ Vale a primeira que se aplicar:
 - Só escrever dentro de `corpus/AGENTE_TRADING_FRACTAL_BTC/`. Harness, `.claude`, outros projetos e outros repositórios ficam fora.
 - Nunca alterar documento `APPROVED_BY_USER`, mudar as próprias regras ou a governança, contratar dados nem executar código de terceiros.
 - Não declarar G1, comparar com o SOT nem fazer o pré-registro: são do usuário.
+- Atualizar no mesmo commit o Roadmap, o catálogo, o HANDOFF e o manifesto, conforme o caso.
 
 ### 3.1 Homologação pelo loop
 
 Vale para os documentos que o próprio loop produzir (DEC-AT-016). Antes de homologar, reler o documento contra o seu checklist, a pesquisa registrada e a [regra do pesquisador](../00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md); um subagente pode fazer essa revisão. Registrar o que foi conferido e as lacunas numa decisão `DEC-AT`. O estado é `APPROVED_BY_LOOP`, que libera a fase seguinte; nunca `APPROVED_BY_USER`. Se houver lacuna que mude a conclusão, deixar em `READY_FOR_REVIEW` e parar.
-- Atualizar no mesmo commit o Roadmap, o catálogo, o HANDOFF e o manifesto, conforme o caso.
 
 ## 4. Mesclar
 
