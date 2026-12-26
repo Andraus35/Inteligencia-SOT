@@ -9,17 +9,17 @@
 | PH-01 (protocolo) e PH-02 (Wyckoff) | Homologadas |
 | Protocolo comum v3.1, validação comum v1.1 e diretriz de confluência v1.1 | Vigentes |
 | PH-03.1 a 03.7 (SMC) | Homologadas como base de pesquisa não testada |
-| **PH-03.8 (limitações e evidências, DOC-SMC-07)** | **`READY_FOR_REVIEW`** |
+| PH-03.8 (limitações e evidências, DOC-SMC-07 v1.1) | `APPROVED_BY_LOOP` (DEC-AT-019) |
 | Evidências e pesquisas SMC 001 a 004 | `READY_FOR_REVIEW` |
-| PH-03.9 | Bloqueada |
+| **PH-03.9 (revisão final)** | **Liberada; pesquisa a fazer** |
 
 O avanço segue o [loop do projeto](LOOP.md) (DEC-AT-012, 014, 016 e 017): ao vivo, sem agendamento; encadeia rodadas, mescla PRs só de corpus e homologa o que produz.
 
 ## Próximas ações, na ordem
 
-1. Homologar a PH-03.8 (DOC-SMC-07 v1.1, corrigido conforme a DEC-AT-018), em rodada própria.
+1. Pesquisa prévia e documento da PH-03.9 (revisão final).
 2. Depois da PH-03: pesquisa de Wyckoff, ICT e PO3 antes das PH-04 e PH-05.
-3. PH-03.9 (revisão final).
+3. Depois disso, o que o Roadmap liberar.
 4. Só então o pré-registro do primeiro teste e o levantamento de fontes de dados; nada é contratado sem autorização.
 
 ## Pendências abertas
