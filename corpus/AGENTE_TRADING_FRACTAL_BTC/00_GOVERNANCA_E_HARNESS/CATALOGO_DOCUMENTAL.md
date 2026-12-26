@@ -13,7 +13,8 @@
 - DOC-SMC-01 v2.0 (PH-03.2): `APPROVED_BY_USER` em 2026-12-25.
 - DOC-SMC-02 v1.0 (PH-03.3): `APPROVED_BY_USER` em 2026-12-26.
 - DOC-SMC-03 v1.0 (PH-03.4): `APPROVED_BY_USER` em 2026-12-26.
-- DOC-SMC-04 v1.0 (PH-03.5): `READY_FOR_REVIEW`, com pesquisa prévia.
+- DOC-SMC-04 v1.0 (PH-03.5): `APPROVED_BY_USER` em 2026-12-26.
+- DOC-SMC-05 v1.0 (PH-03.6): `READY_FOR_REVIEW`.
 - DOC-SMC-01 v1.0: material fora de sequência, não canônico e não homologado; isolado em `05_DECISOES_E_HISTORICO/QUARENTENA/`.
 - Evidência de validação PH-01: 182 PASS, 0 FAIL, 182 verificações estruturais/documentais. Não é backtest, teste de mercado nem prova de edge.
 
@@ -32,6 +33,7 @@
 |---|---|---|
 | DOC-COMMON-01 v3.1 — Protocolo de Pesquisa Macro/Micro | `01_METODOLOGIA.../00_GRAMATICA_COMUM/PROTOCOLO_DE_PESQUISA_MACRO_MICRO_v3_1.md` | APPROVED_BY_USER em 2026-12-25; vigente |
 | DOC-COMMON-05 v1.0 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO.md` | APPROVED_BY_USER em 2026-12-25; vigente |
+| DOC-COMMON-05 v1.1 — Validação comum | `01_METODOLOGIA.../00_GRAMATICA_COMUM/DOC_COMMON_05_VALIDACAO_v1_1.md` | READY_FOR_REVIEW |
 
 ## Diretrizes
 
@@ -52,6 +54,7 @@
 |---|---|---|
 | DOC-EVID-SMC-01 v1.0 — Evidência externa para conceitos SMC | `02_FONTES_E_EVIDENCIAS/SMC_EVIDENCIAS_EXTERNAS.md` | READY_FOR_REVIEW |
 | DOC-PESQ-SMC-001 v1.0 — Estado da arte, benchmarks e repositórios | `02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_001.md` | READY_FOR_REVIEW |
+| DOC-PESQ-SMC-002 v1.0 — Data snooping e reversão | `02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_002.md` | READY_FOR_REVIEW |
 
 ## Decisões
 
@@ -66,6 +69,7 @@
 | DEC-AT-007 — homologação da PH-03.3 | `05_DECISOES_E_HISTORICO/DEC_AT_007_HOMOLOGACAO_PH033.md` |
 | DEC-AT-008 — PH-03.4 e sequência da PH-03 | `05_DECISOES_E_HISTORICO/DEC_AT_008_PH034_E_SEQUENCIA.md` |
 | DEC-AT-009 — pesquisa antes de toda entrega | `05_DECISOES_E_HISTORICO/DEC_AT_009_PESQUISA_ANTES_DA_ENTREGA.md` |
+| DEC-AT-010 — PH-03.5 e validação v1.1 | `05_DECISOES_E_HISTORICO/DEC_AT_010_PH035_E_VALIDACAO.md` |
 
 ## 01 — Wyckoff
 
@@ -90,7 +94,8 @@ Todos os oito artefatos abaixo pertencem ao pacote PH-02/Wyckoff homologado pelo
 | DOC-SMC-01 v2.0 — Contexto macro | `01_METODOLOGIA.../02_SMC/SMC_01_MACRO_v2.md` | APPROVED_BY_USER em 2026-12-25 |
 | DOC-SMC-02 v1.0 — Eventos micro | `01_METODOLOGIA.../02_SMC/SMC_02_MICRO.md` | APPROVED_BY_USER em 2026-12-26 |
 | DOC-SMC-03 v1.0 — Ponte macro–micro | `01_METODOLOGIA.../02_SMC/SMC_03_PONTE_MACRO_MICRO.md` | APPROVED_BY_USER em 2026-12-26 |
-| DOC-SMC-04 v1.0 — Modelos de continuação | `01_METODOLOGIA.../02_SMC/SMC_04_CONTINUACAO.md` | READY_FOR_REVIEW |
+| DOC-SMC-04 v1.0 — Modelos de continuação | `01_METODOLOGIA.../02_SMC/SMC_04_CONTINUACAO.md` | APPROVED_BY_USER em 2026-12-26 |
+| DOC-SMC-05 v1.0 — Modelos de reversão | `01_METODOLOGIA.../02_SMC/SMC_05_REVERSAO.md` | READY_FOR_REVIEW; próxima ação de pesquisa |
 | DOC-SMC-01 v1.0 — Macro | `05_DECISOES_E_HISTORICO/QUARENTENA/SMC_01_MACRO_NAO_CANONICO.md` | QUARANTINED; fora de sequência, não canônico e não homologado |
 
 ## 04 — Validação documental
