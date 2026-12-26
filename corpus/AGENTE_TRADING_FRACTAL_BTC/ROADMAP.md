@@ -81,6 +81,7 @@ Somente após G1 e autorização explícita do usuário: comparação com o SOT,
 - **PH-03.6 / DOC-SMC-05 v1.0:** APPROVED_BY_USER ([DEC-AT-011](05_DECISOES_E_HISTORICO/DEC_AT_011_PH036.md)).
 - **PH-03.7:** IN_PROGRESS; pesquisa prévia em [DOC-PESQ-SMC-003](02_FONTES_E_EVIDENCIAS/PESQUISA_SMC_003.md).
 - **Em revisão:** DOC-COMMON-05 v1.1; a v1.0 continua vigente.
+- **Loop vigente:** [LOOP.md](06_CONTINUIDADE/LOOP.md) ([DEC-AT-012](05_DECISOES_E_HISTORICO/DEC_AT_012_LOOP.md)).
 - **Regra vigente:** toda entrega é precedida de pesquisa ([regra do agente pesquisador](00_GOVERNANCA_E_HARNESS/REGRA_DO_AGENTE_PESQUISADOR.md)).
 - **PH-03.8 e 03.9:** LOCKED. Sequência aprovada: 03.5 continuação; 03.6 reversão; 03.7 transferibilidade entre os seis futuros; 03.8 limitações e evidências; 03.9 revisão final.
 - **Depois da 03.9:** pré-registro do primeiro teste; fontes de dados a levantar nesse momento.
